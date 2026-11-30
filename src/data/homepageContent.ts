@@ -19,7 +19,8 @@ import type { LocaleCode } from '../utils/formatting';
 
 /* --------------------------------- Problem -------------------------------- */
 
-export type ProblemKey = 'models' | 'recurring' | 'changes' | 'failures' | 'billing' | 'disconnected';
+// Section 3 "The challenge" (approved copy, 2026-11-30). Customer problems only, no features.
+export type ProblemKey = 'disconnected' | 'failures' | 'billing' | 'visibility';
 
 export const PROBLEM_COPY: Record<
   LocaleCode,
@@ -27,45 +28,50 @@ export const PROBLEM_COPY: Record<
     eyebrow: string;
     heading: string;
     body: string;
-    items: { key: ProblemKey; title: string; body: string; symptom: string }[];
-    bridge: string;
+    items: { key: ProblemKey; title: string; body: string }[];
+    /** Closing line; also the link down into the platform section. */
+    closing: string;
   }
 > = {
   en: {
     eyebrow: 'The challenge',
-    heading: 'Revenue gets complicated long before it gets big.',
+    heading: 'Growing Recurring Revenue Shouldn’t Mean Growing Complexity.',
     body:
-      'Every new plan, payment method and customer change adds another moving part. Without one place to manage them, revenue operations turn into manual work spread across disconnected tools.',
+      'As your business grows, managing subscriptions, payments and billing across disconnected systems becomes harder. Small operational gaps can turn into missed payments, manual work and limited visibility.',
     items: [
-      { key: 'models', title: 'Multiple revenue models', body: 'Monthly plans, annual contracts, one-time fees and per-seat pricing rarely fit one billing setup.', symptom: 'A workaround for every model' },
-      { key: 'recurring', title: 'Recurring payments', body: 'Every renewal has to be charged on time, for the right amount, through the right payment method.', symptom: 'Renewals slip through' },
-      { key: 'changes', title: 'Subscription changes', body: 'Upgrades, quantity changes and cancellations ripple through invoices and payments.', symptom: 'Manual adjustments' },
-      { key: 'failures', title: 'Payment failures', body: 'Expired cards and declined payments quietly become lost revenue when nobody follows up.', symptom: 'Revenue at risk' },
-      { key: 'billing', title: 'Billing operations', body: 'Invoices, payment records and customer details have to stay consistent as volume grows.', symptom: 'Spreadsheet checks' },
-      { key: 'disconnected', title: 'Disconnected workflows', body: 'Billing, payment and accounting tools that don’t talk to each other leave gaps no one owns.', symptom: 'No single view' },
+      { key: 'disconnected', title: 'Disconnected Systems', body: 'Multiple tools for subscriptions, payments and billing make operations difficult to coordinate.' },
+      { key: 'failures', title: 'Failed Payments', body: 'Payment failures can interrupt recurring revenue and require time-consuming follow-ups.' },
+      { key: 'billing', title: 'Complex Billing', body: 'Different pricing models and billing schedules make managing customer payments more complicated.' },
+      { key: 'visibility', title: 'Limited Revenue Visibility', body: 'Scattered billing and payment information makes it harder to understand business performance.' },
     ],
-    bridge: 'MYFUNDBOX brings it together',
+    closing: 'Your revenue operations deserve a better way to work.',
   },
+  // German translation of the approved copy (pending native-speaker sign-off).
   de: {
     eyebrow: 'Die Herausforderung',
-    heading: 'Umsatz wird kompliziert, lange bevor er groß wird.',
+    heading: 'Wachsende wiederkehrende Umsätze sollten nicht wachsende Komplexität bedeuten.',
     body:
-      'Jeder neue Tarif, jede Zahlungsart und jede Kundenänderung bringt ein weiteres bewegliches Teil. Ohne einen zentralen Ort werden Umsatzprozesse zu Handarbeit, verteilt auf getrennte Tools.',
+      'Mit dem Wachstum Ihres Unternehmens wird es schwieriger, Abonnements, Zahlungen und Abrechnung über getrennte Systeme hinweg zu verwalten. Kleine Lücken im Betrieb können zu verpassten Zahlungen, manueller Arbeit und fehlendem Überblick führen.',
     items: [
-      { key: 'models', title: 'Mehrere Umsatzmodelle', body: 'Monatstarife, Jahresverträge, Einmalgebühren und Preise pro Lizenz passen selten in ein Abrechnungs-Setup.', symptom: 'Ein Workaround pro Modell' },
-      { key: 'recurring', title: 'Wiederkehrende Zahlungen', body: 'Jede Verlängerung muss pünktlich, mit dem richtigen Betrag und über die richtige Zahlungsart abgerechnet werden.', symptom: 'Verlängerungen gehen unter' },
-      { key: 'changes', title: 'Abo-Änderungen', body: 'Upgrades, Mengenänderungen und Kündigungen wirken sich auf Rechnungen und Zahlungen aus.', symptom: 'Manuelle Korrekturen' },
-      { key: 'failures', title: 'Fehlgeschlagene Zahlungen', body: 'Abgelaufene Karten und abgelehnte Zahlungen werden still zu verlorenem Umsatz, wenn niemand nachfasst.', symptom: 'Umsatz in Gefahr' },
-      { key: 'billing', title: 'Abrechnungsprozesse', body: 'Rechnungen, Zahlungsdaten und Kundendaten müssen auch bei wachsendem Volumen konsistent bleiben.', symptom: 'Kontrolle per Tabelle' },
-      { key: 'disconnected', title: 'Getrennte Abläufe', body: 'Abrechnungs-, Zahlungs- und Buchhaltungstools, die nicht miteinander sprechen, hinterlassen Lücken.', symptom: 'Kein Gesamtbild' },
+      { key: 'disconnected', title: 'Getrennte Systeme', body: 'Mehrere Tools für Abonnements, Zahlungen und Abrechnung machen die Abstimmung im Alltag schwierig.' },
+      { key: 'failures', title: 'Fehlgeschlagene Zahlungen', body: 'Zahlungsausfälle können wiederkehrende Umsätze unterbrechen und aufwendiges Nachfassen erfordern.' },
+      { key: 'billing', title: 'Komplexe Abrechnung', body: 'Unterschiedliche Preismodelle und Abrechnungszyklen machen die Verwaltung von Kundenzahlungen komplizierter.' },
+      { key: 'visibility', title: 'Wenig Einblick in den Umsatz', body: 'Verstreute Abrechnungs- und Zahlungsdaten erschweren es, die Geschäftsentwicklung zu verstehen.' },
     ],
-    bridge: 'MYFUNDBOX führt alles zusammen',
+    closing: 'Ihre Umsatzprozesse verdienen eine bessere Arbeitsweise.',
   },
 };
 
-/* ------------------------------- Platform hub ------------------------------ */
+/* --------------------------- Section 4: platform overview --------------------------- */
+// Approved copy (2026-11-30). "Usage-based" billing: confirmed by the MYFUNDBOX administrator
+// (2026-11-30); no metering/rating details are stated. "Instalment" billing: in the approved copy,
+// product confirmation still recorded as outstanding (docs/PHASE-3A-outstanding-evidence.md §1).
 
+/** Capability keys used by the product capability showcase (CapabilityShowcase.tsx). */
 export type PlatformKey = 'subscriptions' | 'billing' | 'quantity' | 'orchestration' | 'recovery' | 'reporting' | 'integrations';
+
+/** The six capability areas of the Section 4 platform overview. */
+export type PlatformAreaKey = 'subscriptions' | 'billing' | 'orchestration' | 'dunning' | 'reporting' | 'integrations';
 
 export const PLATFORM_COPY: Record<
   LocaleCode,
@@ -74,43 +80,45 @@ export const PLATFORM_COPY: Record<
     heading: string;
     body: string;
     coreLabel: string;
-    modules: { key: PlatformKey; title: string; body: string }[];
-    cta: string;
+    modules: { key: PlatformAreaKey; title: string; body: string }[];
+    closing: string;
+    learnMore: string;
   }
 > = {
   en: {
-    eyebrow: 'The platform',
-    heading: 'One connected platform for every revenue model.',
+    eyebrow: 'The MYFUNDBOX platform',
+    heading: 'One Platform. Connected Revenue Operations.',
     body:
-      'MYFUNDBOX connects subscriptions, billing, payments and reporting, so each part of your revenue operations works together instead of in separate tools.',
+      'Manage subscriptions, billing, payments and customer revenue operations through one connected platform. Bring essential processes together and gain better control over how your business collects and manages revenue.',
     coreLabel: 'Revenue platform',
     modules: [
-      { key: 'subscriptions', title: 'Subscription management', body: 'Plans, trials, upgrades and renewals.' },
-      { key: 'billing', title: 'Recurring billing', body: 'One-time and recurring charges, invoiced automatically.' },
-      { key: 'quantity', title: 'Quantity-based subscriptions', body: 'Price per seat, licence, unit or site.' },
-      { key: 'orchestration', title: 'Payment orchestration', body: 'Several gateways and methods, managed in one place.' },
-      { key: 'recovery', title: 'Payment recovery & dunning', body: 'Automatic retries for failed card payments.' },
-      { key: 'reporting', title: 'Revenue reporting', body: 'Revenue, subscription and payment activity at a glance.' },
-      { key: 'integrations', title: 'Integrations', body: 'Payment, accounting, tax and automation tools.' },
+      { key: 'subscriptions', title: 'Subscription Management', body: 'Create and manage subscription plans, customer subscriptions and recurring billing cycles.' },
+      { key: 'billing', title: 'Flexible Billing', body: 'Support recurring, one-time, instalment, quantity-based and usage-based billing models.' },
+      { key: 'orchestration', title: 'Payment Orchestration', body: 'Connect payment providers and manage payment collection for your business.' },
+      { key: 'dunning', title: 'Smart Dunning', body: 'Manage failed payment follow-ups and recovery workflows.' },
+      { key: 'reporting', title: 'Revenue Reporting', body: 'Access subscription revenue reports and billing information to understand business activity.' },
+      { key: 'integrations', title: 'Business Integrations', body: 'Connect accounting, payment and other business tools within your revenue operations.' },
     ],
-    cta: 'Explore the Platform',
+    closing: 'Everything works towards one goal: making revenue operations easier to manage as your business grows.',
+    learnMore: 'Learn more',
   },
+  // German translation of the approved copy (pending native-speaker sign-off).
   de: {
-    eyebrow: 'Die Plattform',
-    heading: 'Eine vernetzte Plattform für jedes Umsatzmodell.',
+    eyebrow: 'Die MYFUNDBOX-Plattform',
+    heading: 'Eine Plattform. Vernetzte Umsatzprozesse.',
     body:
-      'MYFUNDBOX verbindet Abonnements, Abrechnung, Zahlungen und Reporting, damit alle Teile Ihrer Umsatzprozesse zusammenarbeiten statt in getrennten Tools.',
+      'Verwalten Sie Abonnements, Abrechnung, Zahlungen und Umsatzprozesse rund um Ihre Kunden auf einer vernetzten Plattform. Bringen Sie zentrale Abläufe zusammen und behalten Sie besser im Griff, wie Ihr Unternehmen Umsätze einnimmt und verwaltet.',
     coreLabel: 'Revenue-Plattform',
     modules: [
-      { key: 'subscriptions', title: 'Abo-Verwaltung', body: 'Tarife, Testphasen, Upgrades und Verlängerungen.' },
-      { key: 'billing', title: 'Wiederkehrende Abrechnung', body: 'Einmalige und wiederkehrende Beträge, automatisch abgerechnet.' },
-      { key: 'quantity', title: 'Mengenbasierte Abonnements', body: 'Preise pro Lizenz, Einheit, Nutzer oder Standort.' },
-      { key: 'orchestration', title: 'Payment-Orchestrierung', body: 'Mehrere Anbieter und Zahlarten an einem Ort.' },
-      { key: 'recovery', title: 'Zahlungswiederherstellung & Mahnwesen', body: 'Automatische Wiederholung fehlgeschlagener Kartenzahlungen.' },
-      { key: 'reporting', title: 'Umsatz-Reporting', body: 'Umsatz, Abos und Zahlungen auf einen Blick.' },
-      { key: 'integrations', title: 'Integrationen', body: 'Zahlungs-, Buchhaltungs-, Steuer- und Automatisierungstools.' },
+      { key: 'subscriptions', title: 'Abo-Verwaltung', body: 'Erstellen und verwalten Sie Abo-Tarife, Kundenabonnements und wiederkehrende Abrechnungszyklen.' },
+      { key: 'billing', title: 'Flexible Abrechnung', body: 'Wiederkehrende, einmalige, Raten-, mengenbasierte und nutzungsbasierte Abrechnungsmodelle.' },
+      { key: 'orchestration', title: 'Payment-Orchestrierung', body: 'Verbinden Sie Zahlungsanbieter und verwalten Sie den Zahlungseinzug für Ihr Unternehmen.' },
+      { key: 'dunning', title: 'Smartes Mahnwesen', body: 'Verwalten Sie das Nachfassen fehlgeschlagener Zahlungen und Abläufe zur Rückgewinnung.' },
+      { key: 'reporting', title: 'Umsatz-Reporting', body: 'Greifen Sie auf Abo-Umsatzberichte und Abrechnungsdaten zu, um Ihre Geschäftsaktivität zu verstehen.' },
+      { key: 'integrations', title: 'Business-Integrationen', body: 'Verbinden Sie Buchhaltungs-, Zahlungs- und weitere Business-Tools mit Ihren Umsatzprozessen.' },
     ],
-    cta: 'Plattform entdecken',
+    closing: 'Alles verfolgt ein Ziel: Umsatzprozesse leichter zu steuern, während Ihr Unternehmen wächst.',
+    learnMore: 'Mehr erfahren',
   },
 };
 

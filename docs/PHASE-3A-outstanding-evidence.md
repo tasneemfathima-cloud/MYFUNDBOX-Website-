@@ -9,7 +9,7 @@ This file is internal. None of it is published on the website. Everything listed
 
 | Item | Status given in the brief | What is needed to publish |
 |---|---|---|
-| Usage-based metering & rating | Admin-confirmed, not documented | Product documentation of metering and rating (units, aggregation, pricing rules) |
+| Usage-based metering & rating | Admin-confirmed, not documented. **2026-11-30:** "usage-based billing" is now named on the homepage (Section 4, approved copy); the claim test allows the phrase, still bans "metering/metered" | Product documentation of metering and rating (units, aggregation, pricing rules) before any technical detail is published |
 | DATEV | Admin-confirmed, evidence pending | Link to the live integration or export documentation; scope (export file vs. API) |
 | XRechnung / ZUGFeRD | Admin-confirmed, evidence pending | Documentation or sample invoices showing the e-invoice formats produced |
 | Comprehensive API / developer platform | Not documented | `docs.myfundbox.com` returns an empty page (checked 2026-11-25). Published API reference first; no endpoints are named on the site |
@@ -19,7 +19,7 @@ This file is internal. None of it is published on the website. Everything listed
 | Country / currency counts | Live site inconsistent (135+ vs 100+) | A single documented figure from the product team |
 | Payment "orchestration" | Wording only | The site uses it to mean "several connected gateways managed in one place". Confirm before claiming routing, failover or smart retries across gateways |
 | Specific reporting metrics (MRR, ARR, churn, LTV) | Live site says only "real-time insights" | Confirm which metrics the reporting module shows. The hero mock-up now avoids ARR and growth percentages |
-| Instalment plans | Not found on the live site | Confirm in the app. Removed from homepage copy in this phase |
+| Instalment plans | Not found on the live site. **2026-11-30:** named again on the homepage ("instalment … billing models", Section 4 approved copy) | Confirm in the app that instalment billing exists before launch |
 
 ## 2. Integrations
 
@@ -92,6 +92,32 @@ Live pages exist (URLs preserved, linked only through "All integrations"), but n
 - `/security` was rebuilt in place (it is the target of the live `/security-compliance` redirect). The legacy entry claimed AES-256, immutable audit logs and RBAC/SSO, and had `[ADD]` placeholders. It is removed. `/de/security` is new, so `/de/security-compliance` now redirects there.
 - New hub URLs (`/integrations/payment-gateways`, `/integrations/accounting`, `/integrations/cloud`) don't collide with any live `/integrations/<slug>`. The dormant `/integrations` → `/integrations/payments` redirect is still unused (§2).
 - llms.txt product facts were not changed (still no DATEV). Update them once DATEV evidence arrives.
+
+## 9. Homepage Section 2: customer logos (2026-11-30)
+
+Strip: `src/components/CustomerLogoMarquee.tsx`; data and selection rules:
+`src/data/customerLogos.ts`; assets: `public/assets/customers/` (stored locally, no hotlinks).
+Source of customer identities: `Subscription_Cusotmers.xls` (487 company names, personal contact
+data, kept out of the repo).
+
+The strip shows the 20 companies below ("Trusted by Businesses Worldwide", tiles, full colour).
+
+| Evidence | Companies | What it means |
+|---|---|---|
+| Not shown yet | Webodew, SLK Media Agency, Ubuntusoft, Transform, 3proMEDIA, Law Office of Yoel Molina | Already shown as customers on the live myfundbox.com homepage **and** in the customer export with a sign-up from their own domain. The strongest evidence; can be added to the strip on request |
+| Shown (20) | vermicon AG, Davis Index, Enlighten Designs, BeeTrip, Binfo GmbH, OVO, Cotswold Web, Approved Movers, verrocchio Institute, Kin Dental Studio, OBUS Group, EQTRADING, Visuer, ITK Information Services, Hashtag Company, Human Relief, Webco, Wasacon, Spisek, Templeton Dance Studio | In the customer export with a business-domain sign-up; export name matches the business; logo downloaded from that official website |
+
+**Still needed before publishing:**
+- **Customer permission to show the 20 logos.** Every row in the export has opt-in and
+  terms consent set to `false`, and the export does not show whether each customer is still active.
+- molawoffice.com (Law Office of Yoel Molina) refused connections on 2026-11-30, so the website
+  could not be re-checked; the logo and the export entry match.
+
+**Not used:** on the live site's customer strip, Zapier (an integration), Proton (a technology
+provider; only an email domain in the export) and Pearl Lemon (not in the customer export).
+The live site's alt texts are also wrong (e.g. the SLK Media Agency logo is labelled "ubuntusoft").
+Excluded from the export: free-mail sign-ups (267), first-name-only entries, dead or
+under-construction sites, AppSumo (marketplace) and E-ideas (its site's "logo" file is a client's logo).
 
 ## 7. Assets
 

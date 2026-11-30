@@ -1,68 +1,56 @@
-import React, { useState } from 'react';
-import { ArrowRight, BarChart3, Blocks, CreditCard, Hash, Receipt, RefreshCw, Repeat, type LucideIcon } from 'lucide-react';
+import React from 'react';
+import { ArrowRight, Blocks, ChartLine, ReceiptText, RefreshCw, Repeat, Waypoints, type LucideIcon } from 'lucide-react';
 import { useRouter } from '../context/RouterContext';
-import { PLATFORM_COPY, type PlatformKey } from '../data/homepageContent';
-import { BrandLogo } from './BrandLogo';
+import { PLATFORM_COPY, type PlatformAreaKey as PlatformKey } from '../data/homepageContent';
+import { STRATEGIC_PATHS } from '../data/strategicContent';
+import { liveIntegrationUrl } from '../data/liveSite';
+import { useLocalHref, isExternalHref } from '../utils/navLinks';
+import { BrandMark } from './BrandLogo';
 import { AppLink } from './ReusableBlocks';
 import { Reveal } from './motion';
 
 /*
- * Platform overview (Phase 3A): the MYFUNDBOX core in the centre and seven capabilities around
- * it: three on each side and Integrations below. Violet→cyan connection lines draw in on
- * scroll, followed by a few soft data pulses (CSS in index.css; off for reduced motion).
+ * Homepage Section 4: platform overview (2026-11-30). Six capability areas, kept short: the
+ * detailed feature sections follow further down.
  *
- * Geometry lives in a 1000×640 coordinate space. From lg up, the SVG lines and the
- * absolutely-positioned module cards share it; below lg, the same list becomes a grid.
+ * Layout: centred intro; a small MYFUNDBOX "core" with a connector rail branching into a 3-column
+ * grid (rail on desktop only); six numbered cards (3 / 2 / 1 columns); closing statement.
+ *
+ * Links only where a real page with current content exists (verified 2026-11-30):
+ * subscriptions → /subscription-management, billing → /recurring-billing, orchestration →
+ * /integrations/payment-gateways, integrations → the live myfundbox.com integrations index.
+ * No link for Smart Dunning (no page) or Revenue Reporting (/product/revenue-reporting still
+ * carries the retired revenue-recognition copy). Add them when those pages/sections exist.
  */
-
-const W = 1000;
-const H = 640;
-const CX = 500;
-const CY = 270;
-const LEFT_EDGE = 262; // right edge of the left-hand cards
-const RIGHT_EDGE = 738; // left edge of the right-hand cards
-const BOTTOM_EDGE = 548; // top edge of the bottom card
-const CORE_BOTTOM = CY + 120; // core is 24% of the width (240 units) tall
-
-type Side = 'left' | 'right' | 'bottom';
-
-const LAYOUT: Record<PlatformKey, { side: Side; y: number }> = {
-  subscriptions: { side: 'left', y: 80 },
-  billing: { side: 'left', y: 270 },
-  quantity: { side: 'left', y: 460 },
-  orchestration: { side: 'right', y: 80 },
-  recovery: { side: 'right', y: 270 },
-  reporting: { side: 'right', y: 460 },
-  integrations: { side: 'bottom', y: 590 },
-};
 
 const ICONS: Record<PlatformKey, LucideIcon> = {
   subscriptions: Repeat,
-  billing: Receipt,
-  quantity: Hash,
-  orchestration: CreditCard,
-  recovery: RefreshCw,
-  reporting: BarChart3,
+  billing: ReceiptText,
+  orchestration: Waypoints,
+  dunning: RefreshCw,
+  reporting: ChartLine,
   integrations: Blocks,
 };
 
-function connector(key: PlatformKey): { d: string; end: [number, number] } {
-  const { side, y } = LAYOUT[key];
-  if (side === 'bottom') return { d: `M${CX},${CORE_BOTTOM} L${CX},${BOTTOM_EDGE}`, end: [CX, BOTTOM_EDGE] };
-  const ex = side === 'left' ? LEFT_EDGE : RIGHT_EDGE;
-  const mx = side === 'left' ? 375 : 625;
-  return { d: `M${CX},${CY} C${mx},${CY} ${mx},${y} ${ex},${y}`, end: [ex, y] };
+function hrefFor(key: PlatformKey, locale: 'en' | 'de', localHref: (p: string) => string): string | null {
+  switch (key) {
+    case 'subscriptions':
+      return localHref('/subscription-management');
+    case 'billing':
+      return localHref('/recurring-billing');
+    case 'orchestration':
+      return localHref(STRATEGIC_PATHS.paymentGateways);
+    case 'integrations':
+      return liveIntegrationUrl(null, locale);
+    default:
+      return null;
+  }
 }
 
-function cardPosition(side: Side, y: number, i: number): React.CSSProperties {
-  const x = side === 'left' ? '13.5%' : side === 'right' ? '86.5%' : '50%';
-  return { ['--x' as string]: x, ['--y' as string]: `${(y / H) * 100}%`, ['--i' as string]: i } as React.CSSProperties;
-}
-
-export function PlatformIntro({ id, exploreHref, className = '' }: { id?: string; exploreHref: string; className?: string }) {
+export function PlatformIntro({ id, className = '' }: { id?: string; className?: string }) {
   const { locale } = useRouter();
+  const localHref = useLocalHref();
   const copy = PLATFORM_COPY[locale];
-  const [active, setActive] = useState<PlatformKey | null>(null);
 
   return (
     <section
@@ -71,158 +59,107 @@ export function PlatformIntro({ id, exploreHref, className = '' }: { id?: string
       className={`dark relative scroll-mt-16 overflow-hidden text-ink ${className}`}
       style={{
         background:
-          'radial-gradient(60% 55% at 50% 50%, rgba(118,87,246,0.22) 0%, transparent 70%), radial-gradient(40% 40% at 85% 10%, rgba(57,213,232,0.10) 0%, transparent 70%), linear-gradient(180deg, #101329 0%, #1a1849 55%, #24215a 100%)',
+          'radial-gradient(55% 45% at 50% 30%, rgba(118,87,246,0.2) 0%, transparent 70%), radial-gradient(40% 40% at 90% 95%, rgba(57,213,232,0.08) 0%, transparent 70%), linear-gradient(180deg, #101329 0%, #17163f 55%, #1d1b4d 100%)',
       }}
     >
-      <div className="pointer-events-none absolute inset-0 grid-pattern opacity-60" aria-hidden="true" />
+      <div className="pointer-events-none absolute inset-0 grid-pattern opacity-50" aria-hidden="true" />
 
       <div className="container-x relative py-20 md:py-28">
         <Reveal className="mx-auto max-w-3xl text-center">
           <p className="eyebrow">{copy.eyebrow}</p>
           <h2
             id="platform-intro-heading"
-            className="mt-4 font-display text-[2rem] font-bold leading-[1.08] tracking-[-0.035em] text-white md:text-[3rem]"
+            className="mt-4 font-display text-[2rem] font-bold leading-[1.08] tracking-[-0.035em] text-white [text-wrap:balance] md:text-[3rem]"
           >
             {copy.heading}
           </h2>
           <p className="mx-auto mt-5 max-w-2xl text-[1.0625rem] leading-relaxed text-[#b9bcd2] md:text-lg">{copy.body}</p>
         </Reveal>
 
-        {/* Hub diagram */}
-        <Reveal index={1} className="platform-hub relative mx-auto mt-14 max-w-5xl lg:mt-16 lg:aspect-[1000/640]">
-          {/* Connection lines (lg+) */}
-          <svg
-            viewBox={`0 0 ${W} ${H}`}
-            preserveAspectRatio="none"
-            className="pointer-events-none absolute inset-0 hidden h-full w-full lg:block"
-            aria-hidden="true"
-          >
-            <defs>
-              <linearGradient id="pl-grad-left" gradientUnits="userSpaceOnUse" x1={CX} y1="0" x2={LEFT_EDGE} y2="0">
-                <stop offset="0%" stopColor="#9a68ff" />
-                <stop offset="100%" stopColor="#39d5e8" />
-              </linearGradient>
-              <linearGradient id="pl-grad-right" gradientUnits="userSpaceOnUse" x1={CX} y1="0" x2={RIGHT_EDGE} y2="0">
-                <stop offset="0%" stopColor="#9a68ff" />
-                <stop offset="100%" stopColor="#39d5e8" />
-              </linearGradient>
-              <linearGradient id="pl-grad-bottom" gradientUnits="userSpaceOnUse" x1="0" y1={CORE_BOTTOM} x2="0" y2={BOTTOM_EDGE}>
-                <stop offset="0%" stopColor="#9a68ff" />
-                <stop offset="100%" stopColor="#39d5e8" />
-              </linearGradient>
-              <filter id="pl-glow" x="-200%" y="-200%" width="500%" height="500%">
-                <feGaussianBlur stdDeviation="4" />
-              </filter>
-            </defs>
+        <div className="relative mx-auto mt-12 max-w-6xl md:mt-14">
+          {/* Platform core (decorative): the MYFUNDBOX mark the six areas connect to */}
+          <Reveal index={1} className="flex justify-center" aria-hidden="true">
+            <span className="relative inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-[#1b1a4a]/90 py-1.5 pl-1.5 pr-4 shadow-[0_0_0_1px_rgba(118,87,246,0.25),0_14px_36px_-14px_rgba(118,87,246,0.8)]">
+              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-white">
+                <BrandMark className="h-5 w-5" />
+              </span>
+              <span className="font-ui text-[11px] font-semibold uppercase tracking-[0.16em] text-[#cfc3ff]">{copy.coreLabel}</span>
+            </span>
+          </Reveal>
 
-            {copy.modules.map((m, i) => {
-              const { d, end } = connector(m.key);
-              const side = LAYOUT[m.key].side;
-              const grad = `url(#pl-grad-${side})`;
-              const isActive = active === m.key;
-              const style = { ['--i' as string]: i } as React.CSSProperties;
-              return (
-                <g key={m.key}>
-                  <path
-                    d={d}
-                    pathLength={1}
-                    fill="none"
-                    stroke={grad}
-                    strokeWidth={isActive ? 2 : 1.25}
-                    strokeOpacity={active && !isActive ? 0.25 : isActive ? 1 : 0.55}
-                    vectorEffect="non-scaling-stroke"
-                    className="platform-line transition-[stroke-opacity,stroke-width] duration-300"
-                    style={style}
-                  />
-                  <path
-                    d={d}
-                    pathLength={1}
-                    fill="none"
-                    stroke="#cfe9ff"
-                    strokeWidth={2}
-                    strokeLinecap="round"
-                    vectorEffect="non-scaling-stroke"
-                    className="platform-pulse"
-                    style={style}
-                  />
-                  <g className="platform-node" style={style}>
-                    <circle cx={end[0]} cy={end[1]} r={isActive ? 9 : 7} fill="#39d5e8" opacity={0.45} filter="url(#pl-glow)" />
-                    <circle cx={end[0]} cy={end[1]} r={3.5} fill="#e6fbff" />
-                  </g>
-                </g>
-              );
-            })}
-          </svg>
+          {/* Connector rail into the three columns (desktop). Column centres = 1/6, 1/2, 5/6 of the
+              grid, corrected for the 1.25rem gaps. Draws in once (steps-track styles). */}
+          <Reveal className="steps-track relative hidden h-12 lg:block" aria-hidden="true">
+            <span className="absolute left-1/2 top-0 h-6 w-px -translate-x-1/2 bg-gradient-to-b from-[#9a68ff]/80 to-[#9a68ff]/50" />
+            <span className="steps-line-h absolute left-[calc(100%/6_-_0.4167rem)] right-[calc(100%/6_-_0.4167rem)] top-6 h-px bg-gradient-to-r from-[#39d5e8]/60 via-[#9a68ff]/70 to-[#39d5e8]/60" />
+            {['left-[calc(100%/6_-_0.4167rem)]', 'left-1/2', 'left-[calc(500%/6_+_0.4167rem)]'].map((pos) => (
+              <span key={pos} className={`absolute top-6 h-6 w-px -translate-x-1/2 bg-gradient-to-b from-[#9a68ff]/60 to-[#39d5e8]/70 ${pos}`}>
+                <span className="absolute -bottom-[3px] left-1/2 h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-[#39d5e8] shadow-[0_0_8px_2px_rgba(57,213,232,0.55)]" />
+              </span>
+            ))}
+          </Reveal>
 
-          {/* Core */}
-          <div
-            className="relative mx-auto mb-10 flex h-52 w-52 items-center justify-center lg:absolute lg:left-1/2 lg:top-[var(--core-top)] lg:mb-0 lg:h-auto lg:w-[24%] lg:-translate-x-1/2 lg:-translate-y-1/2 lg:aspect-square"
-            style={{ ['--core-top' as string]: `${(CY / H) * 100}%` } as React.CSSProperties}
-          >
-            <svg viewBox="0 0 100 100" className="platform-orbit absolute inset-0 h-full w-full" aria-hidden="true">
-              <circle cx="50" cy="50" r="48" fill="none" stroke="url(#pl-orbit-grad)" strokeWidth="0.6" strokeDasharray="1.5 3" />
-              <defs>
-                <linearGradient id="pl-orbit-grad" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stopColor="#9a68ff" stopOpacity="0.9" />
-                  <stop offset="100%" stopColor="#39d5e8" stopOpacity="0.5" />
-                </linearGradient>
-              </defs>
-            </svg>
-            <span className="platform-core-ripple absolute inset-[8%] rounded-full border border-[#9a68ff]/40" aria-hidden="true" />
-            <span className="absolute inset-[12%] rounded-full bg-[#7657f6]/35 blur-2xl" aria-hidden="true" />
-            <div className="relative flex h-[76%] w-[76%] flex-col items-center justify-center gap-2 rounded-full border border-white/15 bg-[radial-gradient(circle_at_35%_30%,#3a2f8f_0%,#24215a_45%,#141238_100%)] shadow-[0_0_0_1px_rgba(118,87,246,0.25),0_20px_60px_-10px_rgba(118,87,246,0.7),inset_0_1px_0_rgba(255,255,255,0.15)]">
-              <BrandLogo className="h-[13px] w-auto" />
-              <span className="font-ui text-[10.5px] font-medium uppercase tracking-[0.18em] text-[#b29dff]">{copy.coreLabel}</span>
-            </div>
-          </div>
-
-          {/* Mobile connector into the grid */}
-          <span className="mx-auto -mt-6 mb-4 block h-8 w-px bg-gradient-to-b from-[#9a68ff] to-[#39d5e8]/0 lg:hidden" aria-hidden="true" />
-
-          {/* Modules */}
-          <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:block">
+          {/* Six capability areas */}
+          <ul className="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2 lg:mt-0 lg:grid-cols-3 lg:gap-5">
             {copy.modules.map((m, i) => {
               const Icon = ICONS[m.key];
-              const { side, y } = LAYOUT[m.key];
+              const href = hrefFor(m.key, locale, localHref);
+              const linkClass =
+                'mt-5 inline-flex items-center gap-1.5 font-ui text-[13.5px] font-medium text-[#cfc3ff] transition-colors hover:text-white focus-visible:text-white';
+              const linkBody = (
+                <>
+                  {copy.learnMore}
+                  <span className="sr-only">: {m.title}</span>
+                  <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover/cap:translate-x-0.5" aria-hidden="true" />
+                </>
+              );
               return (
-                <li
+                <Reveal
+                  as="li"
                   key={m.key}
-                  style={cardPosition(side, y, i)}
-                  className={`platform-module lg:absolute lg:left-[var(--x)] lg:top-[var(--y)] lg:-translate-x-1/2 lg:-translate-y-1/2 ${
-                    side === 'bottom' ? 'sm:col-span-2 sm:mx-auto sm:w-1/2 lg:w-[30%]' : 'lg:w-[25%]'
-                  }`}
-                  onPointerEnter={() => setActive(m.key)}
-                  onPointerLeave={() => setActive(null)}
+                  index={i % 3}
+                  className="group/cap relative flex flex-col overflow-hidden rounded-2xl border border-white/[0.09] bg-[#141739]/80 p-6 shadow-[0_1px_0_rgba(255,255,255,0.04)_inset,0_20px_40px_-28px_rgba(0,0,0,0.7)] backdrop-blur-sm transition-[transform,border-color,box-shadow] duration-300 ease-out hover:-translate-y-0.5 hover:border-[#9a68ff]/45 hover:shadow-[0_1px_0_rgba(255,255,255,0.06)_inset,0_24px_48px_-24px_rgba(118,87,246,0.55)] md:p-7"
                 >
-                  <div
-                    className={`flex items-start gap-3 rounded-2xl border bg-[#141739]/85 p-4 backdrop-blur-md transition-[border-color,box-shadow,transform] duration-300 ${
-                      active === m.key ? '-translate-y-0.5 border-[#9a68ff]/50 shadow-[0_16px_40px_-16px_rgba(118,87,246,0.75)]' : 'border-white/[0.09]'
-                    }`}
-                  >
+                  {/* Top hairline that lights up on hover (decorative) */}
+                  <span
+                    className="pointer-events-none absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-[#9a68ff]/0 to-transparent transition-colors duration-500 group-hover/cap:via-[#9a68ff]/80"
+                    aria-hidden="true"
+                  />
+                  <div className="flex items-start justify-between gap-4">
                     <span
-                      className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border transition-all duration-300 ${
-                        active === m.key ? 'border-transparent bg-[image:var(--grad-button)] text-white' : 'border-white/10 bg-white/[0.05] text-[#b29dff]'
-                      }`}
+                      className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/[0.05] text-[#b29dff] transition-[background,color,border-color] duration-300 group-hover/cap:border-transparent group-hover/cap:bg-[image:var(--grad-button)] group-hover/cap:text-white"
                       aria-hidden="true"
                     >
-                      <Icon className="h-[18px] w-[18px]" />
+                      <Icon className="h-5 w-5" strokeWidth={1.75} />
                     </span>
-                    <div className="min-w-0">
-                      <h3 className="font-display text-[15px] font-semibold tracking-[-0.015em] text-white">{m.title}</h3>
-                      <p className="mt-0.5 text-[13px] leading-snug text-[#a9acc4]">{m.body}</p>
-                    </div>
+                    <span className="font-ui text-[12px] font-medium tabular-nums tracking-[0.08em] text-[#8a8fb0]" aria-hidden="true">
+                      {String(i + 1).padStart(2, '0')}
+                    </span>
                   </div>
-                </li>
+                  <h3 className="mt-5 font-display text-[1.125rem] font-semibold tracking-[-0.015em] text-white">{m.title}</h3>
+                  <p className="mt-2 flex-1 text-[14.5px] leading-relaxed text-[#a9acc4]">{m.body}</p>
+                  {href &&
+                    (isExternalHref(href) ? (
+                      <a href={href} className={linkClass}>
+                        {linkBody}
+                      </a>
+                    ) : (
+                      <AppLink href={href} className={linkClass}>
+                        {linkBody}
+                      </AppLink>
+                    ))}
+                </Reveal>
               );
             })}
           </ul>
-        </Reveal>
+        </div>
 
-        <Reveal index={2} className="mt-14 flex justify-center lg:mt-12">
-          <AppLink href={exploreHref} className="btn-light hero-cta-primary px-6 py-3.5 font-ui text-[15px]">
-            {copy.cta}
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </AppLink>
+        {/* Closing statement */}
+        <Reveal className="mx-auto mt-14 flex max-w-2xl flex-col items-center text-center md:mt-16">
+          <span className="h-px w-16 bg-gradient-to-r from-transparent via-[#9a68ff] to-transparent" aria-hidden="true" />
+          <p className="mt-6 font-display text-[1.125rem] font-medium leading-snug tracking-[-0.015em] text-[#e4e1ff] [text-wrap:balance] md:text-[1.375rem]">
+            {copy.closing}
+          </p>
         </Reveal>
       </div>
 

@@ -8,6 +8,9 @@ import { APP_LINKS } from '../data/siteConfig';
 import { LIVE_INTEGRATION_PATHS, LIVE_SITE_ORIGIN } from '../data/liveSite';
 // Claim rules are shared with strategicPages.test.ts.
 import { BANNED_CLAIMS, textOf } from './claimRules';
+import { CUSTOMER_LOGOS } from '../data/customerLogos';
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 
 /*
  * Renders the homepage exactly as SSR / the static build does and checks product-truth rules,
@@ -16,6 +19,96 @@ import { BANNED_CLAIMS, textOf } from './claimRules';
 
 const render = (path: string) => renderToString(React.createElement(App, { initialPath: path }));
 
+
+test('customer logo marquee: exactly 20 verified logos, stored locally, directly below the hero', () => {
+  assert.equal(CUSTOMER_LOGOS.length, 20);
+  assert.equal(new Set(CUSTOMER_LOGOS.map((c) => c.name)).size, 20, 'no duplicate companies');
+  // Integrations, gateways, marketplaces and technology providers are never customer logos.
+  const notCustomers = /stripe|gocardless|mollie|paypal|checkout|instamojo|quickbooks|xero|sevdesk|lexware|avalara|zapier|proton|appsumo|google|microsoft|azure|datev/i;
+  for (const c of CUSTOMER_LOGOS) {
+    assert.doesNotMatch(`${c.name} ${c.logo}`, notCustomers, `${c.name} is not a customer logo`);
+    assert.match(c.logo, /^\/assets\/customers\/[a-z0-9-]+\.(svg|png|webp)$/, `${c.name}: local asset, no hotlink`);
+    assert.ok(existsSync(join('public', c.logo)), `${c.name}: ${c.logo} exists`);
+    assert.match(c.website, /^https:\/\//);
+  }
+  const html = render('/');
+  const heroEnd = html.indexOf('</section>', html.indexOf('aria-labelledby="home-hero-heading"'));
+  const next = html.indexOf('<section', heroEnd);
+  assert.ok(html.slice(next, next + 200).includes('aria-labelledby="customers-heading"'), 'marquee is the first section after the hero');
+  assert.ok(html.includes('Trusted by Businesses Worldwide'));
+  assert.ok(html.includes('Join businesses simplifying subscription billing and revenue management with MYFUNDBOX.'));
+  for (const c of CUSTOMER_LOGOS) {
+    // Each company is announced once (the looping copy is aria-hidden with empty alt text).
+    assert.equal(html.split(`alt="${c.name.replace(/&/g, '&amp;')} logo"`).length - 1, 1, `${c.name} has one accessible logo`);
+  }
+});
+
+test('Section 3 (the challenge): approved copy, one H2 + four H3s, directly after the customer logos', () => {
+  const html = render('/');
+  const start = html.indexOf('<section aria-labelledby="problem-heading"');
+  assert.ok(start > 0, 'section is rendered');
+  const prevStart = html.lastIndexOf('<section', start - 1);
+  assert.ok(html.slice(prevStart, prevStart + 200).includes('customers-heading'), 'follows the customer logo section');
+  const section = html.slice(start, html.indexOf('</section>', start));
+  const text = textOf(section).replace(/\s+/g, ' ').replace(/’/g, "'");
+  for (const copy of [
+    'The challenge',
+    "Growing Recurring Revenue Shouldn't Mean Growing Complexity.",
+    'As your business grows, managing subscriptions, payments and billing across disconnected systems becomes harder. Small operational gaps can turn into missed payments, manual work and limited visibility.',
+    'Disconnected Systems',
+    'Multiple tools for subscriptions, payments and billing make operations difficult to coordinate.',
+    'Failed Payments',
+    'Payment failures can interrupt recurring revenue and require time-consuming follow-ups.',
+    'Complex Billing',
+    'Different pricing models and billing schedules make managing customer payments more complicated.',
+    'Limited Revenue Visibility',
+    'Scattered billing and payment information makes it harder to understand business performance.',
+    'Your revenue operations deserve a better way to work.',
+  ]) {
+    assert.ok(text.includes(copy), `missing: ${copy}`);
+  }
+  assert.equal((section.match(/<h2[\s>]/g) ?? []).length, 1, 'one H2');
+  assert.equal((section.match(/<h3[\s>]/g) ?? []).length, 4, 'one H3 per problem card');
+  // No screenshots or illustrations: the only image is the small MYFUNDBOX mark on the bridge link.
+  const imgs = section.match(/<img\b[^>]*>/g) ?? [];
+  assert.ok(imgs.every((tag) => tag.includes('/assets/brand/mark-mfb.png')), 'no screenshots or illustrations');
+  assert.ok(section.includes('href="#platform"'), 'bridges into the platform section');
+});
+
+test('Section 4 (platform overview): approved copy, six capabilities, after Section 3, real links only', () => {
+  for (const path of ['/', '/de']) {
+    const html = render(path);
+    const start = html.indexOf('aria-labelledby="platform-intro-heading"');
+    const sectionStart = html.lastIndexOf('<section', start);
+    const prevStart = html.lastIndexOf('<section', sectionStart - 1);
+    assert.ok(html.slice(prevStart, prevStart + 200).includes('problem-heading'), `${path}: follows Section 3`);
+    assert.ok(html.slice(sectionStart, start).includes('id="platform"'), `${path}: keeps the #platform anchor Section 3 links to`);
+    const section = html.slice(sectionStart, html.indexOf('</section>', start));
+    assert.equal((section.match(/<h2[\s>]/g) ?? []).length, 1, `${path}: one H2`);
+    assert.equal((section.match(/<h3[\s>]/g) ?? []).length, 6, `${path}: six capability H3s`);
+    // Every card link is a real page or the live integrations index.
+    for (const [, href] of section.matchAll(/href="([^"]+)"/g)) {
+      const h = href.replace(/&amp;/g, '&');
+      if (h.startsWith(LIVE_SITE_ORIGIN)) assert.ok(LIVE_INTEGRATION_PATHS.includes(h.slice(LIVE_SITE_ORIGIN.length) as never), `${path}: ${h} is live`);
+      else assert.ok(pageExists(h), `${path}: ${h} is a page`);
+    }
+  }
+  const text = textOf(render('/')).replace(/\s+/g, ' ');
+  for (const copy of [
+    'The MYFUNDBOX platform',
+    'One Platform. Connected Revenue Operations.',
+    'Manage subscriptions, billing, payments and customer revenue operations through one connected platform. Bring essential processes together and gain better control over how your business collects and manages revenue.',
+    'Subscription Management', 'Create and manage subscription plans, customer subscriptions and recurring billing cycles.',
+    'Flexible Billing', 'Support recurring, one-time, instalment, quantity-based and usage-based billing models.',
+    'Payment Orchestration', 'Connect payment providers and manage payment collection for your business.',
+    'Smart Dunning', 'Manage failed payment follow-ups and recovery workflows.',
+    'Revenue Reporting', 'Access subscription revenue reports and billing information to understand business activity.',
+    'Business Integrations', 'Connect accounting, payment and other business tools within your revenue operations.',
+    'Everything works towards one goal: making revenue operations easier to manage as your business grows.',
+  ]) {
+    assert.ok(text.includes(copy), `missing: ${copy}`);
+  }
+});
 
 for (const path of ['/', '/de']) {
   test(`homepage ${path}: no unverified claims or internal notes in the rendered page`, () => {
@@ -32,6 +125,7 @@ for (const path of ['/', '/de']) {
     assert.equal(h1Text, page.h1);
     for (const id of [
       'home-hero-heading',
+      'customers-heading',
       'problem-heading',
       'platform-intro-heading',
       'capabilities-heading',

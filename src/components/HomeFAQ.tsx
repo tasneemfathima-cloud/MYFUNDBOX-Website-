@@ -38,7 +38,7 @@ export function HomeFAQ({ faqs }: { faqs: FAQItem[] }) {
   };
 
   return (
-    <section aria-labelledby="home-faq-heading" className="relative overflow-hidden bg-white py-20 md:py-28 dark:bg-canvas">
+    <section aria-labelledby="home-faq-heading" className="bg-theme-wash relative overflow-hidden py-20 [--glow-a:85%_0%] [--glow-b:5%_100%] [--wash-bottom:#efecfe] [--wash-top:#f6f4ff] md:py-28 dark:bg-canvas">
       <div className="pointer-events-none absolute inset-0" aria-hidden="true">
         <div className="grid-pattern-light absolute inset-0 opacity-40 [mask-image:radial-gradient(60%_50%_at_50%_0%,#000,transparent)]" />
       </div>

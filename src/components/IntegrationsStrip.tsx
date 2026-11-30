@@ -117,7 +117,7 @@ export function IntegrationsStrip({ className = '' }: { className?: string }) {
   );
 
   return (
-    <section aria-labelledby="ecosystem-heading" className={`relative overflow-hidden bg-white dark:bg-canvas ${className}`}>
+    <section aria-labelledby="ecosystem-heading" className={`bg-theme-wash relative overflow-hidden [--wash-bottom:#f7f5ff] [--wash-top:#f1eeff] dark:bg-canvas ${className}`}>
       {/* Soft lavender light + fine grid (light section between How it works and Global payments) */}
       <div className="pointer-events-none absolute inset-0" aria-hidden="true">
         <div className="absolute inset-0 bg-[radial-gradient(55%_70%_at_85%_0%,rgba(118,87,246,0.08),transparent_70%),radial-gradient(45%_60%_at_0%_100%,rgba(57,213,232,0.07),transparent_70%)]" />

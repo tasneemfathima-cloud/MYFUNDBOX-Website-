@@ -156,7 +156,7 @@ export function HowItWorks({ ctaHref }: { ctaHref: string }) {
   };
 
   return (
-    <section aria-labelledby="how-heading" className="relative bg-[#f8f9fc] py-20 md:py-28 dark:bg-canvas">
+    <section aria-labelledby="how-heading" className="bg-theme-wash relative py-20 [--wash-bottom:#eeeafe] [--wash-top:#f8f7ff] md:py-28 dark:bg-canvas">
       <div className="container-x">
         <Reveal className="mx-auto max-w-3xl text-center">
           <p className="eyebrow">{copy.eyebrow}</p>

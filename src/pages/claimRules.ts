@@ -27,7 +27,8 @@ export const BANNED_CLAIMS: RegExp[] = [
   /\b(CSV|XML|ASCII|EXTF)\b/,
   /XRechnung/i,
   /ZUGFeRD/i,
-  /usage[- ]based/i,
+  // "Usage-based billing" may be named (confirmed by the MYFUNDBOX administrator, 2026-11-30).
+  // Metering / rating mechanics still need product documentation before they are described.
   /\bmetering\b|\bmetered\b/i,
   /AI[- ]driven/i,
   /KI-gestützt/i,

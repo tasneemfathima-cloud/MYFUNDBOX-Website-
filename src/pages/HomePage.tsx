@@ -4,6 +4,7 @@ import { useLocalHref } from '../utils/navLinks';
 import { HOME_COPY } from '../data/homeContent';
 import { HomeHero } from '../components/HomeHero';
 import { RevenueDashboardPreview } from '../components/RevenueDashboardPreview';
+import { CustomerLogoMarquee } from '../components/CustomerLogoMarquee';
 import { ProblemSection } from '../components/ProblemSection';
 import { PlatformIntro } from '../components/PlatformIntro';
 import { CapabilityShowcase } from '../components/CapabilityShowcase';
@@ -56,11 +57,14 @@ export function HomePage({ page }: { page: PageMetadataEntry }) {
         visual={<RevenueDashboardPreview previewLabel={heroCopy.previewLabel} />}
       />
 
-      {/* 2. The problem: six challenges on a "fragmented stack" board, bridging into #platform */}
+      {/* 1b. Trusted by: 20 verified customer logos (src/data/customerLogos.ts) */}
+      <CustomerLogoMarquee />
+
+      {/* 3. The challenge: four customer problems in a 2x2 grid, closing line bridges into #platform */}
       <ProblemSection solutionAnchor="#platform" />
 
       {/* 3. Platform overview: hub with seven connected capabilities */}
-      <PlatformIntro id="platform" exploreHref={localHref('/product')} />
+      <PlatformIntro id="platform" />
 
       {/* 4. Product capabilities: seven tabbed, illustrative product showcases */}
       <CapabilityShowcase />

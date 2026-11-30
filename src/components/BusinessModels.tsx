@@ -228,7 +228,7 @@ export function BusinessModels() {
   };
 
   return (
-    <section aria-labelledby="business-models-heading" className="relative bg-white py-20 md:py-28 dark:bg-canvas">
+    <section aria-labelledby="business-models-heading" className="bg-theme-wash relative py-20 [--glow-a:0%_8%] [--glow-b:100%_92%] [--wash-bottom:#f8f7ff] [--wash-top:#f2f0ff] md:py-28 dark:bg-canvas">
       <div className="container-x">
         <Reveal className="max-w-3xl">
           <p className="eyebrow">{copy.eyebrow}</p>
