@@ -9,6 +9,7 @@ import { PlatformIntro } from '../components/PlatformIntro';
 import { CapabilityShowcase } from '../components/CapabilityShowcase';
 import { BusinessModels } from '../components/BusinessModels';
 import { HowItWorks } from '../components/HowItWorks';
+import { QuoteToCashSection } from '../components/QuoteToCash';
 import { IntegrationsStrip } from '../components/IntegrationsStrip';
 import { GlobalPayments } from '../components/GlobalPayments';
 import { SecuritySection } from '../components/SecuritySection';
@@ -69,6 +70,9 @@ export function HomePage({ page }: { page: PageMetadataEntry }) {
 
       {/* 6. How it works: Configure → Connect Payments → Manage Billing → Track Revenue */}
       <HowItWorks ctaHref={APP_LINKS.signUp} />
+
+      {/* 6b. Quote-to-Cash (addendum 2026-11-27): eight steps, each labelled with where it happens */}
+      <QuoteToCashSection />
 
       {/* 7. Integrations: confirmed integrations, linked to the existing live integration pages */}
       <IntegrationsStrip />

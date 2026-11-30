@@ -24,6 +24,9 @@ import {
   Receipt,
   RefreshCw,
   Repeat,
+  Cloud,
+  ShieldCheck,
+  Workflow,
   type LucideIcon,
 } from 'lucide-react';
 import { useRouter } from '../context/RouterContext';
@@ -63,6 +66,9 @@ const ICONS: Record<NavIconKey, LucideIcon> = {
   about: Building2,
   contact: Mail,
   integrations: Blocks,
+  cloud: Cloud,
+  quoteToCash: Workflow,
+  trust: ShieldCheck,
   demo: CalendarDays,
 };
 

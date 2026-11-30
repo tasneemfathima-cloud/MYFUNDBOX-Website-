@@ -11,6 +11,7 @@ import { BookDemoPage } from './pages/BookDemoPage';
 import { ContactPage } from './pages/ContactPage';
 import { ComparePage } from './pages/ComparePage';
 import { GenericContentPage } from './pages/GenericContentPage';
+import { STRATEGIC_PAGE_PATHS, StrategicPage } from './pages/StrategicPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 
 function AppShell() {
@@ -22,6 +23,8 @@ function AppShell() {
     content = <NotFoundPage />;
   } else if (page.category === 'home') {
     content = <HomePage page={page} />;
+  } else if (STRATEGIC_PAGE_PATHS.includes(page.path.replace(/^\/de(?=\/)/, ''))) {
+    content = <StrategicPage page={page} />;
   } else if (page.path === '/product') {
     content = <ProductOverviewPage page={page} />;
   } else if (page.path === '/pricing') {

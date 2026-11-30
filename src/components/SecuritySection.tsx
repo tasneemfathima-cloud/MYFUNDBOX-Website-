@@ -1,7 +1,10 @@
 import React from 'react';
-import { KeyRound, LockKeyhole, PlugZap, ShieldCheck, UserLock, Workflow, type LucideIcon } from 'lucide-react';
+import { ArrowRight, KeyRound, LockKeyhole, PlugZap, ShieldCheck, UserLock, Workflow, type LucideIcon } from 'lucide-react';
 import { useRouter } from '../context/RouterContext';
+import { useLocalHref } from '../utils/navLinks';
 import { SECURITY_COPY, type SecurityFeatureIcon } from '../data/homeContent';
+import { STRATEGIC_PATHS, TRUST_COPY } from '../data/strategicContent';
+import { AppLink } from './ReusableBlocks';
 import { Reveal } from './motion';
 
 /*
@@ -157,6 +160,7 @@ function SecurityIllustration({ chips }: { chips: (typeof SECURITY_COPY)['en']['
 export function SecuritySection() {
   const { locale } = useRouter();
   const copy = SECURITY_COPY[locale] ?? SECURITY_COPY.en;
+  const localHref = useLocalHref();
 
   return (
     <section
@@ -221,6 +225,10 @@ export function SecuritySection() {
 
           <Reveal index={2}>
             <p className="mt-6 max-w-lg font-ui text-[12px] leading-relaxed text-[#9195ae]">{copy.note}</p>
+            <AppLink href={localHref(STRATEGIC_PATHS.trust)} className="link-arrow mt-6 inline-flex font-ui text-sm">
+              {TRUST_COPY[locale].homeCta}
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </AppLink>
           </Reveal>
         </div>
       </div>

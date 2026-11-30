@@ -1,6 +1,6 @@
 # Phase 3A: Outstanding Evidence & Open Issues (internal)
 
-Last updated: 2026-11-25 · Scope: shared foundation, navigation, footer, homepage
+Last updated: 2026-11-27 · Scope: shared foundation, navigation, footer, homepage, plus the addendum (§8)
 
 This file is internal. None of it is published on the website. Everything listed under §1 has been
 **kept out of public copy, structured data and llms.txt** until evidence is provided.
@@ -53,6 +53,45 @@ These are existing routes, kept as they are (rebuilding them is out of scope for
 
 - "Documentation" (`docs.myfundbox.com`) is removed from the Resources menu, and "Developer Resources" from the footer, because the docs site serves an empty placeholder page. `APP_LINKS.docs` is kept for when the docs are published. Inner pages (outside 3A scope) may still link to it.
 - Homepage "REST API" integration tile removed for the same reason.
+
+## 8. Addendum (2026-11-27): Quote-to-Cash, cloud, gateways, compliance, DATEV
+
+Live-site evidence audited on 2026-11-27: the myfundbox.com homepage, `/integrations`, seven provider pages and `/security-compliance`. The Azure Marketplace search returned HTTP 403. Copy is in `src/data/strategicContent.ts` and `src/data/strategicPages.ts`; guard tests are in `src/pages/strategicPages.test.ts` and `src/pages/claimRules.ts`.
+
+### 8.1 What was published, and on what basis
+
+| Item | Published as | Basis | Still needed |
+|---|---|---|---|
+| Quote-to-Cash | 8 steps, each labelled with where it happens. Quote and Contract: "your existing tools". Payment: "MYFUNDBOX + your provider". Accounting: "via integration". The other four: "In MYFUNDBOX" | Team-confirmed features (PROJECT_PROGRESS §3) | Confirm whether MYFUNDBOX has any quote or contract functionality. If it does, switch those stages to `native` |
+| Billing & usage rating | Recurring, one-time and quantity-based charges. "If you price on measured consumption, talk to our team" | Quantity-based is confirmed; metering is not | Metering/rating documentation before saying more |
+| Google Cloud | Cloud hosting, data stored in Frankfurt, EU | Team-confirmed. The live site shows the Google Cloud logo + "Data stored in Frankfurt, EU" on every page | Written confirmation that Google Cloud is the hosting provider (the live site places the logo beside the text but doesn't say "hosted on") |
+| Microsoft Azure | "Available on Microsoft Azure Marketplace" (no link) | Team-confirmed; listing recorded on the live site 2026-11-19 | ⚠️ **Listing URL.** On 2026-11-27 the live site no longer mentions Azure and the marketplace returned 403. If the listing is gone, set `relationships: []` for Azure or remove it |
+| Formal partnerships | None claimed. The cloud matrix shows "Not claimed" | No partner-programme evidence | Partner certificate/level per provider before claiming |
+| Payment gateways | Stripe, GoCardless, Mollie, PayPal, Checkout.com, Instamojo | Team-confirmed + live pages (Instamojo has no live page, so no link) | — |
+| DATEV | Named in accounting; dedicated `#datev` section: business value, a 3-step work split, "see it in a demo" | Admin-confirmed (brief) | **Export sample or demo.** Until then: no format, method (file/API/sync), data scope, DATEV Marketplace or partner status |
+| Trust & compliance | 4 separate groups. Certifications: none listed ("published only with the document"). Practices: EU data storage (Frankfurt), legal pages. Security: 2FA, 3D Secure. Technical: payments processed by provider, Google Cloud hosting | Team-confirmed 2FA / 3D Secure; live-site data location | See 8.2 |
+
+### 8.2 Withheld from the site (evidence needed)
+
+| Claim on the live site (2026-11-27) | Where | Why withheld | Needed |
+|---|---|---|---|
+| "PCI-DSS Level 1 Compliant" | /security-compliance | No certificate, AOC or ROC provided. `/integrations` FAQ says only "PCI-DSS compliant", so the two pages are inconsistent | Attestation of Compliance (AOC) or confirmation that card data never touches MYFUNDBOX (then state SAQ scope) |
+| ISO 27001, SOC 2 | Not claimed on the live site | — | Certificates/reports if they exist |
+| "GDPR Compliance", "We are GDPR Compliant" | Homepage, /security-compliance | A legal conclusion, not a feature. The site states the practices instead | Legal sign-off on wording |
+| Encryption in transit and at rest; "99.99% uptime" | /security-compliance | No technical documentation / SLA | Security documentation, SLA |
+| SSO/SAML, audit logs, consent management, data portability | /security-compliance | Not team-confirmed | Product confirmation + plan availability |
+| DPA content | /dpa page in this repo | The page still has `[ADD]` placeholders (pre-existing) | Final DPA text. The trust page links to it |
+
+### 8.3 Payment providers: status still unknown (not published)
+
+Live pages exist (URLs preserved, linked only through "All integrations"), but no availability status is shown and they aren't team-confirmed: **Adyen, Razorpay, Payrexx, 2Checkout, Micropayment** (setup-guide link is `#`), **Stripe Invoicing**. Inventory: `PENDING_PAYMENT_PROVIDERS` in `strategicContent.ts`. A test fails if any of them appears on the new pages. **Need: live / beta / coming soon for each.**
+
+### 8.4 Other findings
+
+- `SITE_CONFIG.euDataResidency` (pre-existing) still reads "[CONFIRM: Frankfurt … (AWS eu-central-1 / EU ISO-27001 region)]". **AWS contradicts the Google Cloud evidence.** It isn't used on the new pages; it is still used by legacy pages (About, contact aside). Fix when those are rebuilt.
+- `/security` was rebuilt in place (it is the target of the live `/security-compliance` redirect). The legacy entry claimed AES-256, immutable audit logs and RBAC/SSO, and had `[ADD]` placeholders. It is removed. `/de/security` is new, so `/de/security-compliance` now redirects there.
+- New hub URLs (`/integrations/payment-gateways`, `/integrations/accounting`, `/integrations/cloud`) don't collide with any live `/integrations/<slug>`. The dormant `/integrations` → `/integrations/payments` redirect is still unused (§2).
+- llms.txt product facts were not changed (still no DATEV). Update them once DATEV evidence arrives.
 
 ## 7. Assets
 

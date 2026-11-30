@@ -1,5 +1,6 @@
 import type { LocaleCode } from '../utils/formatting';
 import { CONFIRMED_INTEGRATIONS, liveIntegrationUrl, type ConfirmedIntegration } from './liveSite';
+import { STRATEGIC_PATHS } from './strategicContent';
 
 export interface AuthorProfile {
   id: string;
@@ -196,7 +197,8 @@ export const MEGA_MENU_SOLUTIONS: NavDropdownItem[] = [
 export type NavIconKey =
   | 'revenue' | 'subscriptions' | 'billing' | 'payments' | 'dunning' | 'analytics'
   | 'saas' | 'subscriptionBusiness' | 'digital'
-  | 'paymentIntegrations' | 'accounting' | 'tax' | 'integrations'
+  | 'paymentIntegrations' | 'accounting' | 'tax' | 'integrations' | 'cloud'
+  | 'quoteToCash' | 'trust'
   | 'blog' | 'guides' | 'docs' | 'faq'
   | 'about' | 'contact' | 'demo';
 
@@ -225,22 +227,50 @@ const CATEGORY_DESC: Record<ConfirmedIntegration['category'], { en: string; de: 
   automation: { en: 'Workflow automation', de: 'Workflow-Automatisierung' },
 };
 
+/** A confirmed integration as a menu item, linked to its existing live myfundbox.com page. */
+const liveIntegrationItem = (i: ConfirmedIntegration): NavMenuItem => ({
+  label: i.name,
+  description: CATEGORY_DESC[i.category].en,
+  href: liveIntegrationUrl(i.slug, 'en'),
+  deHref: liveIntegrationUrl(i.slug, 'de'),
+  icon: i.category === 'payments' ? 'paymentIntegrations' : i.category === 'tax' ? 'tax' : 'accounting',
+  logoSrc: i.logoSrc,
+  de: { label: i.name, description: CATEGORY_DESC[i.category].de },
+});
+
 /**
- * Integrations menu: only team-confirmed integrations that have a live page on myfundbox.com
- * (src/data/liveSite.ts). They link to those existing pages; this repo has no /integrations routes.
+ * Integrations menu (2026-11-27): category hubs built in this repo (payment gateways, accounting
+ * & DATEV, cloud ecosystem), the tax and automation integrations (linked to their live pages),
+ * and the live directory. Individual gateway and accounting pages are linked from the hubs.
+ * The hub paths do not shadow any live /integrations/<slug> URL (guarded by liveSite.test.ts).
  */
+export const INTEGRATION_HUB_ITEMS: NavMenuItem[] = [
+  {
+    label: 'Payment Gateways',
+    description: 'Stripe, GoCardless, Mollie, PayPal and more.',
+    href: STRATEGIC_PATHS.paymentGateways,
+    icon: 'paymentIntegrations',
+    de: { label: 'Zahlungsanbieter', description: 'Stripe, GoCardless, Mollie, PayPal und mehr.' },
+  },
+  {
+    label: 'Accounting & DATEV',
+    description: 'QuickBooks, Xero, sevdesk, Lexware Office, DATEV.',
+    href: STRATEGIC_PATHS.accounting,
+    icon: 'accounting',
+    de: { label: 'Buchhaltung & DATEV', description: 'QuickBooks, Xero, sevdesk, Lexware Office, DATEV.' },
+  },
+  {
+    label: 'Cloud Ecosystem',
+    description: 'Google Cloud hosting and Azure Marketplace.',
+    href: STRATEGIC_PATHS.cloud,
+    icon: 'cloud',
+    de: { label: 'Cloud-Ökosystem', description: 'Google Cloud Hosting und Azure Marketplace.' },
+  },
+];
+
 const INTEGRATION_MENU_ITEMS: NavMenuItem[] = [
-  ...CONFIRMED_INTEGRATIONS.map(
-    (i): NavMenuItem => ({
-      label: i.name,
-      description: CATEGORY_DESC[i.category].en,
-      href: liveIntegrationUrl(i.slug, 'en'),
-      deHref: liveIntegrationUrl(i.slug, 'de'),
-      icon: i.category === 'payments' ? 'paymentIntegrations' : i.category === 'tax' ? 'tax' : 'accounting',
-      logoSrc: i.logoSrc,
-      de: { label: i.name, description: CATEGORY_DESC[i.category].de },
-    })
-  ),
+  ...INTEGRATION_HUB_ITEMS,
+  ...CONFIRMED_INTEGRATIONS.filter((i) => i.category === 'tax' || i.category === 'automation').map(liveIntegrationItem),
   {
     label: 'All integrations',
     description: 'Browse the full integrations directory.',
@@ -301,6 +331,13 @@ export const NAV_MENUS: NavMenu[] = [
         fallbackHref: '/product',
         icon: 'analytics',
         de: { label: 'Umsatz-Reporting', description: 'Umsatz, Abos und Zahlungen auf einen Blick.' },
+      },
+      {
+        label: 'Quote-to-Cash',
+        description: 'Every revenue step, and where it happens.',
+        href: STRATEGIC_PATHS.quoteToCash,
+        icon: 'quoteToCash',
+        de: { label: 'Quote-to-Cash', description: 'Jeder Umsatzschritt und wo er stattfindet.' },
       },
     ],
   },
@@ -373,6 +410,13 @@ export const NAV_MENUS: NavMenu[] = [
         de: { label: 'Über uns', description: 'Wer wir sind und was wir bauen.' },
       },
       {
+        label: 'Trust & Compliance',
+        description: 'Data location, security features, certifications.',
+        href: STRATEGIC_PATHS.trust,
+        icon: 'trust',
+        de: { label: 'Vertrauen & Compliance', description: 'Datenstandort, Sicherheit, Zertifizierungen.' },
+      },
+      {
         label: 'Contact',
         description: 'Talk to our team.',
         href: '/contact',
@@ -441,9 +485,9 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
     key: 'integrations',
     title: 'Integrations',
     titleDe: 'Integrationen',
-    // Payment gateways + the directory; the full confirmed list is in the header menu.
+    // Category hubs + the live directory (same as the header menu, minus the single tax/automation tools).
     links: menuLinks('integrations').filter(
-      (l) => CONFIRMED_INTEGRATIONS.some((i) => i.name === l.label && i.category === 'payments') || l.label === 'All integrations'
+      (l) => INTEGRATION_HUB_ITEMS.some((h) => h.label === l.label) || l.label === 'All integrations'
     ),
   },
   { key: 'resources', title: 'Resources', titleDe: 'Ressourcen', links: menuLinks('resources') },

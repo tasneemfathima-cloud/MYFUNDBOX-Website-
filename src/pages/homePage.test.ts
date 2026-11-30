@@ -6,6 +6,8 @@ import App from '../App';
 import { pageExists, resolvePageByPath } from '../data/pagesRegistry';
 import { APP_LINKS } from '../data/siteConfig';
 import { LIVE_INTEGRATION_PATHS, LIVE_SITE_ORIGIN } from '../data/liveSite';
+// Claim rules are shared with strategicPages.test.ts.
+import { BANNED_CLAIMS, textOf } from './claimRules';
 
 /*
  * Renders the homepage exactly as SSR / the static build does and checks product-truth rules,
@@ -14,31 +16,6 @@ import { LIVE_INTEGRATION_PATHS, LIVE_SITE_ORIGIN } from '../data/liveSite';
 
 const render = (path: string) => renderToString(React.createElement(App, { initialPath: path }));
 
-/** Text only (tags stripped), for claim checks. */
-const textOf = (html: string) => html.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&');
-
-const BANNED_CLAIMS: RegExp[] = [
-  /\[(ADD|CONFIRM)\b/i, // internal notes
-  /PCI[ -]?DSS/i,
-  /ISO[ -]?27001/i,
-  /SOC ?2/i,
-  /\bDATEV\b/i,
-  /XRechnung/i,
-  /ZUGFeRD/i,
-  /usage[- ]based/i,
-  /\bmetering\b/i,
-  /quote[- ]to[- ]cash/i,
-  /AI[- ]driven/i,
-  /KI-gestützt/i,
-  /payment intelligence/i,
-  /API[- ]first/i,
-  /\bIoT\b/i,
-  /machine monitoring/i,
-  /\bofficial partners?\b/i, // the disclaimer "not official partnerships" is allowed
-  /\b\d+\+?\s*(countries|currencies|Länder|Währungen)\b/i,
-  /\b(customers|members|users|Kunden) (trust|use|nutzen|vertrauen)\b/i,
-  /\bG2\b/,
-];
 
 for (const path of ['/', '/de']) {
   test(`homepage ${path}: no unverified claims or internal notes in the rendered page`, () => {
@@ -60,6 +37,7 @@ for (const path of ['/', '/de']) {
       'capabilities-heading',
       'business-models-heading',
       'how-heading',
+      'qtc-heading',
       'ecosystem-heading',
       'global-heading',
       'security-heading',

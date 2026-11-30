@@ -1,7 +1,10 @@
 import React, { useRef } from 'react';
-import { ArrowRight, ArrowUpRight, Blocks } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Blocks, Cloud, CreditCard, Landmark } from 'lucide-react';
 import { useRouter } from '../context/RouterContext';
+import { useLocalHref } from '../utils/navLinks';
 import { ECOSYSTEM_COPY } from '../data/integrationsEcosystem';
+import { HUB_COPY, STRATEGIC_PATHS, type HubKey } from '../data/strategicContent';
+import { AppLink } from './ReusableBlocks';
 import {
   CONFIRMED_INTEGRATIONS,
   INTEGRATION_CATEGORY_LABELS,
@@ -22,6 +25,15 @@ import { Reveal } from './motion';
 
 const TILE =
   'group/tile relative flex h-[6.75rem] flex-col justify-between overflow-hidden rounded-2xl border border-[#e7e8f0] bg-white p-4 outline-none shadow-[0_1px_2px_rgba(16,19,41,0.04)] transition-[transform,border-color,box-shadow] duration-300 ease-out hover:-translate-y-0.5 hover:border-[#7657f6]/35 hover:shadow-[0_18px_40px_-22px_rgba(36,33,90,0.45)] focus-visible:border-[#7657f6]/60 focus-visible:ring-2 focus-visible:ring-[#7657f6]/40 dark:border-line dark:bg-surface';
+
+/** Same card treatment as the logo tiles, laid out as a row (icon + text). */
+const HUB_TILE = TILE.replace('flex h-[6.75rem] flex-col justify-between', 'flex items-center gap-4');
+
+const HUBS: { key: HubKey; href: string; Icon: typeof Cloud }[] = [
+  { key: 'gateways', href: STRATEGIC_PATHS.paymentGateways, Icon: CreditCard },
+  { key: 'accounting', href: STRATEGIC_PATHS.accounting, Icon: Landmark },
+  { key: 'cloud', href: STRATEGIC_PATHS.cloud, Icon: Cloud },
+];
 
 /** Gradient hairline + corner glow that fade in on hover. */
 function TileGlow() {
@@ -82,6 +94,8 @@ export function IntegrationsStrip({ className = '' }: { className?: string }) {
   const copy = ECOSYSTEM_COPY[locale];
   const labels = INTEGRATION_CATEGORY_LABELS[locale];
   const directoryHref = liveIntegrationUrl(null, locale);
+  const hubs = HUB_COPY[locale];
+  const localHref = useLocalHref();
   const wallRef = useRef<HTMLDivElement>(null);
 
   // Soft spotlight that follows the pointer across the wall (CSS variables only, no re-render).
@@ -137,6 +151,30 @@ export function IntegrationsStrip({ className = '' }: { className?: string }) {
             />
             <div className="relative grid grid-cols-2 gap-3 md:grid-cols-4 lg:grid-cols-6">{tiles}</div>
           </div>
+        </Reveal>
+
+        {/* Category hubs (2026-11-27): payment gateways, accounting & DATEV, cloud ecosystem */}
+        <Reveal index={2} className="mt-10">
+          <h3 className="font-ui text-[11px] font-semibold uppercase tracking-[0.08em] text-[#6b6f86] dark:text-subtle">{hubs.heading}</h3>
+          <ul className="mt-4 grid grid-cols-1 gap-3 md:grid-cols-3">
+            {HUBS.map(({ key, href, Icon }) => (
+              <li key={key}>
+                <AppLink href={localHref(href)} className={HUB_TILE}>
+                  <TileGlow />
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[image:var(--grad-button)] text-white shadow-[0_8px_20px_-10px_rgba(118,87,246,0.8)]">
+                    <Icon className="h-5 w-5" aria-hidden="true" />
+                  </span>
+                  <span className="relative min-w-0 flex-1">
+                    <span className="flex items-center gap-1 font-display text-[15px] font-semibold tracking-[-0.015em] text-[#101329] dark:text-ink">
+                      {hubs.items[key].title}
+                      <ArrowRight className="h-3.5 w-3.5 text-[#5f43e9] transition-transform duration-300 group-hover/tile:translate-x-0.5" aria-hidden="true" />
+                    </span>
+                    <span className="mt-0.5 block text-[12.5px] leading-snug text-[#6b6f86] dark:text-subtle">{hubs.items[key].body}</span>
+                  </span>
+                </AppLink>
+              </li>
+            ))}
+          </ul>
         </Reveal>
 
         <p className="mt-6 font-ui text-[12px] text-[#6b6f86] dark:text-subtle">{copy.note}</p>

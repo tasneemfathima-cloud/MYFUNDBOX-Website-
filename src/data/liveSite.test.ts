@@ -32,13 +32,28 @@ test('this repo does not shadow any live integration URL with a new route', () =
   for (const path of LIVE_INTEGRATION_PATHS) assert.equal(pageExists(path), false, `${path} is defined in this repo`);
 });
 
-test('every integration link in the nav and footer points at an existing live integration page', () => {
+test('every integration link in the nav and footer is a built hub page or an existing live integration page', () => {
   const live = new Set(LIVE_INTEGRATION_PATHS.map((p) => LIVE_SITE_ORIGIN + p));
   const menu = NAV_MENUS.find((m) => m.key === 'integrations');
-  assert.ok(menu && menu.items.length === CONFIRMED_INTEGRATIONS.length + 1);
+  assert.ok(menu, 'integrations menu exists');
+  const hubs = menu.items.filter((i) => i.href.startsWith('/'));
+  assert.deepEqual(
+    hubs.map((h) => h.href),
+    ['/integrations/payment-gateways', '/integrations/accounting', '/integrations/cloud']
+  );
   const links = [...menu.items, ...(FOOTER_COLUMNS.find((c) => c.key === 'integrations')?.links ?? [])];
   for (const l of links) {
+    if (l.href.startsWith('/')) {
+      assert.ok(pageExists(l.href) && pageExists(`/de${l.href}`), `${l.label} → ${l.href} (and /de twin) must be a built page`);
+      continue;
+    }
     assert.ok(live.has(l.href), `${l.label} → ${l.href} is not a live integration URL`);
     if (l.deHref) assert.ok(live.has(l.deHref), `${l.label} (de) → ${l.deHref} is not a live integration URL`);
   }
+});
+
+test('new hub pages do not collide with live integration slugs (case-insensitive)', () => {
+  const slugs = new Set(LIVE_INTEGRATION_SLUGS.map((s) => s.toLowerCase()));
+  for (const hub of ['payment-gateways', 'accounting', 'cloud']) assert.ok(!slugs.has(hub), hub);
+  assert.ok(CONFIRMED_INTEGRATIONS.length > 0);
 });

@@ -1,5 +1,6 @@
 import { COMPETITORS, type CompetitorProfile } from './competitorsData';
 import { SITE_CONFIG } from './siteConfig';
+import { STRATEGIC_PAGES } from './strategicPages';
 import type { LocaleCode } from '../utils/formatting';
 
 export type PageCategory =
@@ -1574,69 +1575,8 @@ const CORE_PAGES: PageMetadataEntry[] = [
     ],
     faqs: [],
   },
-  {
-    path: '/security',
-    category: 'security',
-    locale: 'en',
-    title: 'Security, GDPR & EU Compliance | MYFUNDBOX',
-    description:
-      'EU data residency, GDPR/DPA availability, encryption controls, role-based access, and zero pre-consent tracking at MYFUNDBOX.',
-    h1: 'Security, GDPR compliance, and EU data residency',
-    aeoSummary:
-      'MYFUNDBOX is engineered for European regulatory expectations: EU data residency [CONFIRM: Frankfurt, Germany], signed GDPR Data Processing Agreements (DPA), granular role-based permissions, immutable audit logging, and strict zero-tracker defaults prior to cookie consent.',
-    breadcrumbs: [
-      { label: 'Home', href: '/' },
-      { label: 'Security & Compliance', href: '/security' },
-    ],
-    lastUpdated: '2026-11-18',
-    authorId: TECH_AUTHOR,
-    priority: 0.85,
-    sections: [
-      {
-        heading: 'How does MYFUNDBOX protect financial and personal data?',
-        directAnswer:
-          'Financial sub-ledger data is isolated per tenant, encrypted in transit and at rest, and hosted within the European Union. Administrative, controller, and read-only auditor roles enforce least-privilege access across every workflow.',
-        table: {
-          caption: 'Security & Regulatory Control Summary',
-          headers: ['Control Area', 'Implementation / Posture', 'Verification / Document'],
-          rows: [
-            ['EU Data Residency', SITE_CONFIG.euDataResidency, 'Confirm region in signed DPA'],
-            ['GDPR & DPA', 'Standard Art. 28 GDPR Data Processing Agreement available', 'View /dpa'],
-            ['Audit Trail & Immutability', 'Timestamped, user-attributed logs on rule changes & period closes', 'Built into sub-ledger'],
-            ['Encryption & Access', 'TLS 1.2+/1.3 in transit, AES-256 at rest, RBAC & SSO [CONFIRM SSO tier]', '[ADD: Pen-test / SOC 2 / ISO 27001 report status]'],
-            ['Pre-Consent Tracking', 'Zero third-party analytics or advertising scripts load before consent', 'Enforced by CMP'],
-          ],
-        },
-      },
-    ],
-    faqs: [
-      {
-        question: 'Can we sign a GDPR Data Processing Agreement (DPA) before onboarding?',
-        answer:
-          'Yes. Our standard Art. 28 GDPR DPA detailing EU sub-processors and hosting region is available for legal review.',
-      },
-      {
-        question: 'Does MYFUNDBOX store raw credit card numbers (PAN)?',
-        answer:
-          'No. MYFUNDBOX is not a payment processor and never handles or stores cardholder credentials or CVV data.',
-      },
-      {
-        question: 'Are ISO 27001 or SOC 2 attestations available?',
-        answer:
-          '[ADD: Insert verified ISO 27001 / SOC 2 Type II status and hosting infrastructure certifications here].',
-      },
-      {
-        question: 'How are audit trails protected against tampering?',
-        answer:
-          'Closed periods lock accounting outputs; subsequent edits record immutable adjustment entries with user ID and timestamp.',
-      },
-      {
-        question: 'Who acts as Data Protection Officer (DPO)?',
-        answer:
-          `Contact our privacy team at ${SITE_CONFIG.dpoEmail} [ADD: External/Internal DPO contact details].`,
-      },
-    ],
-  },
+  // /security (Trust & compliance) moved to strategicPages.ts on 2026-11-27 and rebuilt without
+  // the legacy unverified claims (AES-256, immutable audit logs, SSO tier, [ADD] placeholders).
   {
     path: '/book-a-demo',
     category: 'contact',
@@ -2030,7 +1970,7 @@ const LOCALIZED_HOME_PAGES: PageMetadataEntry[] = [
   },
 ];
 
-export const ALL_PAGES: PageMetadataEntry[] = [...CORE_PAGES, ...LOCALIZED_HOME_PAGES];
+export const ALL_PAGES: PageMetadataEntry[] = [...CORE_PAGES, ...LOCALIZED_HOME_PAGES, ...STRATEGIC_PAGES];
 
 const PAGES_BY_PATH = new Map(ALL_PAGES.map((p) => [p.path, p]));
 

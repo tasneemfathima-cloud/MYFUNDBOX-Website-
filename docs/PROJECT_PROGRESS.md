@@ -123,6 +123,32 @@ Positioning: **"The Revenue Infrastructure for Modern Businesses."** Not deploye
 - **SEO:** new home title, description, H1, AEO summary, at-a-glance and FAQs (EN + DE); JSON-LD omits placeholder company fields and placeholder authors; Organization `slogan`; llms product facts updated (no API or unverified claims); robots marker removed.
 - **Tests:** 50 (was 38). New: live-integration URL preservation, rendered-homepage truth / heading / link checks, structured-data placeholder check.
 
+### 9.1 Phase 3A addendum (2026-11-27)
+
+Strategic requirements added to 3A. Not deployed. Evidence and open items: [PHASE-3A-outstanding-evidence.md §8](PHASE-3A-outstanding-evidence.md).
+
+- **New pages (EN + DE):**
+  - `/quote-to-cash`: 8-step timeline, each step labelled In MYFUNDBOX / + your provider / via integration / your existing tools.
+  - `/integrations/payment-gateways`: 6 confirmed gateways and payment methods.
+  - `/integrations/accounting`: QuickBooks, Xero, sevdesk, Lexware Office, a dedicated DATEV section (`#datev`), plus Avalara and Zapier.
+  - `/integrations/cloud`: Google Cloud hosting and Azure Marketplace, with a relationship matrix (hosting / marketplace / technical / formal partnership).
+  - `/security`: rebuilt as Trust & compliance, with certifications, practices, security features and technical capabilities kept apart.
+  - Rendered by `src/pages/StrategicPage.tsx`; copy in `strategicContent.ts`; registry entries in `strategicPages.ts`.
+- **Homepage:**
+  - New dark Quote-to-Cash band after How it works.
+  - The integrations wall gets a "Browse by category" row (gateways, accounting & DATEV, cloud).
+  - The security section links to Trust & compliance.
+- **Navigation:**
+  - Platform menu: Quote-to-Cash added.
+  - Integrations menu: now category hubs (Payment Gateways, Accounting & DATEV, Cloud Ecosystem), Avalara, Zapier and the live directory.
+  - Company menu: Trust & Compliance added.
+  - The footer follows the same structure.
+- **Tests:** 87 (was 50). Shared claim rules in `src/pages/claimRules.ts`:
+  - DATEV may now be named, but not formats or methods.
+  - No certifications, SSO or AES claims.
+  - No unconfirmed providers.
+  - No formal partner claims.
+
 ## 7. Visual redesign "Midnight Violet": done 2026-11-19
 
 - **Design system** (`src/index.css`): brand palette and 4 gradients as CSS variables; light and dark token sets; type scale (`display-xl/lg/md`, `lead`, `eyebrow`); buttons (`btn-primary` violet gradient, `btn-secondary`, `btn-light`, `btn-ghost`); cards (`card`, `card-interactive`, `card-glow`, `glass`); backgrounds (`bg-midnight-strong`, `bg-lavender-wash`, grid patterns, ambient `orb`s); motion tokens and keyframes. Any element with the `dark` class renders its subtree in the dark tokens, which keeps the hero bands, "Why" section, CTA and footer navy in both themes.
