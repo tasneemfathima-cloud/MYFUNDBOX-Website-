@@ -38,7 +38,7 @@ function HeroHeadline({ text, highlight }: { text: string; highlight: string }) 
         <span
           key={idx}
           // Each sentence on its own line from sm up; the second reads one step quieter.
-          className={`hero-in block ${idx === 0 ? 'hero-in-1 text-white' : 'hero-in-2 mt-1 text-[#c9cbe0]'}`}
+          className={`hero-in block ${idx === 0 ? 'hero-in-1 text-white' : 'hero-in-2 mt-1 text-[#d3cfe3]'}`}
         >
           {renderSentence(s)}{' '}
         </span>
@@ -89,7 +89,7 @@ export function HomeHero({
         <div className="orb orb-violet animate-drift -left-40 -top-24 h-[34rem] w-[34rem] opacity-55" />
         <div className="orb animate-drift-slow right-[-10rem] top-[18%] h-[30rem] w-[30rem] bg-[rgba(79,124,255,0.35)] opacity-60" />
         <div className="orb orb-cyan animate-drift bottom-[-10rem] right-[18%] h-80 w-80 opacity-35" />
-        <div className="orb bottom-[-14rem] left-[8%] h-96 w-96 bg-[rgba(36,33,90,0.9)]" />
+        <div className="orb bottom-[-14rem] left-[8%] h-96 w-96 bg-[rgba(46, 40, 102,0.9)]" />
         <div className="grid-pattern absolute inset-0 opacity-70" />
         <div className="hero-noise absolute inset-0" />
       </div>
@@ -99,7 +99,7 @@ export function HomeHero({
           {/* Copy */}
           <div className="max-w-2xl lg:col-span-6">
             <p className="hero-in hero-in-0 inline-flex items-center gap-2.5 font-ui text-[12px] font-semibold uppercase tracking-[0.16em] text-[#cfc3ff]">
-              <span className="h-px w-6 bg-gradient-to-r from-[#9a68ff] to-[#39d5e8]" aria-hidden="true" />
+              <span className="h-px w-6 bg-gradient-to-r from-[#7b63f0] to-[#a99bff]" aria-hidden="true" />
               {eyebrow}
             </p>
 
@@ -107,7 +107,7 @@ export function HomeHero({
               <HeroHeadline text={title} highlight={highlight} />
             </h1>
 
-            <p className="hero-in hero-in-3 mt-6 max-w-[34rem] text-[1.0625rem] leading-relaxed text-[#b9bcd2] sm:text-lg">
+            <p className="hero-in hero-in-3 mt-6 max-w-[34rem] text-[1.0625rem] leading-relaxed text-[#c9c5dc] sm:text-lg">
               {description}
             </p>
 
@@ -121,7 +121,7 @@ export function HomeHero({
               </CtaLink>
             </div>
 
-            <p className="hero-in hero-in-5 mt-6 text-[13.5px] leading-relaxed text-[#9195ae]">{note}</p>
+            <p className="hero-in hero-in-5 mt-6 text-[13.5px] leading-relaxed text-[#a8a3c2]">{note}</p>
           </div>
 
           {/* Product visual */}

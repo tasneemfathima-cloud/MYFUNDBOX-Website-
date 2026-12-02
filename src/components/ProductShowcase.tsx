@@ -53,10 +53,10 @@ const MONTHS: Record<LocaleCode, string[]> = {
 
 function Panel({ title, aside, children, className = '' }: { title: string; aside?: React.ReactNode; children: React.ReactNode; className?: string }) {
   return (
-    <div className={`rounded-xl border border-[#e7e8f0] bg-white p-4 shadow-[0_1px_2px_rgba(16,19,41,0.04)] ${className}`}>
+    <div className={`rounded-xl border border-[#dcd9e8] bg-white p-4 shadow-[0_1px_2px_rgba(28, 24, 56,0.04)] ${className}`}>
       <div className="mb-3 flex items-center justify-between gap-3">
-        <span className="font-ui text-[12.5px] font-semibold text-[#242638]">{title}</span>
-        {aside && <span className="font-ui text-[11px] text-[#777b91]">{aside}</span>}
+        <span className="font-ui text-[12.5px] font-semibold text-[#2b2745]">{title}</span>
+        {aside && <span className="font-ui text-[11px] text-[#6e6a85]">{aside}</span>}
       </div>
       {children}
     </div>
@@ -65,13 +65,13 @@ function Panel({ title, aside, children, className = '' }: { title: string; asid
 
 function Kpi({ label, value, delta, tone = 'up' }: { label: string; value: string; delta?: string; tone?: 'up' | 'down' | 'neutral' }) {
   return (
-    <div className="rounded-xl border border-[#e7e8f0] bg-white p-3.5 shadow-[0_1px_2px_rgba(16,19,41,0.04)]">
-      <div className="truncate font-ui text-[11px] text-[#777b91]">{label}</div>
-      <div className="mt-1 truncate font-ui text-[18px] font-semibold tracking-tight text-[#101329] tabular-nums">{value}</div>
+    <div className="rounded-xl border border-[#dcd9e8] bg-white p-3.5 shadow-[0_1px_2px_rgba(28, 24, 56,0.04)]">
+      <div className="truncate font-ui text-[11px] text-[#6e6a85]">{label}</div>
+      <div className="mt-1 truncate font-ui text-[18px] font-semibold tracking-tight text-[#1c1838] tabular-nums">{value}</div>
       {delta && (
         <div
           className={`mt-0.5 inline-flex items-center gap-0.5 font-ui text-[11px] font-medium ${
-            tone === 'up' ? 'text-[#12865f]' : tone === 'down' ? 'text-[#b86e0e]' : 'text-[#777b91]'
+            tone === 'up' ? 'text-[#157a55]' : tone === 'down' ? 'text-[#b86e0e]' : 'text-[#6e6a85]'
           }`}
         >
           {tone === 'up' && <ArrowUpRight className="h-3 w-3" />}
@@ -86,14 +86,14 @@ type Status = 'active' | 'trial' | 'pastdue' | 'cancelled' | 'succeeded' | 'fail
 
 function StatusPill({ status, de }: { status: Status; de: boolean }) {
   const map: Record<Status, { label: string; cls: string; icon?: LucideIcon }> = {
-    active: { label: de ? 'Aktiv' : 'Active', cls: 'bg-[#20b486]/10 text-[#12865f]', icon: Check },
-    paid: { label: de ? 'Bezahlt' : 'Paid', cls: 'bg-[#20b486]/10 text-[#12865f]', icon: Check },
-    succeeded: { label: de ? 'Erfolgreich' : 'Succeeded', cls: 'bg-[#20b486]/10 text-[#12865f]', icon: Check },
-    trial: { label: de ? 'Testphase' : 'Trial', cls: 'bg-[#7657f6]/10 text-[#5f43e9]', icon: Sparkles },
+    active: { label: de ? 'Aktiv' : 'Active', cls: 'bg-[#20b486]/10 text-[#157a55]', icon: Check },
+    paid: { label: de ? 'Bezahlt' : 'Paid', cls: 'bg-[#20b486]/10 text-[#157a55]', icon: Check },
+    succeeded: { label: de ? 'Erfolgreich' : 'Succeeded', cls: 'bg-[#20b486]/10 text-[#157a55]', icon: Check },
+    trial: { label: de ? 'Testphase' : 'Trial', cls: 'bg-[#5b3fe0]/10 text-[#4a2fd0]', icon: Sparkles },
     pastdue: { label: de ? 'Überfällig' : 'Past due', cls: 'bg-[#f4ae52]/15 text-[#a5600a]', icon: AlertCircle },
     failed: { label: de ? 'Fehlgeschlagen' : 'Failed', cls: 'bg-[#f4ae52]/15 text-[#a5600a]', icon: AlertCircle },
-    refunded: { label: de ? 'Erstattet' : 'Refunded', cls: 'bg-[#39d5e8]/15 text-[#0b7b8b]', icon: RotateCcw },
-    cancelled: { label: de ? 'Gekündigt' : 'Cancelled', cls: 'bg-[#777b91]/12 text-[#5a5e75]' },
+    refunded: { label: de ? 'Erstattet' : 'Refunded', cls: 'bg-[#a99bff]/15 text-[#0b7b8b]', icon: RotateCcw },
+    cancelled: { label: de ? 'Gekündigt' : 'Cancelled', cls: 'bg-[#6e6a85]/12 text-[#5e5a73]' },
   };
   const s = map[status];
   const Icon = s.icon;
@@ -109,8 +109,8 @@ function GatewayBadge({ name }: { name: string }) {
   const key = name.toLowerCase() as keyof typeof BRAND_MARKS;
   const mark = BRAND_MARKS[key];
   return (
-    <span className="inline-flex items-center gap-1.5 text-[#4b4f66]">
-      <span className="flex h-4 w-4 items-center justify-center rounded border border-[#e7e8f0] bg-white text-[#6b6f86]">
+    <span className="inline-flex items-center gap-1.5 text-[#4a4662]">
+      <span className="flex h-4 w-4 items-center justify-center rounded border border-[#dcd9e8] bg-white text-[#5e5a73]">
         {mark ? (
           <svg viewBox="0 0 24 24" className="h-2.5 w-2.5 fill-current" aria-hidden="true">
             <path d={mark.path} />
@@ -130,7 +130,7 @@ function DataTable({ head, children, minWidth = 620 }: { head: string[]; childre
     <div className="overflow-x-auto">
       <table className="w-full border-collapse text-left font-ui text-[12px]" style={{ minWidth }}>
         <thead>
-          <tr className="border-b border-[#e7e8f0] text-[10.5px] uppercase tracking-[0.06em] text-[#777b91]">
+          <tr className="border-b border-[#dcd9e8] text-[10.5px] uppercase tracking-[0.06em] text-[#6e6a85]">
             {head.map((h, i) => (
               <th key={h} className={`px-3 py-2.5 font-medium first:pl-0 last:pr-0 ${i === head.length - 2 ? 'text-right' : ''}`}>
                 {h}
@@ -192,7 +192,7 @@ function LineChart({
 
   return (
     <div className="flex gap-2">
-      <div className="flex flex-col justify-between pb-6 text-right font-ui text-[10px] text-[#9a9db2]" style={{ height: H + 24 }} aria-hidden="true">
+      <div className="flex flex-col justify-between pb-6 text-right font-ui text-[10px] text-[#a8a3c2]" style={{ height: H + 24 }} aria-hidden="true">
         {yTicks.map((t) => (
           <span key={t}>{tick(t)}</span>
         ))}
@@ -215,42 +215,42 @@ function LineChart({
         >
           <defs>
             <linearGradient id={`a-${id}`} x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#7657f6" stopOpacity="0.2" />
-              <stop offset="100%" stopColor="#7657f6" stopOpacity="0" />
+              <stop offset="0%" stopColor="#5b3fe0" stopOpacity="0.2" />
+              <stop offset="100%" stopColor="#5b3fe0" stopOpacity="0" />
             </linearGradient>
           </defs>
           {[0, 0.5, 1].map((f) => (
             <line key={f} x1="0" x2={W} y1={pad + f * (H - pad * 2)} y2={pad + f * (H - pad * 2)} stroke="#eef0f5" strokeWidth="1" vectorEffect="non-scaling-stroke" />
           ))}
           <path d={area} fill={`url(#a-${id})`} className="chart-area" />
-          <path d={line} fill="none" stroke="#7657f6" strokeWidth="2" strokeLinecap="round" vectorEffect="non-scaling-stroke" pathLength={1} className="chart-line" />
+          <path d={line} fill="none" stroke="#5b3fe0" strokeWidth="2" strokeLinecap="round" vectorEffect="non-scaling-stroke" pathLength={1} className="chart-line" />
           {hover !== null && (
-            <line x1={pts[hover][0]} x2={pts[hover][0]} y1="0" y2={H} stroke="#c9cbe0" strokeWidth="1" strokeDasharray="3 3" vectorEffect="non-scaling-stroke" />
+            <line x1={pts[hover][0]} x2={pts[hover][0]} y1="0" y2={H} stroke="#d3cfe3" strokeWidth="1" strokeDasharray="3 3" vectorEffect="non-scaling-stroke" />
           )}
         </svg>
         {/* Cyan highlight on the latest point */}
         <span
-          className="pointer-events-none absolute h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white bg-[#39d5e8] shadow-[0_0_0_4px_rgba(57,213,232,0.2)]"
+          className="pointer-events-none absolute h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white bg-[#a99bff] shadow-[0_0_0_4px_rgba(169, 155, 255,0.2)]"
           style={{ left: `${(last[0] / W) * 100}%`, top: last[1] }}
           aria-hidden="true"
         />
         {hover !== null && (
           <>
             <span
-              className="pointer-events-none absolute h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white bg-[#7657f6]"
+              className="pointer-events-none absolute h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white bg-[#5b3fe0]"
               style={{ left: `${(pts[hover][0] / W) * 100}%`, top: pts[hover][1] }}
               aria-hidden="true"
             />
             <div
-              className="pointer-events-none absolute z-10 -translate-x-1/2 -translate-y-[calc(100%+10px)] whitespace-nowrap rounded-lg bg-[#101329] px-2.5 py-1.5 font-ui text-[11px] text-white shadow-lg"
+              className="pointer-events-none absolute z-10 -translate-x-1/2 -translate-y-[calc(100%+10px)] whitespace-nowrap rounded-lg bg-[#1c1838] px-2.5 py-1.5 font-ui text-[11px] text-white shadow-lg"
               style={{ left: `${Math.min(88, Math.max(12, (pts[hover][0] / W) * 100))}%`, top: pts[hover][1] }}
             >
-              <span className="text-[#9195ae]">{labels[hover]} · </span>
+              <span className="text-[#a8a3c2]">{labels[hover]} · </span>
               <span className="font-semibold tabular-nums">{format(values[hover])}</span>
             </div>
           </>
         )}
-        <div className="mt-2 flex justify-between font-ui text-[10px] text-[#9a9db2]" aria-hidden="true">
+        <div className="mt-2 flex justify-between font-ui text-[10px] text-[#a8a3c2]" aria-hidden="true">
           {labels.map((l, i) => (
             <span key={l + i} className={i % 2 === 0 || i === labels.length - 1 ? '' : 'invisible'}>
               {l}
@@ -274,21 +274,21 @@ function BarChart({ values, labels, format, height = 150 }: { values: number[]; 
         {values.map((v, i) => (
           <div key={i} className="relative flex h-full flex-1 items-end" onPointerEnter={() => setHover(i)} onPointerLeave={() => setHover(null)}>
             {hover === i && (
-              <div className="pointer-events-none absolute bottom-full left-1/2 z-10 mb-1.5 -translate-x-1/2 whitespace-nowrap rounded-lg bg-[#101329] px-2 py-1 font-ui text-[11px] text-white shadow-lg">
-                <span className="text-[#9195ae]">{labels[i]} · </span>
+              <div className="pointer-events-none absolute bottom-full left-1/2 z-10 mb-1.5 -translate-x-1/2 whitespace-nowrap rounded-lg bg-[#1c1838] px-2 py-1 font-ui text-[11px] text-white shadow-lg">
+                <span className="text-[#a8a3c2]">{labels[i]} · </span>
                 <span className="font-semibold tabular-nums">{format(v)}</span>
               </div>
             )}
             <div
               className={`chart-bar w-full rounded-t-[4px] transition-[filter] duration-200 ${
-                i === values.length - 1 ? 'bg-gradient-to-t from-[#7657f6] to-[#39d5e8]' : 'bg-[#7657f6]/30'
+                i === values.length - 1 ? 'bg-gradient-to-t from-[#5b3fe0] to-[#a99bff]' : 'bg-[#5b3fe0]/30'
               } ${hover === i ? 'brightness-110 saturate-150' : ''}`}
               style={{ height: `${(v / max) * 100}%`, ['--bar-i' as string]: i }}
             />
           </div>
         ))}
       </div>
-      <div className="mt-2 flex gap-1.5 font-ui text-[10px] text-[#9a9db2] sm:gap-2" aria-hidden="true">
+      <div className="mt-2 flex gap-1.5 font-ui text-[10px] text-[#a8a3c2] sm:gap-2" aria-hidden="true">
         {labels.map((l, i) => (
           <span key={l + i} className={`flex-1 text-center ${i % 2 === 1 || i === labels.length - 1 ? '' : 'invisible'}`}>
             {l}
@@ -304,13 +304,13 @@ function ShareBars({ rows }: { rows: { label: React.ReactNode; key: string; shar
     <ul className="space-y-3">
       {rows.map((r, i) => (
         <li key={r.key} className="font-ui text-[12px]">
-          <div className="mb-1.5 flex items-center justify-between text-[#4b4f66]">
+          <div className="mb-1.5 flex items-center justify-between text-[#4a4662]">
             {r.label}
-            <span className="tabular-nums font-medium text-[#101329]">{r.share}%</span>
+            <span className="tabular-nums font-medium text-[#1c1838]">{r.share}%</span>
           </div>
           <div className="h-2 overflow-hidden rounded-full bg-[#f0f1f6]">
             <div
-              className={`chart-bar-x h-full rounded-full ${i === 0 ? 'bg-gradient-to-r from-[#7657f6] to-[#39d5e8]' : 'bg-[#7657f6]/40'}`}
+              className={`chart-bar-x h-full rounded-full ${i === 0 ? 'bg-gradient-to-r from-[#5b3fe0] to-[#a99bff]' : 'bg-[#5b3fe0]/40'}`}
               style={{ width: `${r.share}%`, ['--bar-i' as string]: i }}
             />
           </div>
@@ -346,7 +346,7 @@ function OverviewPanel({ locale }: { locale: LocaleCode }) {
               { key: 'starter', label: <span>Starter</span>, share: 18 },
             ]}
           />
-          <p className="mt-4 border-t border-[#f0f1f6] pt-3 font-ui text-[11px] leading-relaxed text-[#777b91]">
+          <p className="mt-4 border-t border-[#f0f1f6] pt-3 font-ui text-[11px] leading-relaxed text-[#6e6a85]">
             {de ? 'Netto nach Steuern, in EUR.' : 'Net of tax, in EUR.'}
           </p>
         </Panel>
@@ -375,7 +375,7 @@ function SubscriptionsPanel({ locale }: { locale: LocaleCode }) {
     <Panel
       title={de ? 'Abonnements' : 'Subscriptions'}
       aside={
-        <span className="inline-flex items-center gap-1.5 rounded-md border border-[#e7e8f0] px-2 py-1">
+        <span className="inline-flex items-center gap-1.5 rounded-md border border-[#dcd9e8] px-2 py-1">
           <Search className="h-3 w-3" />
           {de ? 'Suchen …' : 'Search…'}
         </span>
@@ -385,7 +385,7 @@ function SubscriptionsPanel({ locale }: { locale: LocaleCode }) {
         {filters.map((f, i) => (
           <span
             key={f.label}
-            className={`rounded-full border px-2.5 py-1 ${i === 0 ? 'border-[#7657f6]/30 bg-[#f4f2ff] font-medium text-[#5f43e9]' : 'border-[#e7e8f0] text-[#5a5e75]'}`}
+            className={`rounded-full border px-2.5 py-1 ${i === 0 ? 'border-[#5b3fe0]/30 bg-[#f0eef8] font-medium text-[#4a2fd0]' : 'border-[#dcd9e8] text-[#5e5a73]'}`}
           >
             {f.label} <span className="tabular-nums opacity-70">{formatEUNumber(f.n, locale)}</span>
           </span>
@@ -395,12 +395,12 @@ function SubscriptionsPanel({ locale }: { locale: LocaleCode }) {
         head={[de ? 'Kunde' : 'Customer', de ? 'Tarif' : 'Plan', de ? 'Intervall' : 'Billing', de ? 'Nächste Abrechnung' : 'Next billing', de ? 'Betrag' : 'Amount', 'Status']}
       >
         {rows.map((r) => (
-          <tr key={r.c} className="transition-colors hover:bg-[#f8f9fc]">
-            <td className={`${TD} font-medium text-[#101329]`}>{r.c}</td>
-            <td className={`${TD} text-[#4b4f66]`}>{r.plan}</td>
-            <td className={`${TD} text-[#4b4f66]`}>{r.cycle}</td>
-            <td className={`${TD} text-[#4b4f66]`}>{r.next}</td>
-            <td className={`${TD} text-right tabular-nums text-[#101329]`}>{formatEUR(r.amt, locale, 2)}</td>
+          <tr key={r.c} className="transition-colors hover:bg-[#f4f3f8]">
+            <td className={`${TD} font-medium text-[#1c1838]`}>{r.c}</td>
+            <td className={`${TD} text-[#4a4662]`}>{r.plan}</td>
+            <td className={`${TD} text-[#4a4662]`}>{r.cycle}</td>
+            <td className={`${TD} text-[#4a4662]`}>{r.next}</td>
+            <td className={`${TD} text-right tabular-nums text-[#1c1838]`}>{formatEUR(r.amt, locale, 2)}</td>
             <td className={TD}>
               <StatusPill status={r.s} de={de} />
             </td>
@@ -426,14 +426,14 @@ function PaymentsPanel({ locale }: { locale: LocaleCode }) {
       <Panel title={de ? 'Letzte Zahlungen' : 'Recent payments'} className="xl:col-span-2">
         <DataTable head={[de ? 'Datum' : 'Date', de ? 'Kunde' : 'Customer', de ? 'Zahlart' : 'Method', de ? 'Anbieter' : 'Gateway', de ? 'Betrag' : 'Amount', 'Status']}>
           {rows.map((r) => (
-            <tr key={r.c + r.d} className="transition-colors hover:bg-[#f8f9fc]">
-              <td className={`${TD} text-[#777b91]`}>{r.d}</td>
-              <td className={`${TD} font-medium text-[#101329]`}>{r.c}</td>
-              <td className={`${TD} text-[#4b4f66]`}>{r.m}</td>
+            <tr key={r.c + r.d} className="transition-colors hover:bg-[#f4f3f8]">
+              <td className={`${TD} text-[#6e6a85]`}>{r.d}</td>
+              <td className={`${TD} font-medium text-[#1c1838]`}>{r.c}</td>
+              <td className={`${TD} text-[#4a4662]`}>{r.m}</td>
               <td className={TD}>
                 <GatewayBadge name={r.g} />
               </td>
-              <td className={`${TD} text-right tabular-nums text-[#101329]`}>{formatEUR(r.amt, locale, 2)}</td>
+              <td className={`${TD} text-right tabular-nums text-[#1c1838]`}>{formatEUR(r.amt, locale, 2)}</td>
               <td className={TD}>
                 <StatusPill status={r.s} de={de} />
               </td>
@@ -489,19 +489,19 @@ function CustomersPanel({ locale }: { locale: LocaleCode }) {
                 onClick={() => setSel(i)}
                 aria-pressed={sel === i}
                 className={`flex w-full items-center gap-2.5 rounded-lg px-1.5 py-2 text-left transition-colors cursor-pointer ${
-                  sel === i ? 'bg-[#f4f2ff]' : 'hover:bg-[#f8f9fc]'
+                  sel === i ? 'bg-[#f0eef8]' : 'hover:bg-[#f4f3f8]'
                 }`}
               >
                 <span
                   className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full font-ui text-[10px] font-semibold ${
-                    sel === i ? 'bg-gradient-to-br from-[#7657f6] to-[#39d5e8] text-white' : 'bg-[#eef0f5] text-[#4b4f66]'
+                    sel === i ? 'bg-gradient-to-br from-[#5b3fe0] to-[#a99bff] text-white' : 'bg-[#eef0f5] text-[#4a4662]'
                   }`}
                 >
                   {cu.initials}
                 </span>
                 <span className="min-w-0 flex-1">
-                  <span className="block truncate font-ui text-[12px] font-medium text-[#101329]">{cu.name}</span>
-                  <span className="block truncate font-ui text-[10.5px] text-[#777b91]">{de ? cu.planDe : cu.plan}</span>
+                  <span className="block truncate font-ui text-[12px] font-medium text-[#1c1838]">{cu.name}</span>
+                  <span className="block truncate font-ui text-[10.5px] text-[#6e6a85]">{de ? cu.planDe : cu.plan}</span>
                 </span>
                 <StatusPill status={cu.s} de={de} />
               </button>
@@ -513,14 +513,14 @@ function CustomersPanel({ locale }: { locale: LocaleCode }) {
       <Panel title={de ? 'Kundendetails' : 'Customer details'} className="lg:col-span-3">
         <div key={sel} className="animate-fade">
           <div className="flex flex-wrap items-center gap-3">
-            <span className="flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-br from-[#7657f6] to-[#39d5e8] font-ui text-[13px] font-semibold text-white">
+            <span className="flex h-11 w-11 items-center justify-center rounded-full bg-gradient-to-br from-[#5b3fe0] to-[#a99bff] font-ui text-[13px] font-semibold text-white">
               {c.initials}
             </span>
             <div className="min-w-0">
-              <div className="font-display text-[15px] font-semibold text-[#101329]">{c.name}</div>
-              <div className="font-ui text-[11.5px] text-[#777b91]">{c.email}</div>
+              <div className="font-display text-[15px] font-semibold text-[#1c1838]">{c.name}</div>
+              <div className="font-ui text-[11.5px] text-[#6e6a85]">{c.email}</div>
             </div>
-            <span className="ml-auto inline-flex items-center gap-1 rounded-lg border border-[#e7e8f0] px-2.5 py-1.5 font-ui text-[11px] font-medium text-[#5f43e9]">
+            <span className="ml-auto inline-flex items-center gap-1 rounded-lg border border-[#dcd9e8] px-2.5 py-1.5 font-ui text-[11px] font-medium text-[#4a2fd0]">
               <ExternalLink className="h-3 w-3" />
               {de ? 'Kundenportal' : 'Customer portal'}
             </span>
@@ -531,20 +531,20 @@ function CustomersPanel({ locale }: { locale: LocaleCode }) {
               { k: de ? 'Zahlart' : 'Payment method', v: de ? c.methodDe : c.method },
               { k: de ? 'Kunde seit' : 'Customer since', v: de ? c.sinceDe : c.since },
             ].map((x) => (
-              <div key={x.k} className="rounded-lg bg-[#f8f9fc] px-3 py-2">
-                <dt className="text-[#777b91]">{x.k}</dt>
-                <dd className="mt-0.5 font-medium text-[#101329]">{x.v}</dd>
+              <div key={x.k} className="rounded-lg bg-[#f4f3f8] px-3 py-2">
+                <dt className="text-[#6e6a85]">{x.k}</dt>
+                <dd className="mt-0.5 font-medium text-[#1c1838]">{x.v}</dd>
               </div>
             ))}
           </dl>
-          <div className="mt-4 font-ui text-[11px] font-semibold uppercase tracking-[0.06em] text-[#777b91]">
+          <div className="mt-4 font-ui text-[11px] font-semibold uppercase tracking-[0.06em] text-[#6e6a85]">
             {de ? 'Zahlungshistorie' : 'Payment history'}
           </div>
           <ul className="mt-1.5 divide-y divide-[#f0f1f6] font-ui text-[12px]">
             {history.map((h) => (
               <li key={h.d} className="flex items-center justify-between py-2">
-                <span className="text-[#4b4f66]">{h.d}</span>
-                <span className="tabular-nums text-[#101329]">{formatEUR(c.amt, locale, 2)}</span>
+                <span className="text-[#4a4662]">{h.d}</span>
+                <span className="tabular-nums text-[#1c1838]">{formatEUR(c.amt, locale, 2)}</span>
                 <StatusPill status={h.s} de={de} />
               </li>
             ))}
@@ -623,11 +623,11 @@ export function ProductShowcase({ exploreHref }: { exploreHref: string }) {
           <p className="eyebrow">{copy.eyebrow}</p>
           <h2
             id="showcase-heading"
-            className="mt-4 font-display text-[2rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#242638] md:text-[2.75rem] dark:text-ink"
+            className="mt-4 font-display text-[2rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#2b2745] md:text-[2.75rem] dark:text-ink"
           >
             {copy.heading}
           </h2>
-          <p className="mx-auto mt-5 max-w-2xl text-[1.0625rem] leading-relaxed text-[#4b4f66] md:text-lg dark:text-muted">{copy.body}</p>
+          <p className="mx-auto mt-5 max-w-2xl text-[1.0625rem] leading-relaxed text-[#4a4662] md:text-lg dark:text-muted">{copy.body}</p>
         </Reveal>
 
         {/* Tabs */}
@@ -636,11 +636,11 @@ export function ProductShowcase({ exploreHref }: { exploreHref: string }) {
             <div
               role="tablist"
               aria-label={copy.heading}
-              className="relative inline-flex rounded-xl border border-[#e7e8f0] bg-white p-1 shadow-[0_8px_24px_-16px_rgba(36,33,90,0.35)] dark:border-line dark:bg-surface"
+              className="relative inline-flex rounded-xl border border-[#dcd9e8] bg-white p-1 shadow-[0_8px_24px_-16px_rgba(46, 40, 102,0.35)] dark:border-line dark:bg-surface"
             >
               <span
                 aria-hidden="true"
-                className="absolute bottom-1 top-1 rounded-lg bg-[#101329] shadow-[0_6px_16px_-6px_rgba(16,19,41,0.5)] transition-[left,width] duration-300 ease-out"
+                className="absolute bottom-1 top-1 rounded-lg bg-[#1c1838] shadow-[0_6px_16px_-6px_rgba(28, 24, 56,0.5)] transition-[left,width] duration-300 ease-out"
                 style={{ left: indicator?.x ?? 4, width: indicator?.w ?? 0, opacity: indicator ? 1 : 0 }}
               />
               {TABS.map((t, idx) => {
@@ -661,10 +661,10 @@ export function ProductShowcase({ exploreHref }: { exploreHref: string }) {
                     onClick={() => setTab(t)}
                     onKeyDown={(e) => onKeyDown(e, idx)}
                     className={`relative z-10 inline-flex items-center gap-2 whitespace-nowrap rounded-lg px-3.5 py-2 font-ui text-[13.5px] font-medium transition-colors duration-300 cursor-pointer ${
-                      selected ? 'text-white' : 'text-[#5a5e75] hover:text-[#101329] dark:text-muted dark:hover:text-ink'
+                      selected ? 'text-white' : 'text-[#5e5a73] hover:text-[#1c1838] dark:text-muted dark:hover:text-ink'
                     }`}
                   >
-                    <Icon className={`h-4 w-4 ${selected ? 'text-[#5fe1f0]' : ''}`} aria-hidden="true" />
+                    <Icon className={`h-4 w-4 ${selected ? 'text-[#c9bfff]' : ''}`} aria-hidden="true" />
                     {copy.tabs[t]}
                   </button>
                 );
@@ -675,10 +675,10 @@ export function ProductShowcase({ exploreHref }: { exploreHref: string }) {
 
         {/* App window: midnight-navy frame, light interface */}
         <Reveal index={2} className="relative mx-auto mt-8 max-w-6xl">
-          <div className="pointer-events-none absolute -inset-x-10 -bottom-10 top-10 rounded-[3rem] bg-[radial-gradient(60%_60%_at_50%_50%,rgba(118,87,246,0.25),transparent_70%)] blur-2xl" aria-hidden="true" />
+          <div className="pointer-events-none absolute -inset-x-10 -bottom-10 top-10 rounded-[3rem] bg-[radial-gradient(60%_60%_at_50%_50%,rgba(91, 63, 224,0.25),transparent_70%)] blur-2xl" aria-hidden="true" />
           <div
             ref={windowRef}
-            className={`relative overflow-hidden rounded-2xl bg-[#101329] p-1.5 shadow-[0_40px_80px_-30px_rgba(16,19,41,0.55),0_0_0_1px_rgba(118,87,246,0.15)] ${inView ? 'is-visible' : ''}`}
+            className={`relative overflow-hidden rounded-2xl bg-[#1c1838] p-1.5 shadow-[0_40px_80px_-30px_rgba(28, 24, 56,0.55),0_0_0_1px_rgba(91, 63, 224,0.15)] ${inView ? 'is-visible' : ''}`}
           >
             {/* Title bar */}
             <div className="flex items-center justify-between gap-3 px-3 py-2">
@@ -687,10 +687,10 @@ export function ProductShowcase({ exploreHref }: { exploreHref: string }) {
                 <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
                 <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
               </div>
-              <span className="truncate font-ui text-[11.5px] text-[#9195ae]">
-                MYFUNDBOX <span className="text-[#5a5e75]">/</span> <span className="text-white">{copy.tabs[tab]}</span>
+              <span className="truncate font-ui text-[11.5px] text-[#a8a3c2]">
+                MYFUNDBOX <span className="text-[#5e5a73]">/</span> <span className="text-white">{copy.tabs[tab]}</span>
               </span>
-              <span className="inline-flex items-center gap-1 rounded-full border border-white/10 bg-white/[0.05] px-2 py-0.5 font-ui text-[10.5px] text-[#b9bcd2]">
+              <span className="inline-flex items-center gap-1 rounded-full border border-white/10 bg-white/[0.05] px-2 py-0.5 font-ui text-[10.5px] text-[#c9c5dc]">
                 <Sparkles className="h-3 w-3" aria-hidden="true" />
                 {copy.badge}
               </span>
@@ -698,7 +698,7 @@ export function ProductShowcase({ exploreHref }: { exploreHref: string }) {
 
             <div className="flex overflow-hidden rounded-xl">
               {/* Navy sidebar mirrors the active tab */}
-              <div className="hidden w-48 shrink-0 flex-col gap-0.5 bg-[#101329] px-2.5 pb-4 pt-1 md:flex" aria-hidden="true">
+              <div className="hidden w-48 shrink-0 flex-col gap-0.5 bg-[#1c1838] px-2.5 pb-4 pt-1 md:flex" aria-hidden="true">
                 {TABS.map((t) => {
                   const Icon = TAB_ICONS[t];
                   const on = t === tab;
@@ -706,11 +706,11 @@ export function ProductShowcase({ exploreHref }: { exploreHref: string }) {
                     <span
                       key={t}
                       className={`relative flex items-center gap-2.5 rounded-lg px-2.5 py-2 font-ui text-[12.5px] transition-colors duration-300 ${
-                        on ? 'bg-white/[0.08] text-white' : 'text-[#9195ae]'
+                        on ? 'bg-white/[0.08] text-white' : 'text-[#a8a3c2]'
                       }`}
                     >
-                      {on && <span className="absolute left-0 top-2 bottom-2 w-0.5 rounded-full bg-gradient-to-b from-[#9a68ff] to-[#39d5e8]" />}
-                      <Icon className={`h-4 w-4 ${on ? 'text-[#5fe1f0]' : ''}`} />
+                      {on && <span className="absolute left-0 top-2 bottom-2 w-0.5 rounded-full bg-gradient-to-b from-[#7b63f0] to-[#a99bff]" />}
+                      <Icon className={`h-4 w-4 ${on ? 'text-[#c9bfff]' : ''}`} />
                       {copy.tabs[t]}
                     </span>
                   );
@@ -726,7 +726,7 @@ export function ProductShowcase({ exploreHref }: { exploreHref: string }) {
                 id="pshow-panel"
                 role="tabpanel"
                 aria-labelledby={`pshow-tab-${tab}`}
-                className="min-h-[30rem] min-w-0 flex-1 bg-[#f8f9fc] p-4 sm:p-5"
+                className="min-h-[30rem] min-w-0 flex-1 bg-[#f4f3f8] p-4 sm:p-5"
               >
                 <div key={tab} className="animate-panel-in">
                   <ActivePanel locale={locale} />
@@ -734,7 +734,7 @@ export function ProductShowcase({ exploreHref }: { exploreHref: string }) {
               </div>
             </div>
           </div>
-          <p className="relative mt-4 text-center font-ui text-[12px] text-[#777b91] dark:text-subtle">{copy.disclaimer}</p>
+          <p className="relative mt-4 text-center font-ui text-[12px] text-[#6e6a85] dark:text-subtle">{copy.disclaimer}</p>
         </Reveal>
 
         <Reveal index={3} className="mt-10 flex justify-center">

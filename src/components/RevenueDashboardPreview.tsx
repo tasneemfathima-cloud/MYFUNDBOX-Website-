@@ -109,13 +109,13 @@ export function RevenueDashboardPreview({ previewLabel }: { previewLabel: string
 
   const perf = [
     { label: t.newSubs, value: 86, pct: 100, tone: 'bg-[image:var(--grad-cyan)]' },
-    { label: t.upgrades, value: 31, pct: 36, tone: 'bg-[#9a68ff]' },
+    { label: t.upgrades, value: 31, pct: 36, tone: 'bg-[#7b63f0]' },
     { label: t.churned, value: -12, pct: 14, tone: 'bg-[#f4ae52]/80' },
   ];
 
   const statusStyle = {
     paid: { text: t.paid, cls: 'text-[#3ed3a0] bg-[#20b486]/12', Icon: Check },
-    recovered: { text: t.recovered, cls: 'text-[#5fe1f0] bg-[#39d5e8]/12', Icon: RefreshCw },
+    recovered: { text: t.recovered, cls: 'text-[#c9bfff] bg-[#a99bff]/12', Icon: RefreshCw },
     retrying: { text: t.retrying, cls: 'text-[#f4ae52] bg-[#f4ae52]/12', Icon: RefreshCw },
   };
 
@@ -129,7 +129,7 @@ export function RevenueDashboardPreview({ previewLabel }: { previewLabel: string
     >
       {/* Ambient glow behind the window */}
       <div
-        className="pointer-events-none absolute -inset-10 rounded-[3rem] bg-[radial-gradient(55%_55%_at_55%_45%,rgba(118,87,246,0.5),transparent_70%)] blur-2xl"
+        className="pointer-events-none absolute -inset-10 rounded-[3rem] bg-[radial-gradient(55%_55%_at_55%_45%,rgba(91, 63, 224,0.5),transparent_70%)] blur-2xl"
         aria-hidden="true"
       />
 
@@ -147,7 +147,7 @@ export function RevenueDashboardPreview({ previewLabel }: { previewLabel: string
           {/* Pointer spotlight + top sheen */}
           <div
             className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
-            style={{ background: 'radial-gradient(320px circle at var(--spot-x) var(--spot-y), rgba(154,104,255,0.14), transparent 60%)' }}
+            style={{ background: 'radial-gradient(320px circle at var(--spot-x) var(--spot-y), rgba(123, 99, 240,0.14), transparent 60%)' }}
             aria-hidden="true"
           />
           <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/30 to-transparent" aria-hidden="true" />
@@ -161,12 +161,12 @@ export function RevenueDashboardPreview({ previewLabel }: { previewLabel: string
                 <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
               </div>
               <div className="hidden flex-1 items-center justify-center sm:flex">
-                <div className="flex w-full max-w-[220px] items-center gap-1.5 rounded-md border border-white/[0.06] bg-white/[0.03] px-2.5 py-1 font-ui text-[10.5px] text-[#9195ae]">
+                <div className="flex w-full max-w-[220px] items-center gap-1.5 rounded-md border border-white/[0.06] bg-white/[0.03] px-2.5 py-1 font-ui text-[10.5px] text-[#a8a3c2]">
                   <Search className="h-3 w-3" />
                   <span className="truncate">{locale === 'de' ? 'Kunden, Rechnungen suchen …' : 'Search customers, invoices…'}</span>
                 </div>
               </div>
-              <span className="rounded-full border border-white/10 bg-white/[0.04] px-2 py-0.5 font-ui text-[10px] font-medium text-[#b9bcd2]">
+              <span className="rounded-full border border-white/10 bg-white/[0.04] px-2 py-0.5 font-ui text-[10px] font-medium text-[#c9c5dc]">
                 {previewLabel}
               </span>
             </div>
@@ -174,7 +174,7 @@ export function RevenueDashboardPreview({ previewLabel }: { previewLabel: string
             <div className="flex">
               {/* App sidebar */}
               <nav className="hidden w-12 shrink-0 flex-col items-center gap-1.5 border-r border-white/[0.06] py-4 sm:flex">
-                <span className="mb-2 flex h-7 w-7 items-center justify-center rounded-lg bg-white shadow-[0_6px_16px_-6px_rgba(118,87,246,0.9)]">
+                <span className="mb-2 flex h-7 w-7 items-center justify-center rounded-lg bg-white shadow-[0_6px_16px_-6px_rgba(91, 63, 224,0.9)]">
                   <BrandMark className="h-[18px] w-[18px]" />
                 </span>
                 {[LayoutDashboard, Users, Repeat, CreditCard, BarChart3, Settings].map((Icon, i) => (
@@ -194,7 +194,7 @@ export function RevenueDashboardPreview({ previewLabel }: { previewLabel: string
                 <div className="flex items-center justify-between gap-3">
                   <div className="font-display text-sm font-semibold tracking-tight text-white">{t.window}</div>
                   <div className="inline-flex rounded-md border border-white/[0.07] bg-white/[0.03] p-0.5 font-ui text-[10.5px]">
-                    <span className="rounded px-2 py-0.5 text-[#9195ae]">{t.range30}</span>
+                    <span className="rounded px-2 py-0.5 text-[#a8a3c2]">{t.range30}</span>
                     <span className="rounded bg-white/[0.1] px-2 py-0.5 font-medium text-white">{t.range12}</span>
                   </div>
                 </div>
@@ -208,7 +208,7 @@ export function RevenueDashboardPreview({ previewLabel }: { previewLabel: string
                     { label: t.arr, value: formatEUNumber(1312, locale) },
                   ].map((k) => (
                     <div key={k.label} className="min-w-0 px-3 py-2.5 transition-colors duration-300 hover:bg-white/[0.03] sm:px-3.5 sm:py-3">
-                      <div className="truncate font-ui text-[10.5px] text-[#9195ae]">{k.label}</div>
+                      <div className="truncate font-ui text-[10.5px] text-[#a8a3c2]">{k.label}</div>
                       <div className="mt-1 truncate font-ui text-[13px] font-semibold tracking-tight text-white tabular-nums sm:text-base">
                         {k.value}
                       </div>
@@ -219,8 +219,8 @@ export function RevenueDashboardPreview({ previewLabel }: { previewLabel: string
                 {/* Revenue trend */}
                 <div className="mt-3 rounded-xl border border-white/[0.07] bg-white/[0.02] p-3.5">
                   <div className="mb-2 flex items-baseline justify-between gap-2">
-                    <span className="font-ui text-[11.5px] font-medium text-[#d9dcec]">{t.trend}</span>
-                    <span className="font-ui text-[10.5px] text-[#9195ae]">{t.range12}</span>
+                    <span className="font-ui text-[11.5px] font-medium text-[#d3cfe3]">{t.trend}</span>
+                    <span className="font-ui text-[10.5px] text-[#a8a3c2]">{t.range12}</span>
                   </div>
                   <AreaChart values={MRR_TREND} labels={MONTHS[locale]} height={112} format={(n) => formatEUR(n, locale)} />
                 </div>
@@ -228,7 +228,7 @@ export function RevenueDashboardPreview({ previewLabel }: { previewLabel: string
                 {/* Activity + performance */}
                 <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
                   <div className="rounded-xl border border-white/[0.07] bg-white/[0.02] p-3.5">
-                    <div className="mb-2 font-ui text-[11.5px] font-medium text-[#d9dcec]">{t.activity}</div>
+                    <div className="mb-2 font-ui text-[11.5px] font-medium text-[#d3cfe3]">{t.activity}</div>
                     <ul className="divide-y divide-white/[0.05]">
                       {t.payments.map((p) => {
                         const s = statusStyle[p.status];
@@ -236,7 +236,7 @@ export function RevenueDashboardPreview({ previewLabel }: { previewLabel: string
                           <li key={p.who} className="flex items-center justify-between gap-2 py-1.5 font-ui">
                             <div className="min-w-0">
                               <div className="truncate text-[11px] text-white">{p.who}</div>
-                              <div className="text-[10px] text-[#9195ae]">
+                              <div className="text-[10px] text-[#a8a3c2]">
                                 {p.via} · <span className="tabular-nums">{formatEUR(p.amount, locale, 2)}</span>
                               </div>
                             </div>
@@ -252,13 +252,13 @@ export function RevenueDashboardPreview({ previewLabel }: { previewLabel: string
 
                   <div className="rounded-xl border border-white/[0.07] bg-white/[0.02] p-3.5">
                     <div className="mb-2 flex items-baseline justify-between">
-                      <span className="font-ui text-[11.5px] font-medium text-[#d9dcec]">{t.performance}</span>
-                      <span className="font-ui text-[10px] text-[#9195ae]">{t.thisMonth}</span>
+                      <span className="font-ui text-[11.5px] font-medium text-[#d3cfe3]">{t.performance}</span>
+                      <span className="font-ui text-[10px] text-[#a8a3c2]">{t.thisMonth}</span>
                     </div>
                     <ul className="space-y-2">
                       {perf.map((row, i) => (
                         <li key={row.label} className="font-ui text-[10.5px]">
-                          <div className="mb-1 flex justify-between text-[#b9bcd2]">
+                          <div className="mb-1 flex justify-between text-[#c9c5dc]">
                             <span>{row.label}</span>
                             <span className="tabular-nums text-white">{row.value > 0 ? `+${row.value}` : `−${Math.abs(row.value)}`}</span>
                           </div>
@@ -272,7 +272,7 @@ export function RevenueDashboardPreview({ previewLabel }: { previewLabel: string
                       ))}
                     </ul>
                     <div className="mt-2.5 flex items-center justify-between border-t border-white/[0.06] pt-2 font-ui text-[10.5px]">
-                      <span className="text-[#9195ae]">{t.net}</span>
+                      <span className="text-[#a8a3c2]">{t.net}</span>
                       <span className="font-semibold text-[#3ed3a0] tabular-nums">+105</span>
                     </div>
                   </div>
@@ -305,7 +305,7 @@ export function RevenueDashboardPreview({ previewLabel }: { previewLabel: string
           </span>
           <div className="min-w-0 font-ui">
             <div className="text-[11.5px] font-semibold text-white">{t.toastTitle}</div>
-            <div className="truncate text-[10.5px] text-[#9195ae]">{t.toastSub}</div>
+            <div className="truncate text-[10.5px] text-[#a8a3c2]">{t.toastSub}</div>
           </div>
         </div>
         <div className="mt-2 font-ui text-sm font-semibold text-[#3ed3a0] tabular-nums">+{formatEUR(1908, locale, 2)}</div>

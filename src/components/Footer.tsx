@@ -26,19 +26,19 @@ const SOCIAL_ICONS: Record<(typeof SOCIAL_LINKS)[number]['key'], string> = {
 
 /** Link text with a violet hover indicator (underline grows from the left, dot fades in). */
 const LINK =
-  'group/fl relative inline-flex items-center gap-2 text-[14px] text-[#a9acc4] transition-colors duration-300 hover:text-white focus-visible:text-white focus-visible:outline-none';
+  'group/fl relative inline-flex items-center gap-2 text-[14px] text-[#c9c5dc] transition-colors duration-300 hover:text-white focus-visible:text-white focus-visible:outline-none';
 
 function LinkInner({ children }: { children: React.ReactNode }) {
   return (
     <>
       <span
-        className="h-1 w-1 -ml-3 shrink-0 rounded-full bg-[#9a68ff] opacity-0 transition-all duration-300 group-hover/fl:ml-0 group-hover/fl:opacity-100 group-focus-visible/fl:ml-0 group-focus-visible/fl:opacity-100"
+        className="h-1 w-1 -ml-3 shrink-0 rounded-full bg-[#b8aaff] opacity-0 transition-all duration-300 group-hover/fl:ml-0 group-hover/fl:opacity-100 group-focus-visible/fl:ml-0 group-focus-visible/fl:opacity-100"
         aria-hidden="true"
       />
       <span className="relative">
         {children}
         <span
-          className="absolute -bottom-0.5 left-0 h-px w-full origin-left scale-x-0 bg-gradient-to-r from-[#9a68ff] to-[#39d5e8] transition-transform duration-300 group-hover/fl:scale-x-100 group-focus-visible/fl:scale-x-100"
+          className="absolute -bottom-0.5 left-0 h-px w-full origin-left scale-x-0 bg-[#b8aaff] transition-transform duration-300 group-hover/fl:scale-x-100 group-focus-visible/fl:scale-x-100"
           aria-hidden="true"
         />
       </span>
@@ -80,13 +80,8 @@ export function Footer() {
   const legal = resolveLinks(LEGAL_LINKS, de);
 
   return (
-    // `dark` keeps the footer navy in both themes.
-    <footer className="dark relative overflow-hidden bg-[#0a0c1c] text-[#a9acc4]">
-      <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-        <div className="absolute -left-40 -top-48 h-96 w-96 rounded-full bg-[#7657f6]/[0.12] blur-3xl" />
-        <div className="absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-[#39d5e8]/[0.06] blur-3xl" />
-      </div>
-      <div className="h-px w-full bg-gradient-to-r from-transparent via-white/[0.12] to-transparent" aria-hidden="true" />
+    // `dark` keeps the footer ink in both themes.
+    <footer className="dark relative bg-[#1c1838] text-[#c9c5dc]">
 
       <div className="container-x relative pb-10 pt-16 md:pt-20">
         <div className="grid grid-cols-2 gap-x-8 gap-y-12 md:grid-cols-3 lg:grid-cols-[1.7fr_repeat(5,minmax(0,1fr))] lg:gap-x-10">
@@ -95,7 +90,7 @@ export function Footer() {
             <AppLink href={localHref('/')} aria-label="MYFUNDBOX home" className="inline-flex">
               <BrandLogoStacked tone="light" className="h-[4.5rem] w-auto" />
             </AppLink>
-            <p className="mt-5 max-w-xs text-[14.5px] leading-relaxed text-[#c3c0dc]">{copy.description}</p>
+            <p className="mt-5 max-w-xs text-[14.5px] leading-relaxed text-[#c9c5dc]">{copy.description}</p>
             <ul className="mt-7 flex items-center gap-2.5" aria-label={copy.followUs}>
               {SOCIAL_LINKS.map((s) => (
                 <li key={s.key}>
@@ -104,7 +99,7 @@ export function Footer() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`${s.label} (opens in a new tab)`}
-                    className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-[#a9acc4] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#9a68ff]/60 hover:bg-[#7657f6]/15 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9a68ff]/60"
+                    className="flex h-9 w-9 items-center justify-center rounded-full border border-[#3a3560] text-[#c9c5dc] transition-colors duration-200 hover:border-white hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#7b63f0]/60"
                   >
                     <svg viewBox="0 0 24 24" className="h-[15px] w-[15px] fill-current" aria-hidden="true">
                       <path d={SOCIAL_ICONS[s.key]} />
@@ -118,7 +113,7 @@ export function Footer() {
           {/* 2–6. Link columns */}
           {columns.map((col) => (
             <nav key={col.key} aria-label={col.title}>
-              <h2 className="font-ui text-[12px] font-semibold uppercase tracking-[0.14em] text-white">{col.title}</h2>
+              <h2 className="font-ui text-[15px] font-semibold text-white">{col.title}</h2>
               <ul className="mt-5 space-y-3">
                 {col.links.map((l) => (
                   <li key={l.label}>
@@ -131,10 +126,10 @@ export function Footer() {
         </div>
 
         {/* Legal + utilities */}
-        <div className="mt-16 border-t border-white/[0.08] pt-7">
+        <div className="mt-16 border-t border-[#3a3560] pt-7">
           <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
             <div className="flex flex-col gap-3 md:flex-row md:flex-wrap md:items-center md:gap-x-6">
-              <span className="text-[13px] text-[#8b8ea8]">
+              <span className="text-[13px] text-[#a8a3c2]">
                 © {new Date().getFullYear()} {SITE_CONFIG.brandName}. {copy.rights}
               </span>
               <nav aria-label={copy.legal}>
@@ -156,7 +151,7 @@ export function Footer() {
             </div>
 
             <div className="flex items-center gap-3 font-ui">
-              <div role="group" aria-label="Language" className="inline-flex rounded-lg border border-white/10 p-0.5">
+              <div role="group" aria-label="Language" className="inline-flex rounded-lg border border-[#3a3560] p-0.5">
                 {SUPPORTED_LOCALES.map((loc) => (
                   <button
                     key={loc}
@@ -166,7 +161,7 @@ export function Footer() {
                     aria-pressed={locale === loc}
                     aria-label={LOCALE_UI_COPY[loc].languageName}
                     className={`cursor-pointer rounded-md px-2.5 py-1 text-xs font-semibold uppercase transition-colors ${
-                      locale === loc ? 'bg-[image:var(--grad-button)] text-white' : 'text-[#a9acc4] hover:text-white'
+                      locale === loc ? 'bg-[#5b3fe0] text-white' : 'text-[#c9c5dc] hover:text-white'
                     }`}
                   >
                     {loc}
@@ -177,7 +172,7 @@ export function Footer() {
                 type="button"
                 onClick={toggleTheme}
                 aria-label={theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'}
-                className="inline-flex cursor-pointer items-center justify-center rounded-lg border border-white/10 p-1.5 text-[#a9acc4] transition-colors hover:border-[#9a68ff]/50 hover:text-white"
+                className="inline-flex cursor-pointer items-center justify-center rounded-lg border border-[#3a3560] p-1.5 text-[#c9c5dc] transition-colors hover:border-white hover:text-white"
               >
                 {theme === 'dark' ? <Sun className="h-4 w-4" aria-hidden="true" /> : <Moon className="h-4 w-4" aria-hidden="true" />}
               </button>

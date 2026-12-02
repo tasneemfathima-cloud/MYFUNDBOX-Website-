@@ -96,7 +96,7 @@ function Carousel({ label, ui, children }: { label: string; ui: StoriesCopy['ui'
   };
 
   const navBtn =
-    'flex h-11 w-11 items-center justify-center rounded-full border border-[#e1e2ec] bg-white text-[#242638] shadow-[0_1px_2px_rgba(16,19,41,0.05)] transition-all duration-300 hover:-translate-y-0.5 hover:border-transparent hover:bg-[image:var(--grad-button)] hover:text-white hover:shadow-[0_12px_24px_-12px_rgba(118,87,246,0.8)] disabled:pointer-events-none disabled:opacity-35 dark:border-line dark:bg-surface dark:text-ink';
+    'flex h-11 w-11 items-center justify-center rounded-full border border-[#e1e2ec] bg-white text-[#2b2745] shadow-[0_1px_2px_rgba(28, 24, 56,0.05)] transition-all duration-300 hover:-translate-y-0.5 hover:border-transparent hover:bg-[image:var(--grad-button)] hover:text-white hover:shadow-[0_12px_24px_-12px_rgba(91, 63, 224,0.8)] disabled:pointer-events-none disabled:opacity-35 dark:border-line dark:bg-surface dark:text-ink';
 
   return (
     <div role="region" aria-roledescription="carousel" aria-label={label}>
@@ -104,7 +104,7 @@ function Carousel({ label, ui, children }: { label: string; ui: StoriesCopy['ui'
         ref={trackRef}
         tabIndex={0}
         onKeyDown={onKeyDown}
-        className="stories-track -mx-4 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-px-4 px-4 pb-6 pt-2 outline-none focus-visible:ring-2 focus-visible:ring-[#9a68ff]/50 sm:-mx-6 sm:scroll-px-6 sm:px-6"
+        className="stories-track -mx-4 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-px-4 px-4 pb-6 pt-2 outline-none focus-visible:ring-2 focus-visible:ring-[#7b63f0]/50 sm:-mx-6 sm:scroll-px-6 sm:px-6"
       >
         {children.map((child, i) => (
           <li
@@ -132,7 +132,7 @@ function Carousel({ label, ui, children }: { label: string; ui: StoriesCopy['ui'
             >
               <span
                 className={`block h-1.5 rounded-full transition-all duration-500 ease-out ${
-                  i === active ? 'w-7 bg-[image:var(--grad-button)]' : 'w-1.5 bg-[#c9cbdc] group-hover/dot:bg-[#9a68ff]/60 dark:bg-white/20'
+                  i === active ? 'w-7 bg-[image:var(--grad-button)]' : 'w-1.5 bg-[#c9cbdc] group-hover/dot:bg-[#7b63f0]/60 dark:bg-white/20'
                 }`}
               />
             </button>
@@ -154,7 +154,7 @@ function Carousel({ label, ui, children }: { label: string; ui: StoriesCopy['ui'
 /* ------------------------------ Card shells ------------------------------- */
 
 const CARD =
-  'group/story relative flex w-full flex-col overflow-hidden rounded-3xl border border-[#e7e8f0] bg-white p-2 shadow-[0_1px_2px_rgba(16,19,41,0.04)] transition-[transform,box-shadow,border-color] duration-500 ease-out hover:-translate-y-1 hover:border-transparent hover:shadow-[0_30px_60px_-30px_rgba(36,33,90,0.5)] dark:border-line dark:bg-surface';
+  'group/story relative flex w-full flex-col overflow-hidden rounded-3xl border border-[#dcd9e8] bg-white p-2 shadow-[0_1px_2px_rgba(28, 24, 56,0.04)] transition-[transform,box-shadow,border-color] duration-500 ease-out hover:-translate-y-1 hover:border-transparent hover:shadow-[0_30px_60px_-30px_rgba(46, 40, 102,0.5)] dark:border-line dark:bg-surface';
 
 function CardBorder() {
   return (
@@ -186,7 +186,7 @@ function TestimonialCard({ t, ui }: { t: ApprovedTestimonial; ui: StoriesCopy['u
           href={t.video.url}
           target="_blank"
           rel="noopener noreferrer"
-          className="relative block aspect-video overflow-hidden rounded-[1.25rem] bg-[#101329]"
+          className="relative block aspect-video overflow-hidden rounded-[1.25rem] bg-[#1c1838]"
         >
           <img
             src={t.video.thumbnail}
@@ -194,9 +194,9 @@ function TestimonialCard({ t, ui }: { t: ApprovedTestimonial; ui: StoriesCopy['u
             loading="lazy"
             className="h-full w-full object-cover opacity-80 transition-transform duration-700 ease-out group-hover/story:scale-[1.04]"
           />
-          <span className="absolute inset-0 bg-gradient-to-t from-[#0b0d1f]/80 via-transparent to-transparent" aria-hidden="true" />
+          <span className="absolute inset-0 bg-gradient-to-t from-[#14112b]/80 via-transparent to-transparent" aria-hidden="true" />
           <span className="absolute inset-0 flex items-center justify-center">
-            <span className="flex h-14 w-14 items-center justify-center rounded-full bg-white/90 text-[#5f43e9] shadow-[0_12px_30px_-10px_rgba(0,0,0,0.6)] transition-transform duration-500 group-hover/story:scale-110">
+            <span className="flex h-14 w-14 items-center justify-center rounded-full bg-white/90 text-[#4a2fd0] shadow-[0_12px_30px_-10px_rgba(0,0,0,0.6)] transition-transform duration-500 group-hover/story:scale-110">
               <Play className="ml-0.5 h-5 w-5 fill-current" aria-hidden="true" />
             </span>
           </span>
@@ -211,8 +211,8 @@ function TestimonialCard({ t, ui }: { t: ApprovedTestimonial; ui: StoriesCopy['u
         <svg viewBox="0 0 32 24" className="h-6 w-8" aria-hidden="true">
           <defs>
             <linearGradient id={`q-${t.id}`} x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stopColor="#9a68ff" />
-              <stop offset="100%" stopColor="#39d5e8" />
+              <stop offset="0%" stopColor="#7b63f0" />
+              <stop offset="100%" stopColor="#a99bff" />
             </linearGradient>
           </defs>
           <path
@@ -236,8 +236,8 @@ function TestimonialCard({ t, ui }: { t: ApprovedTestimonial; ui: StoriesCopy['u
             </span>
           )}
           <span className="min-w-0">
-            <span className="block font-display text-[15px] font-semibold tracking-[-0.01em] text-[#242638] dark:text-ink">{t.name}</span>
-            <span className="block truncate text-[13px] text-[#5a5e75] dark:text-muted">
+            <span className="block font-display text-[15px] font-semibold tracking-[-0.01em] text-[#2b2745] dark:text-ink">{t.name}</span>
+            <span className="block truncate text-[13px] text-[#5e5a73] dark:text-muted">
               {t.role ? `${t.role}, ` : ''}
               {t.company}
             </span>
@@ -258,8 +258,8 @@ function TestimonialCard({ t, ui }: { t: ApprovedTestimonial; ui: StoriesCopy['u
 /* ------------------------- Example workflow card -------------------------- */
 
 const PANEL_BG = [
-  'radial-gradient(80% 70% at 20% 0%, rgba(118,87,246,0.45), transparent 70%), linear-gradient(160deg, #15143d 0%, #101329 100%)',
-  'radial-gradient(80% 70% at 85% 100%, rgba(57,213,232,0.22), transparent 70%), linear-gradient(160deg, #101329 0%, #1b1850 100%)',
+  'radial-gradient(80% 70% at 20% 0%, rgba(91, 63, 224,0.45), transparent 70%), linear-gradient(160deg, #221d48 0%, #1c1838 100%)',
+  'radial-gradient(80% 70% at 85% 100%, rgba(169, 155, 255,0.22), transparent 70%), linear-gradient(160deg, #1c1838 0%, #1b1850 100%)',
 ];
 
 function WorkflowCard({ story, kicker, index }: { story: StoriesCopy['workflows'][number]; kicker: string; index: number }) {
@@ -270,22 +270,22 @@ function WorkflowCard({ story, kicker, index }: { story: StoriesCopy['workflows'
       {/* Step trail */}
       <div className="relative h-44 overflow-hidden rounded-[1.25rem]" style={{ background: PANEL_BG[index % 2] }} aria-hidden="true">
         <div className="grid-pattern absolute inset-0 opacity-50" />
-        <span className="absolute left-5 top-5 flex h-10 w-10 items-center justify-center rounded-xl bg-[image:var(--grad-button)] text-white shadow-[0_10px_24px_-8px_rgba(118,87,246,0.8)] transition-transform duration-500 group-hover/story:scale-105">
+        <span className="absolute left-5 top-5 flex h-10 w-10 items-center justify-center rounded-xl bg-[image:var(--grad-button)] text-white shadow-[0_10px_24px_-8px_rgba(91, 63, 224,0.8)] transition-transform duration-500 group-hover/story:scale-105">
           <Icon className="h-[18px] w-[18px]" />
         </span>
         <div className="absolute inset-x-5 bottom-6">
           <div className="relative mx-[16.667%] h-px bg-white/10">
-            <span className="story-line absolute inset-0 origin-left bg-gradient-to-r from-[#9a68ff] to-[#39d5e8]" />
-            <span className="story-pulse absolute top-1/2 h-1.5 w-1.5 -translate-y-1/2 rounded-full bg-[#e6fbff] shadow-[0_0_10px_2px_rgba(57,213,232,0.7)]" />
+            <span className="story-line absolute inset-0 origin-left bg-gradient-to-r from-[#7b63f0] to-[#a99bff]" />
+            <span className="story-pulse absolute top-1/2 h-1.5 w-1.5 -translate-y-1/2 rounded-full bg-[#f0edff] shadow-[0_0_10px_2px_rgba(169, 155, 255,0.7)]" />
           </div>
           <ol className="-mt-[7px] grid grid-cols-3">
             {story.steps.map((s, i) => (
               <li key={s} className="flex flex-col items-center gap-2 px-1 text-center">
                 <span
-                  className={`story-node h-3.5 w-3.5 rounded-full border-2 ${i === 2 ? 'border-[#5fe1f0] bg-[#39d5e8]/30' : 'border-[#b29dff] bg-[#15143d]'}`}
+                  className={`story-node h-3.5 w-3.5 rounded-full border-2 ${i === 2 ? 'border-[#c9bfff] bg-[#a99bff]/30' : 'border-[#b29dff] bg-[#221d48]'}`}
                   style={{ ['--i' as string]: i } as React.CSSProperties}
                 />
-                <span className="font-ui text-[10.5px] font-medium leading-tight text-[#c9cbe0]">{s}</span>
+                <span className="font-ui text-[10.5px] font-medium leading-tight text-[#d3cfe3]">{s}</span>
               </li>
             ))}
           </ol>
@@ -294,14 +294,14 @@ function WorkflowCard({ story, kicker, index }: { story: StoriesCopy['workflows'
 
       {/* Body */}
       <div className="flex flex-1 flex-col px-5 pb-5 pt-6">
-        <span className="font-ui text-[11.5px] font-semibold uppercase tracking-[0.1em] text-[#5f43e9] dark:text-[#b29dff]">{kicker}</span>
-        <h3 className="mt-2 font-display text-[1.3rem] font-semibold tracking-[-0.025em] text-[#242638] dark:text-ink">{story.title}</h3>
-        <p className="mt-2.5 text-[15px] leading-relaxed text-[#5a5e75] dark:text-muted">{story.body}</p>
+        <span className="font-ui text-[11.5px] font-semibold uppercase tracking-[0.1em] text-[#4a2fd0] dark:text-[#b29dff]">{kicker}</span>
+        <h3 className="mt-2 font-display text-[1.3rem] font-semibold tracking-[-0.025em] text-[#2b2745] dark:text-ink">{story.title}</h3>
+        <p className="mt-2.5 text-[15px] leading-relaxed text-[#5e5a73] dark:text-muted">{story.body}</p>
         <ul className="mt-auto flex flex-wrap gap-2 pt-6">
           {story.tags.map((tag) => (
             <li
               key={tag}
-              className="rounded-full border border-[#e7e8f0] bg-[#f8f9fc] px-3 py-1 font-ui text-[12px] font-medium text-[#4b4f66] dark:border-line dark:bg-canvas dark:text-muted"
+              className="rounded-full border border-[#dcd9e8] bg-[#f4f3f8] px-3 py-1 font-ui text-[12px] font-medium text-[#4a4662] dark:border-line dark:bg-canvas dark:text-muted"
             >
               {tag}
             </li>
@@ -326,9 +326,9 @@ export function CustomerStories() {
   return (
     <section aria-labelledby="stories-heading" className="relative overflow-hidden py-20 md:py-28">
       <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-        <div className="absolute inset-0 bg-[#f8f9fc] dark:bg-canvas" />
-        <div className="absolute -right-40 top-0 h-[28rem] w-[28rem] rounded-full bg-[#7657f6]/[0.08] blur-3xl" />
-        <div className="absolute -left-32 bottom-0 h-[22rem] w-[22rem] rounded-full bg-[#39d5e8]/[0.09] blur-3xl" />
+        <div className="absolute inset-0 bg-[#f4f3f8] dark:bg-canvas" />
+        <div className="absolute -right-40 top-0 h-[28rem] w-[28rem] rounded-full bg-[#5b3fe0]/[0.08] blur-3xl" />
+        <div className="absolute -left-32 bottom-0 h-[22rem] w-[22rem] rounded-full bg-[#a99bff]/[0.09] blur-3xl" />
         <div className="grid-pattern-light absolute inset-0 opacity-50" />
       </div>
 
@@ -337,11 +337,11 @@ export function CustomerStories() {
           <p className="eyebrow">{showTestimonials ? copy.eyebrowTestimonials : copy.eyebrowWorkflows}</p>
           <h2
             id="stories-heading"
-            className="mt-4 font-display text-[2rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#242638] [text-wrap:balance] md:text-[2.75rem] dark:text-ink"
+            className="mt-4 font-display text-[2rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#2b2745] [text-wrap:balance] md:text-[2.75rem] dark:text-ink"
           >
             {copy.heading}
           </h2>
-          <p className="mt-5 max-w-2xl text-[1.0625rem] leading-relaxed text-[#4b4f66] md:text-lg dark:text-muted">{copy.body}</p>
+          <p className="mt-5 max-w-2xl text-[1.0625rem] leading-relaxed text-[#4a4662] md:text-lg dark:text-muted">{copy.body}</p>
         </Reveal>
 
         <Reveal index={1} className="stories mt-12">
@@ -351,7 +351,7 @@ export function CustomerStories() {
         </Reveal>
 
         {!showTestimonials && (
-          <p className="mt-6 max-w-xl font-ui text-[12px] leading-relaxed text-[#6b6f86] dark:text-subtle">{copy.workflowNote}</p>
+          <p className="mt-6 max-w-xl font-ui text-[12px] leading-relaxed text-[#5e5a73] dark:text-subtle">{copy.workflowNote}</p>
         )}
       </div>
     </section>

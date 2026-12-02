@@ -128,16 +128,16 @@ function Globe({ labels, caption }: { labels: Record<keyof typeof PINS, string>;
             <radialGradient id="gp-sphere" cx="38%" cy="32%" r="75%">
               <stop offset="0%" stopColor="#2a2470" />
               <stop offset="55%" stopColor="#171640" />
-              <stop offset="100%" stopColor="#0d1024" />
+              <stop offset="100%" stopColor="#14112b" />
             </radialGradient>
             <radialGradient id="gp-halo" cx="50%" cy="50%" r="50%">
-              <stop offset="70%" stopColor="#7657f6" stopOpacity="0" />
-              <stop offset="86%" stopColor="#7657f6" stopOpacity="0.28" />
-              <stop offset="100%" stopColor="#39d5e8" stopOpacity="0" />
+              <stop offset="70%" stopColor="#5b3fe0" stopOpacity="0" />
+              <stop offset="86%" stopColor="#5b3fe0" stopOpacity="0.28" />
+              <stop offset="100%" stopColor="#a99bff" stopOpacity="0" />
             </radialGradient>
             <linearGradient id="gp-arc" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stopColor="#9a68ff" />
-              <stop offset="100%" stopColor="#39d5e8" />
+              <stop offset="0%" stopColor="#7b63f0" />
+              <stop offset="100%" stopColor="#a99bff" />
             </linearGradient>
             <filter id="gp-glow" x="-200%" y="-200%" width="500%" height="500%">
               <feGaussianBlur stdDeviation="5" />
@@ -146,10 +146,10 @@ function Globe({ labels, caption }: { labels: Record<keyof typeof PINS, string>;
 
           {/* Atmosphere + sphere */}
           <circle cx={C} cy={C} r={R + 28} fill="url(#gp-halo)" />
-          <circle cx={C} cy={C} r={R} fill="url(#gp-sphere)" stroke="rgba(178,157,255,0.35)" strokeWidth="1" />
+          <circle cx={C} cy={C} r={R} fill="url(#gp-sphere)" stroke="rgba(184, 170, 255,0.35)" strokeWidth="1" />
 
           {/* Latitude / longitude grid (front side only) */}
-          <g fill="none" stroke="#b9bcd2" strokeWidth="0.6" strokeOpacity="0.16">
+          <g fill="none" stroke="#c9c5dc" strokeWidth="0.6" strokeOpacity="0.16">
             {geo.parallels.map((d, i) => (
               <path key={`p${i}`} d={d} />
             ))}
@@ -158,13 +158,13 @@ function Globe({ labels, caption }: { labels: Record<keyof typeof PINS, string>;
             ))}
           </g>
           {/* Terminator-style sheen */}
-          <circle cx={C - 50} cy={C - 60} r={R * 0.75} fill="#9a68ff" opacity="0.06" filter="url(#gp-glow)" />
+          <circle cx={C - 50} cy={C - 60} r={R * 0.75} fill="#7b63f0" opacity="0.06" filter="url(#gp-glow)" />
 
           {/* Connection arcs from Frankfurt */}
           {geo.arcs.map((a, i) => (
             <g key={a.key} style={{ ['--i' as string]: i } as React.CSSProperties}>
               <path d={a.d} fill="none" stroke="url(#gp-arc)" strokeWidth="1.6" strokeLinecap="round" pathLength={1} className="globe-arc" opacity="0.9" />
-              <path d={a.d} fill="none" stroke="#e6fbff" strokeWidth="2.2" strokeLinecap="round" pathLength={1} className="globe-pulse" />
+              <path d={a.d} fill="none" stroke="#f0edff" strokeWidth="2.2" strokeLinecap="round" pathLength={1} className="globe-pulse" />
             </g>
           ))}
 
@@ -175,9 +175,9 @@ function Globe({ labels, caption }: { labels: Record<keyof typeof PINS, string>;
             const hub = k === 'frankfurt';
             return (
               <g key={k} className="globe-pin" style={{ ['--i' as string]: i } as React.CSSProperties}>
-                <circle cx={p.x} cy={p.y} r={hub ? 14 : 10} fill={hub ? '#9a68ff' : '#39d5e8'} opacity="0.45" filter="url(#gp-glow)" />
-                <circle cx={p.x} cy={p.y} r={hub ? 9 : 7} fill="none" stroke={hub ? '#b29dff' : '#5fe1f0'} strokeWidth="1" className="globe-ring" />
-                <circle cx={p.x} cy={p.y} r={hub ? 4.2 : 3.2} fill={hub ? '#ffffff' : '#e6fbff'} />
+                <circle cx={p.x} cy={p.y} r={hub ? 14 : 10} fill={hub ? '#7b63f0' : '#a99bff'} opacity="0.45" filter="url(#gp-glow)" />
+                <circle cx={p.x} cy={p.y} r={hub ? 9 : 7} fill="none" stroke={hub ? '#b29dff' : '#c9bfff'} strokeWidth="1" className="globe-ring" />
+                <circle cx={p.x} cy={p.y} r={hub ? 4.2 : 3.2} fill={hub ? '#ffffff' : '#f0edff'} />
               </g>
             );
           })}
@@ -193,18 +193,18 @@ function Globe({ labels, caption }: { labels: Record<keyof typeof PINS, string>;
           return (
             <span
               key={k}
-              className={`globe-label absolute whitespace-nowrap rounded-full border border-white/10 bg-[#121531]/85 px-2.5 py-1 font-ui text-[11px] font-medium text-[#d9dcec] shadow-[0_8px_20px_-8px_rgba(0,0,0,0.6)] backdrop-blur-md ${
+              className={`globe-label absolute whitespace-nowrap rounded-full border border-white/10 bg-[#12102a]/85 px-2.5 py-1 font-ui text-[11px] font-medium text-[#d3cfe3] shadow-[0_8px_20px_-8px_rgba(0,0,0,0.6)] backdrop-blur-md ${
                 pos.align === 'right' ? '-translate-x-full' : ''
               } ${k === 'frankfurt' ? 'text-white' : ''}`}
               style={{ left: `${left}%`, top: `${top}%`, ['--i' as string]: i } as React.CSSProperties}
             >
-              <span className={`mr-1.5 inline-block h-1.5 w-1.5 rounded-full ${k === 'frankfurt' ? 'bg-[#b29dff]' : 'bg-[#5fe1f0]'}`} aria-hidden="true" />
+              <span className={`mr-1.5 inline-block h-1.5 w-1.5 rounded-full ${k === 'frankfurt' ? 'bg-[#b29dff]' : 'bg-[#c9bfff]'}`} aria-hidden="true" />
               {labels[k]}
             </span>
           );
         })}
       </div>
-      <figcaption className="mt-3 text-center font-ui text-[11.5px] text-[#9195ae]">{caption}</figcaption>
+      <figcaption className="mt-3 text-center font-ui text-[11.5px] text-[#a8a3c2]">{caption}</figcaption>
     </figure>
   );
 }
@@ -222,7 +222,7 @@ export function GlobalPayments() {
       className="dark relative overflow-hidden text-ink"
       style={{
         background:
-          'radial-gradient(55% 60% at 75% 45%, rgba(118,87,246,0.22) 0%, transparent 70%), radial-gradient(35% 40% at 10% 90%, rgba(57,213,232,0.10) 0%, transparent 70%), linear-gradient(180deg, #0b0d1f 0%, #101329 60%, #141339 100%)',
+          'radial-gradient(55% 60% at 75% 45%, rgba(91, 63, 224,0.22) 0%, transparent 70%), radial-gradient(35% 40% at 10% 90%, rgba(169, 155, 255,0.10) 0%, transparent 70%), linear-gradient(180deg, #14112b 0%, #1c1838 60%, #141339 100%)',
       }}
     >
       <div className="pointer-events-none absolute inset-0 grid-pattern opacity-50" aria-hidden="true" />
@@ -239,7 +239,7 @@ export function GlobalPayments() {
             >
               {copy.heading}
             </h2>
-            <p className="mt-5 max-w-xl text-[1.0625rem] leading-relaxed text-[#b9bcd2] md:text-lg">{copy.body}</p>
+            <p className="mt-5 max-w-xl text-[1.0625rem] leading-relaxed text-[#c9c5dc] md:text-lg">{copy.body}</p>
           </Reveal>
 
           <ul className="mt-9 space-y-1">
@@ -257,7 +257,7 @@ export function GlobalPayments() {
                   </span>
                   <span>
                     <span className="block font-display text-[15.5px] font-semibold tracking-[-0.015em] text-white">{cap.title}</span>
-                    <span className="mt-0.5 block text-[14px] leading-relaxed text-[#9195ae]">{cap.body}</span>
+                    <span className="mt-0.5 block text-[14px] leading-relaxed text-[#a8a3c2]">{cap.body}</span>
                   </span>
                 </Reveal>
               );
@@ -266,14 +266,14 @@ export function GlobalPayments() {
 
           {/* Gateway logos */}
           <Reveal index={2} className="mt-9 border-t border-white/[0.08] pt-6">
-            <p className="font-ui text-[11.5px] font-semibold uppercase tracking-[0.12em] text-[#9195ae]">{copy.gatewaysLabel}</p>
+            <p className="font-ui text-[11.5px] font-semibold uppercase tracking-[0.12em] text-[#a8a3c2]">{copy.gatewaysLabel}</p>
             <ul className="mt-4 flex flex-wrap items-center gap-2.5">
               {gateways.map((g) => {
                 const mark = g.mark ? BRAND_MARKS[g.mark] : null;
                 return (
                   <li
                     key={g.name}
-                    className="inline-flex items-center gap-2 rounded-full border border-white/[0.09] bg-white/[0.03] px-3.5 py-1.5 text-[#c9cbe0] transition-colors duration-300 hover:border-[#9a68ff]/40 hover:text-white"
+                    className="inline-flex items-center gap-2 rounded-full border border-white/[0.09] bg-white/[0.03] px-3.5 py-1.5 text-[#d3cfe3] transition-colors duration-300 hover:border-[#7b63f0]/40 hover:text-white"
                   >
                     {mark && (
                       <svg viewBox="0 0 24 24" className="h-3.5 w-3.5 fill-current" aria-hidden="true">
@@ -284,12 +284,12 @@ export function GlobalPayments() {
                   </li>
                 );
               })}
-              <li className="inline-flex items-center gap-1.5 px-1 font-ui text-[13px] text-[#9195ae]">
+              <li className="inline-flex items-center gap-1.5 px-1 font-ui text-[13px] text-[#a8a3c2]">
                 <ArrowLeftRight className="h-3.5 w-3.5" aria-hidden="true" />
                 {copy.andMore}
               </li>
             </ul>
-            <p className="mt-5 max-w-lg font-ui text-[12px] leading-relaxed text-[#9195ae]">{copy.note}</p>
+            <p className="mt-5 max-w-lg font-ui text-[12px] leading-relaxed text-[#a8a3c2]">{copy.note}</p>
           </Reveal>
         </div>
 

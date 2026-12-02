@@ -30,24 +30,24 @@ const SUPPORT_ICON: Record<StageSupport, typeof Sparkles> = {
 /** Chip styles per support type, for dark and light surfaces. */
 const CHIP: Record<StageSupport, { dark: string; light: string; dot: string }> = {
   native: {
-    dark: 'border-[#9a68ff]/40 bg-[#7657f6]/20 text-[#d9d0ff]',
-    light: 'border-[#7657f6]/25 bg-[#eae6ff] text-[#4a33c4]',
+    dark: 'border-[#7b63f0]/40 bg-[#5b3fe0]/20 text-[#d9d0ff]',
+    light: 'border-[#5b3fe0]/25 bg-[#ece8ff] text-[#4a33c4]',
     dot: 'bg-[image:var(--grad-button)]',
   },
   nativeWithProvider: {
-    dark: 'border-[#7fa8ff]/35 bg-[#4f7cff]/15 text-[#d3e0ff]',
-    light: 'border-[#4f7cff]/25 bg-[#e6eeff] text-[#2b4fb8]',
-    dot: 'bg-gradient-to-r from-[#7657f6] to-[#39d5e8]',
+    dark: 'border-[#7fa8ff]/35 bg-[#4a2fd0]/15 text-[#d3e0ff]',
+    light: 'border-[#4a2fd0]/25 bg-[#e6eeff] text-[#2b4fb8]',
+    dot: 'bg-gradient-to-r from-[#5b3fe0] to-[#a99bff]',
   },
   integration: {
-    dark: 'border-[#39d5e8]/35 bg-[#39d5e8]/12 text-[#c9f6fc]',
+    dark: 'border-[#a99bff]/35 bg-[#a99bff]/12 text-[#c9f6fc]',
     light: 'border-[#14a3b8]/25 bg-[#e3f8fb] text-[#0d7484]',
-    dot: 'bg-[#39d5e8]',
+    dot: 'bg-[#a99bff]',
   },
   yourTools: {
-    dark: 'border-dashed border-white/25 bg-white/[0.03] text-[#b9bcd2]',
+    dark: 'border-dashed border-white/25 bg-white/[0.03] text-[#c9c5dc]',
     light: 'border-dashed border-[#c9cbd8] bg-white text-[#555a73]',
-    dot: 'border border-[#9195ae] bg-transparent',
+    dot: 'border border-[#a8a3c2] bg-transparent',
   },
 };
 
@@ -77,10 +77,10 @@ export function SupportLegend({ tone, title }: { tone: 'dark' | 'light'; title: 
   const { locale } = useRouter();
   return (
     <div>
-      <p className={`font-ui text-[11px] font-semibold uppercase tracking-[0.08em] ${tone === 'dark' ? 'text-[#9195ae]' : 'text-subtle'}`}>{title}</p>
+      <p className={`font-ui text-[11px] font-semibold uppercase tracking-[0.08em] ${tone === 'dark' ? 'text-[#a8a3c2]' : 'text-subtle'}`}>{title}</p>
       <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2.5">
         {SUPPORT_ORDER.map((s) => (
-          <li key={s} className={`flex items-center gap-2 text-[13px] ${tone === 'dark' ? 'text-[#b9bcd2]' : 'text-muted'}`}>
+          <li key={s} className={`flex items-center gap-2 text-[13px] ${tone === 'dark' ? 'text-[#c9c5dc]' : 'text-muted'}`}>
             <span className={`h-2.5 w-2.5 shrink-0 rounded-full ${CHIP[s].dot}`} aria-hidden="true" />
             {SUPPORT_LABELS[locale][s].legend}
           </li>
@@ -104,7 +104,7 @@ export function QuoteToCashSection() {
       className="dark relative overflow-hidden text-ink"
       style={{
         background:
-          'radial-gradient(45% 60% at 85% 10%, rgba(57,213,232,0.10) 0%, transparent 70%), radial-gradient(50% 60% at 10% 90%, rgba(118,87,246,0.22) 0%, transparent 70%), linear-gradient(180deg, #0c0e22 0%, #111433 100%)',
+          'radial-gradient(45% 60% at 85% 10%, rgba(169, 155, 255,0.10) 0%, transparent 70%), radial-gradient(50% 60% at 10% 90%, rgba(91, 63, 224,0.22) 0%, transparent 70%), linear-gradient(180deg, #0c0e22 0%, #111433 100%)',
       }}
     >
       <div className="pointer-events-none absolute inset-0 grid-pattern opacity-40" aria-hidden="true" />
@@ -120,7 +120,7 @@ export function QuoteToCashSection() {
             >
               {copy.heading}
             </h2>
-            <p className="mt-5 max-w-2xl text-[1.0625rem] leading-relaxed text-[#b9bcd2]">{copy.body}</p>
+            <p className="mt-5 max-w-2xl text-[1.0625rem] leading-relaxed text-[#c9c5dc]">{copy.body}</p>
           </div>
           <div className="lg:col-span-4 lg:text-right">
             <AppLink href={localHref(STRATEGIC_PATHS.quoteToCash)} className="btn-light inline-flex items-center gap-2 px-5 py-3 font-ui text-sm">
@@ -134,7 +134,7 @@ export function QuoteToCashSection() {
         <ol className="relative mt-12 grid grid-cols-2 gap-3 md:grid-cols-4 xl:grid-cols-8">
           {/* Connector rail behind the cards (wide screens only) */}
           <span
-            className="pointer-events-none absolute inset-x-6 top-[1.6rem] hidden h-px bg-gradient-to-r from-white/10 via-[#9a68ff]/60 to-[#39d5e8]/50 xl:block"
+            className="pointer-events-none absolute inset-x-6 top-[1.6rem] hidden h-px bg-gradient-to-r from-white/10 via-[#7b63f0]/60 to-[#a99bff]/50 xl:block"
             aria-hidden="true"
           />
           {stages.map((s, i) => (
@@ -145,13 +145,13 @@ export function QuoteToCashSection() {
               className={`relative flex flex-col rounded-2xl border p-4 backdrop-blur-sm transition-colors duration-300 ${
                 s.support === 'yourTools'
                   ? 'border-dashed border-white/15 bg-white/[0.02]'
-                  : 'border-white/[0.09] bg-[#151a3d]/80 hover:border-[#9a68ff]/45'
+                  : 'border-white/[0.09] bg-[#151a3d]/80 hover:border-[#7b63f0]/45'
               }`}
             >
               <span className="flex items-center justify-between gap-2">
                 <span
                   className={`flex h-6 w-6 items-center justify-center rounded-full font-ui text-[11px] font-semibold ${
-                    s.support === 'yourTools' ? 'border border-white/25 text-[#b9bcd2]' : 'bg-[image:var(--grad-button)] text-white'
+                    s.support === 'yourTools' ? 'border border-white/25 text-[#c9c5dc]' : 'bg-[image:var(--grad-button)] text-white'
                   }`}
                   aria-hidden="true"
                 >
@@ -160,7 +160,7 @@ export function QuoteToCashSection() {
                 <span className={`h-2 w-2 rounded-full ${CHIP[s.support].dot}`} aria-hidden="true" />
               </span>
               <h3 className="mt-4 font-display text-[15px] font-semibold leading-snug tracking-[-0.015em] text-white">{s.title}</h3>
-              <p className="mt-1 flex-1 text-[12.5px] leading-snug text-[#9195ae]">{s.short}</p>
+              <p className="mt-1 flex-1 text-[12.5px] leading-snug text-[#a8a3c2]">{s.short}</p>
               <span className="mt-3">
                 <SupportChip support={s.support} tone="dark" short />
               </span>
@@ -170,7 +170,7 @@ export function QuoteToCashSection() {
 
         <Reveal index={2} className="mt-10 flex flex-col gap-6 border-t border-white/[0.08] pt-6 lg:flex-row lg:items-start lg:justify-between">
           <SupportLegend tone="dark" title={copy.legendTitle} />
-          <p className="max-w-sm font-ui text-[12px] leading-relaxed text-[#9195ae]">{copy.note}</p>
+          <p className="max-w-sm font-ui text-[12px] leading-relaxed text-[#a8a3c2]">{copy.note}</p>
         </Reveal>
       </div>
     </section>
@@ -197,14 +197,14 @@ export function QuoteToCashTimeline() {
         <SupportLegend tone="light" title={copy.legendTitle} />
       </div>
 
-      <ol className="relative mt-10 space-y-4 before:absolute before:bottom-6 before:left-[1.1rem] before:top-6 before:w-px before:bg-gradient-to-b before:from-[#7657f6]/50 before:via-[#7657f6]/25 before:to-[#39d5e8]/40 md:before:left-[1.35rem]">
+      <ol className="relative mt-10 space-y-4 before:absolute before:bottom-6 before:left-[1.1rem] before:top-6 before:w-px before:bg-gradient-to-b before:from-[#5b3fe0]/50 before:via-[#5b3fe0]/25 before:to-[#a99bff]/40 md:before:left-[1.35rem]">
         {stages.map((s, i) => (
           <Reveal as="li" key={s.key} index={i % 4} className="relative grid grid-cols-[2.25rem_1fr] gap-4 md:grid-cols-[2.75rem_1fr] md:gap-6">
             <span
               className={`relative z-[1] mt-5 flex h-9 w-9 items-center justify-center rounded-full font-ui text-xs font-semibold md:h-11 md:w-11 md:text-sm ${
                 s.support === 'yourTools'
                   ? 'border border-dashed border-line-strong bg-canvas text-muted'
-                  : 'bg-[image:var(--grad-button)] text-white shadow-[0_8px_20px_-8px_rgba(118,87,246,0.7)]'
+                  : 'bg-[image:var(--grad-button)] text-white shadow-[0_8px_20px_-8px_rgba(91, 63, 224,0.7)]'
               }`}
               aria-hidden="true"
             >

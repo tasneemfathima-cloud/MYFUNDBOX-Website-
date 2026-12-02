@@ -39,7 +39,7 @@ function IllustrativeBadge({ className = '' }: { className?: string }) {
   const { locale } = useRouter();
   return (
     <span
-      className={`inline-flex items-center gap-1 rounded-full border border-white/10 bg-white/5 px-2 py-0.5 font-ui text-[10.5px] font-medium text-[#b9bcd2] ${className}`}
+      className={`inline-flex items-center gap-1 rounded-full border border-white/10 bg-white/5 px-2 py-0.5 font-ui text-[10.5px] font-medium text-[#c9c5dc] ${className}`}
     >
       <Sparkles className="h-3 w-3" aria-hidden="true" />
       {HOME_COPY[locale].illustrative}
@@ -56,7 +56,7 @@ function WindowBar({ title }: { title: string }) {
           <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
           <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
         </div>
-        <span className="font-ui text-xs font-medium text-[#d9dcec]">{title}</span>
+        <span className="font-ui text-xs font-medium text-[#d3cfe3]">{title}</span>
       </div>
       <IllustrativeBadge />
     </div>
@@ -118,12 +118,12 @@ export function AreaChart({ values, labels, height = 150, format }: { values: nu
       >
         <defs>
           <linearGradient id={`fill-${id}`} x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#7657F6" stopOpacity="0.45" />
-            <stop offset="100%" stopColor="#7657F6" stopOpacity="0" />
+            <stop offset="0%" stopColor="#5B3FE0" stopOpacity="0.45" />
+            <stop offset="100%" stopColor="#5B3FE0" stopOpacity="0" />
           </linearGradient>
           <linearGradient id={`stroke-${id}`} x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stopColor="#9A68FF" />
-            <stop offset="100%" stopColor="#39D5E8" />
+            <stop offset="0%" stopColor="#7B63F0" />
+            <stop offset="100%" stopColor="#A99BFF" />
           </linearGradient>
         </defs>
         {[0.25, 0.5, 0.75].map((f) => (
@@ -147,20 +147,20 @@ export function AreaChart({ values, labels, height = 150, format }: { values: nu
       {hover !== null && (
         <>
           <span
-            className="pointer-events-none absolute h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-[#121531] bg-[#39D5E8]"
+            className="pointer-events-none absolute h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-[#12102a] bg-[#A99BFF]"
             style={{ left: `${(pts[hover][0] / W) * 100}%`, top: `${(pts[hover][1] / H) * 100}%` }}
             aria-hidden="true"
           />
           <div
-            className="pointer-events-none absolute -top-2 z-10 -translate-x-1/2 -translate-y-full whitespace-nowrap rounded-lg border border-white/10 bg-[#0b0d1f] px-2.5 py-1.5 font-ui text-[11px] shadow-xl"
+            className="pointer-events-none absolute -top-2 z-10 -translate-x-1/2 -translate-y-full whitespace-nowrap rounded-lg border border-white/10 bg-[#14112b] px-2.5 py-1.5 font-ui text-[11px] shadow-xl"
             style={{ left: `${Math.min(85, Math.max(15, (pts[hover][0] / W) * 100))}%` }}
           >
-            <span className="text-[#9195ae]">{labels[hover]} · </span>
+            <span className="text-[#a8a3c2]">{labels[hover]} · </span>
             <span className="font-semibold text-white tabular-nums">{format(values[hover])}</span>
           </div>
         </>
       )}
-      <div className="mt-2 flex justify-between font-ui text-[10.5px] text-[#9195ae]" aria-hidden="true">
+      <div className="mt-2 flex justify-between font-ui text-[10.5px] text-[#a8a3c2]" aria-hidden="true">
         {labels.filter((_, i) => i % 3 === 0 || i === labels.length - 1).map((l, i) => (
           <span key={`${l}-${i}`}>{l}</span>
         ))}
@@ -172,7 +172,7 @@ export function AreaChart({ values, labels, height = 150, format }: { values: nu
 function Kpi({ label, value, delta, icon }: { label: string; value: string; delta?: string; icon: React.ReactNode }) {
   return (
     <div className="rounded-xl border border-white/[0.07] bg-white/[0.03] p-3">
-      <div className="flex items-center gap-1.5 font-ui text-[11px] text-[#9195ae]">
+      <div className="flex items-center gap-1.5 font-ui text-[11px] text-[#a8a3c2]">
         {icon}
         {label}
       </div>
@@ -199,7 +199,7 @@ export function HeroDashboard() {
   return (
     <div className="relative" role="img" aria-label={de ? 'Illustrative Vorschau des MYFUNDBOX-Umsatz-Dashboards mit Beispieldaten' : 'Illustrative preview of the MYFUNDBOX revenue dashboard with sample data'}>
       {/* Glow behind the window */}
-      <div className="absolute -inset-6 rounded-[2rem] bg-[radial-gradient(60%_60%_at_50%_40%,rgba(118,87,246,0.45),transparent_70%)] blur-2xl" aria-hidden="true" />
+      <div className="absolute -inset-6 rounded-[2rem] bg-[radial-gradient(60%_60%_at_50%_40%,rgba(91, 63, 224,0.45),transparent_70%)] blur-2xl" aria-hidden="true" />
 
       <div className="glass no-reveal relative overflow-hidden">
         <WindowBar title={de ? 'Umsatzübersicht' : 'Revenue overview'} />
@@ -212,19 +212,19 @@ export function HeroDashboard() {
 
           <div className="rounded-xl border border-white/[0.07] bg-white/[0.02] p-3.5">
             <div className="mb-2 flex items-center justify-between">
-              <span className="font-ui text-xs font-medium text-[#d9dcec]">{de ? 'Monatlich wiederkehrender Umsatz' : 'Monthly recurring revenue'}</span>
-              <span className="font-ui text-[11px] text-[#9195ae]">{de ? '12 Monate' : 'Last 12 months'}</span>
+              <span className="font-ui text-xs font-medium text-[#d3cfe3]">{de ? 'Monatlich wiederkehrender Umsatz' : 'Monthly recurring revenue'}</span>
+              <span className="font-ui text-[11px] text-[#a8a3c2]">{de ? '12 Monate' : 'Last 12 months'}</span>
             </div>
             <AreaChart values={MRR_SERIES} labels={months} height={120} format={(n) => formatEUR(n, locale)} />
           </div>
 
           <div className="hidden grid-cols-2 gap-2.5 sm:grid">
             <div className="rounded-xl border border-white/[0.07] bg-white/[0.02] p-3.5">
-              <div className="mb-2.5 font-ui text-xs font-medium text-[#d9dcec]">{de ? 'Zahlungen nach Anbieter' : 'Payments by gateway'}</div>
+              <div className="mb-2.5 font-ui text-xs font-medium text-[#d3cfe3]">{de ? 'Zahlungen nach Anbieter' : 'Payments by gateway'}</div>
               <ul className="space-y-2">
                 {GATEWAY_SHARE.slice(0, 3).map((g, i) => (
                   <li key={g.name} className="font-ui text-[11px]">
-                    <div className="mb-1 flex justify-between text-[#b9bcd2]">
+                    <div className="mb-1 flex justify-between text-[#c9c5dc]">
                       <span>{g.name}</span>
                       <span className="tabular-nums text-white">{g.share}%</span>
                     </div>
@@ -239,18 +239,18 @@ export function HeroDashboard() {
               </ul>
             </div>
             <div className="rounded-xl border border-white/[0.07] bg-white/[0.02] p-3.5">
-              <div className="mb-2.5 font-ui text-xs font-medium text-[#d9dcec]">{de ? 'Aktivität' : 'Activity'}</div>
+              <div className="mb-2.5 font-ui text-xs font-medium text-[#d3cfe3]">{de ? 'Aktivität' : 'Activity'}</div>
               <ul className="space-y-2.5 font-ui text-[11px]">
-                <li className="flex items-center gap-2 text-[#b9bcd2]">
+                <li className="flex items-center gap-2 text-[#c9c5dc]">
                   <span className="live-dot" />
                   <span className="truncate">{de ? 'Neues Abo · Pro jährlich' : 'New subscription · Pro annual'}</span>
                 </li>
-                <li className="flex items-center gap-2 text-[#b9bcd2]">
+                <li className="flex items-center gap-2 text-[#c9c5dc]">
                   <Check className="h-3 w-3 shrink-0 text-[#3ed3a0]" />
                   <span className="truncate">{de ? 'Zahlung erhalten · SEPA' : 'Payment received · SEPA'}</span>
                 </li>
-                <li className="flex items-center gap-2 text-[#b9bcd2]">
-                  <ArrowUpRight className="h-3 w-3 shrink-0 text-[#5fe1f0]" />
+                <li className="flex items-center gap-2 text-[#c9c5dc]">
+                  <ArrowUpRight className="h-3 w-3 shrink-0 text-[#c9bfff]" />
                   <span className="truncate">{de ? 'Upgrade · Team → Business' : 'Upgrade · Team → Business'}</span>
                 </li>
               </ul>
@@ -267,7 +267,7 @@ export function HeroDashboard() {
           </span>
           <div>
             <div className="font-ui text-xs font-semibold text-white">{de ? 'Zahlung zurückgeholt' : 'Payment recovered'}</div>
-            <div className="font-ui text-[11px] text-[#9195ae]">{de ? 'Automatischer 2. Versuch' : 'Automatic retry #2'}</div>
+            <div className="font-ui text-[11px] text-[#a8a3c2]">{de ? 'Automatischer 2. Versuch' : 'Automatic retry #2'}</div>
           </div>
         </div>
         <div className="mt-2.5 font-ui text-base font-semibold text-[#3ed3a0] tabular-nums">+{formatEUR(129, locale, 2)}</div>
@@ -275,13 +275,13 @@ export function HeroDashboard() {
 
       <div className="glass animate-float-slow absolute -bottom-6 -right-6 hidden w-60 p-3.5 lg:block" aria-hidden="true">
         <div className="flex items-center justify-between">
-          <span className="font-ui text-[11px] text-[#9195ae]">{de ? 'Neues Abonnement' : 'New subscription'}</span>
+          <span className="font-ui text-[11px] text-[#a8a3c2]">{de ? 'Neues Abonnement' : 'New subscription'}</span>
           <span className="live-dot" />
         </div>
         <div className="mt-1.5 font-ui text-sm font-semibold text-white">Pro · {de ? 'jährlich' : 'annual'}</div>
         <div className="mt-2 flex items-end justify-between">
           <span className="font-ui text-lg font-semibold text-white tabular-nums">{formatEUR(1908, locale)}</span>
-          <span className="font-ui text-[11px] text-[#9195ae]">/ {de ? 'Jahr' : 'year'}</span>
+          <span className="font-ui text-[11px] text-[#a8a3c2]">/ {de ? 'Jahr' : 'year'}</span>
         </div>
       </div>
     </div>
@@ -306,9 +306,9 @@ function StatusPill({ status, de }: { status: 'active' | 'trial' | 'pastdue' | '
   const map = {
     active: { icon: Check, label: de ? 'Aktiv' : 'Active', cls: 'text-[#3ed3a0] bg-[#20b486]/12' },
     recovered: { icon: Check, label: de ? 'Zurückgeholt' : 'Recovered', cls: 'text-[#3ed3a0] bg-[#20b486]/12' },
-    trial: { icon: Sparkles, label: de ? 'Testphase' : 'Trial', cls: 'text-[#cfc3ff] bg-[#7657f6]/18' },
+    trial: { icon: Sparkles, label: de ? 'Testphase' : 'Trial', cls: 'text-[#cfc3ff] bg-[#5b3fe0]/18' },
     pastdue: { icon: AlertCircle, label: de ? 'Überfällig' : 'Past due', cls: 'text-[#f4ae52] bg-[#f4ae52]/12' },
-    retry: { icon: RefreshCw, label: de ? 'Wiederholung geplant' : 'Retry scheduled', cls: 'text-[#5fe1f0] bg-[#39d5e8]/12' },
+    retry: { icon: RefreshCw, label: de ? 'Wiederholung geplant' : 'Retry scheduled', cls: 'text-[#c9bfff] bg-[#a99bff]/12' },
     reminder: { icon: Mail, label: de ? 'Erinnerung gesendet' : 'Reminder sent', cls: 'text-[#f4ae52] bg-[#f4ae52]/12' },
   }[status];
   const Icon = map.icon;
@@ -338,19 +338,19 @@ function MrrBars({ locale }: { locale: 'en' | 'de' }) {
             onPointerLeave={() => setHover(null)}
           >
             {hover === i && (
-              <div className="pointer-events-none absolute bottom-full left-1/2 z-10 mb-1 -translate-x-1/2 whitespace-nowrap rounded-lg border border-white/10 bg-[#0b0d1f] px-2 py-1 font-ui text-[11px] shadow-xl">
-                <span className="text-[#9195ae]">{months[i]} · </span>
+              <div className="pointer-events-none absolute bottom-full left-1/2 z-10 mb-1 -translate-x-1/2 whitespace-nowrap rounded-lg border border-white/10 bg-[#14112b] px-2 py-1 font-ui text-[11px] shadow-xl">
+                <span className="text-[#a8a3c2]">{months[i]} · </span>
                 <span className="font-semibold text-white tabular-nums">{formatEUR(v, locale)}</span>
               </div>
             )}
             <div
-              className={`chart-bar w-full rounded-t-[4px] transition-[filter] ${i === MRR_SERIES.length - 1 ? 'bg-[image:var(--grad-cyan)]' : 'bg-[#7657f6]/70'} ${hover === i ? 'brightness-125' : ''}`}
+              className={`chart-bar w-full rounded-t-[4px] transition-[filter] ${i === MRR_SERIES.length - 1 ? 'bg-[image:var(--grad-cyan)]' : 'bg-[#5b3fe0]/70'} ${hover === i ? 'brightness-125' : ''}`}
               style={{ height: `${(v / max) * 100}%`, ['--bar-i' as string]: i }}
             />
           </div>
         ))}
       </div>
-      <div className="mt-2 flex gap-1.5 font-ui text-[10.5px] text-[#9195ae] sm:gap-2.5" aria-hidden="true">
+      <div className="mt-2 flex gap-1.5 font-ui text-[10.5px] text-[#a8a3c2] sm:gap-2.5" aria-hidden="true">
         {months.map((m, i) => (
           <span key={m + i} className="flex-1 text-center">{i % 2 === 1 || i === months.length - 1 ? m : ''}</span>
         ))}
@@ -395,7 +395,7 @@ export function DashboardShowcase() {
               onClick={() => setTab(t)}
               onKeyDown={(e) => onKeyDown(e, idx)}
               className={`relative rounded-lg px-3.5 py-1.5 font-ui text-[13px] font-medium transition-all duration-300 cursor-pointer ${
-                tab === t ? 'bg-white/[0.1] text-white shadow-[0_1px_0_rgba(255,255,255,0.08)_inset]' : 'text-[#9195ae] hover:text-white'
+                tab === t ? 'bg-white/[0.1] text-white shadow-[0_1px_0_rgba(255,255,255,0.08)_inset]' : 'text-[#a8a3c2] hover:text-white'
               }`}
             >
               {copy.tabs[t]}
@@ -422,8 +422,8 @@ export function DashboardShowcase() {
             </div>
             <div className="rounded-xl border border-white/[0.07] bg-white/[0.02] p-4 lg:col-span-8">
               <div className="mb-4 flex items-center justify-between">
-                <span className="font-ui text-sm font-medium text-[#d9dcec]">{de ? 'MRR pro Monat' : 'MRR by month'}</span>
-                <span className="font-ui text-[11px] text-[#9195ae]">EUR</span>
+                <span className="font-ui text-sm font-medium text-[#d3cfe3]">{de ? 'MRR pro Monat' : 'MRR by month'}</span>
+                <span className="font-ui text-[11px] text-[#a8a3c2]">EUR</span>
               </div>
               <MrrBars locale={locale} />
             </div>
@@ -435,7 +435,7 @@ export function DashboardShowcase() {
             <table className="w-full min-w-[560px] border-collapse text-left font-ui text-[13px]">
               <caption className="sr-only">{copy.disclaimer}</caption>
               <thead>
-                <tr className="border-b border-white/[0.07] text-[11px] uppercase tracking-wider text-[#9195ae]">
+                <tr className="border-b border-white/[0.07] text-[11px] uppercase tracking-wider text-[#a8a3c2]">
                   <th className="py-2.5 pr-3 font-medium">{de ? 'Kunde' : 'Customer'}</th>
                   <th className="px-3 py-2.5 font-medium">{de ? 'Tarif' : 'Plan'}</th>
                   <th className="px-3 py-2.5 font-medium">{de ? 'Intervall' : 'Interval'}</th>
@@ -447,8 +447,8 @@ export function DashboardShowcase() {
                 {SAMPLE_SUBS.map((s) => (
                   <tr key={s.customer} className="transition-colors hover:bg-white/[0.03]">
                     <td className="py-3 pr-3 font-medium text-white">{s.customer}</td>
-                    <td className="px-3 py-3 text-[#b9bcd2]">{s.plan}</td>
-                    <td className="px-3 py-3 text-[#b9bcd2]">{s.interval}</td>
+                    <td className="px-3 py-3 text-[#c9c5dc]">{s.plan}</td>
+                    <td className="px-3 py-3 text-[#c9c5dc]">{s.interval}</td>
                     <td className="px-3 py-3 text-right tabular-nums text-white">{formatEUR(s.amount, locale)}</td>
                     <td className="py-3 pl-3">
                       <StatusPill status={s.status} de={de} />
@@ -463,11 +463,11 @@ export function DashboardShowcase() {
         {tab === 'payments' && (
           <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
             <div className="rounded-xl border border-white/[0.07] bg-white/[0.02] p-4">
-              <div className="mb-4 font-ui text-sm font-medium text-[#d9dcec]">{de ? 'Zahlungsvolumen nach Anbieter' : 'Payment volume by gateway'}</div>
+              <div className="mb-4 font-ui text-sm font-medium text-[#d3cfe3]">{de ? 'Zahlungsvolumen nach Anbieter' : 'Payment volume by gateway'}</div>
               <ul className="space-y-3">
                 {GATEWAY_SHARE.map((g, i) => (
                   <li key={g.name} className="font-ui text-[12px]">
-                    <div className="mb-1.5 flex justify-between text-[#b9bcd2]">
+                    <div className="mb-1.5 flex justify-between text-[#c9c5dc]">
                       <span>{g.name}</span>
                       <span className="tabular-nums text-white">{g.share}%</span>
                     </div>
@@ -482,7 +482,7 @@ export function DashboardShowcase() {
               </ul>
             </div>
             <div className="rounded-xl border border-white/[0.07] bg-white/[0.02] p-4">
-              <div className="mb-4 font-ui text-sm font-medium text-[#d9dcec]">{de ? 'Fehlgeschlagene Zahlungen' : 'Failed payment recovery'}</div>
+              <div className="mb-4 font-ui text-sm font-medium text-[#d3cfe3]">{de ? 'Fehlgeschlagene Zahlungen' : 'Failed payment recovery'}</div>
               <ul className="divide-y divide-white/[0.05] font-ui text-[13px]">
                 {[
                   { who: 'Acme Studio', amount: 159, status: 'recovered' as const },
@@ -493,7 +493,7 @@ export function DashboardShowcase() {
                   <li key={p.who} className="flex items-center justify-between gap-3 py-2.5">
                     <div className="min-w-0">
                       <div className="truncate font-medium text-white">{p.who}</div>
-                      <div className="text-[11px] tabular-nums text-[#9195ae]">{formatEUR(p.amount, locale, 2)}</div>
+                      <div className="text-[11px] tabular-nums text-[#a8a3c2]">{formatEUR(p.amount, locale, 2)}</div>
                     </div>
                     <StatusPill status={p.status} de={de} />
                   </li>
@@ -514,7 +514,7 @@ export function DashboardShowcase() {
 function MiniFrame({ children }: { children: React.ReactNode }) {
   return (
     <div className="relative">
-      <div className="absolute -inset-4 rounded-[2rem] bg-[radial-gradient(60%_60%_at_50%_50%,rgba(118,87,246,0.18),transparent_70%)] blur-xl" aria-hidden="true" />
+      <div className="absolute -inset-4 rounded-[2rem] bg-[radial-gradient(60%_60%_at_50%_50%,rgba(91, 63, 224,0.18),transparent_70%)] blur-xl" aria-hidden="true" />
       <div className="card relative overflow-hidden p-5 sm:p-6">{children}</div>
     </div>
   );

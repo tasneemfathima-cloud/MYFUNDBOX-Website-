@@ -16,7 +16,7 @@ import { Reveal } from './motion';
 
 function Toggle({ on }: { on: boolean }) {
   return (
-    <span className={`relative inline-flex h-3.5 w-6 shrink-0 rounded-full transition-colors ${on ? 'bg-[#7657f6]' : 'bg-[#d5d7e5]'}`}>
+    <span className={`relative inline-flex h-3.5 w-6 shrink-0 rounded-full transition-colors ${on ? 'bg-[#5b3fe0]' : 'bg-[#d5d7e5]'}`}>
       <span className={`absolute top-0.5 h-2.5 w-2.5 rounded-full bg-white shadow transition-[left] ${on ? 'left-3' : 'left-0.5'}`} />
     </span>
   );
@@ -33,9 +33,9 @@ function ConnectPreview() {
       {rows.map((r) => {
         const mark = r.mark ? BRAND_MARKS[r.mark] : null;
         return (
-          <li key={r.name} className="flex items-center justify-between rounded-lg bg-white px-2.5 py-1.5 shadow-[0_1px_2px_rgba(16,19,41,0.05)]">
-            <span className="inline-flex items-center gap-2 font-ui text-[11px] font-medium text-[#242638]">
-              <span className="flex h-4 w-4 items-center justify-center rounded border border-[#ecedf3] text-[#6b6f86]">
+          <li key={r.name} className="flex items-center justify-between rounded-lg bg-white px-2.5 py-1.5 shadow-[0_1px_2px_rgba(28, 24, 56,0.05)]">
+            <span className="inline-flex items-center gap-2 font-ui text-[11px] font-medium text-[#2b2745]">
+              <span className="flex h-4 w-4 items-center justify-center rounded border border-[#ecedf3] text-[#5e5a73]">
                 {mark ? (
                   <svg viewBox="0 0 24 24" className="h-2.5 w-2.5 fill-current">
                     <path d={mark.path} />
@@ -59,26 +59,26 @@ function PlansPreview({ locale }: { locale: LocaleCode }) {
   return (
     <div className="space-y-1.5 font-ui text-[11px]">
       <div className="flex gap-1.5">
-        <span className="flex-1 rounded-lg border border-[#e7e8f0] bg-white px-2.5 py-1.5">
-          <span className="block text-[9.5px] text-[#9a9db2]">{de ? 'Tarif' : 'Plan'}</span>
-          <span className="font-medium text-[#242638]">Pro</span>
+        <span className="flex-1 rounded-lg border border-[#dcd9e8] bg-white px-2.5 py-1.5">
+          <span className="block text-[9.5px] text-[#a8a3c2]">{de ? 'Tarif' : 'Plan'}</span>
+          <span className="font-medium text-[#2b2745]">Pro</span>
         </span>
-        <span className="flex-1 rounded-lg border border-[#7657f6]/40 bg-white px-2.5 py-1.5 ring-2 ring-[#7657f6]/10">
-          <span className="block text-[9.5px] text-[#9a9db2]">{de ? 'Preis' : 'Price'}</span>
-          <span className="font-medium tabular-nums text-[#242638]">
+        <span className="flex-1 rounded-lg border border-[#5b3fe0]/40 bg-white px-2.5 py-1.5 ring-2 ring-[#5b3fe0]/10">
+          <span className="block text-[9.5px] text-[#a8a3c2]">{de ? 'Preis' : 'Price'}</span>
+          <span className="font-medium tabular-nums text-[#2b2745]">
             {formatEUR(49, locale)}
-            <span className="ml-px inline-block h-3 w-px translate-y-0.5 animate-pulse bg-[#7657f6]" />
+            <span className="ml-px inline-block h-3 w-px translate-y-0.5 animate-pulse bg-[#5b3fe0]" />
           </span>
         </span>
       </div>
       <div className="grid grid-cols-2 rounded-lg bg-[#eceefa] p-0.5 text-center">
-        <span className="rounded-md bg-white py-1 font-medium text-[#5f43e9] shadow-[0_1px_2px_rgba(16,19,41,0.08)]">{de ? 'Monatlich' : 'Monthly'}</span>
-        <span className="py-1 text-[#6b6f86]">{de ? 'Jährlich' : 'Yearly'}</span>
+        <span className="rounded-md bg-white py-1 font-medium text-[#4a2fd0] shadow-[0_1px_2px_rgba(28, 24, 56,0.08)]">{de ? 'Monatlich' : 'Monthly'}</span>
+        <span className="py-1 text-[#5e5a73]">{de ? 'Jährlich' : 'Yearly'}</span>
       </div>
       <div className="flex gap-1.5">
-        <span className="rounded-full bg-[#7657f6]/10 px-2 py-0.5 text-[10px] font-medium text-[#5f43e9]">{de ? 'Wiederkehrend' : 'Recurring'}</span>
-        <span className="rounded-full border border-[#e7e8f0] bg-white px-2 py-0.5 text-[10px] text-[#6b6f86]">{de ? 'Einmalig' : 'One-time'}</span>
-        <span className="rounded-full border border-[#e7e8f0] bg-white px-2 py-0.5 text-[10px] text-[#6b6f86]">{de ? 'Pro Nutzer' : 'Per seat'}</span>
+        <span className="rounded-full bg-[#5b3fe0]/10 px-2 py-0.5 text-[10px] font-medium text-[#4a2fd0]">{de ? 'Wiederkehrend' : 'Recurring'}</span>
+        <span className="rounded-full border border-[#dcd9e8] bg-white px-2 py-0.5 text-[10px] text-[#5e5a73]">{de ? 'Einmalig' : 'One-time'}</span>
+        <span className="rounded-full border border-[#dcd9e8] bg-white px-2 py-0.5 text-[10px] text-[#5e5a73]">{de ? 'Pro Nutzer' : 'Per seat'}</span>
       </div>
     </div>
   );
@@ -87,19 +87,19 @@ function PlansPreview({ locale }: { locale: LocaleCode }) {
 function ManagePreview({ locale }: { locale: LocaleCode }) {
   const de = locale === 'de';
   const rows = [
-    { i: 'AS', name: 'Acme Studio', amt: 159, s: de ? 'Bezahlt' : 'Paid', cls: 'text-[#12865f] bg-[#20b486]/10' },
-    { i: 'NC', name: 'Northwind Club', amt: 29, s: de ? 'Bezahlt' : 'Paid', cls: 'text-[#12865f] bg-[#20b486]/10' },
+    { i: 'AS', name: 'Acme Studio', amt: 159, s: de ? 'Bezahlt' : 'Paid', cls: 'text-[#157a55] bg-[#20b486]/10' },
+    { i: 'NC', name: 'Northwind Club', amt: 29, s: de ? 'Bezahlt' : 'Paid', cls: 'text-[#157a55] bg-[#20b486]/10' },
     { i: 'LA', name: 'Lumen Academy', amt: 149, s: de ? 'Neuer Versuch' : 'Retrying', cls: 'text-[#b86e0e] bg-[#f4ae52]/15' },
   ];
   return (
     <ul className="space-y-1.5 font-ui text-[11px]">
       {rows.map((r) => (
-        <li key={r.name} className="flex items-center gap-2 rounded-lg bg-white px-2 py-1.5 shadow-[0_1px_2px_rgba(16,19,41,0.05)]">
-          <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#7657f6] to-[#39d5e8] text-[8px] font-semibold text-white">
+        <li key={r.name} className="flex items-center gap-2 rounded-lg bg-white px-2 py-1.5 shadow-[0_1px_2px_rgba(28, 24, 56,0.05)]">
+          <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#5b3fe0] to-[#a99bff] text-[8px] font-semibold text-white">
             {r.i}
           </span>
-          <span className="min-w-0 flex-1 truncate font-medium text-[#242638]">{r.name}</span>
-          <span className="tabular-nums text-[#5a5e75]">{formatEUR(r.amt, locale)}</span>
+          <span className="min-w-0 flex-1 truncate font-medium text-[#2b2745]">{r.name}</span>
+          <span className="tabular-nums text-[#5e5a73]">{formatEUR(r.amt, locale)}</span>
           <span className={`rounded-full px-1.5 py-0.5 text-[9.5px] font-medium ${r.cls}`}>{r.s}</span>
         </li>
       ))}
@@ -117,19 +117,19 @@ function MonitorPreview({ locale }: { locale: LocaleCode }) {
   return (
     <div className="font-ui">
       <div className="flex items-baseline justify-between">
-        <span className="text-[10px] text-[#6b6f86]">{locale === 'de' ? 'Wiederkehrender Umsatz' : 'Recurring revenue'}</span>
-        <ArrowUpRight className="h-3 w-3 text-[#12865f]" />
+        <span className="text-[10px] text-[#5e5a73]">{locale === 'de' ? 'Wiederkehrender Umsatz' : 'Recurring revenue'}</span>
+        <ArrowUpRight className="h-3 w-3 text-[#157a55]" />
       </div>
-      <div className="text-[15px] font-semibold tracking-tight text-[#101329] tabular-nums">{formatEUR(48920, locale)}</div>
+      <div className="text-[15px] font-semibold tracking-tight text-[#1c1838] tabular-nums">{formatEUR(48920, locale)}</div>
       <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" className="mt-1.5 h-11 w-full overflow-visible">
         <defs>
           <linearGradient id="how-spark" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#7657f6" stopOpacity="0.22" />
-            <stop offset="100%" stopColor="#7657f6" stopOpacity="0" />
+            <stop offset="0%" stopColor="#5b3fe0" stopOpacity="0.22" />
+            <stop offset="100%" stopColor="#5b3fe0" stopOpacity="0" />
           </linearGradient>
         </defs>
         <polygon points={`0,${H} ${pts.join(' ')} ${W},${H}`} fill="url(#how-spark)" className="chart-area" />
-        <polyline points={pts.join(' ')} fill="none" stroke="#7657f6" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" vectorEffect="non-scaling-stroke" pathLength={1} className="chart-line" />
+        <polyline points={pts.join(' ')} fill="none" stroke="#5b3fe0" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" vectorEffect="non-scaling-stroke" pathLength={1} className="chart-line" />
       </svg>
     </div>
   );
@@ -156,13 +156,13 @@ export function HowItWorks({ ctaHref }: { ctaHref: string }) {
   };
 
   return (
-    <section aria-labelledby="how-heading" className="bg-theme-wash relative py-20 [--wash-bottom:#eeeafe] [--wash-top:#f8f7ff] md:py-28 dark:bg-canvas">
+    <section aria-labelledby="how-heading" className="bg-theme-wash relative py-20 [--wash-bottom:#eeeafe] [--wash-top:#f4f3f8] md:py-28 dark:bg-canvas">
       <div className="container-x">
         <Reveal className="mx-auto max-w-3xl text-center">
           <p className="eyebrow">{copy.eyebrow}</p>
           <h2
             id="how-heading"
-            className="mt-4 font-display text-[2rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#242638] md:text-[2.75rem] dark:text-ink"
+            className="mt-4 font-display text-[2rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#2b2745] md:text-[2.75rem] dark:text-ink"
           >
             {copy.heading}
           </h2>
@@ -171,7 +171,7 @@ export function HowItWorks({ ctaHref }: { ctaHref: string }) {
         <Reveal as="ol" className="steps-track relative mt-14 grid grid-cols-1 gap-8 lg:mt-16 lg:grid-cols-4 lg:gap-6">
           {/* Connecting line: horizontal through the indicators (lg+), vertical on the left below lg */}
           <span
-            className="steps-line-h pointer-events-none absolute left-[12.5%] right-[12.5%] top-5 hidden h-px bg-gradient-to-r from-[#7657f6] via-[#9a68ff] to-[#39d5e8] lg:block"
+            className="steps-line-h pointer-events-none absolute left-[12.5%] right-[12.5%] top-5 hidden h-px bg-gradient-to-r from-[#5b3fe0] via-[#7b63f0] to-[#a99bff] lg:block"
             aria-hidden="true"
           />
 
@@ -184,29 +184,29 @@ export function HowItWorks({ ctaHref }: { ctaHref: string }) {
               {/* Vertical segment to the next step (below lg) */}
               {i < copy.steps.length - 1 && (
                 <span
-                  className="steps-seg pointer-events-none absolute -bottom-8 left-5 top-5 w-px bg-gradient-to-b from-[#7657f6] to-[#39d5e8] lg:hidden"
+                  className="steps-seg pointer-events-none absolute -bottom-8 left-5 top-5 w-px bg-gradient-to-b from-[#5b3fe0] to-[#a99bff] lg:hidden"
                   aria-hidden="true"
                 />
               )}
               {/* Numbered indicator */}
-              <span className="step-dot relative z-10 flex h-10 w-10 items-center justify-center rounded-full bg-[image:var(--grad-button)] font-ui text-[13px] font-semibold text-white shadow-[0_0_0_6px_#f8f9fc,0_10px_24px_-8px_rgba(118,87,246,0.7)] dark:shadow-[0_0_0_6px_var(--mfb-canvas),0_10px_24px_-8px_rgba(118,87,246,0.7)]">
+              <span className="step-dot relative z-10 flex h-10 w-10 items-center justify-center rounded-full bg-[image:var(--grad-button)] font-ui text-[13px] font-semibold text-white shadow-[0_0_0_6px_#f4f3f8,0_10px_24px_-8px_rgba(91, 63, 224,0.7)] dark:shadow-[0_0_0_6px_var(--mfb-canvas),0_10px_24px_-8px_rgba(91, 63, 224,0.7)]">
                 {String(i + 1).padStart(2, '0')}
               </span>
 
               {/* Step card */}
-              <div className="step-card group/step relative rounded-2xl border border-[#e7e8f0] bg-white p-4 transition-[transform,border-color,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:border-[#7657f6]/30 hover:shadow-[0_20px_40px_-24px_rgba(36,33,90,0.4)] lg:mt-6 lg:w-full dark:border-line dark:bg-surface">
-                <div className="relative h-[8.75rem] overflow-hidden rounded-xl bg-gradient-to-br from-[#f4f2ff] to-[#eef4ff] p-3 dark:from-[#1d1a45] dark:to-[#141739]" aria-hidden="true">
+              <div className="step-card group/step relative rounded-2xl border border-[#dcd9e8] bg-white p-4 transition-[transform,border-color,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:border-[#5b3fe0]/30 hover:shadow-[0_20px_40px_-24px_rgba(46, 40, 102,0.4)] lg:mt-6 lg:w-full dark:border-line dark:bg-surface">
+                <div className="relative h-[8.75rem] overflow-hidden rounded-xl bg-gradient-to-br from-[#f0eef8] to-[#eef4ff] p-3 dark:from-[#2e2866] dark:to-[#141739]" aria-hidden="true">
                   {(step.key === 'manage' || step.key === 'monitor') && (
-                    <span className="absolute right-2.5 top-2 z-10 font-ui text-[9px] font-medium uppercase tracking-[0.12em] text-[#9a9db2]">
+                    <span className="absolute right-2.5 top-2 z-10 font-ui text-[9px] font-medium uppercase tracking-[0.12em] text-[#a8a3c2]">
                       {copy.sample}
                     </span>
                   )}
                   <div className={step.key === 'manage' || step.key === 'monitor' ? 'mt-3' : ''}>{preview(step.key)}</div>
                 </div>
-                <h3 className="mt-4 px-1 font-display text-[1.0625rem] font-semibold leading-snug tracking-[-0.015em] text-[#242638] dark:text-ink">
+                <h3 className="mt-4 px-1 font-display text-[1.0625rem] font-semibold leading-snug tracking-[-0.015em] text-[#2b2745] dark:text-ink">
                   {step.title}
                 </h3>
-                <p className="mt-1.5 px-1 pb-1 text-[14px] leading-relaxed text-[#5a5e75] dark:text-muted">{step.body}</p>
+                <p className="mt-1.5 px-1 pb-1 text-[14px] leading-relaxed text-[#5e5a73] dark:text-muted">{step.body}</p>
               </div>
             </li>
           ))}

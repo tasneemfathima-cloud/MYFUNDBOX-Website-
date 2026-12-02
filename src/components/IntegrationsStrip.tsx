@@ -24,7 +24,7 @@ import { Reveal } from './motion';
  */
 
 const TILE =
-  'group/tile relative flex h-[6.75rem] flex-col justify-between overflow-hidden rounded-2xl border border-[#e7e8f0] bg-white p-4 outline-none shadow-[0_1px_2px_rgba(16,19,41,0.04)] transition-[transform,border-color,box-shadow] duration-300 ease-out hover:-translate-y-0.5 hover:border-[#7657f6]/35 hover:shadow-[0_18px_40px_-22px_rgba(36,33,90,0.45)] focus-visible:border-[#7657f6]/60 focus-visible:ring-2 focus-visible:ring-[#7657f6]/40 dark:border-line dark:bg-surface';
+  'group/tile relative flex h-[6.75rem] flex-col justify-between overflow-hidden rounded-2xl border border-[#dcd9e8] bg-white p-4 outline-none shadow-[0_1px_2px_rgba(28, 24, 56,0.04)] transition-[transform,border-color,box-shadow] duration-300 ease-out hover:-translate-y-0.5 hover:border-[#5b3fe0]/35 hover:shadow-[0_18px_40px_-22px_rgba(46, 40, 102,0.45)] focus-visible:border-[#5b3fe0]/60 focus-visible:ring-2 focus-visible:ring-[#5b3fe0]/40 dark:border-line dark:bg-surface';
 
 /** Same card treatment as the logo tiles, laid out as a row (icon + text). */
 const HUB_TILE = TILE.replace('flex h-[6.75rem] flex-col justify-between', 'flex items-center gap-4');
@@ -40,11 +40,11 @@ function TileGlow() {
   return (
     <>
       <span
-        className="pointer-events-none absolute inset-x-4 top-0 h-px bg-gradient-to-r from-transparent via-[#7657f6]/60 to-transparent opacity-0 transition-opacity duration-300 group-hover/tile:opacity-100"
+        className="pointer-events-none absolute inset-x-4 top-0 h-px bg-gradient-to-r from-transparent via-[#5b3fe0]/60 to-transparent opacity-0 transition-opacity duration-300 group-hover/tile:opacity-100"
         aria-hidden="true"
       />
       <span
-        className="pointer-events-none absolute -right-8 -top-8 h-20 w-20 rounded-full bg-[#7657f6]/15 opacity-0 blur-2xl transition-opacity duration-500 group-hover/tile:opacity-100"
+        className="pointer-events-none absolute -right-8 -top-8 h-20 w-20 rounded-full bg-[#5b3fe0]/15 opacity-0 blur-2xl transition-opacity duration-500 group-hover/tile:opacity-100"
         aria-hidden="true"
       />
     </>
@@ -56,17 +56,17 @@ function LogoTile({ item, href, role }: { item: ConfirmedIntegration; href: stri
     <a href={href} className={TILE} aria-label={`${item.name}: ${role}`}>
       <TileGlow />
       <span className="flex items-center justify-between gap-2">
-        <span className="relative flex h-11 w-11 items-center justify-center overflow-hidden rounded-xl bg-white p-1 ring-1 ring-[#eceef5] transition-transform duration-300 group-hover/tile:scale-105">
+        <span className="relative flex h-11 w-11 items-center justify-center overflow-hidden rounded-xl bg-white p-1 ring-1 ring-[#eeecf5] transition-transform duration-300 group-hover/tile:scale-105">
           <img src={item.logoSrc} alt="" width={128} height={128} loading="lazy" decoding="async" className="h-full w-full rounded-lg object-contain" />
         </span>
         <ArrowUpRight
-          className="h-3.5 w-3.5 text-[#9a9db2] transition-all duration-300 group-hover/tile:-translate-y-px group-hover/tile:translate-x-px group-hover/tile:text-[#5f43e9]"
+          className="h-3.5 w-3.5 text-[#a8a3c2] transition-all duration-300 group-hover/tile:-translate-y-px group-hover/tile:translate-x-px group-hover/tile:text-[#4a2fd0]"
           aria-hidden="true"
         />
       </span>
       <span className="relative min-w-0">
-        <span className="block truncate font-display text-[14px] font-semibold tracking-[-0.015em] text-[#101329] dark:text-ink">{item.name}</span>
-        <span className="block truncate font-ui text-[11.5px] font-medium text-[#6b6f86] dark:text-subtle">
+        <span className="block truncate font-display text-[14px] font-semibold tracking-[-0.015em] text-[#1c1838] dark:text-ink">{item.name}</span>
+        <span className="block truncate font-ui text-[11.5px] font-medium text-[#5e5a73] dark:text-subtle">
           {role}
         </span>
       </span>
@@ -78,12 +78,12 @@ function DirectoryTile({ href, title }: { href: string; title: string }) {
   return (
     <a href={href} className={`${TILE} border-dashed hover:border-solid`}>
       <TileGlow />
-      <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#7657f6]/15 bg-[#eae6ff] text-[#5f43e9]">
+      <span className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#5b3fe0]/15 bg-[#ece8ff] text-[#4a2fd0]">
         <Blocks className="h-5 w-5" aria-hidden="true" />
       </span>
-      <span className="relative inline-flex items-center gap-1 font-display text-[14px] font-semibold text-[#101329] dark:text-ink">
+      <span className="relative inline-flex items-center gap-1 font-display text-[14px] font-semibold text-[#1c1838] dark:text-ink">
         {title}
-        <ArrowRight className="h-3.5 w-3.5 text-[#5f43e9] transition-transform duration-300 group-hover/tile:translate-x-0.5" aria-hidden="true" />
+        <ArrowRight className="h-3.5 w-3.5 text-[#4a2fd0] transition-transform duration-300 group-hover/tile:translate-x-0.5" aria-hidden="true" />
       </span>
     </a>
   );
@@ -120,7 +120,7 @@ export function IntegrationsStrip({ className = '' }: { className?: string }) {
     <section aria-labelledby="ecosystem-heading" className={`bg-theme-wash relative overflow-hidden [--wash-bottom:#f7f5ff] [--wash-top:#f1eeff] dark:bg-canvas ${className}`}>
       {/* Soft lavender light + fine grid (light section between How it works and Global payments) */}
       <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-        <div className="absolute inset-0 bg-[radial-gradient(55%_70%_at_85%_0%,rgba(118,87,246,0.08),transparent_70%),radial-gradient(45%_60%_at_0%_100%,rgba(57,213,232,0.07),transparent_70%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(55%_70%_at_85%_0%,rgba(91, 63, 224,0.08),transparent_70%),radial-gradient(45%_60%_at_0%_100%,rgba(169, 155, 255,0.07),transparent_70%)]" />
         <div className="grid-pattern-light absolute inset-0 opacity-60" />
       </div>
 
@@ -130,7 +130,7 @@ export function IntegrationsStrip({ className = '' }: { className?: string }) {
             <p className="eyebrow">{copy.eyebrow}</p>
             <h2
               id="ecosystem-heading"
-              className="mt-3 max-w-2xl font-display text-[1.75rem] font-semibold leading-[1.15] tracking-[-0.03em] text-[#242638] md:text-[2.25rem] dark:text-ink"
+              className="mt-3 max-w-2xl font-display text-[1.75rem] font-semibold leading-[1.15] tracking-[-0.03em] text-[#2b2745] md:text-[2.25rem] dark:text-ink"
             >
               {copy.heading}
             </h2>
@@ -146,7 +146,7 @@ export function IntegrationsStrip({ className = '' }: { className?: string }) {
           <div ref={wallRef} onPointerMove={onPointerMove} className="group/wall relative [--spot-x:50%] [--spot-y:50%]">
             <div
               className="pointer-events-none absolute -inset-6 opacity-0 transition-opacity duration-500 group-hover/wall:opacity-100"
-              style={{ background: 'radial-gradient(360px circle at var(--spot-x) var(--spot-y), rgba(118,87,246,0.08), transparent 65%)' }}
+              style={{ background: 'radial-gradient(360px circle at var(--spot-x) var(--spot-y), rgba(91, 63, 224,0.08), transparent 65%)' }}
               aria-hidden="true"
             />
             <div className="relative grid grid-cols-2 gap-3 md:grid-cols-4 lg:grid-cols-6">{tiles}</div>
@@ -155,21 +155,21 @@ export function IntegrationsStrip({ className = '' }: { className?: string }) {
 
         {/* Category hubs (2026-11-27): payment gateways, accounting & DATEV, cloud ecosystem */}
         <Reveal index={2} className="mt-10">
-          <h3 className="font-ui text-[11px] font-semibold uppercase tracking-[0.08em] text-[#6b6f86] dark:text-subtle">{hubs.heading}</h3>
+          <h3 className="font-ui text-[11px] font-semibold uppercase tracking-[0.08em] text-[#5e5a73] dark:text-subtle">{hubs.heading}</h3>
           <ul className="mt-4 grid grid-cols-1 gap-3 md:grid-cols-3">
             {HUBS.map(({ key, href, Icon }) => (
               <li key={key}>
                 <AppLink href={localHref(href)} className={HUB_TILE}>
                   <TileGlow />
-                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[image:var(--grad-button)] text-white shadow-[0_8px_20px_-10px_rgba(118,87,246,0.8)]">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[image:var(--grad-button)] text-white shadow-[0_8px_20px_-10px_rgba(91, 63, 224,0.8)]">
                     <Icon className="h-5 w-5" aria-hidden="true" />
                   </span>
                   <span className="relative min-w-0 flex-1">
-                    <span className="flex items-center gap-1 font-display text-[15px] font-semibold tracking-[-0.015em] text-[#101329] dark:text-ink">
+                    <span className="flex items-center gap-1 font-display text-[15px] font-semibold tracking-[-0.015em] text-[#1c1838] dark:text-ink">
                       {hubs.items[key].title}
-                      <ArrowRight className="h-3.5 w-3.5 text-[#5f43e9] transition-transform duration-300 group-hover/tile:translate-x-0.5" aria-hidden="true" />
+                      <ArrowRight className="h-3.5 w-3.5 text-[#4a2fd0] transition-transform duration-300 group-hover/tile:translate-x-0.5" aria-hidden="true" />
                     </span>
-                    <span className="mt-0.5 block text-[12.5px] leading-snug text-[#6b6f86] dark:text-subtle">{hubs.items[key].body}</span>
+                    <span className="mt-0.5 block text-[12.5px] leading-snug text-[#5e5a73] dark:text-subtle">{hubs.items[key].body}</span>
                   </span>
                 </AppLink>
               </li>
@@ -177,10 +177,10 @@ export function IntegrationsStrip({ className = '' }: { className?: string }) {
           </ul>
         </Reveal>
 
-        <p className="mt-6 font-ui text-[12px] text-[#6b6f86] dark:text-subtle">{copy.note}</p>
+        <p className="mt-6 font-ui text-[12px] text-[#5e5a73] dark:text-subtle">{copy.note}</p>
       </div>
 
-      <div className="absolute inset-x-0 top-0 h-px bg-[#e7e8f0] dark:bg-line" aria-hidden="true" />
+      <div className="absolute inset-x-0 top-0 h-px bg-[#dcd9e8] dark:bg-line" aria-hidden="true" />
     </section>
   );
 }

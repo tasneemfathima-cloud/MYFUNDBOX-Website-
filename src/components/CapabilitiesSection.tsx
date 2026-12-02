@@ -72,7 +72,7 @@ const ICON_PATHS: Record<CapabilityKey, React.ReactNode> = {
 function CapabilityIcon({ name }: { name: CapabilityKey }) {
   return (
     <span
-      className="relative inline-flex h-12 w-12 items-center justify-center rounded-xl border border-[#7657f6]/15 bg-gradient-to-br from-[#f4f2ff] to-[#eae6ff] text-[#6a4cf0] transition-[transform,box-shadow] duration-500 ease-out [--cap-cyan:#14a7ba] [--cap-tile:#eef0ff] group-hover/cap:-rotate-3 group-hover/cap:scale-105 group-hover/cap:shadow-[0_10px_24px_-12px_rgba(118,87,246,0.6)] dark:border-white/10 dark:from-[#241f55] dark:to-[#1a1840] dark:text-[#b29dff] dark:[--cap-cyan:#5fe1f0] dark:[--cap-tile:#1f1c4c]"
+      className="relative inline-flex h-12 w-12 items-center justify-center rounded-xl border border-[#5b3fe0]/15 bg-gradient-to-br from-[#f0eef8] to-[#ece8ff] text-[#6a4cf0] transition-[transform,box-shadow] duration-500 ease-out [--cap-cyan:#14a7ba] [--cap-tile:#eef0ff] group-hover/cap:-rotate-3 group-hover/cap:scale-105 group-hover/cap:shadow-[0_10px_24px_-12px_rgba(91, 63, 224,0.6)] dark:border-white/10 dark:from-[#2e2866] dark:to-[#1a1840] dark:text-[#b29dff] dark:[--cap-cyan:#c9bfff] dark:[--cap-tile:#1f1c4c]"
       aria-hidden="true"
     >
       <svg viewBox="0 0 32 32" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round">
@@ -88,8 +88,8 @@ function CapabilityIcon({ name }: { name: CapabilityKey }) {
 
 function PreviewFrame({ label, children }: { label: string; children: React.ReactNode }) {
   return (
-    <div className="relative rounded-xl border border-[#e7e8f0] bg-white/80 p-3 pt-6 shadow-[0_1px_2px_rgba(16,19,41,0.04)] transition-[border-color] duration-300 group-hover/cap:border-[#7657f6]/20 dark:border-line dark:bg-white/[0.03]" aria-hidden="true">
-      <span className="absolute right-2.5 top-2 font-ui text-[9.5px] font-medium uppercase tracking-[0.12em] text-[#9a9db2] dark:text-subtle">
+    <div className="relative rounded-xl border border-[#dcd9e8] bg-white/80 p-3 pt-6 shadow-[0_1px_2px_rgba(28, 24, 56,0.04)] transition-[border-color] duration-300 group-hover/cap:border-[#5b3fe0]/20 dark:border-line dark:bg-white/[0.03]" aria-hidden="true">
+      <span className="absolute right-2.5 top-2 font-ui text-[9.5px] font-medium uppercase tracking-[0.12em] text-[#a8a3c2] dark:text-subtle">
         {label}
       </span>
       {children}
@@ -114,12 +114,12 @@ function SubscriptionPreview({ label }: { label: string }) {
             key={r.kind}
             className={`flex flex-col rounded-lg border px-2.5 py-1.5 transition-colors duration-300 ${
               i === 0
-                ? 'border-[#7657f6]/30 bg-[#f4f2ff] dark:bg-[#241f55]'
-                : 'border-[#ecedf3] bg-white group-hover/cap:border-[#7657f6]/20 dark:border-line dark:bg-transparent'
+                ? 'border-[#5b3fe0]/30 bg-[#f0eef8] dark:bg-[#2e2866]'
+                : 'border-[#ecedf3] bg-white group-hover/cap:border-[#5b3fe0]/20 dark:border-line dark:bg-transparent'
             }`}
           >
-            <span className="text-[#6b6f86] dark:text-subtle">{r.kind}</span>
-            <span className="font-semibold tabular-nums text-[#242638] dark:text-ink">{r.value}</span>
+            <span className="text-[#5e5a73] dark:text-subtle">{r.kind}</span>
+            <span className="font-semibold tabular-nums text-[#2b2745] dark:text-ink">{r.value}</span>
           </li>
         ))}
       </ul>
@@ -132,8 +132,8 @@ function DunningPreview({ label }: { label: string }) {
   const de = locale === 'de';
   const steps = [
     { icon: TriangleAlert, text: de ? 'Fehlgeschlagen' : 'Failed', cls: 'text-[#b86e0e] bg-[#f4ae52]/15' },
-    { icon: RefreshCw, text: de ? 'Neuer Versuch' : 'Retry', cls: 'text-[#0f8fa1] bg-[#39d5e8]/15' },
-    { icon: Check, text: de ? 'Zurückgeholt' : 'Recovered', cls: 'text-[#12865f] bg-[#20b486]/15' },
+    { icon: RefreshCw, text: de ? 'Neuer Versuch' : 'Retry', cls: 'text-[#4a2fd0] bg-[#a99bff]/15' },
+    { icon: Check, text: de ? 'Zurückgeholt' : 'Recovered', cls: 'text-[#157a55] bg-[#20b486]/15' },
   ];
   return (
     <PreviewFrame label={label}>
@@ -146,10 +146,10 @@ function DunningPreview({ label }: { label: string }) {
                 <span className={`flex h-7 w-7 items-center justify-center rounded-full ${s.cls}`}>
                   <Icon className="h-3.5 w-3.5" />
                 </span>
-                <span className="whitespace-nowrap text-[#5a5e75] dark:text-muted">{s.text}</span>
+                <span className="whitespace-nowrap text-[#5e5a73] dark:text-muted">{s.text}</span>
               </li>
               {i < steps.length - 1 && (
-                <li className="mx-1 mb-4 h-px flex-1 bg-gradient-to-r from-[#7657f6]/40 to-[#39d5e8]/60" aria-hidden="true" />
+                <li className="mx-1 mb-4 h-px flex-1 bg-gradient-to-r from-[#5b3fe0]/40 to-[#a99bff]/60" aria-hidden="true" />
               )}
             </React.Fragment>
           );
@@ -164,15 +164,15 @@ function AnalyticsPreview({ label }: { label: string }) {
   return (
     <PreviewFrame label={label}>
       <div className="flex items-baseline gap-2 font-ui">
-        <span className="text-[11px] text-[#6b6f86] dark:text-subtle">MRR</span>
-        <span className="text-[11px] font-semibold text-[#12865f] dark:text-positive">▲ 5.6%</span>
+        <span className="text-[11px] text-[#5e5a73] dark:text-subtle">MRR</span>
+        <span className="text-[11px] font-semibold text-[#157a55] dark:text-positive">▲ 5.6%</span>
       </div>
       <div className="mt-2 flex h-14 items-end gap-1">
         {bars.map((h, i) => (
           <span
             key={i}
             className={`chart-bar flex-1 rounded-t-[3px] ${
-              i === bars.length - 1 ? 'bg-gradient-to-t from-[#7657f6] to-[#39d5e8]' : 'bg-[#7657f6]/25 dark:bg-[#9a68ff]/35'
+              i === bars.length - 1 ? 'bg-gradient-to-t from-[#5b3fe0] to-[#a99bff]' : 'bg-[#5b3fe0]/25 dark:bg-[#7b63f0]/35'
             }`}
             style={{ height: `${h}%`, ['--bar-i' as string]: i }}
           />
@@ -192,7 +192,7 @@ function BillingPreview({ label }: { label: string }) {
   ];
   return (
     <PreviewFrame label={label}>
-      <div className="font-ui text-[11px] text-[#6b6f86] dark:text-subtle">
+      <div className="font-ui text-[11px] text-[#5e5a73] dark:text-subtle">
         {de ? 'Abrechnungsplan · monatlich' : 'Billing schedule · monthly'}
       </div>
       <ul className="mt-2 space-y-1 font-ui text-[11px]">
@@ -200,13 +200,13 @@ function BillingPreview({ label }: { label: string }) {
           <li
             key={r.date}
             className={`flex items-center justify-between rounded-lg px-2.5 py-1.5 ${
-              r.status === 'next' ? 'border border-dashed border-[#7657f6]/35 bg-[#f4f2ff] dark:bg-[#241f55]' : 'bg-[#f6f7fb] dark:bg-white/[0.03]'
+              r.status === 'next' ? 'border border-dashed border-[#5b3fe0]/35 bg-[#f0eef8] dark:bg-[#2e2866]' : 'bg-[#f6f7fb] dark:bg-white/[0.03]'
             }`}
           >
-            <span className="text-[#242638] dark:text-ink">{r.date}</span>
-            <span className="tabular-nums text-[#5a5e75] dark:text-muted">{formatEUR(49, locale, 2)}</span>
+            <span className="text-[#2b2745] dark:text-ink">{r.date}</span>
+            <span className="tabular-nums text-[#5e5a73] dark:text-muted">{formatEUR(49, locale, 2)}</span>
             {r.status === 'paid' ? (
-              <span className="inline-flex items-center gap-1 font-medium text-[#12865f] dark:text-positive">
+              <span className="inline-flex items-center gap-1 font-medium text-[#157a55] dark:text-positive">
                 <Check className="h-3 w-3" />
                 {de ? 'Bezahlt' : 'Paid'}
               </span>
@@ -233,14 +233,14 @@ function PaymentsPreview({ label }: { label: string }) {
   ];
   return (
     <PreviewFrame label={label}>
-      <div className="font-ui text-[11px] text-[#6b6f86] dark:text-subtle">{de ? 'Zahlungsanbieter' : 'Payment gateways'}</div>
+      <div className="font-ui text-[11px] text-[#5e5a73] dark:text-subtle">{de ? 'Zahlungsanbieter' : 'Payment gateways'}</div>
       <ul className="mt-2 space-y-1 font-ui text-[11px]">
         {gateways.map((g) => {
           const mark = g.mark ? BRAND_MARKS[g.mark] : null;
           return (
             <li key={g.name} className="flex items-center justify-between rounded-lg bg-[#f6f7fb] px-2.5 py-1.5 dark:bg-white/[0.03]">
-              <span className="inline-flex items-center gap-2 font-medium text-[#242638] dark:text-ink">
-                <span className="flex h-5 w-5 items-center justify-center rounded-md border border-[#ecedf3] bg-white text-[#6b6f86] dark:border-line dark:bg-transparent dark:text-muted">
+              <span className="inline-flex items-center gap-2 font-medium text-[#2b2745] dark:text-ink">
+                <span className="flex h-5 w-5 items-center justify-center rounded-md border border-[#ecedf3] bg-white text-[#5e5a73] dark:border-line dark:bg-transparent dark:text-muted">
                   {mark ? (
                     <svg viewBox="0 0 24 24" className="h-3 w-3 fill-current">
                       <path d={mark.path} />
@@ -251,7 +251,7 @@ function PaymentsPreview({ label }: { label: string }) {
                 </span>
                 {g.name}
               </span>
-              <span className="inline-flex items-center gap-1.5 text-[#12865f] dark:text-positive">
+              <span className="inline-flex items-center gap-1.5 text-[#157a55] dark:text-positive">
                 <span className="h-1.5 w-1.5 rounded-full bg-current" />
                 {de ? 'Verbunden' : 'Connected'}
               </span>
@@ -273,27 +273,27 @@ function CustomerPreview({ label }: { label: string }) {
   return (
     <PreviewFrame label={label}>
       <div className="flex items-center gap-2.5 font-ui">
-        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#7657f6] to-[#39d5e8] text-[11px] font-semibold text-white">
+        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#5b3fe0] to-[#a99bff] text-[11px] font-semibold text-white">
           AS
         </span>
         <div className="min-w-0">
-          <div className="truncate text-[12px] font-semibold text-[#242638] dark:text-ink">Acme Studio</div>
-          <div className="text-[10.5px] text-[#6b6f86] dark:text-subtle">Business · {de ? 'monatlich' : 'monthly'}</div>
+          <div className="truncate text-[12px] font-semibold text-[#2b2745] dark:text-ink">Acme Studio</div>
+          <div className="text-[10.5px] text-[#5e5a73] dark:text-subtle">Business · {de ? 'monatlich' : 'monthly'}</div>
         </div>
-        <span className="ml-auto rounded-full bg-[#20b486]/12 px-2 py-0.5 text-[10px] font-medium text-[#12865f] dark:text-positive">
+        <span className="ml-auto rounded-full bg-[#20b486]/12 px-2 py-0.5 text-[10px] font-medium text-[#157a55] dark:text-positive">
           {de ? 'Aktiv' : 'Active'}
         </span>
       </div>
-      <div className="mt-2.5 border-t border-[#ecedf3] pt-2 font-ui text-[10.5px] text-[#6b6f86] dark:border-line dark:text-subtle">
+      <div className="mt-2.5 border-t border-[#ecedf3] pt-2 font-ui text-[10.5px] text-[#5e5a73] dark:border-line dark:text-subtle">
         {de ? 'Zahlungshistorie' : 'Payment history'}
       </div>
       <ul className="mt-1 space-y-0.5 font-ui text-[11px]">
         {history.map((h) => (
           <li key={h.date} className="flex items-center justify-between">
-            <span className="text-[#5a5e75] dark:text-muted">{h.date}</span>
-            <span className="inline-flex items-center gap-1 tabular-nums text-[#242638] dark:text-ink">
+            <span className="text-[#5e5a73] dark:text-muted">{h.date}</span>
+            <span className="inline-flex items-center gap-1 tabular-nums text-[#2b2745] dark:text-ink">
               {formatEUR(h.amount, locale, 2)}
-              <Check className="h-3 w-3 text-[#12865f] dark:text-positive" />
+              <Check className="h-3 w-3 text-[#157a55] dark:text-positive" />
             </span>
           </li>
         ))}
@@ -324,11 +324,11 @@ export function CapabilitiesSection() {
         <p className="eyebrow">{copy.eyebrow}</p>
         <h2
           id="capabilities-heading"
-          className="mt-4 font-display text-[2rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#242638] md:text-[2.75rem] dark:text-ink"
+          className="mt-4 font-display text-[2rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#2b2745] md:text-[2.75rem] dark:text-ink"
         >
           {copy.heading}
         </h2>
-        <p className="mx-auto mt-5 max-w-2xl text-[1.0625rem] leading-relaxed text-[#4b4f66] md:text-lg dark:text-muted">{copy.body}</p>
+        <p className="mx-auto mt-5 max-w-2xl text-[1.0625rem] leading-relaxed text-[#4a4662] md:text-lg dark:text-muted">{copy.body}</p>
       </Reveal>
 
       <ul className="mt-14 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3 lg:gap-6">
@@ -341,27 +341,27 @@ export function CapabilitiesSection() {
               as="li"
               key={card.key}
               index={i % 3}
-              className={`group/cap relative flex flex-col overflow-hidden rounded-2xl border p-7 transition-[transform,border-color,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:border-[#7657f6]/35 hover:shadow-[0_24px_48px_-28px_rgba(36,33,90,0.45)] ${
+              className={`group/cap relative flex flex-col overflow-hidden rounded-2xl border p-7 transition-[transform,border-color,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:border-[#5b3fe0]/35 hover:shadow-[0_24px_48px_-28px_rgba(46, 40, 102,0.45)] ${
                 lavender
                   ? 'border-[#e4e0fb] bg-[#faf9ff] dark:border-line dark:bg-soft'
-                  : 'border-[#e7e8f0] bg-white dark:border-line dark:bg-surface'
+                  : 'border-[#dcd9e8] bg-white dark:border-line dark:bg-surface'
               }`}
             >
               {/* Hover glow + top hairline */}
               <span
-                className="pointer-events-none absolute -right-20 -top-20 h-48 w-48 rounded-full bg-[radial-gradient(circle,rgba(118,87,246,0.16),transparent_65%)] opacity-0 transition-opacity duration-500 group-hover/cap:opacity-100"
+                className="pointer-events-none absolute -right-20 -top-20 h-48 w-48 rounded-full bg-[radial-gradient(circle,rgba(91, 63, 224,0.16),transparent_65%)] opacity-0 transition-opacity duration-500 group-hover/cap:opacity-100"
                 aria-hidden="true"
               />
               <span
-                className="pointer-events-none absolute inset-x-7 top-0 h-px origin-left scale-x-0 bg-gradient-to-r from-[#7657f6] to-[#39d5e8] transition-transform duration-500 ease-out group-hover/cap:scale-x-100"
+                className="pointer-events-none absolute inset-x-7 top-0 h-px origin-left scale-x-0 bg-gradient-to-r from-[#5b3fe0] to-[#a99bff] transition-transform duration-500 ease-out group-hover/cap:scale-x-100"
                 aria-hidden="true"
               />
 
               <CapabilityIcon name={card.key} />
-              <h3 className="mt-6 font-display text-[1.1875rem] font-semibold tracking-[-0.02em] text-[#242638] dark:text-ink">
+              <h3 className="mt-6 font-display text-[1.1875rem] font-semibold tracking-[-0.02em] text-[#2b2745] dark:text-ink">
                 {card.title}
               </h3>
-              <p className="mt-2 text-[15px] leading-relaxed text-[#5a5e75] dark:text-muted">{card.body}</p>
+              <p className="mt-2 text-[15px] leading-relaxed text-[#5e5a73] dark:text-muted">{card.body}</p>
 
               {/* Preview + link pinned to the bottom so previews line up across a row */}
               <div className="mt-auto pt-6">

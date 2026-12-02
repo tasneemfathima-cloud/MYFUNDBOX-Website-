@@ -10,11 +10,13 @@ import { LIVE_INTEGRATION_PATHS, LIVE_SITE_ORIGIN } from '../data/liveSite';
 import { BANNED_CLAIMS, textOf } from './claimRules';
 import { CUSTOMER_LOGOS } from '../data/customerLogos';
 import { existsSync } from 'node:fs';
+import { HOME_REDESIGN_COPY } from '../data/homeRedesignContent';
 import { join } from 'node:path';
 
 /*
  * Renders the homepage exactly as SSR / the static build does and checks product-truth rules,
- * heading structure and links. Guards the Phase 3A rules in src/data/homepageContent.ts.
+ * heading structure and links. Guards the claim rules in src/data/homeRedesignContent.ts (2026-12-02
+ * redesign) and src/data/homepageContent.ts (Phase 3A).
  */
 
 const render = (path: string) => renderToString(React.createElement(App, { initialPath: path }));
@@ -43,70 +45,59 @@ test('customer logo marquee: exactly 20 verified logos, stored locally, directly
   }
 });
 
-test('Section 3 (the challenge): approved copy, one H2 + four H3s, directly after the customer logos', () => {
-  const html = render('/');
-  const start = html.indexOf('<section aria-labelledby="problem-heading"');
-  assert.ok(start > 0, 'section is rendered');
-  const prevStart = html.lastIndexOf('<section', start - 1);
-  assert.ok(html.slice(prevStart, prevStart + 200).includes('customers-heading'), 'follows the customer logo section');
-  const section = html.slice(start, html.indexOf('</section>', start));
-  const text = textOf(section).replace(/\s+/g, ' ').replace(/’/g, "'");
-  for (const copy of [
-    'The challenge',
-    "Growing Recurring Revenue Shouldn't Mean Growing Complexity.",
-    'As your business grows, managing subscriptions, payments and billing across disconnected systems becomes harder. Small operational gaps can turn into missed payments, manual work and limited visibility.',
-    'Disconnected Systems',
-    'Multiple tools for subscriptions, payments and billing make operations difficult to coordinate.',
-    'Failed Payments',
-    'Payment failures can interrupt recurring revenue and require time-consuming follow-ups.',
-    'Complex Billing',
-    'Different pricing models and billing schedules make managing customer payments more complicated.',
-    'Limited Revenue Visibility',
-    'Scattered billing and payment information makes it harder to understand business performance.',
-    'Your revenue operations deserve a better way to work.',
-  ]) {
-    assert.ok(text.includes(copy), `missing: ${copy}`);
+test('redesign: hero renders the quote-to-revenue track finished on the server, labelled as illustrative', () => {
+  for (const path of ['/', '/de'] as const) {
+    const html = render(path);
+    const copy = HOME_REDESIGN_COPY[path === '/' ? 'en' : 'de'].track;
+    const start = html.indexOf('aria-labelledby="home-hero-heading"');
+    const hero = html.slice(start, html.indexOf('</section>', start));
+    const text = textOf(hero).replace(/\s+/g, ' ');
+    assert.equal(copy.stops.length, 7);
+    let at = -1;
+    for (const s of copy.stops) {
+      const i = text.indexOf(s.title, at + 1);
+      assert.ok(i > at, `${path}: stop ${s.title} is in order`);
+      at = i;
+    }
+    // SSR / no-JS: every stop done, every log line present, the declined payment shown as recovered.
+    assert.ok(hero.includes('role="log"'), `${path}: activity log`);
+    for (const s of copy.stops) assert.ok(text.includes(s.log), `${path}: log line ${s.log}`);
+    assert.ok(!text.includes(copy.waiting), `${path}: no stop is still waiting`);
+    assert.ok(text.includes(copy.paymentRecovered), `${path}: payment shown as paid on retry`);
+    assert.ok(text.includes(copy.note), `${path}: illustrative note`);
+    // Quote and contract are not presented as MYFUNDBOX features.
+    assert.equal(copy.stops[0].owner === 'MYFUNDBOX' || copy.stops[1].owner === 'MYFUNDBOX', false);
   }
-  assert.equal((section.match(/<h2[\s>]/g) ?? []).length, 1, 'one H2');
-  assert.equal((section.match(/<h3[\s>]/g) ?? []).length, 4, 'one H3 per problem card');
-  // No screenshots or illustrations: the only image is the small MYFUNDBOX mark on the bridge link.
-  const imgs = section.match(/<img\b[^>]*>/g) ?? [];
-  assert.ok(imgs.every((tag) => tag.includes('/assets/brand/mark-mfb.png')), 'no screenshots or illustrations');
-  assert.ok(section.includes('href="#platform"'), 'bridges into the platform section');
 });
 
-test('Section 4 (platform overview): approved copy, six capabilities, after Section 3, real links only', () => {
+test('redesign: business model tabs are an accessible tab set with sample pricing', () => {
   for (const path of ['/', '/de']) {
     const html = render(path);
-    const start = html.indexOf('aria-labelledby="platform-intro-heading"');
-    const sectionStart = html.lastIndexOf('<section', start);
-    const prevStart = html.lastIndexOf('<section', sectionStart - 1);
-    assert.ok(html.slice(prevStart, prevStart + 200).includes('problem-heading'), `${path}: follows Section 3`);
-    assert.ok(html.slice(sectionStart, start).includes('id="platform"'), `${path}: keeps the #platform anchor Section 3 links to`);
-    const section = html.slice(sectionStart, html.indexOf('</section>', start));
-    assert.equal((section.match(/<h2[\s>]/g) ?? []).length, 1, `${path}: one H2`);
-    assert.equal((section.match(/<h3[\s>]/g) ?? []).length, 6, `${path}: six capability H3s`);
-    // Every card link is a real page or the live integrations index.
-    for (const [, href] of section.matchAll(/href="([^"]+)"/g)) {
-      const h = href.replace(/&amp;/g, '&');
-      if (h.startsWith(LIVE_SITE_ORIGIN)) assert.ok(LIVE_INTEGRATION_PATHS.includes(h.slice(LIVE_SITE_ORIGIN.length) as never), `${path}: ${h} is live`);
-      else assert.ok(pageExists(h), `${path}: ${h} is a page`);
-    }
+    const start = html.indexOf('aria-labelledby="models-heading"');
+    const section = html.slice(start, html.indexOf('</section>', start));
+    assert.ok(section.includes('role="tablist"'));
+    assert.equal((section.match(/role="tab"/g) ?? []).length, 4, `${path}: four tabs`);
+    assert.equal((section.match(/aria-selected="true"/g) ?? []).length, 1, `${path}: one selected tab`);
+    assert.ok(section.includes('role="tabpanel"'));
+    assert.match(textOf(section), /Sample pricing|Beispielpreise/, `${path}: prices are labelled as samples`);
   }
-  const text = textOf(render('/')).replace(/\s+/g, ' ');
-  for (const copy of [
-    'The MYFUNDBOX platform',
-    'One Platform. Connected Revenue Operations.',
-    'Manage subscriptions, billing, payments and customer revenue operations through one connected platform. Bring essential processes together and gain better control over how your business collects and manages revenue.',
-    'Subscription Management', 'Create and manage subscription plans, customer subscriptions and recurring billing cycles.',
-    'Flexible Billing', 'Support recurring, one-time, instalment, quantity-based and usage-based billing models.',
-    'Payment Orchestration', 'Connect payment providers and manage payment collection for your business.',
-    'Smart Dunning', 'Manage failed payment follow-ups and recovery workflows.',
-    'Revenue Reporting', 'Access subscription revenue reports and billing information to understand business activity.',
-    'Business Integrations', 'Connect accounting, payment and other business tools within your revenue operations.',
-    'Everything works towards one goal: making revenue operations easier to manage as your business grows.',
-  ]) {
-    assert.ok(text.includes(copy), `missing: ${copy}`);
+});
+
+test('redesign: no developer / API band until an API reference is published', () => {
+  for (const path of ['/', '/de']) {
+    const text = textOf(render(path));
+    assert.doesNotMatch(text, /\/v1\/|billing API|API docs|Billing-API/i, `${path} mentions an API`);
+  }
+});
+
+test('redesign: the FAQ renders every registry FAQ (same as the structured data)', () => {
+  for (const path of ['/', '/de']) {
+    const html = render(path);
+    const page = resolvePageByPath(path)!;
+    const start = html.indexOf('aria-labelledby="faq-heading"');
+    const section = textOf(html.slice(start, html.indexOf('</section>', start))).replace(/\s+/g, ' ');
+    assert.ok(page.faqs.length >= 5);
+    for (const f of page.faqs) assert.ok(section.includes(f.question.replace(/&/g, '&')), `${path}: ${f.question}`);
   }
 });
 
@@ -123,21 +114,23 @@ for (const path of ['/', '/de']) {
     const page = resolvePageByPath(path)!;
     const h1Text = textOf(html.slice(html.indexOf('<h1'), html.indexOf('</h1>'))).replace(/\s+/g, ' ').trim();
     assert.equal(h1Text, page.h1);
+    // 2026-12-02 redesign: sections in this order.
+    let prev = -1;
     for (const id of [
       'home-hero-heading',
       'customers-heading',
-      'problem-heading',
-      'platform-intro-heading',
+      'models-heading',
       'capabilities-heading',
-      'business-models-heading',
-      'how-heading',
-      'qtc-heading',
-      'ecosystem-heading',
-      'global-heading',
-      'security-heading',
+      'setup-heading',
+      'integrations-heading',
+      'trust-heading',
+      'faq-heading',
       'final-cta-heading',
     ]) {
-      assert.ok(html.includes(`id="${id}"`), `${path} is missing section #${id}`);
+      const at = html.indexOf(`id="${id}"`);
+      assert.ok(at > 0, `${path} is missing section #${id}`);
+      assert.ok(at > prev, `${path}: #${id} is out of order`);
+      prev = at;
     }
   });
 

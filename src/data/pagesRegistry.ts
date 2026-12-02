@@ -80,7 +80,8 @@ const CORE_PAGES: PageMetadataEntry[] = [
     title: 'MYFUNDBOX | Revenue Infrastructure for Modern Businesses',
     description:
       'Manage subscriptions, recurring billing, quantity-based pricing, payments and revenue reporting in one platform. Works with Stripe, GoCardless, Mollie, PayPal and Checkout.com.',
-    h1: 'Your Business. Your Revenue Models. One Powerful Platform.',
+    // 2026-12-02 redesign headline ("any gateway" narrowed to the confirmed gateways).
+    h1: 'Bill any revenue model. Collect through the gateways you already use.',
     aeoSummary:
       'MYFUNDBOX is a revenue management platform for modern businesses, including SaaS, AI, digital and industrial companies. It brings subscription management, one-time and recurring billing, quantity-based subscriptions, payments through Stripe, GoCardless, Mollie, PayPal and Checkout.com, automatic retries for failed card payments and revenue reporting into one place.',
     breadcrumbs: [{ label: 'Home', href: '/' }],
@@ -1895,7 +1896,7 @@ const LOCALIZED_HOME_PAGES: PageMetadataEntry[] = [
     title: 'MYFUNDBOX | Revenue-Infrastruktur für moderne Unternehmen',
     description:
       'Abonnements, wiederkehrende Abrechnung, mengenbasierte Preise, Zahlungen und Umsatz-Reporting auf einer Plattform. Mit Stripe, GoCardless, Mollie, PayPal und Checkout.com.',
-    h1: 'Ihr Unternehmen. Ihre Umsatzmodelle. Eine starke Plattform.',
+    h1: 'Jedes Umsatzmodell abrechnen. Über die Zahlungsanbieter kassieren, die Sie schon nutzen.',
     aeoSummary:
       'MYFUNDBOX ist eine Revenue-Management-Plattform für moderne Unternehmen, darunter SaaS-, KI-, digitale und Industrieunternehmen. Sie vereint Abo-Verwaltung, einmalige und wiederkehrende Abrechnung, mengenbasierte Abonnements, Zahlungen über Stripe, GoCardless, Mollie, PayPal und Checkout.com, die automatische Wiederholung fehlgeschlagener Kartenzahlungen und Umsatz-Reporting an einem Ort.',
     breadcrumbs: [{ label: 'Startseite', href: '/de' }],

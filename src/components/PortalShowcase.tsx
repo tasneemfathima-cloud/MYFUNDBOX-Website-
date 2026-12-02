@@ -55,8 +55,8 @@ function Region({
     <div
       className={`relative rounded-xl border bg-white p-3.5 transition-all duration-500 ease-out ${
         active
-          ? 'z-10 scale-[1.02] border-[#7657f6]/50 shadow-[0_0_0_4px_rgba(118,87,246,0.12),0_18px_36px_-18px_rgba(118,87,246,0.55)]'
-          : 'border-[#e7e8f0] shadow-[0_1px_2px_rgba(16,19,41,0.04)]'
+          ? 'z-10 scale-[1.02] border-[#5b3fe0]/50 shadow-[0_0_0_4px_rgba(91, 63, 224,0.12),0_18px_36px_-18px_rgba(91, 63, 224,0.55)]'
+          : 'border-[#dcd9e8] shadow-[0_1px_2px_rgba(28, 24, 56,0.04)]'
       } ${dimmed ? 'opacity-60' : 'opacity-100'} ${className}`}
     >
       {children}
@@ -66,8 +66,8 @@ function Region({
 
 function RegionTitle({ icon: Icon, children }: { icon: LucideIcon; children: React.ReactNode }) {
   return (
-    <div className="mb-2.5 flex items-center gap-1.5 font-ui text-[11.5px] font-semibold text-[#242638]">
-      <Icon className="h-3.5 w-3.5 text-[#7657f6]" aria-hidden="true" />
+    <div className="mb-2.5 flex items-center gap-1.5 font-ui text-[11.5px] font-semibold text-[#2b2745]">
+      <Icon className="h-3.5 w-3.5 text-[#5b3fe0]" aria-hidden="true" />
       {children}
     </div>
   );
@@ -85,9 +85,9 @@ function PortalMockup({ active, locale, label }: { active: PortalFeatureKey | nu
 
   return (
     <div className="animate-float-slow relative">
-      <div className="pointer-events-none absolute -inset-8 rounded-[3rem] bg-[radial-gradient(60%_60%_at_50%_50%,rgba(118,87,246,0.22),transparent_70%)] blur-2xl" aria-hidden="true" />
+      <div className="pointer-events-none absolute -inset-8 rounded-[3rem] bg-[radial-gradient(60%_60%_at_50%_50%,rgba(91, 63, 224,0.22),transparent_70%)] blur-2xl" aria-hidden="true" />
 
-      <div className="relative overflow-hidden rounded-2xl border border-white bg-white/70 shadow-[0_40px_80px_-32px_rgba(36,33,90,0.45),0_0_0_1px_rgba(118,87,246,0.08)] backdrop-blur">
+      <div className="relative overflow-hidden rounded-2xl border border-white bg-white/70 shadow-[0_40px_80px_-32px_rgba(46, 40, 102,0.45),0_0_0_1px_rgba(91, 63, 224,0.08)] backdrop-blur">
         {/* Window bar */}
         <div className="flex items-center justify-between gap-3 border-b border-[#eceefa] bg-white/80 px-4 py-2.5">
           <div className="flex items-center gap-1.5" aria-hidden="true">
@@ -95,38 +95,38 @@ function PortalMockup({ active, locale, label }: { active: PortalFeatureKey | nu
             <span className="h-2.5 w-2.5 rounded-full bg-[#e3e4ee]" />
             <span className="h-2.5 w-2.5 rounded-full bg-[#e3e4ee]" />
           </div>
-          <span className="font-ui text-[11.5px] font-medium text-[#5a5e75]">My Portal</span>
-          <span className="inline-flex items-center gap-1 rounded-full bg-[#f4f2ff] px-2 py-0.5 font-ui text-[10px] font-medium text-[#5f43e9]">
+          <span className="font-ui text-[11.5px] font-medium text-[#5e5a73]">My Portal</span>
+          <span className="inline-flex items-center gap-1 rounded-full bg-[#f0eef8] px-2 py-0.5 font-ui text-[10px] font-medium text-[#4a2fd0]">
             <Sparkles className="h-3 w-3" aria-hidden="true" />
             {label}
           </span>
         </div>
 
         {/* Portal header */}
-        <div className="flex items-center gap-3 bg-gradient-to-r from-[#f4f2ff] to-[#eef9fb] px-4 py-3.5">
-          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[#7657f6] to-[#39d5e8] font-ui text-[11px] font-semibold text-white">
+        <div className="flex items-center gap-3 bg-gradient-to-r from-[#f0eef8] to-[#eef9fb] px-4 py-3.5">
+          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-[#5b3fe0] to-[#a99bff] font-ui text-[11px] font-semibold text-white">
             JM
           </span>
           <div className="min-w-0">
-            <div className="font-display text-[14px] font-semibold text-[#101329]">{de ? 'Willkommen zurück, Jamie' : 'Welcome back, Jamie'}</div>
-            <div className="font-ui text-[11px] text-[#6b6f86]">{de ? 'Northwind Club · Mitglied' : 'Northwind Club · Member'}</div>
+            <div className="font-display text-[14px] font-semibold text-[#1c1838]">{de ? 'Willkommen zurück, Jamie' : 'Welcome back, Jamie'}</div>
+            <div className="font-ui text-[11px] text-[#5e5a73]">{de ? 'Northwind Club · Mitglied' : 'Northwind Club · Member'}</div>
           </div>
         </div>
 
         {/* Content */}
-        <div className="grid grid-cols-1 gap-3 bg-[#f8f9fc] p-4 sm:grid-cols-5">
+        <div className="grid grid-cols-1 gap-3 bg-[#f4f3f8] p-4 sm:grid-cols-5">
           {/* Left column */}
           <div className="space-y-3 sm:col-span-3">
             <Region active={is('subscriptions')} dimmed={dim(['subscriptions', 'actions'])}>
               <RegionTitle icon={Layers}>{de ? 'Ihr Abonnement' : 'Your subscription'}</RegionTitle>
               <div className="flex items-start justify-between gap-3">
                 <div>
-                  <div className="font-display text-[15px] font-semibold text-[#101329]">Membership</div>
-                  <div className="mt-0.5 font-ui text-[11px] text-[#6b6f86]">
+                  <div className="font-display text-[15px] font-semibold text-[#1c1838]">Membership</div>
+                  <div className="mt-0.5 font-ui text-[11px] text-[#5e5a73]">
                     {formatEUR(29, locale, 2)} / {de ? 'Monat' : 'month'} · {de ? 'Nächste Zahlung 1. Dez.' : 'Next payment 1 Dec'}
                   </div>
                 </div>
-                <span className="inline-flex items-center gap-1 rounded-full bg-[#20b486]/10 px-2 py-0.5 font-ui text-[10px] font-medium text-[#12865f]">
+                <span className="inline-flex items-center gap-1 rounded-full bg-[#20b486]/10 px-2 py-0.5 font-ui text-[10px] font-medium text-[#157a55]">
                   <Check className="h-2.5 w-2.5" aria-hidden="true" />
                   {de ? 'Aktiv' : 'Active'}
                 </span>
@@ -134,14 +134,14 @@ function PortalMockup({ active, locale, label }: { active: PortalFeatureKey | nu
               {/* Subscription actions */}
               <div
                 className={`mt-3 flex flex-wrap gap-1.5 rounded-lg p-1 transition-all duration-500 ${
-                  is('actions') ? 'bg-[#f4f2ff] shadow-[0_0_0_2px_rgba(118,87,246,0.35)]' : ''
+                  is('actions') ? 'bg-[#f0eef8] shadow-[0_0_0_2px_rgba(91, 63, 224,0.35)]' : ''
                 }`}
               >
                 <span className="inline-flex items-center gap-1 rounded-md bg-[image:var(--grad-button)] px-2.5 py-1 font-ui text-[10.5px] font-semibold text-white">
                   <Repeat className="h-3 w-3" aria-hidden="true" />
                   {de ? 'Tarif ändern' : 'Change plan'}
                 </span>
-                <span className="inline-flex items-center gap-1 rounded-md border border-[#e7e8f0] bg-white px-2.5 py-1 font-ui text-[10.5px] font-medium text-[#4b4f66]">
+                <span className="inline-flex items-center gap-1 rounded-md border border-[#dcd9e8] bg-white px-2.5 py-1 font-ui text-[10.5px] font-medium text-[#4a4662]">
                   <MoreHorizontal className="h-3 w-3" aria-hidden="true" />
                   {de ? 'Weitere Aktionen' : 'More actions'}
                 </span>
@@ -153,9 +153,9 @@ function PortalMockup({ active, locale, label }: { active: PortalFeatureKey | nu
               <ul className="divide-y divide-[#f0f1f6] font-ui text-[11px]">
                 {[de ? '1. Nov. 2026' : '1 Nov 2026', de ? '1. Okt. 2026' : '1 Oct 2026', de ? '1. Sep. 2026' : '1 Sep 2026'].map((d) => (
                   <li key={d} className="flex items-center justify-between py-1.5">
-                    <span className="text-[#4b4f66]">{d}</span>
-                    <span className="tabular-nums text-[#101329]">{formatEUR(29, locale, 2)}</span>
-                    <span className="inline-flex items-center gap-1 text-[#12865f]">
+                    <span className="text-[#4a4662]">{d}</span>
+                    <span className="tabular-nums text-[#1c1838]">{formatEUR(29, locale, 2)}</span>
+                    <span className="inline-flex items-center gap-1 text-[#157a55]">
                       <Check className="h-3 w-3" aria-hidden="true" />
                       {de ? 'Bezahlt' : 'Paid'}
                     </span>
@@ -169,15 +169,15 @@ function PortalMockup({ active, locale, label }: { active: PortalFeatureKey | nu
           <div className="space-y-3 sm:col-span-2">
             <Region active={is('payment')} dimmed={dim('payment')}>
               <RegionTitle icon={CreditCard}>{de ? 'Zahlungsmethode' : 'Payment method'}</RegionTitle>
-              <div className="relative overflow-hidden rounded-lg bg-gradient-to-br from-[#24215a] to-[#101329] p-3 text-white">
-                <span className="absolute -right-6 -top-6 h-16 w-16 rounded-full bg-[#39d5e8]/25 blur-xl" aria-hidden="true" />
+              <div className="relative overflow-hidden rounded-lg bg-gradient-to-br from-[#2e2866] to-[#1c1838] p-3 text-white">
+                <span className="absolute -right-6 -top-6 h-16 w-16 rounded-full bg-[#a99bff]/25 blur-xl" aria-hidden="true" />
                 <div className="font-ui text-[10px] text-white/60">{de ? 'Karte' : 'Card'}</div>
                 <div className="mt-1 font-ui text-[12px] tracking-[0.12em] tabular-nums">•••• 4242</div>
                 <div className="mt-1 font-ui text-[9.5px] text-white/60">08/28</div>
               </div>
               <span
                 className={`mt-2 inline-flex w-full items-center justify-center rounded-md border px-2 py-1 font-ui text-[10.5px] font-medium transition-colors duration-500 ${
-                  is('payment') ? 'border-transparent bg-[image:var(--grad-button)] text-white' : 'border-[#e7e8f0] text-[#5f43e9]'
+                  is('payment') ? 'border-transparent bg-[image:var(--grad-button)] text-white' : 'border-[#dcd9e8] text-[#4a2fd0]'
                 }`}
               >
                 {de ? 'Aktualisieren' : 'Update'}
@@ -188,12 +188,12 @@ function PortalMockup({ active, locale, label }: { active: PortalFeatureKey | nu
               <RegionTitle icon={FileText}>{de ? 'Rechnungen' : 'Invoices'}</RegionTitle>
               <ul className="space-y-1.5 font-ui text-[10.5px]">
                 {['INV-2026-011', 'INV-2026-010'].map((n) => (
-                  <li key={n} className="flex items-center justify-between rounded-md bg-[#f8f9fc] px-2 py-1.5">
-                    <span className="inline-flex items-center gap-1.5 text-[#242638]">
-                      <FileText className="h-3 w-3 text-[#9a9db2]" aria-hidden="true" />
+                  <li key={n} className="flex items-center justify-between rounded-md bg-[#f4f3f8] px-2 py-1.5">
+                    <span className="inline-flex items-center gap-1.5 text-[#2b2745]">
+                      <FileText className="h-3 w-3 text-[#a8a3c2]" aria-hidden="true" />
                       {n}
                     </span>
-                    <Download className={`h-3.5 w-3.5 transition-colors duration-500 ${is('invoices') ? 'text-[#0f8fa1]' : 'text-[#9a9db2]'}`} aria-hidden="true" />
+                    <Download className={`h-3.5 w-3.5 transition-colors duration-500 ${is('invoices') ? 'text-[#4a2fd0]' : 'text-[#a8a3c2]'}`} aria-hidden="true" />
                   </li>
                 ))}
               </ul>
@@ -203,12 +203,12 @@ function PortalMockup({ active, locale, label }: { active: PortalFeatureKey | nu
               <RegionTitle icon={UserRound}>{de ? 'Konto' : 'Account'}</RegionTitle>
               <dl className="space-y-1 font-ui text-[10.5px]">
                 <div className="flex justify-between gap-2">
-                  <dt className="text-[#9a9db2]">{de ? 'Name' : 'Name'}</dt>
-                  <dd className="truncate text-[#242638]">Jamie Morgan</dd>
+                  <dt className="text-[#a8a3c2]">{de ? 'Name' : 'Name'}</dt>
+                  <dd className="truncate text-[#2b2745]">Jamie Morgan</dd>
                 </div>
                 <div className="flex justify-between gap-2">
-                  <dt className="text-[#9a9db2]">E-Mail</dt>
-                  <dd className="truncate text-[#242638]">jamie@example.com</dd>
+                  <dt className="text-[#a8a3c2]">E-Mail</dt>
+                  <dd className="truncate text-[#2b2745]">jamie@example.com</dd>
                 </div>
               </dl>
             </Region>
@@ -218,15 +218,15 @@ function PortalMockup({ active, locale, label }: { active: PortalFeatureKey | nu
 
       {/* Floating confirmation tied to the "payment" interaction */}
       <div
-        className={`absolute -left-6 bottom-16 hidden items-center gap-2 rounded-xl border border-white bg-white/95 px-3 py-2 shadow-[0_18px_36px_-16px_rgba(36,33,90,0.45)] backdrop-blur transition-all duration-500 sm:flex ${
+        className={`absolute -left-6 bottom-16 hidden items-center gap-2 rounded-xl border border-white bg-white/95 px-3 py-2 shadow-[0_18px_36px_-16px_rgba(46, 40, 102,0.45)] backdrop-blur transition-all duration-500 sm:flex ${
           is('payment') ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-2 opacity-0'
         }`}
         aria-hidden="true"
       >
-        <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#20b486]/12 text-[#12865f]">
+        <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#20b486]/12 text-[#157a55]">
           <Check className="h-3.5 w-3.5" />
         </span>
-        <span className="font-ui text-[11.5px] font-medium text-[#242638]">{de ? 'Zahlungsdaten aktualisiert' : 'Payment details updated'}</span>
+        <span className="font-ui text-[11.5px] font-medium text-[#2b2745]">{de ? 'Zahlungsdaten aktualisiert' : 'Payment details updated'}</span>
       </div>
     </div>
   );
@@ -265,11 +265,11 @@ export function PortalShowcase() {
             <p className="eyebrow">{copy.eyebrow}</p>
             <h2
               id="portal-heading"
-              className="mt-4 font-display text-[2rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#242638] md:text-[2.75rem] dark:text-ink"
+              className="mt-4 font-display text-[2rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#2b2745] md:text-[2.75rem] dark:text-ink"
             >
               {copy.heading}
             </h2>
-            <p className="mt-5 text-[1.0625rem] leading-relaxed text-[#4b4f66] md:text-lg dark:text-muted">{copy.body}</p>
+            <p className="mt-5 text-[1.0625rem] leading-relaxed text-[#4a4662] md:text-lg dark:text-muted">{copy.body}</p>
           </Reveal>
 
           <ul className="mt-8 grid grid-cols-1 gap-1.5 sm:grid-cols-2 lg:grid-cols-1">
@@ -286,23 +286,23 @@ export function PortalShowcase() {
                     onFocus={() => select(f.key)}
                     className={`group/pf flex w-full items-start gap-3 rounded-xl border px-3 py-2.5 text-left transition-all duration-300 cursor-pointer ${
                       on
-                        ? 'border-[#7657f6]/25 bg-white shadow-[0_10px_24px_-16px_rgba(36,33,90,0.45)] dark:bg-surface'
+                        ? 'border-[#5b3fe0]/25 bg-white shadow-[0_10px_24px_-16px_rgba(46, 40, 102,0.45)] dark:bg-surface'
                         : 'border-transparent hover:bg-white/60 dark:hover:bg-white/5'
                     }`}
                   >
                     <span
                       className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg transition-all duration-300 ${
-                        on ? 'bg-[image:var(--grad-button)] text-white' : 'bg-white text-[#7657f6] shadow-[0_1px_2px_rgba(16,19,41,0.06)] dark:bg-white/5 dark:text-[#b29dff]'
+                        on ? 'bg-[image:var(--grad-button)] text-white' : 'bg-white text-[#5b3fe0] shadow-[0_1px_2px_rgba(28, 24, 56,0.06)] dark:bg-white/5 dark:text-[#b29dff]'
                       }`}
                       aria-hidden="true"
                     >
                       <Icon className="h-4 w-4" />
                     </span>
                     <span className="min-w-0">
-                      <span className="block font-display text-[15px] font-semibold tracking-[-0.015em] text-[#242638] dark:text-ink">{f.title}</span>
-                      <span className="mt-0.5 block text-[13.5px] leading-snug text-[#5a5e75] dark:text-muted">{f.body}</span>
+                      <span className="block font-display text-[15px] font-semibold tracking-[-0.015em] text-[#2b2745] dark:text-ink">{f.title}</span>
+                      <span className="mt-0.5 block text-[13.5px] leading-snug text-[#5e5a73] dark:text-muted">{f.body}</span>
                     </span>
-                    {on && <span className="ml-auto mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-[#39d5e8] shadow-[0_0_0_4px_rgba(57,213,232,0.2)]" aria-hidden="true" />}
+                    {on && <span className="ml-auto mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-[#a99bff] shadow-[0_0_0_4px_rgba(169, 155, 255,0.2)]" aria-hidden="true" />}
                   </button>
                 </Reveal>
               );

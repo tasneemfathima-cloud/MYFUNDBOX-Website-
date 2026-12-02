@@ -36,7 +36,7 @@ import {
 
 export const STRATEGIC_PAGE_PATHS: readonly string[] = Object.values(STRATEGIC_PATHS);
 
-const LOGO_PLATE = 'flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-white p-1.5 ring-1 ring-[#e7e8f0]';
+const LOGO_PLATE = 'flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-white p-1.5 ring-1 ring-[#dcd9e8]';
 
 function SectionHeading({ id, title, intro }: { id: string; title: string; intro?: string }) {
   return (
@@ -73,7 +73,7 @@ function PartnerCard({
           {logoSrc ? (
             <img src={logoSrc} alt="" width={128} height={128} loading="lazy" decoding="async" className="h-full w-full object-contain" />
           ) : (
-            <span className="font-display text-[11px] font-bold tracking-tight text-[#101329]">{name}</span>
+            <span className="font-display text-[11px] font-bold tracking-tight text-[#1c1838]">{name}</span>
           )}
         </span>
         {href && <ArrowUpRight className="h-4 w-4 text-subtle transition-colors group-hover/card:text-accent" aria-hidden="true" />}
@@ -109,7 +109,7 @@ function ClosingCta() {
           <h2 id="page-cta-heading" className="font-display text-2xl font-bold tracking-[-0.03em] text-white md:text-3xl">
             {copy.ctaHeading}
           </h2>
-          <p className="mt-3 text-[15px] leading-relaxed text-[#b9bcd2]">{copy.ctaBody}</p>
+          <p className="mt-3 text-[15px] leading-relaxed text-[#c9c5dc]">{copy.ctaBody}</p>
         </div>
         <div className="flex flex-wrap gap-3 font-ui">
           <a href={APP_LINKS.signUp} className="btn-primary inline-flex items-center gap-2 px-5 py-3 text-sm">

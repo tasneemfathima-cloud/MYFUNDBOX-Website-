@@ -74,7 +74,8 @@ test('Quote-to-Cash: all eight stages in order, quote and contract are not prese
 test('homepage shows the Quote-to-Cash flow and links the new hub pages', () => {
   for (const [path, prefix] of [['/', ''], ['/de', '/de']] as const) {
     const html = render(path);
-    assert.ok(html.includes('id="qtc-heading"'));
+    // 2026-12-02 redesign: the flow is the hero's quote-to-revenue track (role="log").
+    assert.ok(html.includes('role="log"'));
     for (const p of [STRATEGIC_PATHS.quoteToCash, STRATEGIC_PATHS.paymentGateways, STRATEGIC_PATHS.accounting, STRATEGIC_PATHS.cloud, STRATEGIC_PATHS.trust]) {
       assert.ok(html.includes(`href="${prefix}${p}"`), `${path} does not link ${prefix}${p}`);
     }

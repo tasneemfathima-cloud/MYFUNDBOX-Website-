@@ -38,7 +38,7 @@ export function HomeFAQ({ faqs }: { faqs: FAQItem[] }) {
   };
 
   return (
-    <section aria-labelledby="home-faq-heading" className="bg-theme-wash relative overflow-hidden py-20 [--glow-a:85%_0%] [--glow-b:5%_100%] [--wash-bottom:#efecfe] [--wash-top:#f6f4ff] md:py-28 dark:bg-canvas">
+    <section aria-labelledby="home-faq-heading" className="bg-theme-wash relative overflow-hidden py-20 [--glow-a:85%_0%] [--glow-b:5%_100%] [--wash-bottom:#efecfe] [--wash-top:#f0eef8] md:py-28 dark:bg-canvas">
       <div className="pointer-events-none absolute inset-0" aria-hidden="true">
         <div className="grid-pattern-light absolute inset-0 opacity-40 [mask-image:radial-gradient(60%_50%_at_50%_0%,#000,transparent)]" />
       </div>
@@ -49,11 +49,11 @@ export function HomeFAQ({ faqs }: { faqs: FAQItem[] }) {
           <p className="eyebrow">{copy.eyebrow}</p>
           <h2
             id="home-faq-heading"
-            className="mt-4 font-display text-[2rem] font-bold leading-[1.08] tracking-[-0.035em] text-[#242638] [text-wrap:balance] md:text-[2.75rem] dark:text-ink"
+            className="mt-4 font-display text-[2rem] font-bold leading-[1.08] tracking-[-0.035em] text-[#2b2745] [text-wrap:balance] md:text-[2.75rem] dark:text-ink"
           >
             {copy.heading}
           </h2>
-          <p className="mx-auto mt-5 max-w-xl text-[1.0625rem] leading-relaxed text-[#4b4f66] dark:text-muted">{copy.body}</p>
+          <p className="mx-auto mt-5 max-w-xl text-[1.0625rem] leading-relaxed text-[#4a4662] dark:text-muted">{copy.body}</p>
         </Reveal>
 
         {/* Index + stage */}
@@ -77,8 +77,8 @@ export function HomeFAQ({ faqs }: { faqs: FAQItem[] }) {
                       aria-controls={panelId}
                       onClick={() => setActive(i)}
                       onKeyDown={(e) => onKeyDown(e, i)}
-                      className={`group/q relative flex w-full cursor-pointer items-center gap-5 border-t py-5 text-left outline-none transition-colors duration-300 focus-visible:ring-2 focus-visible:ring-[#9a68ff]/60 lg:pr-8 ${
-                        isOpen ? 'border-[#7657f6]/40' : 'border-[#e7e8f0] dark:border-line'
+                      className={`group/q relative flex w-full cursor-pointer items-center gap-5 border-t py-5 text-left outline-none transition-colors duration-300 focus-visible:ring-2 focus-visible:ring-[#7b63f0]/60 lg:pr-8 ${
+                        isOpen ? 'border-[#5b3fe0]/40' : 'border-[#dcd9e8] dark:border-line'
                       }`}
                     >
                       {/* Violet progress line on the active row */}
@@ -90,7 +90,7 @@ export function HomeFAQ({ faqs }: { faqs: FAQItem[] }) {
                       />
                       <span
                         className={`font-ui text-[13px] font-semibold tabular-nums tracking-[0.04em] transition-colors duration-300 ${
-                          isOpen ? 'text-[#5f43e9] dark:text-[#b29dff]' : 'text-[#a3a6ba]'
+                          isOpen ? 'text-[#4a2fd0] dark:text-[#b29dff]' : 'text-[#a3a6ba]'
                         }`}
                         aria-hidden="true"
                       >
@@ -98,14 +98,14 @@ export function HomeFAQ({ faqs }: { faqs: FAQItem[] }) {
                       </span>
                       <span
                         className={`flex-1 font-display text-[1.0625rem] font-semibold leading-snug tracking-[-0.015em] transition-colors duration-300 md:text-[1.1875rem] ${
-                          isOpen ? 'text-[#242638] dark:text-ink' : 'text-[#5a5e75] group-hover/q:text-[#242638] dark:text-muted dark:group-hover/q:text-ink'
+                          isOpen ? 'text-[#2b2745] dark:text-ink' : 'text-[#5e5a73] group-hover/q:text-[#2b2745] dark:text-muted dark:group-hover/q:text-ink'
                         }`}
                       >
                         {faq.question}
                       </span>
                       <ArrowUpRight
                         className={`h-[18px] w-[18px] shrink-0 transition-all duration-300 ${
-                          isOpen ? 'rotate-45 text-[#5f43e9] dark:text-[#b29dff]' : 'text-[#c3c5d4] group-hover/q:text-[#5f43e9]'
+                          isOpen ? 'rotate-45 text-[#4a2fd0] dark:text-[#b29dff]' : 'text-[#c3c5d4] group-hover/q:text-[#4a2fd0]'
                         }`}
                         aria-hidden="true"
                       />
@@ -118,7 +118,7 @@ export function HomeFAQ({ faqs }: { faqs: FAQItem[] }) {
                         className="relative overflow-hidden rounded-3xl p-6 text-white sm:p-8 lg:flex lg:h-full lg:flex-col lg:p-12"
                         style={{
                           background:
-                            'radial-gradient(70% 60% at 100% 0%, rgba(57,213,232,0.16) 0%, transparent 70%), radial-gradient(80% 70% at 0% 100%, rgba(118,87,246,0.35) 0%, transparent 70%), linear-gradient(160deg, #15143d 0%, #0e1128 100%)',
+                            'radial-gradient(70% 60% at 100% 0%, rgba(169, 155, 255,0.16) 0%, transparent 70%), radial-gradient(80% 70% at 0% 100%, rgba(91, 63, 224,0.35) 0%, transparent 70%), linear-gradient(160deg, #221d48 0%, #0e1128 100%)',
                         }}
                       >
                         <div className="grid-pattern pointer-events-none absolute inset-0 opacity-40" aria-hidden="true" />
@@ -131,15 +131,15 @@ export function HomeFAQ({ faqs }: { faqs: FAQItem[] }) {
                         <p className="relative hidden font-ui text-[12.5px] font-semibold uppercase tracking-[0.12em] text-[#b29dff] lg:block" aria-hidden="true">
                           {faq.question}
                         </p>
-                        <p className="relative text-[16px] leading-relaxed text-[#d9dcec] lg:mt-6 lg:text-[1.375rem] lg:leading-[1.55] lg:text-white">
+                        <p className="relative text-[16px] leading-relaxed text-[#d3cfe3] lg:mt-6 lg:text-[1.375rem] lg:leading-[1.55] lg:text-white">
                           {faq.answer}
                         </p>
                         {contactHref && (
                           <div className="relative mt-8 hidden border-t border-white/10 pt-6 lg:mt-auto lg:block">
-                            <span className="font-ui text-[14px] text-[#9195ae]">{copy.contactPrompt}</span>{' '}
+                            <span className="font-ui text-[14px] text-[#a8a3c2]">{copy.contactPrompt}</span>{' '}
                             <AppLink
                               href={localHref(contactHref)}
-                              className="inline-flex items-center gap-1.5 font-ui text-[14px] font-semibold text-[#5fe1f0] hover:text-white"
+                              className="inline-flex items-center gap-1.5 font-ui text-[14px] font-semibold text-[#c9bfff] hover:text-white"
                             >
                               {copy.contactCta}
                               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -156,9 +156,9 @@ export function HomeFAQ({ faqs }: { faqs: FAQItem[] }) {
         </Reveal>
 
         {contactHref && (
-          <p className="mt-8 text-center font-ui text-[14px] text-[#5a5e75] lg:hidden dark:text-muted">
+          <p className="mt-8 text-center font-ui text-[14px] text-[#5e5a73] lg:hidden dark:text-muted">
             {copy.contactPrompt}{' '}
-            <AppLink href={localHref(contactHref)} className="font-semibold text-[#5f43e9] underline-offset-4 hover:underline dark:text-[#b29dff]">
+            <AppLink href={localHref(contactHref)} className="font-semibold text-[#4a2fd0] underline-offset-4 hover:underline dark:text-[#b29dff]">
               {copy.contactCta}
             </AppLink>
           </p>

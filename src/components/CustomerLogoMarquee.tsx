@@ -14,10 +14,10 @@ import { CUSTOMER_LOGOS, CUSTOMER_LOGOS_COPY, type CustomerLogo } from '../data/
 function LogoTile({ c, alt }: { c: CustomerLogo; alt: string }) {
   return (
     <li
-      className={`flex h-[4.5rem] w-[11rem] shrink-0 items-center justify-center rounded-2xl border px-6 transition-[transform,box-shadow] duration-300 hover:-translate-y-0.5 sm:h-20 sm:w-[12.5rem] ${
+      className={`flex h-[4.5rem] w-[11rem] shrink-0 items-center justify-center rounded-xl border px-6 sm:h-20 sm:w-[12.5rem] ${
         c.tile === 'dark'
-          ? 'border-[#24215a] bg-[#101329] hover:shadow-[0_14px_30px_-18px_rgba(16,19,41,0.7)]'
-          : 'border-[#e7e8f0] bg-white hover:shadow-[0_14px_30px_-18px_rgba(36,33,90,0.35)]'
+          ? 'border-[#2e2866] bg-[#1c1838]'
+          : 'border-[#dcd9e8] bg-white'
       }`}
     >
       <img
@@ -40,16 +40,16 @@ export function CustomerLogoMarquee() {
   return (
     <section
       aria-labelledby="customers-heading"
-      className="bg-theme-wash relative py-14 [--glow-a:12%_0%] [--glow-b:92%_100%] [--wash-bottom:#f6f4ff] [--wash-top:#efebff] md:py-16 dark:bg-[#0c0e22]"
+      className="relative border-b border-line bg-canvas py-12 md:py-14"
     >
       <div className="container-x text-center">
         <h2
           id="customers-heading"
-          className="font-display text-[1.5rem] font-semibold tracking-[-0.025em] text-[#101329] md:text-[1.75rem] dark:text-white"
+          className="font-display text-[1.5rem] font-extrabold tracking-[-0.025em] text-ink md:text-[1.75rem]"
         >
           {copy.heading}
         </h2>
-        <p className="mx-auto mt-3 max-w-xl font-sans text-[15px] leading-relaxed text-[#777b91] md:text-base dark:text-[#9ea2bb]">
+        <p className="mx-auto mt-3 max-w-xl font-sans text-[15px] leading-relaxed text-muted md:text-base">
           {copy.body}
         </p>
       </div>
