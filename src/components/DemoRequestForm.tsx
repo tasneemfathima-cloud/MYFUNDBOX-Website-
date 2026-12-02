@@ -92,8 +92,8 @@ export function DemoRequestForm() {
                 </>
               )}
             </p>
-            <p className="text-xs font-mono text-subtle">
-              Referenz: {referenceId} · DSGVO-konforme Verarbeitung · 0% Weitergabe an Dritte
+            <p className="text-xs font-ui tabular-nums text-subtle">
+              {locale === 'de' ? 'Referenz' : 'Reference'}: {referenceId}
             </p>
             <div className="pt-2">
               <button
@@ -139,7 +139,7 @@ export function DemoRequestForm() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>
-          <label htmlFor="demo-name" className="block text-xs font-semibold text-ink uppercase tracking-wider font-ui mb-1">
+          <label htmlFor="demo-name" className="block text-xs font-semibold text-ink font-ui mb-1">
             {locale === 'de' ? 'Vollständiger Name *' : 'Full name *'}
           </label>
           <input
@@ -158,7 +158,7 @@ export function DemoRequestForm() {
         </div>
 
         <div>
-          <label htmlFor="demo-email" className="block text-xs font-semibold text-ink uppercase tracking-wider font-ui mb-1">
+          <label htmlFor="demo-email" className="block text-xs font-semibold text-ink font-ui mb-1">
             {locale === 'de' ? 'Geschäftliche E-Mail *' : 'Work email *'}
           </label>
           <input
@@ -179,7 +179,7 @@ export function DemoRequestForm() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>
-          <label htmlFor="demo-company" className="block text-xs font-semibold text-ink uppercase tracking-wider font-ui mb-1">
+          <label htmlFor="demo-company" className="block text-xs font-semibold text-ink font-ui mb-1">
             {locale === 'de' ? 'Unternehmensname *' : 'Company name *'}
           </label>
           <input
@@ -198,7 +198,7 @@ export function DemoRequestForm() {
         </div>
 
         <div>
-          <label htmlFor="demo-country" className="block text-xs font-semibold text-ink uppercase tracking-wider font-ui mb-1">
+          <label htmlFor="demo-country" className="block text-xs font-semibold text-ink font-ui mb-1">
             {locale === 'de' ? 'Land / Region *' : 'Country / Region *'}
           </label>
           <select
@@ -224,7 +224,7 @@ export function DemoRequestForm() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>
-          <label htmlFor="demo-arr" className="block text-xs font-semibold text-ink uppercase tracking-wider font-ui mb-1">
+          <label htmlFor="demo-arr" className="block text-xs font-semibold text-ink font-ui mb-1">
             {locale === 'de' ? 'Abonnentenanzahl / MRR *' : 'Subscriber volume / MRR *'}
           </label>
           <select
@@ -245,7 +245,7 @@ export function DemoRequestForm() {
         </div>
 
         <div>
-          <label htmlFor="demo-usecase" className="block text-xs font-semibold text-ink uppercase tracking-wider font-ui mb-1">
+          <label htmlFor="demo-usecase" className="block text-xs font-semibold text-ink font-ui mb-1">
             {locale === 'de' ? 'Haupt-Anwendungsfall' : 'Primary use case'}
           </label>
           <select
@@ -265,7 +265,7 @@ export function DemoRequestForm() {
       </div>
 
       <div>
-        <label htmlFor="demo-notes" className="block text-xs font-semibold text-ink uppercase tracking-wider font-ui mb-1">
+        <label htmlFor="demo-notes" className="block text-xs font-semibold text-ink font-ui mb-1">
           {locale === 'de' ? 'Zusätzliche Notizen (optional)' : 'Additional questions or requirements (optional)'}
         </label>
         <textarea
@@ -324,13 +324,12 @@ export function DemoRequestForm() {
               ? (locale === 'de' ? 'Wird gesendet...' : 'Sending request...')
               : (locale === 'de' ? 'Demo anfordern' : 'Request tailored walkthrough')}
           </span>
-          <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </button>
       </div>
 
       <div className="flex items-center justify-center gap-2 text-xs text-subtle pt-1">
         <ShieldCheck className="h-4 w-4 text-positive" aria-hidden="true" />
-        <span>Hosted in Frankfurt am Main · DSGVO-konform · 0% Datenschnitt</span>
+        <span>{locale === 'de' ? 'Daten werden in Frankfurt am Main gespeichert' : 'Data stored in Frankfurt, Germany'}</span>
       </div>
     </form>
   );

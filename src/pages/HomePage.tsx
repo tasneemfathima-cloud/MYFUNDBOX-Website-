@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, Plus } from 'lucide-react';
+import { Plus } from 'lucide-react';
 import { useRouter } from '../context/RouterContext';
 import { useLocalHref } from '../utils/navLinks';
 import { HOME_REDESIGN_COPY } from '../data/homeRedesignContent';
@@ -67,7 +67,7 @@ export function HomePage({ page }: { page: PageMetadataEntry }) {
           </div>
 
           <RevenueTrack copy={copy.track} />
-          <p className="mb-0 mt-3 text-[13px] text-subtle">{copy.track.note}</p>
+          <p className="mb-0 mt-3 max-w-[680px] text-[13px] text-subtle">{copy.track.note}</p>
         </div>
       </section>
 
@@ -95,7 +95,6 @@ export function HomePage({ page }: { page: PageMetadataEntry }) {
             <p className="mb-5 mt-0 text-muted">{copy.capabilities.body}</p>
             <AppLink href={localHref('/quote-to-cash')} className="link-arrow">
               {copy.capabilities.link}
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </AppLink>
           </div>
           <dl className="m-0 grid flex-[999_1_560px] grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-x-10">
@@ -146,7 +145,6 @@ export function HomePage({ page }: { page: PageMetadataEntry }) {
             </h2>
             <a href={integrationsIndex} className="link-arrow">
               {copy.integrations.all}
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </div>
           <div className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-x-10">
@@ -165,7 +163,7 @@ export function HomePage({ page }: { page: PageMetadataEntry }) {
               </div>
             ))}
           </div>
-          <p className="mb-0 mt-4 text-[13px] text-subtle">{copy.integrations.note}</p>
+          <p className="mb-0 mt-4 max-w-[680px] text-[13px] text-subtle">{copy.integrations.note}</p>
         </div>
       </section>
 
@@ -179,7 +177,6 @@ export function HomePage({ page }: { page: PageMetadataEntry }) {
             <p className="mb-5 mt-0 text-muted">{copy.trust.body}</p>
             <AppLink href={localHref('/security')} className="link-arrow">
               {copy.trust.link}
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </AppLink>
           </div>
           <ul className="m-0 grid flex-[999_1_560px] list-none grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-x-10 p-0">

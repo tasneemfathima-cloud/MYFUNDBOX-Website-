@@ -33,9 +33,9 @@ export function BookDemoPage({ page }: { page: PageMetadataEntry }) {
         {/* Aside Column: What happens during walkthrough */}
         <aside className="lg:col-span-5 rounded-2xl border border-line bg-surface p-6 sm:p-8 space-y-6 shadow-xs">
           <div>
-            <div className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-accent font-ui mb-2">
+            <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-accent font-ui mb-2">
               <Clock className="h-4 w-4" />
-              <span>30 Minuten Screen-Share</span>
+              <span>{locale === 'de' ? '30 Minuten Screen-Share' : '30-minute screen share'}</span>
             </div>
             <h2 className="text-xl font-display font-bold text-ink">
               {locale === 'de' ? 'Was erwartet Sie in der Produktdemo?' : 'What to expect during your walkthrough'}
@@ -44,7 +44,7 @@ export function BookDemoPage({ page }: { page: PageMetadataEntry }) {
 
           <ol className="space-y-4 text-xs sm:text-sm text-muted">
             <li className="flex items-start gap-3">
-              <span className="font-mono font-bold text-accent shrink-0 mt-0.5">01.</span>
+              <span className="font-ui tabular-nums font-bold text-accent shrink-0 mt-0.5">01.</span>
               <div>
                 <strong className="text-ink block">
                   {locale === 'de' ? 'Bestehende Zahlungs-Gateways prüfen' : 'Review your payment gateway setup'}
@@ -58,7 +58,7 @@ export function BookDemoPage({ page }: { page: PageMetadataEntry }) {
             </li>
 
             <li className="flex items-start gap-3">
-              <span className="font-mono font-bold text-accent shrink-0 mt-0.5">02.</span>
+              <span className="font-ui tabular-nums font-bold text-accent shrink-0 mt-0.5">02.</span>
               <div>
                 <strong className="text-ink block">
                   {locale === 'de' ? 'Abopläne, Checkout & Pay Links' : 'Plan configuration & hosted checkout'}
@@ -72,7 +72,7 @@ export function BookDemoPage({ page }: { page: PageMetadataEntry }) {
             </li>
 
             <li className="flex items-start gap-3">
-              <span className="font-mono font-bold text-accent shrink-0 mt-0.5">03.</span>
+              <span className="font-ui tabular-nums font-bold text-accent shrink-0 mt-0.5">03.</span>
               <div>
                 <strong className="text-ink block">
                   {locale === 'de' ? 'Smart Dunning & Umsatzrettung' : 'Smart Dunning & card retry strategy'}
@@ -86,7 +86,7 @@ export function BookDemoPage({ page }: { page: PageMetadataEntry }) {
             </li>
 
             <li className="flex items-start gap-3">
-              <span className="font-mono font-bold text-accent shrink-0 mt-0.5">04.</span>
+              <span className="font-ui tabular-nums font-bold text-accent shrink-0 mt-0.5">04.</span>
               <div>
                 <strong className="text-ink block">
                   {locale === 'de' ? 'EU-MwSt. & Buchhaltungsabgleich' : 'EU VAT & accounting sync'}
@@ -103,10 +103,10 @@ export function BookDemoPage({ page }: { page: PageMetadataEntry }) {
           <div className="border-t border-line pt-4 space-y-2 text-xs text-subtle">
             <div className="flex items-center gap-2">
               <ShieldCheck className="h-4 w-4 text-positive shrink-0" />
-              <span>Hosting: Frankfurt am Main, Deutschland (ISO 27001)</span>
+              <span>{locale === 'de' ? 'Daten werden in Frankfurt am Main gespeichert' : 'Data stored in Frankfurt, Germany'}</span>
             </div>
-            <div>DSGVO-Auftragsverarbeitungsvertrag (AVV) verfügbar</div>
-            <div>0 % Umsatzbeteiligung auf allen Tarifen</div>
+            <div>{locale === 'de' ? 'Auftragsverarbeitungsvertrag (AVV) verfügbar' : 'Data processing agreement available'}</div>
+            <div>{locale === 'de' ? 'Keine Umsatzbeteiligung in allen Tarifen' : 'No revenue share on any plan'}</div>
           </div>
         </aside>
       </div>

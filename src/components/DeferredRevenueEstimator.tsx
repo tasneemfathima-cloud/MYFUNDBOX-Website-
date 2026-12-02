@@ -69,7 +69,7 @@ export function DeferredRevenueEstimator() {
               <label htmlFor="calc-contracts" className="font-medium text-slate-800 dark:text-slate-200">
                 Active Customer Contracts
               </label>
-              <span className="font-mono tabular-nums font-semibold text-slate-900 dark:text-white">
+              <span className="font-ui tabular-nums font-semibold text-slate-900 dark:text-white">
                 {formatEUNumber(input.activeContracts, locale)}
               </span>
             </div>
@@ -90,7 +90,7 @@ export function DeferredRevenueEstimator() {
               <label htmlFor="calc-acv" className="font-medium text-slate-800 dark:text-slate-200">
                 Average Annual Contract Value (Net EUR)
               </label>
-              <span className="font-mono tabular-nums font-semibold text-slate-900 dark:text-white">
+              <span className="font-ui tabular-nums font-semibold text-slate-900 dark:text-white">
                 {formatEUR(input.averageAcvEur, locale)}
               </span>
             </div>
@@ -111,7 +111,7 @@ export function DeferredRevenueEstimator() {
               <label htmlFor="calc-annual-pct" className="font-medium text-slate-800 dark:text-slate-200">
                 Annual Prepaid Billing Share
               </label>
-              <span className="font-mono tabular-nums font-semibold text-slate-900 dark:text-white">
+              <span className="font-ui tabular-nums font-semibold text-slate-900 dark:text-white">
                 {input.annualPrepaidSharePct}%
               </span>
             </div>
@@ -139,7 +139,7 @@ export function DeferredRevenueEstimator() {
                 max={15}
                 value={input.billingSourceCount}
                 onChange={(e) => setInput((prev) => ({ ...prev, billingSourceCount: Number(e.target.value) }))}
-                className="w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 px-3 py-2 text-sm font-mono tabular-nums text-slate-900 dark:text-white"
+                className="w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 px-3 py-2 text-sm font-ui tabular-nums text-slate-900 dark:text-white"
               />
             </div>
 
@@ -154,7 +154,7 @@ export function DeferredRevenueEstimator() {
                 max={300}
                 value={input.currentManualCloseHours}
                 onChange={(e) => setInput((prev) => ({ ...prev, currentManualCloseHours: Number(e.target.value) }))}
-                className="w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 px-3 py-2 text-sm font-mono tabular-nums text-slate-900 dark:text-white"
+                className="w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 px-3 py-2 text-sm font-ui tabular-nums text-slate-900 dark:text-white"
               />
             </div>
           </div>
@@ -177,19 +177,19 @@ export function DeferredRevenueEstimator() {
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <div className="rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 p-4">
               <div className="text-xs text-slate-500 dark:text-slate-400">Total Contracted ARR</div>
-              <div className="mt-1 text-xl font-semibold font-mono tabular-nums text-slate-900 dark:text-white" data-testid="calc-total-arr">
+              <div className="mt-1 text-xl font-semibold font-ui tabular-nums text-slate-900 dark:text-white" data-testid="calc-total-arr">
                 {formatEUR(result.totalContractedArrEur, locale)}
               </div>
             </div>
             <div className="rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 p-4">
               <div className="text-xs text-slate-500 dark:text-slate-400">Month-1 Deferred Liability</div>
-              <div className="mt-1 text-xl font-semibold font-mono tabular-nums text-rose-700 dark:text-rose-400" data-testid="calc-m1-deferred">
+              <div className="mt-1 text-xl font-semibold font-ui tabular-nums text-rose-700 dark:text-rose-400" data-testid="calc-m1-deferred">
                 {formatEUR(result.endingMonth1DeferredEur, locale)}
               </div>
             </div>
             <div className="rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 p-4">
               <div className="text-xs text-slate-500 dark:text-slate-400">Est. Close Hours Saved / Mo</div>
-              <div className="mt-1 text-xl font-semibold font-mono tabular-nums text-amber-700 dark:text-amber-300" data-testid="calc-hours-saved">
+              <div className="mt-1 text-xl font-semibold font-ui tabular-nums text-amber-700 dark:text-amber-300" data-testid="calc-hours-saved">
                 ~{result.estimatedHoursSavedPerMonth} hrs ({result.estimatedAnnualHoursSaved} hrs/yr)
               </div>
             </div>
@@ -231,7 +231,7 @@ export function DeferredRevenueEstimator() {
                         title={`${row.monthLabel} Recognized: ${formatEUR(row.recognizedRevenueEur, locale)}`}
                       />
                     </div>
-                    <span className="text-[10px] font-mono text-slate-500 dark:text-slate-400">
+                    <span className="text-[10px] font-ui tabular-nums text-slate-500 dark:text-slate-400">
                       {row.monthLabel}
                     </span>
                   </div>
@@ -251,7 +251,7 @@ export function DeferredRevenueEstimator() {
                   <th className="py-2 pl-3 font-medium text-right">Ending Deferred Liability</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-slate-100 dark:divide-slate-800 font-mono tabular-nums">
+              <tbody className="divide-y divide-slate-100 dark:divide-slate-800 font-ui tabular-nums">
                 {result.schedule.filter((r) => [1, 2, 3, 6, 9, 12].includes(r.monthIndex)).map((row) => (
                   <tr key={row.monthIndex}>
                     <td className="py-2 pr-3 font-sans font-medium text-slate-900 dark:text-slate-100">Month {row.monthIndex}</td>

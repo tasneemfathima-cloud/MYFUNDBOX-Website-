@@ -1,5 +1,4 @@
 import React, { useRef, useState } from 'react';
-import { ArrowRight } from 'lucide-react';
 import type { HomeRedesignCopy, ModelKey } from '../../data/homeRedesignContent';
 import { AppLink } from '../ReusableBlocks';
 import { useLocalHref } from '../../utils/navLinks';
@@ -71,7 +70,6 @@ export function ModelTabs({ copy }: { copy: HomeRedesignCopy['models'] }) {
           <p className="mb-5 mt-0 max-w-[480px] text-muted">{current.blurb}</p>
           <AppLink href={localHref(current.href)} className="link-arrow">
             {current.link}
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </AppLink>
         </div>
         <div className="flex-[1_1_380px] rounded-[10px] border border-line px-5 pb-4 pt-2">

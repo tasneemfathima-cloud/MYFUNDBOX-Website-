@@ -57,7 +57,8 @@ export function RevenueTrack({ copy }: { copy: HomeRedesignCopy['track'] }) {
         </button>
       </div>
 
-      <ol className="m-0 grid list-none grid-cols-[repeat(auto-fit,minmax(140px,1fr))] gap-y-5 px-5 pb-2 pt-7 sm:px-6">
+      {/* Vertical timeline below lg, one row of seven from lg up (a wrapped row would break the sequence). */}
+      <ol className="m-0 grid list-none grid-cols-1 px-5 pb-2 pt-7 sm:px-6 lg:grid-cols-7">
         {copy.stops.map((s, i) => {
           const done = i < step;
           const latest = i === step - 1;
@@ -71,26 +72,26 @@ export function RevenueTrack({ copy }: { copy: HomeRedesignCopy['track'] }) {
           const color = TONE[tone];
           const last = i === total - 1;
           return (
-            <li key={s.title} className="relative pr-3">
+            <li key={s.title} className="relative pb-5 pl-9 lg:pb-0 lg:pl-0 lg:pr-3">
               {!last && (
                 <div
                   aria-hidden="true"
-                  className="absolute left-[22px] right-0 top-[9px] h-0.5 transition-colors duration-300"
+                  className="absolute bottom-0 left-[9px] top-[22px] w-0.5 transition-colors duration-300 lg:bottom-auto lg:left-[22px] lg:right-0 lg:top-[9px] lg:h-0.5 lg:w-auto"
                   style={{ background: i < step - 1 ? 'var(--mfb-ink)' : 'var(--mfb-line)' }}
                 />
               )}
               <div
                 aria-hidden="true"
-                className="relative box-border h-5 w-5 rounded-full border-2 transition-[background-color,border-color,box-shadow] duration-300 motion-reduce:transition-none"
+                className="absolute left-0 top-0 box-border h-5 w-5 rounded-full border-2 lg:relative transition-[background-color,border-color,box-shadow] duration-300 motion-reduce:transition-none"
                 style={{
                   borderColor: done ? color : 'var(--mfb-line-strong)',
                   background: done ? color : 'var(--mfb-surface)',
                   boxShadow: latest ? '0 0 0 6px rgba(91, 63, 224, 0.18)' : 'none',
                 }}
               />
-              <p className="mb-0.5 mt-3.5 font-display text-[19px] font-bold tracking-[-0.01em] text-ink">{s.title}</p>
+              <p className="mb-0.5 mt-0 font-display text-[19px] font-bold leading-5 tracking-[-0.01em] text-ink lg:mt-3.5 lg:text-[17px] xl:text-[19px]">{s.title}</p>
               <p className="m-0 text-[13px] text-subtle">{s.owner}</p>
-              <p className="mb-0 mt-2 text-[13px] font-semibold" style={{ color: done ? color : 'var(--mfb-subtle)' }}>
+              <p className="mb-0 mt-1 text-[13px] font-semibold lg:mt-2" style={{ color: done ? color : 'var(--mfb-subtle)' }}>
                 {done ? status : copy.waiting}
               </p>
             </li>

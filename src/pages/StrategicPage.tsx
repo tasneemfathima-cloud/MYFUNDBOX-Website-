@@ -103,8 +103,7 @@ function ClosingCta() {
   return (
     <section aria-labelledby="page-cta-heading" className="dark relative overflow-hidden rounded-3xl bg-midnight-strong p-8 text-ink md:p-12">
       <div className="pointer-events-none absolute inset-0 grid-pattern opacity-50" aria-hidden="true" />
-      <div className="orb orb-violet -right-16 -top-16 h-64 w-64 opacity-50" aria-hidden="true" />
-      <div className="relative flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+            <div className="relative flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
         <div className="max-w-xl">
           <h2 id="page-cta-heading" className="font-display text-2xl font-bold tracking-[-0.03em] text-white md:text-3xl">
             {copy.ctaHeading}
@@ -114,7 +113,6 @@ function ClosingCta() {
         <div className="flex flex-wrap gap-3 font-ui">
           <a href={APP_LINKS.signUp} className="btn-primary inline-flex items-center gap-2 px-5 py-3 text-sm">
             {copy.getStarted}
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </a>
           <AppLink href={localHref('/book-a-demo')} className="btn-secondary px-5 py-3 text-sm">
             {copy.bookDemo}
@@ -173,7 +171,6 @@ function PaymentGatewaysBody() {
             <p className="mt-2 text-[14px] leading-relaxed text-muted">{copy.otherBody}</p>
             <AppLink href={localHref('/contact')} className="link-arrow mt-4 inline-flex font-ui text-sm">
               {copy.otherCta}
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </AppLink>
           </div>
         </Reveal>
@@ -229,7 +226,7 @@ function AccountingBody() {
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted">{datev.body}</p>
 
-            <h3 className="mt-8 font-ui text-xs font-semibold uppercase tracking-[0.08em] text-subtle">{datev.valueHeading}</h3>
+            <h3 className="mt-8 font-ui text-xs font-semibold text-subtle">{datev.valueHeading}</h3>
             <ul className="mt-4 space-y-4">
               {datev.values.map((v) => (
                 <li key={v.title} className="flex gap-3">
@@ -246,7 +243,7 @@ function AccountingBody() {
           </div>
 
           <div className="border-t border-line bg-soft p-6 md:p-10 lg:col-span-5 lg:border-l lg:border-t-0">
-            <h3 className="font-ui text-xs font-semibold uppercase tracking-[0.08em] text-subtle">{datev.workflowHeading}</h3>
+            <h3 className="font-ui text-xs font-semibold text-subtle">{datev.workflowHeading}</h3>
             <ol className="mt-5 space-y-3">
               {datev.workflow.map((w, i) => (
                 <li key={w.title} className={`card p-4 ${w.support === 'yourTools' ? 'border-dashed' : ''}`}>
@@ -264,7 +261,6 @@ function AccountingBody() {
               <p className="mt-1.5 text-[14px] leading-relaxed text-muted">{datev.detailBody}</p>
               <AppLink href={localHref('/book-a-demo')} className="link-arrow mt-3 inline-flex font-ui text-sm">
                 {datev.detailCta}
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </AppLink>
             </div>
           </div>
@@ -334,7 +330,7 @@ function CloudBody() {
                     <td key={r} className="px-5 py-4">
                       {p.relationships.includes(r) ? (
                         <span className="inline-flex items-center gap-1.5 font-medium text-ink">
-                          <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[image:var(--grad-button)] text-white" aria-hidden="true">
+                          <span className="flex h-5 w-5 items-center justify-center rounded-full bg-violet text-white" aria-hidden="true">
                             <Check className="h-3 w-3" />
                           </span>
                           {copy.yes}
@@ -409,11 +405,9 @@ function TrustBody() {
                   <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 font-ui text-sm">
                     <AppLink href={localHref('/privacy-policy')} className="link-arrow">
                       {copy.legalPrivacy}
-                      <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </AppLink>
                     <AppLink href={localHref('/dpa')} className="link-arrow">
                       {copy.legalDpa}
-                      <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </AppLink>
                   </div>
                 )}
@@ -463,7 +457,6 @@ export function StrategicPage({ page }: { page: PageMetadataEntry }) {
           <>
             <a href={APP_LINKS.signUp} className="btn-primary inline-flex items-center gap-2 px-5 py-3 text-sm">
               {shared.getStarted}
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
             <AppLink href={localHref('/book-a-demo')} className="btn-secondary px-5 py-3 text-sm">
               {shared.bookDemo}

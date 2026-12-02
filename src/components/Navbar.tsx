@@ -132,13 +132,8 @@ function NavItemLink({
       <span className="min-w-0">
         <span className="flex items-center gap-1 text-[15px] font-semibold text-white">
           {label}
-          {external ? (
+          {external && (
             <ArrowUpRight className="h-3.5 w-3.5 text-[#a8a3c2]" aria-hidden="true" />
-          ) : (
-            <ArrowRight
-              className="h-3.5 w-3.5 -translate-x-1 text-[#c9bfff] opacity-0 transition-all duration-200 group-hover/item:translate-x-0 group-hover/item:opacity-100"
-              aria-hidden="true"
-            />
           )}
         </span>
         {!compact && <span className="mt-0.5 block text-[12.5px] leading-snug text-[#a8a3c2]">{description}</span>}
@@ -404,7 +399,6 @@ export function Navbar() {
                           </span>
                           <AppLink href={localHref('/book-a-demo')} className="link-arrow shrink-0" onClick={() => setOpenMenu(null)}>
                             {copy.nav.bookDemo}
-                            <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                           </AppLink>
                         </div>
                       )}
@@ -462,7 +456,6 @@ export function Navbar() {
           </a>
           <a href={APP_LINKS.signUp} className="btn-primary px-4 py-2 text-[15px]">
             {copy.nav.getStarted}
-            <ArrowRight className="hidden h-3.5 w-3.5 sm:block" aria-hidden="true" />
           </a>
 
           {/* Animated hamburger (mobile/tablet) */}
@@ -570,7 +563,6 @@ export function Navbar() {
                   className="flex w-full items-center justify-between py-4 font-display text-[18px] font-bold text-white"
                 >
                   {copy.nav.pricing}
-                  <ArrowRight className="h-4 w-4 text-[#a8a3c2]" aria-hidden="true" />
                 </AppLink>
               </li>
             )}
@@ -584,7 +576,6 @@ export function Navbar() {
           >
             <a href={APP_LINKS.signUp} className="btn-primary px-4 py-3 text-[15px]">
               {copy.nav.getStarted}
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>
             <a
               href={APP_LINKS.login}

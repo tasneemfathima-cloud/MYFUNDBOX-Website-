@@ -35,8 +35,7 @@ export function GenericContentPage({ page }: { page: PageMetadataEntry }) {
                 href={APP_LINKS.signUp}
                 className="btn-primary px-5 py-3 text-sm inline-flex items-center gap-2"
               >
-                <span>{locale === 'de' ? 'Kostenlos starten' : 'Start free (up to 25 subscribers)'}</span>
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                <span>{locale === 'de' ? 'Kostenlos starten' : 'Start for free'}</span>
               </a>
               <button
                 type="button"
@@ -171,7 +170,7 @@ export function GenericContentPage({ page }: { page: PageMetadataEntry }) {
             <ul className="max-w-3xl space-y-2.5 text-sm md:text-base text-muted pt-1">
               {sec.bullets.map((b) => (
                 <li key={b} className="flex gap-3">
-                  <span className="mt-[0.6rem] h-1.5 w-1.5 shrink-0 rounded-full bg-[image:var(--grad-button)]" aria-hidden="true" />
+                  <span className="mt-[0.6rem] h-1.5 w-1.5 shrink-0 rounded-full bg-violet" aria-hidden="true" />
                   <span>{b}</span>
                 </li>
               ))}

@@ -15,7 +15,7 @@ export function NotFoundPage() {
   return (
     <div className="relative mx-auto max-w-2xl px-4 py-24 text-center sm:px-6">
       <div className="pointer-events-none absolute inset-0 grid-pattern-light" aria-hidden="true" />
-      <p className="relative font-display text-7xl font-bold tracking-tight text-gradient">404</p>
+      <p className="relative font-display text-7xl font-bold tracking-tight text-accent">404</p>
       <h1 className="relative display-md mt-4 text-ink">We couldn't find that page</h1>
       <p className="mt-4 text-base leading-relaxed text-muted">
         The link may be out of date, or the page may have moved. Try one of these instead.

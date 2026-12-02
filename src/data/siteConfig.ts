@@ -574,7 +574,7 @@ export const LOCALE_UI_COPY: Record<
       integrations: 'Integrations',
       company: 'Company',
       login: 'Login',
-      getStarted: 'Get Started',
+      getStarted: 'Start for free',
       bookDemo: 'Book a Demo',
     },
     // Homepage copy now lives in src/data/homeContent.ts; these remain for other consumers.

@@ -136,7 +136,7 @@ export function ContactPage({ page }: { page: PageMetadataEntry }) {
           <form onSubmit={handleSubmit} className="space-y-4">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label htmlFor="contact-name" className="block text-xs font-semibold text-ink uppercase tracking-wider font-ui mb-1">
+                <label htmlFor="contact-name" className="block text-xs font-semibold text-ink font-ui mb-1">
                   {locale === 'de' ? 'Name *' : 'Name *'}
                 </label>
                 <input
@@ -151,7 +151,7 @@ export function ContactPage({ page }: { page: PageMetadataEntry }) {
               </div>
 
               <div>
-                <label htmlFor="contact-email" className="block text-xs font-semibold text-ink uppercase tracking-wider font-ui mb-1">
+                <label htmlFor="contact-email" className="block text-xs font-semibold text-ink font-ui mb-1">
                   {locale === 'de' ? 'E-Mail *' : 'Email *'}
                 </label>
                 <input
@@ -167,7 +167,7 @@ export function ContactPage({ page }: { page: PageMetadataEntry }) {
             </div>
 
             <div>
-              <label htmlFor="contact-topic" className="block text-xs font-semibold text-ink uppercase tracking-wider font-ui mb-1">
+              <label htmlFor="contact-topic" className="block text-xs font-semibold text-ink font-ui mb-1">
                 {locale === 'de' ? 'Thema' : 'Topic'}
               </label>
               <select
@@ -185,7 +185,7 @@ export function ContactPage({ page }: { page: PageMetadataEntry }) {
             </div>
 
             <div>
-              <label htmlFor="contact-message" className="block text-xs font-semibold text-ink uppercase tracking-wider font-ui mb-1">
+              <label htmlFor="contact-message" className="block text-xs font-semibold text-ink font-ui mb-1">
                 {locale === 'de' ? 'Ihre Nachricht *' : 'Message *'}
               </label>
               <textarea

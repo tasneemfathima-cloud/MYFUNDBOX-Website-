@@ -109,7 +109,7 @@ export function ComparePage({ page }: { page: PageMetadataEntry }) {
           <ol className="mt-5 space-y-4">
             {comp.migrationSteps.map((step, idx) => (
               <li key={step} className="flex items-start gap-3 text-sm text-muted">
-                <span className="font-mono text-xs font-semibold text-accent mt-0.5 shrink-0">
+                <span className="font-ui tabular-nums text-xs font-semibold text-accent mt-0.5 shrink-0">
                   0{idx + 1}.
                 </span>
                 <span>{step}</span>
@@ -145,7 +145,6 @@ export function ComparePage({ page }: { page: PageMetadataEntry }) {
               className="btn-primary px-4 py-2 text-xs font-semibold cursor-pointer"
             >
               <span>Book a demo</span>
-              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
             </button>
             <AppLink
               href={

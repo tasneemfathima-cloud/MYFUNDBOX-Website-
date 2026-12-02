@@ -32,12 +32,12 @@ const CHIP: Record<StageSupport, { dark: string; light: string; dot: string }> =
   native: {
     dark: 'border-[#7b63f0]/40 bg-[#5b3fe0]/20 text-[#d9d0ff]',
     light: 'border-[#5b3fe0]/25 bg-[#ece8ff] text-[#4a33c4]',
-    dot: 'bg-[image:var(--grad-button)]',
+    dot: 'bg-violet',
   },
   nativeWithProvider: {
     dark: 'border-[#7fa8ff]/35 bg-[#4a2fd0]/15 text-[#d3e0ff]',
     light: 'border-[#4a2fd0]/25 bg-[#e6eeff] text-[#2b4fb8]',
-    dot: 'bg-gradient-to-r from-[#5b3fe0] to-[#a99bff]',
+    dot: 'bg-[#5b3fe0]',
   },
   integration: {
     dark: 'border-[#a99bff]/35 bg-[#a99bff]/12 text-[#c9f6fc]',
@@ -77,7 +77,7 @@ export function SupportLegend({ tone, title }: { tone: 'dark' | 'light'; title: 
   const { locale } = useRouter();
   return (
     <div>
-      <p className={`font-ui text-[11px] font-semibold uppercase tracking-[0.08em] ${tone === 'dark' ? 'text-[#a8a3c2]' : 'text-subtle'}`}>{title}</p>
+      <p className={`font-ui text-[13px] font-semibold ${tone === 'dark' ? 'text-[#a8a3c2]' : 'text-subtle'}`}>{title}</p>
       <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2.5">
         {SUPPORT_ORDER.map((s) => (
           <li key={s} className={`flex items-center gap-2 text-[13px] ${tone === 'dark' ? 'text-[#c9c5dc]' : 'text-muted'}`}>
@@ -104,7 +104,7 @@ export function QuoteToCashSection() {
       className="dark relative overflow-hidden text-ink"
       style={{
         background:
-          'radial-gradient(45% 60% at 85% 10%, rgba(169, 155, 255,0.10) 0%, transparent 70%), radial-gradient(50% 60% at 10% 90%, rgba(91, 63, 224,0.22) 0%, transparent 70%), linear-gradient(180deg, #0c0e22 0%, #111433 100%)',
+          '#1c1838',
       }}
     >
       <div className="pointer-events-none absolute inset-0 grid-pattern opacity-40" aria-hidden="true" />
@@ -134,7 +134,7 @@ export function QuoteToCashSection() {
         <ol className="relative mt-12 grid grid-cols-2 gap-3 md:grid-cols-4 xl:grid-cols-8">
           {/* Connector rail behind the cards (wide screens only) */}
           <span
-            className="pointer-events-none absolute inset-x-6 top-[1.6rem] hidden h-px bg-gradient-to-r from-white/10 via-[#7b63f0]/60 to-[#a99bff]/50 xl:block"
+            className="pointer-events-none absolute inset-x-6 top-[1.6rem] hidden h-px bg-[#3a3560] xl:block"
             aria-hidden="true"
           />
           {stages.map((s, i) => (
@@ -151,7 +151,7 @@ export function QuoteToCashSection() {
               <span className="flex items-center justify-between gap-2">
                 <span
                   className={`flex h-6 w-6 items-center justify-center rounded-full font-ui text-[11px] font-semibold ${
-                    s.support === 'yourTools' ? 'border border-white/25 text-[#c9c5dc]' : 'bg-[image:var(--grad-button)] text-white'
+                    s.support === 'yourTools' ? 'border border-white/25 text-[#c9c5dc]' : 'bg-violet text-white'
                   }`}
                   aria-hidden="true"
                 >
@@ -197,14 +197,14 @@ export function QuoteToCashTimeline() {
         <SupportLegend tone="light" title={copy.legendTitle} />
       </div>
 
-      <ol className="relative mt-10 space-y-4 before:absolute before:bottom-6 before:left-[1.1rem] before:top-6 before:w-px before:bg-gradient-to-b before:from-[#5b3fe0]/50 before:via-[#5b3fe0]/25 before:to-[#a99bff]/40 md:before:left-[1.35rem]">
+      <ol className="relative mt-10 space-y-4 before:absolute before:bottom-6 before:left-[1.1rem] before:top-6 before:w-px before:bg-line md:before:left-[1.35rem]">
         {stages.map((s, i) => (
           <Reveal as="li" key={s.key} index={i % 4} className="relative grid grid-cols-[2.25rem_1fr] gap-4 md:grid-cols-[2.75rem_1fr] md:gap-6">
             <span
               className={`relative z-[1] mt-5 flex h-9 w-9 items-center justify-center rounded-full font-ui text-xs font-semibold md:h-11 md:w-11 md:text-sm ${
                 s.support === 'yourTools'
                   ? 'border border-dashed border-line-strong bg-canvas text-muted'
-                  : 'bg-[image:var(--grad-button)] text-white shadow-[0_8px_20px_-8px_rgba(91, 63, 224,0.7)]'
+                  : 'bg-violet text-white shadow-[0_8px_20px_-8px_rgba(91, 63, 224,0.7)]'
               }`}
               aria-hidden="true"
             >

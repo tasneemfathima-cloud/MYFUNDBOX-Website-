@@ -82,18 +82,17 @@ export function AuthorMetaLine({
   const { locale } = useRouter();
   const author = SITE_CONFIG.authors.find((a) => a.id === authorId) ?? SITE_CONFIG.authors[0];
   const labels = {
-    en: { reviewed: 'Reviewed by', updated: 'Last updated' },
+    en: { reviewed: 'Reviewed by', updated: 'Updated' },
     de: { reviewed: 'Geprüft von', updated: 'Aktualisiert am' },
   }[locale];
+  // Reviewer names are still placeholders in siteConfig ("[ADD: …]"); never show those to visitors.
+  const reviewer = author && !/\[(ADD|CONFIRM)\b/.test(author.name) ? author.name : null;
 
   return (
-    <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-subtle">
-      <span>{labels.reviewed} {author.name}</span>
-      <span aria-hidden="true">·</span>
-      <span>{author.role}</span>
-      <span aria-hidden="true">·</span>
-      <span>{labels.updated} {formatEUDate(lastUpdated, locale)}</span>
-    </div>
+    <p className="m-0 text-[13px] text-subtle">
+      {reviewer ? `${labels.reviewed} ${reviewer}. ` : ''}
+      {labels.updated} {formatEUDate(lastUpdated, locale)}
+    </p>
   );
 }
 
@@ -102,8 +101,8 @@ export function AeoDirectAnswer({ text }: { text: string }) {
 }
 
 /**
- * Dark hero band that opens every inner page. It slides under the transparent sticky
- * navbar (-mt-16) so the page starts with the brand's midnight gradient.
+ * Ink hero band that opens every inner page, directly below the ink navbar (2026-12-02 redesign).
+ * No entrance animation: the homepage's revenue track is the site's one motion moment.
  */
 export function PageHero({
   breadcrumbs,
@@ -121,23 +120,19 @@ export function PageHero({
   children?: React.ReactNode;
 }) {
   return (
-    <section className="dark relative -mt-16 overflow-hidden bg-midnight-strong pt-16 text-ink">
-      <div className="pointer-events-none absolute inset-0 grid-pattern" aria-hidden="true" />
-      <div className="orb orb-violet animate-drift -left-24 top-0 h-72 w-72 opacity-50" aria-hidden="true" />
-      <div className="orb orb-cyan animate-drift-slow right-0 bottom-0 h-64 w-64 opacity-40" aria-hidden="true" />
+    <section className="dark relative bg-canvas text-ink">
       <div className="container-x relative pb-14 pt-10 md:pb-20 md:pt-14">
         <div className="max-w-4xl">
           {breadcrumbs && breadcrumbs.length > 0 && <BreadcrumbNav items={breadcrumbs} />}
-          <h1 className="display-lg animate-rise text-ink">{title}</h1>
+          <h1 className="display-lg max-w-[22ch] text-ink">{title}</h1>
           {summary && (
-            <p className="lead animate-rise delay-1 mt-5 max-w-3xl">{summary}</p>
+            <p className="lead mt-5 max-w-[65ch]">{summary}</p>
           )}
-          {meta && <div className="animate-rise delay-2 mt-5">{meta}</div>}
-          {actions && <div className="animate-rise delay-3 mt-7 flex flex-wrap items-center gap-3 font-ui">{actions}</div>}
+          {meta && <div className="mt-5">{meta}</div>}
+          {actions && <div className="mt-7 flex flex-wrap items-center gap-3 font-ui">{actions}</div>}
           {children}
         </div>
       </div>
-      <div className="hairline-top absolute inset-x-0 bottom-0" aria-hidden="true" />
     </section>
   );
 }
@@ -153,7 +148,7 @@ export function AtAGlanceCard({ data, heading = 'MYFUNDBOX at a glance' }: { dat
         <ul className="space-y-1.5">
           {data.keyCapabilities.map((cap) => (
             <li key={cap} className="flex gap-2">
-              <span className="mt-[0.55rem] h-1.5 w-1.5 shrink-0 rounded-full bg-[image:var(--grad-button)]" aria-hidden="true" />
+              <span className="mt-[0.55rem] h-1.5 w-1.5 shrink-0 rounded-full bg-violet" aria-hidden="true" />
               <span>{cap}</span>
             </li>
           ))}
@@ -165,14 +160,14 @@ export function AtAGlanceCard({ data, heading = 'MYFUNDBOX at a glance' }: { dat
   ];
 
   return (
-    <section aria-labelledby="at-a-glance-heading" className="card card-glow p-6 md:p-9">
-      <h2 id="at-a-glance-heading" className="font-display text-lg font-semibold tracking-tight text-ink mb-6">
+    <section aria-labelledby="at-a-glance-heading" className="rounded-[14px] border border-ink bg-surface p-6 md:p-9">
+      <h2 id="at-a-glance-heading" className="font-display text-[22px] font-bold tracking-[-0.015em] text-ink mb-6">
         {heading}
       </h2>
       <dl className="grid grid-cols-1 gap-x-10 gap-y-7 text-sm md:grid-cols-2 lg:grid-cols-3">
         {items.map((it) => (
           <div key={it.label} className="border-t border-line pt-4">
-            <dt className="mb-1.5 font-ui text-xs font-semibold uppercase tracking-[0.08em] text-subtle">{it.label}</dt>
+            <dt className="mb-1.5 font-ui text-sm font-semibold text-subtle">{it.label}</dt>
             <dd className="leading-relaxed text-ink">{it.value}</dd>
           </div>
         ))}
@@ -206,8 +201,7 @@ export function FAQSection({
       className={`grid grid-cols-1 gap-10 lg:grid-cols-12 ${bare ? '' : 'border-t border-line py-14'}`}
     >
       <div className="lg:col-span-4">
-        <p className="eyebrow">FAQ</p>
-        <h2 id="faq-section-heading" className="display-md mt-3 text-ink">
+        <h2 id="faq-section-heading" className="display-md text-ink">
           {heading}
         </h2>
         <p className="mt-4 text-sm leading-relaxed text-muted">{intro}</p>
@@ -231,7 +225,7 @@ export function FAQSection({
                   <span className="leading-snug transition-colors group-hover:text-accent">{faq.question}</span>
                   <span
                     className={`relative mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border transition-all duration-300 ${
-                      isOpen ? 'rotate-45 border-transparent bg-[image:var(--grad-button)] text-white' : 'border-line-strong text-muted'
+                      isOpen ? 'rotate-45 border-transparent bg-violet text-white' : 'border-line-strong text-muted'
                     }`}
                     aria-hidden="true"
                   >

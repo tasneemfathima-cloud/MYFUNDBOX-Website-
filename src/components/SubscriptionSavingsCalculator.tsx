@@ -27,9 +27,6 @@ export function SubscriptionSavingsCalculator() {
     >
       <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 border-b border-line pb-8">
         <div className="max-w-2xl">
-          <p className="font-ui text-xs font-semibold uppercase tracking-wider text-accent">
-            {locale === 'de' ? 'Interaktiver Ersparnisrechner' : 'Interactive ROI & Savings Calculator'}
-          </p>
           <h2
             id="calculator-heading"
             className="mt-2 text-2xl sm:text-3xl font-display font-bold tracking-tight text-ink"
@@ -59,7 +56,7 @@ export function SubscriptionSavingsCalculator() {
               <label htmlFor="monthly-revenue-slider" className="text-sm font-medium text-ink">
                 {locale === 'de' ? 'Monatliches Abrechnungsvolumen (MRR)' : 'Monthly Recurring Revenue (MRR)'}
               </label>
-              <span className="font-mono text-base font-bold text-ink">
+              <span className="font-ui tabular-nums text-base font-bold text-ink">
                 {formatEUR(monthlyRevenue, locale)}
               </span>
             </div>
@@ -73,7 +70,7 @@ export function SubscriptionSavingsCalculator() {
               onChange={(e) => setMonthlyRevenue(Number(e.target.value))}
               className="w-full h-2 bg-soft rounded-lg appearance-none cursor-pointer accent-ink"
             />
-            <div className="flex justify-between text-xs text-subtle mt-1.5 font-mono">
+            <div className="flex justify-between text-xs text-subtle mt-1.5 font-ui tabular-nums">
               <span>5.000 €</span>
               <span>150.000 €</span>
               <span>300.000 €</span>
@@ -85,7 +82,7 @@ export function SubscriptionSavingsCalculator() {
               <label htmlFor="subscribers-slider" className="text-sm font-medium text-ink">
                 {locale === 'de' ? 'Aktive Abonnenten / Kunden' : 'Active paying subscribers'}
               </label>
-              <span className="font-mono text-base font-bold text-ink">
+              <span className="font-ui tabular-nums text-base font-bold text-ink">
                 {formatEUNumber(subscribers, locale)} {locale === 'de' ? 'Kunden' : 'subscribers'}
               </span>
             </div>
@@ -99,7 +96,7 @@ export function SubscriptionSavingsCalculator() {
               onChange={(e) => setSubscribers(Number(e.target.value))}
               className="w-full h-2 bg-soft rounded-lg appearance-none cursor-pointer accent-ink"
             />
-            <div className="flex justify-between text-xs text-subtle mt-1.5 font-mono">
+            <div className="flex justify-between text-xs text-subtle mt-1.5 font-ui tabular-nums">
               <span>10 (Free tier)</span>
               <span>500 (Professional)</span>
               <span>3.000+ (Advanced)</span>
@@ -116,8 +113,8 @@ export function SubscriptionSavingsCalculator() {
                 <strong className="text-ink">
                   {result.myfundboxPlanName}{' '}
                   {result.myfundboxMonthlyEur === 0
-                    ? '(0 €/Monat)'
-                    : `(${formatEUR(result.myfundboxMonthlyEur, locale)}/Monat)`}
+                    ? (locale === 'de' ? '(0 €/Monat)' : '(€0/month)')
+                    : `(${formatEUR(result.myfundboxMonthlyEur, locale)}/${locale === 'de' ? 'Monat' : 'month'})`}
                 </strong>
               </span>
             </div>
@@ -132,7 +129,7 @@ export function SubscriptionSavingsCalculator() {
         {/* Live Comparison Card */}
         <div className="lg:col-span-6 rounded-xl border border-line bg-canvas p-6 space-y-6">
           <div>
-            <span className="text-xs font-semibold uppercase tracking-wider text-muted font-ui">
+            <span className="text-xs font-semibold text-muted font-ui">
               {locale === 'de' ? 'Jährliche Ersparnis mit MYFUNDBOX' : 'Estimated annual savings with MYFUNDBOX'}
             </span>
             <div className="mt-2 flex items-baseline gap-2">
@@ -156,7 +153,7 @@ export function SubscriptionSavingsCalculator() {
                 <Check className="h-4 w-4 text-positive" aria-hidden="true" />
                 MYFUNDBOX ({result.myfundboxPlanName})
               </span>
-              <span className="font-mono font-bold text-ink">
+              <span className="font-ui tabular-nums font-bold text-ink">
                 {result.myfundboxMonthlyEur === 0
                   ? '0 €'
                   : `${formatEUR(result.myfundboxMonthlyEur, locale)} / mo`}
@@ -165,17 +162,17 @@ export function SubscriptionSavingsCalculator() {
 
             <div className="flex justify-between items-center text-sm py-1.5 border-b border-line/60 text-muted">
               <span>Stripe Billing (0,7 % Volumen)</span>
-              <span className="font-mono">{formatEUR(result.stripeBillingMonthlyEur, locale)} / mo</span>
+              <span className="font-ui tabular-nums">{formatEUR(result.stripeBillingMonthlyEur, locale)} / mo</span>
             </div>
 
             <div className="flex justify-between items-center text-sm py-1.5 border-b border-line/60 text-muted">
               <span>Recurly (249 € + 0,9 % Überhang)</span>
-              <span className="font-mono">{formatEUR(result.recurlyMonthlyEur, locale)} / mo</span>
+              <span className="font-ui tabular-nums">{formatEUR(result.recurlyMonthlyEur, locale)} / mo</span>
             </div>
 
             <div className="flex justify-between items-center text-sm py-1.5 text-muted">
               <span>Paddle (5 % + 0,50 €/Transaktion)</span>
-              <span className="font-mono">{formatEUR(result.paddleMonthlyEur, locale)} / mo</span>
+              <span className="font-ui tabular-nums">{formatEUR(result.paddleMonthlyEur, locale)} / mo</span>
             </div>
           </div>
 

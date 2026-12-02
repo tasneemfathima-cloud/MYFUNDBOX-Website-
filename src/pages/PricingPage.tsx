@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { inLocale } from '../data/legacyPageEnglish';
 import {
   Check,
   HelpCircle,
@@ -20,6 +21,7 @@ import { SubscriptionSavingsCalculator } from '../components/SubscriptionSavings
 
 export function PricingPage({ page }: { page: PageMetadataEntry }) {
   const { locale, navigate } = useRouter();
+  const l = inLocale(locale);
   const localHref = useLocalHref();
   const [annualBilling, setAnnualBilling] = useState<boolean>(true);
 
@@ -38,7 +40,7 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
         locale === 'de' ? 'Standard E-Mail-Support' : 'Standard email support',
       ],
       popular: false,
-      ctaText: locale === 'de' ? 'Kostenlos registrieren' : 'Get started free',
+      ctaText: locale === 'de' ? 'Kostenlos starten' : 'Start for free',
       ctaHref: APP_LINKS.signUp,
     },
     {
@@ -97,7 +99,7 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
         { feature: 'GoCardless (SEPA-Lastschrift)', free: '✓', pro: '✓', adv: '✓' },
         { feature: 'Mollie (iDEAL, Bancontact)', free: '✓', pro: '✓', adv: '✓' },
         { feature: 'PayPal', free: '✓', pro: '✓', adv: '✓' },
-        { feature: 'Multi-Gateway-Routing', free: '✓', pro: '✓', adv: '✓' },
+        { feature: 'Mehrere Gateways parallel', free: '✓', pro: '✓', adv: '✓' },
       ],
     },
     {
@@ -177,8 +179,8 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
               }`}
             >
               {p.popular && (
-                <span className="absolute -top-3 right-6 rounded-full bg-accent px-3 py-0.5 text-xs font-bold text-white uppercase tracking-wider font-ui">
-                  {locale === 'de' ? 'Beliebtester Tarif' : 'Most Popular'}
+                <span className="absolute -top-3 right-6 rounded-full bg-accent px-3 py-0.5 text-xs font-bold text-white font-ui">
+                  {locale === 'de' ? 'Beliebtester Tarif' : 'Most popular'}
                 </span>
               )}
 
@@ -193,10 +195,10 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
                     <span className="text-4xl font-display font-extrabold text-ink tabular-nums">
                       {price} €
                     </span>
-                    <span className="text-sm text-muted">/ Monat</span>
+                    <span className="text-sm text-muted">{locale === 'de' ? '/ Monat' : '/ month'}</span>
                   </div>
                   <div className="mt-1 text-xs font-semibold text-accent font-ui">
-                    {p.subscribers} · 0 % Umsatzprovision
+                    {p.subscribers}, {locale === 'de' ? '0 % Umsatzprovision' : 'no revenue share'}
                   </div>
                   {annualBilling && p.priceAnnual > 0 && (
                     <div className="mt-1 text-[11px] text-subtle">
@@ -208,7 +210,7 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
                 </div>
 
                 <div className="border-t border-line pt-4 space-y-2.5">
-                  <span className="text-xs font-semibold text-ink uppercase tracking-wider font-ui block">
+                  <span className="text-xs font-semibold text-ink font-ui block">
                     {locale === 'de' ? 'Enthaltene Leistungen:' : 'Included:'}
                   </span>
                   <ul className="space-y-2 text-xs sm:text-sm text-ink">
@@ -252,17 +254,14 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
           onClick={() => navigate(localHref('/book-a-demo'))}
           className="text-accent font-semibold hover:underline cursor-pointer whitespace-nowrap"
         >
-          {locale === 'de' ? 'Fragen zu den Tarifen? Demo buchen →' : 'Questions on pricing? Book a demo →'}
+          {locale === 'de' ? 'Fragen zu den Tarifen? Demo buchen' : 'Questions about pricing? Book a demo'}
         </button>
       </div>
 
       {/* Savings Calculator Section */}
       <section className="space-y-6">
         <div className="text-center max-w-2xl mx-auto">
-          <p className="font-ui text-xs font-semibold uppercase tracking-wider text-accent">
-            {locale === 'de' ? 'Ersparnis-Vergleich' : 'Transparent Cost Comparison'}
-          </p>
-          <h2 className="mt-1 text-2xl sm:text-3xl font-display font-bold text-ink">
+          <h2 className="text-2xl sm:text-3xl font-display font-bold text-ink">
             {locale === 'de' ? 'Berechnen Sie Ihre Ersparnis' : 'See how much you save with MYFUNDBOX'}
           </h2>
         </div>
@@ -296,16 +295,16 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
               {comparisonCategories.map((cat) => (
                 <React.Fragment key={cat.category}>
                   <tr className="bg-soft/70">
-                    <td colSpan={4} className="py-2.5 px-4 font-bold text-ink uppercase tracking-wider text-xs font-ui">
+                    <td colSpan={4} className="py-2.5 px-4 font-bold text-ink text-xs font-ui">
                       {cat.category}
                     </td>
                   </tr>
                   {cat.rows.map((row) => (
                     <tr key={row.feature} className="hover:bg-soft/30 transition-colors">
-                      <td className="py-3 px-4 text-ink font-medium">{row.feature}</td>
-                      <td className="py-3 px-4 text-center text-muted">{row.free}</td>
-                      <td className="py-3 px-4 text-center font-semibold text-ink bg-accent-soft/20">{row.pro}</td>
-                      <td className="py-3 px-4 text-center text-muted">{row.adv}</td>
+                      <td className="py-3 px-4 text-ink font-medium">{l(row.feature)}</td>
+                      <td className="py-3 px-4 text-center text-muted">{l(row.free)}</td>
+                      <td className="py-3 px-4 text-center font-semibold text-ink bg-accent-soft/20">{l(row.pro)}</td>
+                      <td className="py-3 px-4 text-center text-muted">{l(row.adv)}</td>
                     </tr>
                   ))}
                 </React.Fragment>
@@ -334,7 +333,7 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
         </p>
         <div className="pt-2 flex justify-center gap-3">
           <a href={APP_LINKS.signUp} className="btn-primary px-6 py-2.5 text-sm">
-            {locale === 'de' ? 'Kostenlos registrieren' : 'Get started free'}
+            {locale === 'de' ? 'Kostenlos starten' : 'Start for free'}
           </a>
           <button
             type="button"

@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { inLocale } from '../data/legacyPageEnglish';
 import {
   CreditCard,
   Layers,
@@ -26,6 +27,7 @@ import {
 
 export function ProductOverviewPage({ page }: { page: PageMetadataEntry }) {
   const { locale, navigate } = useRouter();
+  const l = inLocale(locale);
   const localHref = useLocalHref();
   const [activeModule, setActiveModule] = useState<string>('gateways');
 
@@ -144,7 +146,7 @@ export function ProductOverviewPage({ page }: { page: PageMetadataEntry }) {
             href={APP_LINKS.signUp}
             className="btn-primary px-5 py-2.5 text-sm font-semibold"
           >
-            {locale === 'de' ? 'Kostenlos starten (bis 25 Kunden)' : 'Start free (up to 25 subscribers)'}
+            {locale === 'de' ? 'Kostenlos starten' : 'Start for free'}
           </a>
           <button
             type="button"
@@ -162,10 +164,7 @@ export function ProductOverviewPage({ page }: { page: PageMetadataEntry }) {
       {/* Interactive Module Explorer */}
       <section className="space-y-8">
         <div className="border-b border-line pb-4">
-          <p className="font-ui text-xs font-semibold uppercase tracking-wider text-accent">
-            {locale === 'de' ? 'Modulübersicht' : 'Platform Architecture'}
-          </p>
-          <h2 className="mt-1 text-2xl sm:text-3xl font-display font-bold text-ink">
+          <h2 className="text-2xl sm:text-3xl font-display font-bold text-ink">
             {locale === 'de' ? 'Alle Module im Detail erkunden' : 'Explore the MYFUNDBOX module suite'}
           </h2>
         </div>
@@ -212,11 +211,11 @@ export function ProductOverviewPage({ page }: { page: PageMetadataEntry }) {
             </div>
 
             <div className="border-t border-line pt-5">
-              <h4 className="text-xs font-semibold text-ink uppercase tracking-wider font-ui mb-3">
+              <h4 className="text-xs font-semibold text-ink font-ui mb-3">
                 {locale === 'de' ? 'Leistungsmerkmale:' : 'Key Capabilities:'}
               </h4>
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-ink">
-                {currentModule.bullets.map((b) => (
+                {currentModule.bullets.map(l).map((b) => (
                   <li key={b} className="flex items-start gap-2.5">
                     <Check className="h-4 w-4 text-positive shrink-0 mt-0.5" />
                     <span>{b}</span>
@@ -227,7 +226,7 @@ export function ProductOverviewPage({ page }: { page: PageMetadataEntry }) {
 
             <div className="pt-4 border-t border-line flex flex-wrap items-center justify-between gap-4">
               <span className="text-xs text-subtle font-ui">
-                0 % Umsatzabzug · Deutsches Hosting
+                {l('0 % Umsatzabzug · Deutsches Hosting')}
               </span>
               <a
                 href={APP_LINKS.signUp}
@@ -244,7 +243,7 @@ export function ProductOverviewPage({ page }: { page: PageMetadataEntry }) {
       <section className="rounded-2xl border border-line bg-surface p-8 sm:p-10 space-y-4">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div className="space-y-2 max-w-2xl">
-            <div className="flex items-center gap-2 text-xs font-semibold text-accent uppercase tracking-wider font-ui">
+            <div className="flex items-center gap-2 text-xs font-semibold text-accent font-ui">
               <Code className="h-4 w-4" />
               <span>{locale === 'de' ? 'Entwickler & APIs' : 'Developer-First APIs'}</span>
             </div>
@@ -253,18 +252,10 @@ export function ProductOverviewPage({ page }: { page: PageMetadataEntry }) {
             </h3>
             <p className="text-sm text-muted">
               {locale === 'de'
-                ? 'Integrieren Sie Pläne, Kunden und Zahlungsereignisse direkt in Ihre Software. Ausführliche Dokumentation unter docs.myfundbox.com.'
+                ? 'Integrieren Sie Pläne, Kunden und Zahlungsereignisse direkt in Ihre Software.'
                 : 'Manage plans, trigger Pay Links, and receive real-time webhook events for successful charges, subscription renewals, and dunning alerts.'}
             </p>
           </div>
-          <a
-            href={APP_LINKS.docs}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-secondary px-5 py-2.5 text-sm shrink-0 whitespace-nowrap"
-          >
-            {locale === 'de' ? 'API-Dokumentation öffnen →' : 'View API Documentation →'}
-          </a>
         </div>
       </section>
 
@@ -287,7 +278,7 @@ export function ProductOverviewPage({ page }: { page: PageMetadataEntry }) {
         </p>
         <div className="pt-2 flex justify-center gap-3">
           <a href={APP_LINKS.signUp} className="btn-primary px-6 py-2.5 text-sm">
-            {locale === 'de' ? 'Kostenlos registrieren' : 'Get started free'}
+            {locale === 'de' ? 'Kostenlos starten' : 'Start for free'}
           </a>
           <button
             type="button"

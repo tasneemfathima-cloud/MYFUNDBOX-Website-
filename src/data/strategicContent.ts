@@ -674,7 +674,7 @@ export const SHARED_COPY: L<{ faqHeading: string; faqIntro: string; ctaHeading: 
     faqIntro: 'Short, direct answers to the questions we hear most often.',
     ctaHeading: 'See it with your own setup',
     ctaBody: 'Start free, or book a demo and we will walk through your billing, payments and accounting.',
-    getStarted: 'Get Started',
+    getStarted: 'Start for free',
     bookDemo: 'Book a Demo',
   },
   de: {
@@ -682,7 +682,7 @@ export const SHARED_COPY: L<{ faqHeading: string; faqIntro: string; ctaHeading: 
     faqIntro: 'Kurze, direkte Antworten auf die Fragen, die wir am häufigsten hören.',
     ctaHeading: 'Mit Ihrem eigenen Setup ansehen',
     ctaBody: 'Starten Sie kostenlos oder buchen Sie eine Demo, und wir gehen Abrechnung, Zahlungen und Buchhaltung mit Ihnen durch.',
-    getStarted: 'Jetzt starten',
+    getStarted: 'Kostenlos starten',
     bookDemo: 'Demo buchen',
   },
 };
