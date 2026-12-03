@@ -207,8 +207,10 @@ export function renderHeadTagsHtml(page: PageMetadataEntry, baseUrl: string): st
     .map((h) => `<link rel="alternate" hreflang="${escapeHtmlAttr(h.hreflang)}" href="${escapeHtmlAttr(h.href)}" />`)
     .join('\n    ');
 
+  const robots = page.noindex ? '<meta name="robots" content="noindex, follow" />\n    ' : '';
+
   return `
-    <link rel="canonical" href="${escapeHtmlAttr(canonical)}" />
+    ${robots}<link rel="canonical" href="${escapeHtmlAttr(canonical)}" />
     ${alternateTags}
     <meta property="og:url" content="${escapeHtmlAttr(canonical)}" />
     <meta property="og:locale" content="${escapeHtmlAttr(page.locale)}" />
@@ -222,7 +224,7 @@ export function renderHeadTagsHtml(page: PageMetadataEntry, baseUrl: string): st
 }
 
 export function generateSitemapXml(baseUrl: string): string {
-  const urls = ALL_PAGES.map((page) => {
+  const urls = ALL_PAGES.filter((page) => !page.noindex).map((page) => {
     const alternates = buildHreflangLinks(page.path, baseUrl)
       .map(
         (alt) =>
@@ -285,7 +287,7 @@ Sitemap: ${baseUrl}/sitemap.xml
 }
 
 export function generateLlmsTxt(baseUrl: string): string {
-  const coreLinks = ALL_PAGES.filter((p) => p.locale === 'en')
+  const coreLinks = ALL_PAGES.filter((p) => p.locale === 'en' && !p.noindex)
     .map((p) => `- [${p.h1}](${absolute(baseUrl, p.path)}): ${p.description}`)
     .join('\n');
 
@@ -304,7 +306,7 @@ ${coreLinks}
 }
 
 export function generateLlmsFullTxt(baseUrl: string): string {
-  const enPages = ALL_PAGES.filter((p) => p.locale === 'en');
+  const enPages = ALL_PAGES.filter((p) => p.locale === 'en' && !p.noindex);
   const pageBlocks = enPages.map((p) => generatePageMarkdown(p, baseUrl)).join('\n\n---\n\n');
 
   const compSummary = COMPETITORS.map(

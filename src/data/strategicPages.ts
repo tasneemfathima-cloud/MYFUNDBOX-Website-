@@ -210,7 +210,7 @@ const EN: PageMetadataEntry[] = [
     path: '/security',
     category: 'security',
     locale: 'en',
-    title: 'Trust & Compliance | MYFUNDBOX',
+    title: 'Security, Trust & Compliance | MYFUNDBOX',
     description:
       'Certifications, compliance practices, security features and technical capabilities at MYFUNDBOX, listed separately: EU data storage in Frankfurt, two-factor authentication and 3D Secure.',
     h1: 'Trust & compliance',
@@ -325,7 +325,7 @@ const DE: PageMetadataEntry[] = [
     ...EN[1],
     path: '/de/integrations/payment-gateways',
     locale: 'de',
-    title: 'Zahlungsanbieter-Integrationen | MYFUNDBOX',
+    title: 'Payment-Gateway-Integrationen | MYFUNDBOX',
     description:
       'Verbinden Sie Stripe, GoCardless, Mollie, PayPal, Checkout.com oder Instamojo mit MYFUNDBOX und steuern Sie Abonnements, Rechnungen und fehlgeschlagene Zahlungen an einem Ort.',
     h1: 'Zahlungsanbieter-Integrationen',
@@ -364,7 +364,7 @@ const DE: PageMetadataEntry[] = [
     ...EN[2],
     path: '/de/integrations/accounting',
     locale: 'de',
-    title: 'Buchhaltungs-Integrationen inkl. DATEV | MYFUNDBOX',
+    title: 'Accounting-Integrationen inkl. DATEV | MYFUNDBOX',
     description:
       'Verbinden Sie die Abrechnung in MYFUNDBOX mit QuickBooks, Xero, sevdesk, Lexware Office und DATEV, dazu Avalara für Steuern und Zapier für Automatisierung.',
     h1: 'Buchhaltungs-Integrationen, inklusive DATEV',
@@ -449,7 +449,7 @@ const DE: PageMetadataEntry[] = [
     ...EN[4],
     path: '/de/security',
     locale: 'de',
-    title: 'Vertrauen & Compliance | MYFUNDBOX',
+    title: 'Security, Vertrauen & Compliance | MYFUNDBOX',
     description:
       'Zertifizierungen, Compliance-Praktiken, Sicherheitsfunktionen und technische Merkmale bei MYFUNDBOX, getrennt aufgeführt: Datenspeicherung in Frankfurt, Zwei-Faktor-Authentifizierung und 3D Secure.',
     h1: 'Vertrauen & Compliance',

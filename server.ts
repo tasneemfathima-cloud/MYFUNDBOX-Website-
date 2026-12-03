@@ -157,6 +157,9 @@ async function startServer() {
       if (!isProd && vite) {
         template = fs.readFileSync(path.resolve(__dirname, 'index.html'), 'utf-8');
         template = await vite.transformIndexHtml(url, template);
+        // In dev, Vite injects CSS from JS after main.tsx runs, so SSR HTML would paint unstyled first.
+        // Link the compiled stylesheet up front; main.tsx removes it once Vite's own <style> is in place.
+        template = template.replace('</head>', '    <link rel="stylesheet" href="/src/index.css?direct" data-ssr-dev-css />\n  </head>');
         const mod = await vite.ssrLoadModule('/src/App.tsx');
         AppComponent = mod.default;
       } else {

@@ -65,6 +65,16 @@ export interface PageMetadataEntry {
   competitorData?: CompetitorProfile;
   isAltPage?: boolean;
   priority: number; // for sitemap.xml
+  /** Keep out of search results and the sitemap (robots noindex, follow). The page stays reachable. */
+  noindex?: boolean;
+}
+
+/** Longest title search results show in full; the SEO audit flags anything longer. */
+export const MAX_TITLE_LENGTH = 60;
+
+/** First candidate that fits in MAX_TITLE_LENGTH (the last one if none do). */
+function fitTitle(candidates: string[]): string {
+  return candidates.find((t) => t.length <= MAX_TITLE_LENGTH) ?? candidates[candidates.length - 1];
 }
 
 const DEFAULT_AUTHOR = SITE_CONFIG.authors[0].id;
@@ -775,7 +785,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
     path: '/solutions/memberships',
     category: 'solution',
     locale: 'en',
-    title: 'Deferred Revenue Software for Memberships & Associations | MYFUNDBOX',
+    title: 'Deferred Revenue Software for Memberships | MYFUNDBOX',
     description:
       'Prorate annual membership dues, manage deferred liability schedules, and track renewal retention under European accounting rules.',
     h1: 'Deferred revenue and retention clarity for membership organizations',
@@ -833,7 +843,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
     path: '/solutions/agencies',
     category: 'solution',
     locale: 'en',
-    title: 'Retainer & Milestone Revenue Management for Agencies | MYFUNDBOX',
+    title: 'Retainer & Milestone Revenue for Agencies | MYFUNDBOX',
     description:
       'Track recurring retainers, project milestones, and accrued unbilled revenue accurately across European agency operations.',
     h1: 'Retainer and milestone revenue tracking for modern agencies',
@@ -891,7 +901,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
     path: '/solutions/finance-teams-cfo',
     category: 'solution',
     locale: 'en',
-    title: 'Revenue Management for CFOs & Controllers | MYFUNDBOX',
+    title: 'Revenue Management for Finance Teams & CFOs | MYFUNDBOX',
     description:
       'Close the books faster, maintain audit-ready IFRS 15 & HGB trails, and unify board metrics with MYFUNDBOX.',
     h1: 'Built for European CFOs, financial controllers, and accounting teams',
@@ -1022,7 +1032,11 @@ const CORE_PAGES: PageMetadataEntry[] = [
       path: `/compare/${comp.slug}`,
       category: 'compare',
       locale: 'en',
-      title: `MYFUNDBOX vs ${comp.competitorName} (2026) | Comparison`,
+      title: fitTitle([
+        `MYFUNDBOX vs ${comp.competitorName} (2026) | Comparison`,
+        `MYFUNDBOX vs ${comp.shortName ?? comp.competitorName} (2026) | Comparison`,
+        `MYFUNDBOX vs ${comp.shortName ?? comp.competitorName} | Comparison`,
+      ]),
       description: `Neutral comparison of MYFUNDBOX vs ${comp.competitorName} on IFRS 15 revenue recognition, EU compliance, forecasting, and pricing models.`,
       h1: `MYFUNDBOX vs ${comp.competitorName}: Revenue Management Comparison`,
       aeoSummary: comp.twoSentenceSummary,
@@ -1043,7 +1057,12 @@ const CORE_PAGES: PageMetadataEntry[] = [
       path: `/alternatives/${comp.altSlug}`,
       category: 'alternatives',
       locale: 'en',
-      title: `Top ${comp.competitorName} Alternatives in Europe (2026) | MYFUNDBOX`,
+      title: fitTitle([
+        `Top ${comp.competitorName} Alternatives in Europe (2026) | MYFUNDBOX`,
+        `Top ${comp.shortName ?? comp.competitorName} Alternatives in Europe (2026) | MYFUNDBOX`,
+        `${comp.shortName ?? comp.competitorName} Alternatives in Europe (2026) | MYFUNDBOX`,
+        `${comp.shortName ?? comp.competitorName} Alternatives (2026) | MYFUNDBOX`,
+      ]),
       description: `Evaluating ${comp.competitorName} alternatives for EU revenue recognition, IFRS 15 compliance, and forecasting? Compare capabilities and migration steps.`,
       h1: `${comp.competitorName} alternatives for European revenue management`,
       aeoSummary: comp.twoSentenceSummary,
@@ -1277,7 +1296,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
     path: '/guides/how-to-calculate-deferred-revenue',
     category: 'guide',
     locale: 'en',
-    title: 'How to Calculate Deferred Revenue (Formula & Example) | MYFUNDBOX',
+    title: 'How to Calculate Deferred Revenue (with Example) | MYFUNDBOX',
     description:
       'Step-by-step deferred revenue formula, EUR journal entry example, and monthly roll-forward guide for subscription businesses.',
     h1: 'How to calculate deferred revenue for subscription contracts',
@@ -1403,7 +1422,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
     path: '/guides/revenue-forecasting-methods-subscription',
     category: 'guide',
     locale: 'en',
-    title: 'Revenue Forecasting Methods for Subscription Businesses | MYFUNDBOX',
+    title: 'Revenue Forecasting Methods for Subscriptions | MYFUNDBOX',
     description:
       'Compare bottom-up contract backlog, cohort retention, and pipeline-weighted forecasting methods for recurring-revenue CFOs.',
     h1: 'Revenue forecasting methods for subscription businesses',
@@ -1548,30 +1567,70 @@ const CORE_PAGES: PageMetadataEntry[] = [
     path: '/about',
     category: 'about',
     locale: 'en',
-    title: 'About MYFUNDBOX | EU Revenue Management Software',
+    title: 'About MYFUNDBOX | Subscription Billing from Germany',
     description:
-      'Built in Germany for European finance teams. Learn about MYFUNDBOX’s mission, leadership, and strict focus on revenue management.',
-    h1: 'Built in Germany for European financial precision',
+      'MYFUNDBOX is subscription billing software built in Germany. Learn what it does, who it is for, how it works with your payment providers and where your data is stored.',
+    h1: 'About MYFUNDBOX',
     aeoSummary:
-      'MYFUNDBOX is a German-based software company dedicated exclusively to revenue management for recurring-revenue businesses. Founded in [ADD: Founding Year], MYFUNDBOX focuses solely on helping CFOs and controllers track, recognize, forecast, and audit revenue—never competing as a payment gateway or billing tool.',
+      'MYFUNDBOX is subscription billing software built in Germany. It manages subscriptions, invoices, payments and failed-payment recovery for SaaS, AI, industrial and digital businesses, and it works with the payment providers and accounting tools those businesses already use. Customer and billing data is stored in Frankfurt.',
     breadcrumbs: [
       { label: 'Home', href: '/' },
       { label: 'About', href: '/about' },
     ],
-    lastUpdated: '2026-11-18',
+    lastUpdated: '2026-12-03',
     authorId: DEFAULT_AUTHOR,
     priority: 0.75,
     sections: [
       {
-        heading: 'Why we built a dedicated revenue layer separate from billing',
+        heading: 'What MYFUNDBOX does',
         directAnswer:
-          'Most revenue tools force finance teams to switch payment processors or replace billing systems before automating IFRS 15 accounting. We built MYFUNDBOX so European finance leaders keep their existing commercial stack while gaining a compliant revenue sub-ledger.',
+          'MYFUNDBOX takes over once a deal is agreed. It runs the subscription, sends the invoices, collects the payments through your own gateway, recovers failed payments and hands paid invoices on to your accounting.',
         bullets: [
-          `Entity: ${SITE_CONFIG.legalEntityName}`,
-          `Location: ${SITE_CONFIG.headquartersLocation}`,
-          `Founding Year: ${SITE_CONFIG.foundingYear}`,
-          `Data Residency: ${SITE_CONFIG.euDataResidency}`,
+          'Subscriptions: plans, add-ons, coupons and free trials, managed in one place.',
+          'Billing and invoicing: recurring, one-time, instalment, quantity-based and usage-based billing, with invoices sent automatically.',
+          'Payments: connect Stripe, GoCardless, Mollie, PayPal and Checkout.com, one or several, and manage them in one place.',
+          'Failed-payment recovery: failed card payments are retried automatically, and customers update their payment details in My Portal where supported.',
+          'Revenue reporting: subscription revenue reports and billing information in one view.',
+          'Accounting: paid invoices go to DATEV, Lexware Office, sevdesk, QuickBooks or Xero through an integration.',
         ],
+      },
+      {
+        heading: 'Who it is for',
+        directAnswer:
+          'MYFUNDBOX is built for businesses that bill the same customers again and again, whatever they sell. The way you price stays yours: per seat, per machine, per site or per course.',
+        bullets: [
+          'SaaS companies with per-seat plans, free trials and upgrades.',
+          'AI products sold on monthly or annual plans with team seats and add-ons.',
+          'Industrial companies billing service and equipment-as-a-service contracts per machine or per site.',
+          'Digital businesses selling courses, content and memberships through a pay link or hosted checkout.',
+        ],
+      },
+      {
+        heading: 'Why we built it',
+        directAnswer:
+          'Many billing tools ask you to move your payments to their own processor or take a share of your revenue. MYFUNDBOX does neither: you keep the payment providers you already use, and no plan takes a share of what you earn.',
+        bullets: [
+          'Keep your gateways: payments are processed by your connected provider, not by MYFUNDBOX.',
+          'No revenue share on any plan.',
+          'Start for free with up to 25 subscribers, then move to a paid plan as you grow.',
+          'Payment methods, currencies and features depend on your provider and region.',
+        ],
+      },
+      {
+        heading: 'Where your data lives',
+        directAnswer:
+          'Customer and billing data is stored in Frankfurt, Germany, so it stays in the EU. Card payments are processed by your connected payment provider.',
+        bullets: [
+          'Data stored in Frankfurt, Germany.',
+          'A data processing agreement is available for every customer.',
+          'Two-factor sign-in adds an extra check before anyone opens your account.',
+          '3D Secure cardholder authentication where your gateway and the card issuer support it.',
+        ],
+      },
+      {
+        heading: 'Talk to us',
+        directAnswer:
+          'The quickest way to see whether MYFUNDBOX fits is to bring your own plans to a 30-minute demo. We set up your pricing model with you and show how invoices, payments and recovery work for your customers.',
       },
     ],
     faqs: [],
@@ -1657,6 +1716,8 @@ const CORE_PAGES: PageMetadataEntry[] = [
     lastUpdated: '2026-11-18',
     authorId: TECH_AUTHOR,
     priority: 0.65,
+    // Release dates are still placeholders: kept out of search until a verified release history exists.
+    noindex: true,
     sections: [
       {
         heading: 'Recent platform milestones [ADD: Confirm live release dates]',
@@ -1736,6 +1797,8 @@ const CORE_PAGES: PageMetadataEntry[] = [
     lastUpdated: '2026-11-18',
     authorId: DEFAULT_AUTHOR,
     priority: 0.4,
+    // Placeholder legal text: kept out of search until counsel-approved copy replaces the [ADD] fields.
+    noindex: true,
     sections: [
       {
         heading: 'Mandatory Statutory Disclosures (§ 5 DDG)',
@@ -1769,6 +1832,8 @@ const CORE_PAGES: PageMetadataEntry[] = [
     lastUpdated: '2026-11-18',
     authorId: DEFAULT_AUTHOR,
     priority: 0.4,
+    // Placeholder legal text: kept out of search until counsel-approved copy replaces the [ADD] fields.
+    noindex: true,
     sections: [
       {
         heading: 'Controller, legal bases, and data subject rights',
@@ -1788,7 +1853,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
     path: '/terms-of-service',
     category: 'legal',
     locale: 'en',
-    title: 'Terms of Service | MYFUNDBOX',
+    title: 'Terms of Service (AGB) | MYFUNDBOX',
     description: 'Standard B2B SaaS subscription terms placeholder for MYFUNDBOX revenue management software.',
     h1: 'Terms of Service (AGB)',
     aeoSummary:
@@ -1801,6 +1866,8 @@ const CORE_PAGES: PageMetadataEntry[] = [
     lastUpdated: '2026-11-18',
     authorId: DEFAULT_AUTHOR,
     priority: 0.4,
+    // Placeholder legal text: kept out of search until counsel-approved copy replaces the [ADD] fields.
+    noindex: true,
     sections: [
       {
         heading: 'Key B2B commercial placeholders',
@@ -1820,7 +1887,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
     path: '/cookies',
     category: 'legal',
     locale: 'en',
-    title: 'Cookie Policy (GDPR & TDDDG) | MYFUNDBOX',
+    title: 'Cookies & Local Storage Policy | MYFUNDBOX',
     description: 'Transparent inventory of strictly necessary storage and optional consent-gated analytics cookies on MYFUNDBOX.',
     h1: 'Cookie Policy',
     aeoSummary:
@@ -1833,6 +1900,8 @@ const CORE_PAGES: PageMetadataEntry[] = [
     lastUpdated: '2026-11-18',
     authorId: DEFAULT_AUTHOR,
     priority: 0.4,
+    // Placeholder legal text: kept out of search until counsel-approved copy replaces the [ADD] fields.
+    noindex: true,
     sections: [
       {
         heading: 'Cookie and local storage inventory',
@@ -1867,6 +1936,8 @@ const CORE_PAGES: PageMetadataEntry[] = [
     lastUpdated: '2026-11-18',
     authorId: DEFAULT_AUTHOR,
     priority: 0.45,
+    // Placeholder legal text: kept out of search until counsel-approved copy replaces the [ADD] fields.
+    noindex: true,
     sections: [
       {
         heading: 'Standard DPA schedule & Technical and Organizational Measures (TOMs)',

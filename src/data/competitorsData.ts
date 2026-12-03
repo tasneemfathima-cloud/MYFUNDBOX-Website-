@@ -13,6 +13,8 @@ export interface CompetitorProfile {
   slug: string; // e.g. 'myfundbox-vs-chargebee-revrec'
   altSlug: string; // e.g. 'chargebee-revrec-alternatives'
   competitorName: string;
+  /** Shorter name used in page titles when the full name would make them too long. */
+  shortName?: string;
   competitorCategory: string;
   targetSegment: string;
   competitorPricingModel: string;
@@ -42,6 +44,7 @@ export const COMPETITORS: CompetitorProfile[] = [
     slug: 'myfundbox-vs-zuora',
     altSlug: 'zuora-alternatives',
     competitorName: 'Zuora (Zuora Revenue)',
+    shortName: 'Zuora',
     competitorCategory: 'Enterprise Subscription & Revenue Automation Suite',
     targetSegment: 'Upper mid-market and global public enterprises',
     competitorPricingModel: 'Custom enterprise annual contract [ADD: Verified enterprise quote range]',
@@ -359,6 +362,7 @@ export const COMPETITORS: CompetitorProfile[] = [
     slug: 'myfundbox-vs-netsuite-arm',
     altSlug: 'netsuite-arm-alternatives',
     competitorName: 'NetSuite Advanced Revenue Management (ARM)',
+    shortName: 'NetSuite ARM',
     competitorCategory: 'ERP-Embedded Revenue Recognition Module',
     targetSegment: 'Mid-market to enterprise organizations running Oracle NetSuite ERP',
     competitorPricingModel: 'Base NetSuite ERP license + ARM module license + implementation fees [Verify with Oracle NetSuite]',
