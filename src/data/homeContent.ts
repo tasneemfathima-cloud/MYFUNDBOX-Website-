@@ -479,7 +479,7 @@ export const DIFFERENTIATION_COPY: Record<
 
 /**
  * Homepage resources & insights section. Articles come from the live blog via
- * `npm run sync:blog` (see src/data/blogArticles.ts); this is only the surrounding copy.
+ * the migrated blog (content/blog/, see src/data/blogPosts.ts); this is only the surrounding copy.
  */
 export const RESOURCES_COPY: Record<
   LocaleCode,
@@ -500,7 +500,7 @@ export const RESOURCES_COPY: Record<
     heading: 'Insights to Help You Manage Revenue Better.',
     body: 'Explore practical insights, guides and resources for subscription businesses and growing companies.',
     readArticle: 'Read Article',
-    viewAll: 'View All Resources',
+    viewAll: 'View all articles',
     latest: 'Latest',
     fallbackCategory: 'Blog',
     published: 'Published',
@@ -511,7 +511,7 @@ export const RESOURCES_COPY: Record<
     heading: 'Insights für ein besseres Umsatzmanagement.',
     body: 'Entdecken Sie praxisnahe Insights, Leitfäden und Ressourcen für Abo-Unternehmen und wachsende Firmen.',
     readArticle: 'Artikel lesen',
-    viewAll: 'Alle Ressourcen ansehen',
+    viewAll: 'Alle Artikel ansehen',
     latest: 'Neu',
     fallbackCategory: 'Blog',
     published: 'Veröffentlicht',

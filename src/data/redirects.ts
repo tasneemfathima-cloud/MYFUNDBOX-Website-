@@ -24,7 +24,12 @@ export const LIVE_SITE_REDIRECTS: Readonly<Record<string, string>> = {
   '/product/revenue-reporting': '/revenue-analytics',
   '/product/revenue-forecasting': '/revenue-analytics',
   '/product/deferred-revenue-accruals': '/recurring-billing',
-  '/product/integrations-api': '/payment-management',
+  '/product/integrations-api': '/developers',
+  // Digital services retired 2026-12-03 (no longer a target segment).
+  '/solutions/digital-services': '/',
+  '/solutions/digital-businesses': '/',
+  // The placeholder /blog page was replaced by the migrated Webflow blog (2026-12-09).
+  '/blog': '/blog-myfundbox',
 };
 
 /**

@@ -1,6 +1,8 @@
 import { COMPETITORS, type CompetitorProfile } from './competitorsData';
 import { SITE_CONFIG } from './siteConfig';
 import { STRATEGIC_PAGES } from './strategicPages';
+import { FEATURE_PAGES } from './featurePages';
+import { BLOG_PAGES } from './blogPages';
 import type { LocaleCode } from '../utils/formatting';
 
 export type PageCategory =
@@ -67,6 +69,10 @@ export interface PageMetadataEntry {
   priority: number; // for sitemap.xml
   /** Keep out of search results and the sitemap (robots noindex, follow). The page stays reachable. */
   noindex?: boolean;
+  /** Blog pages: which view renders them (see src/data/blogPages.ts). */
+  blog?: { kind: 'index'; page: number } | { kind: 'post'; slug: string };
+  /** Article structured data with the real publication details (blog posts). */
+  article?: { datePublished: string; dateModified: string; authorName: string; image: string | null };
 }
 
 /** Longest title search results show in full; the SEO audit flags anything longer. */
@@ -93,14 +99,14 @@ const CORE_PAGES: PageMetadataEntry[] = [
     // 2026-12-02 redesign headline ("any gateway" narrowed to the confirmed gateways).
     h1: 'Bill any revenue model. Collect through the gateways you already use.',
     aeoSummary:
-      'MYFUNDBOX is a revenue management platform for modern businesses, including SaaS, AI, digital and industrial companies. It brings subscription management, one-time and recurring billing, quantity-based subscriptions, payments through Stripe, GoCardless, Mollie, PayPal and Checkout.com, automatic retries for failed card payments and revenue reporting into one place.',
+      'MYFUNDBOX is a revenue management platform for modern businesses, including SaaS, AI and industrial companies. It brings subscription management, one-time, recurring and usage-based billing with hybrid pricing, XRechnung and ZUGFeRD e-invoices, payments through Stripe, GoCardless, Mollie, PayPal and Checkout.com, automatic retries for failed card payments and revenue reporting into one place.',
     breadcrumbs: [{ label: 'Home', href: '/' }],
     lastUpdated: '2026-11-25',
     authorId: DEFAULT_AUTHOR,
     priority: 1.0,
     atAGlance: {
       whatItIs: 'A revenue management platform: subscriptions, recurring billing, quantity-based pricing, payments, failed-payment recovery and revenue reporting in one place.',
-      whoItIsFor: 'SaaS, AI, digital and industrial or equipment-based businesses, and the finance and revenue operations teams that run their billing.',
+      whoItIsFor: 'SaaS companies, AI startups billing subscriptions plus usage, industrial or equipment-based businesses, and the finance and revenue operations teams that run their billing.',
       keyCapabilities: [
         'Subscription management with plans, add-ons, coupons and trials',
         'One-time and recurring billing with automatic invoicing',
@@ -109,7 +115,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
       ],
       pricingModel: 'Free plan for up to 25 subscribers; paid plans billed monthly or annually. See the pricing page for current plans.',
       regionAndCompliance: 'Data stored in Frankfurt, Germany · Two-factor authentication · 3D Secure where supported by the gateway and card issuer',
-      integrations: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, QuickBooks, Xero, sevdesk, Lexware Office, Avalara, Zapier',
+      integrations: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, Avalara, Zapier',
     },
     sections: [
       {
@@ -146,7 +152,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
       {
         question: 'Which businesses is MYFUNDBOX for?',
         answer:
-          'MYFUNDBOX is built for businesses with recurring revenue: SaaS companies, AI businesses selling subscription plans, digital businesses selling courses, content or services, and industrial or equipment-based businesses that bill recurring service contracts per machine or per site.',
+          'MYFUNDBOX is built for businesses with recurring revenue: SaaS companies, AI startups that combine a subscription with usage such as tokens, API calls or GPU minutes, and industrial or equipment-based businesses that bill recurring service contracts per machine or per site.',
       },
       {
         question: 'Does MYFUNDBOX support quantity-based subscriptions?',
@@ -166,7 +172,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
       {
         question: 'Does MYFUNDBOX integrate with accounting software?',
         answer:
-          'Yes. MYFUNDBOX integrates with QuickBooks, Xero, sevdesk and Lexware Office, with Avalara for tax and with Zapier for workflow automation. Capabilities differ by integration.',
+          'Yes. MYFUNDBOX integrates with QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks and Papierkram, with Avalara for tax and with Zapier for workflow automation. Capabilities differ by integration.',
       },
     ],
   },
@@ -200,7 +206,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
         'White-labeled customer self-service portal (My Portal)',
         'European VAT ID validation and accounting sync (sevDesk, Lexware, Xero, QBO)',
       ],
-      pricingModel: 'Free tier up to 25 subscribers; Professional €199/mo; Advanced €399/mo. 0% volume cut.',
+      pricingModel: 'Free tier up to 25 subscribers; Professional €1,990 a year; Advanced €3,990 a year (20% off monthly billing). 0% volume cut.',
       regionAndCompliance: 'Frankfurt am Maln, Germany · GDPR Data Processing Agreement · 3DS2 & 2FA',
       integrations: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, QuickBooks, Xero, sevDesk, Lexware, Avalara, REST API & Webhooks',
     },
@@ -264,7 +270,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
         'Modular add-on products and discount coupons',
         'Multi-gateway routing (Stripe, GoCardless, PayPal, Mollie)',
       ],
-      pricingModel: 'Free up to 25 subscribers; Professional €199/mo; Advanced €399/mo. 0% volume fees.',
+      pricingModel: 'Free up to 25 subscribers; Professional €1,990 a year; Advanced €3,990 a year (20% off monthly billing). 0% volume fees.',
       regionAndCompliance: 'Frankfurt, Germany · GDPR compliant · 2FA & 3D Secure 2',
       integrations: 'Stripe, GoCardless, Mollie, PayPal, sevDesk, Lexware, QuickBooks, Xero, REST API & Webhooks',
     },
@@ -544,7 +550,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
         'Customer-level balance sheet tie-out for year-end audits',
       ],
       pricingModel: 'Included in core MYFUNDBOX platform [ADD: tier details]',
-      regionAndCompliance: 'IFRS 15 contract liabilities/assets · German HGB PRAP/ARAP · DATEV-ready structure',
+      regionAndCompliance: 'IFRS 15 contract liabilities/assets · German HGB PRAP/ARAP · DATEV integration coming soon',
       integrations: 'DATEV, SAP, Exact, Xero, NetSuite, Stripe Billing, Chargebee',
     },
     sections: [
@@ -587,84 +593,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
       },
     ],
   },
-  {
-    path: '/product/integrations-api',
-    category: 'product',
-    locale: 'en',
-    title: 'Revenue Management Integrations & REST API | MYFUNDBOX',
-    description:
-      'Connect billing, CRM, and European accounting tools like DATEV, SAP, Xero, Exact, Stripe Billing, and HubSpot via connectors or REST API.',
-    h1: 'Integrations and API for your existing billing, CRM, and EU accounting stack',
-    aeoSummary:
-      'MYFUNDBOX connects in read-only mode to your upstream billing and CRM tools while exporting balanced revenue journals to your European accounting or ERP system. Keep your existing payment gateways and invoicing workflows intact while unifying revenue accounting through native connectors, webhooks, and REST APIs.',
-    breadcrumbs: [
-      { label: 'Home', href: '/' },
-      { label: 'Product', href: '/product/integrations-api' },
-      { label: 'Integrations & API', href: '/product/integrations-api' },
-    ],
-    lastUpdated: '2026-11-18',
-    authorId: TECH_AUTHOR,
-    priority: 0.85,
-    atAGlance: {
-      whatItIs: 'Non-intrusive integration layer linking upstream revenue data with downstream EU accounting.',
-      whoItIsFor: 'Finance Systems Leads, Controllers, RevOps Engineers, and CTOs.',
-      keyCapabilities: [
-        'Upstream billing & payment data sync (read-only)',
-        'CRM contract & amendment ingestion',
-        'Downstream GL journal exports (DATEV, ERP, CSV)',
-        'REST API & idempotent webhooks for custom pipelines',
-      ],
-      pricingModel: 'Standard connectors included; custom API volume [ADD: tier details]',
-      regionAndCompliance: 'EU-hosted API endpoints · Encrypted transit/rest · Role-scoped API keys',
-      integrations: 'DATEV [CONFIRM], SAP [CONFIRM], Xero, Exact, NetSuite, Stripe Billing, Chargebee, HubSpot, Salesforce',
-    },
-    sections: [
-      {
-        heading: 'Which systems integrate with MYFUNDBOX?',
-        directAnswer:
-          'MYFUNDBOX bridges upstream commercial systems (where deals and invoices originate) with downstream general ledgers (where statutory books live). Integration scopes below mark items requiring confirmation against your specific tenant configuration.',
-        table: {
-          caption: 'Integration matrix by stack layer (confirm active tenant connectors during demo)',
-          headers: ['Stack Layer', 'Systems', 'Direction & Purpose', 'Status'],
-          rows: [
-            ['Accounting & ERP', 'DATEV, SAP, Exact Online, Xero, NetSuite', 'Outbound journal entries (recognized, deferred, VAT-netted)', '[CONFIRM specific connector availability]'],
-            ['Billing & Subscriptions', 'Stripe Billing, Chargebee, custom ERP invoices', 'Inbound invoices, credit notes, subscriptions, proration events', '[CONFIRM active billing sources]'],
-            ['CRM & Contracts', 'HubSpot, Salesforce', 'Inbound deal dates, contract terms, expansion amendments', '[CONFIRM CRM mapping scope]'],
-            ['Custom Data Pipeline', 'REST API, Webhooks, CSV / SFTP Batch', 'Programmatic contract & usage-invoice ingestion', '[CONFIRM OpenAPI documentation access]'],
-          ],
-        },
-      },
-    ],
-    faqs: [
-      {
-        question: 'Does MYFUNDBOX write changes back into our billing system or charge customers?',
-        answer:
-          'Never. Upstream billing integrations are strictly read-only. MYFUNDBOX never triggers charges, modifies customer payment methods, or sends invoices.',
-      },
-      {
-        question: 'How does DATEV export work for German tax advisors (Steuerberater)?',
-        answer:
-          'MYFUNDBOX structures monthly recognition, deferral, and reversal entries mapped to SKR03/SKR04-style account structures [CONFIRM exact DATEV Buchungsstapel CSV/API spec].',
-      },
-      {
-        question: 'Can we push custom enterprise contracts via REST API?',
-        answer:
-          'Yes. Custom back-office or proprietary billing systems can stream contract and invoice events into MYFUNDBOX via authenticated REST endpoints.',
-      },
-      {
-        question: 'How are duplicate events prevented?',
-        answer:
-          'Ingestion pipelines enforce idempotency keys on invoice and contract event IDs so retries never double-count recognized revenue.',
-      },
-      {
-        question: 'Can we import historical CSV data during onboarding?',
-        answer:
-          'Yes. Historical open contracts and opening deferred revenue balances can be imported via validated CSV templates.',
-      },
-    ],
-  },
-
-  // 3. SOLUTIONS PAGES (5)
+  // /product/integrations-api retired 2026-12-03: replaced by /developers (API & webhooks), see redirects.ts.
   {
     path: '/solutions/saas',
     category: 'solution',
@@ -720,64 +649,6 @@ const CORE_PAGES: PageMetadataEntry[] = [
         question: 'Can we track EUR alongside USD or GBP contracts?',
         answer:
           'Yes, multi-currency agreements convert cleanly to EUR for consolidated SaaS reporting [CONFIRM FX policy].',
-      },
-    ],
-  },
-  {
-    path: '/solutions/digital-services',
-    category: 'solution',
-    locale: 'en',
-    title: 'Revenue Management for Digital Services & Media | MYFUNDBOX',
-    description:
-      'Recognize prepaid digital subscriptions, bundle offers, and multi-country EU VAT-adjusted revenue accurately with MYFUNDBOX.',
-    h1: 'Revenue recognition and analytics for digital services and media',
-    aeoSummary:
-      'Digital publishers, software marketplaces, and media platforms rely on MYFUNDBOX to amortize prepaid annual passes, isolate cross-border EU VAT rates before recognizing revenue, and track subscriber cohort retention across European markets without touching checkout or payment processing.',
-    breadcrumbs: [
-      { label: 'Home', href: '/' },
-      { label: 'Solutions', href: '/solutions/digital-services' },
-      { label: 'Digital Services & Media', href: '/solutions/digital-services' },
-    ],
-    lastUpdated: '2026-11-18',
-    authorId: DEFAULT_AUTHOR,
-    priority: 0.8,
-    sections: [
-      {
-        heading: 'Why is EU VAT separation critical in digital media revenue reporting?',
-        directAnswer:
-          'Digital services sold across EU member states carry varying local VAT rates (OSS/MOSS). Reporting gross checkout totals as MRR distorts unit economics and violates IFRS 15; MYFUNDBOX isolates net revenue per jurisdiction automatically.',
-        bullets: [
-          'Tracks high-volume consumer and prosumer prepaid subscriptions without slowing down close.',
-          'Separates promotional discount periods and partial refunds cleanly.',
-          'Forecasts renewal cohorts by acquisition period and billing cadence.',
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: 'Does MYFUNDBOX strip varying EU VAT rates automatically?',
-        answer:
-          'Yes. Tax amounts on ingested invoices are mapped to VAT liability accounts so recognized revenue and MRR always reflect net consideration.',
-      },
-      {
-        question: 'Can it handle high-volume annual digital passes?',
-        answer:
-          'Yes. Prepaid annual subscriptions amortize automatically over 12 months with consolidated monthly GL journal summaries.',
-      },
-      {
-        question: 'Does MYFUNDBOX replace our paywall or payment gateway?',
-        answer:
-          'No. You keep your existing paywall, app store, or payment provider and feed finalized billing events into MYFUNDBOX.',
-      },
-      {
-        question: 'How are refunds and chargebacks reflected?',
-        answer:
-          'Refunds and credit notes adjust deferred liabilities or recognized periods cleanly with full audit linkage.',
-      },
-      {
-        question: 'Can media teams forecast subscription renewals?',
-        answer:
-          'Yes, cohort retention models project expected renewal revenue across monthly and annual subscriber groups.',
       },
     ],
   },
@@ -963,10 +834,10 @@ const CORE_PAGES: PageMetadataEntry[] = [
     locale: 'en',
     title: 'Pricing & Plans | MYFUNDBOX Subscription Billing',
     description:
-      'Predictable flat EUR pricing for subscription businesses. Free up to 25 subscribers, €199/mo Professional, €399/mo Advanced. Zero percentage cut of your revenue.',
+      'Predictable flat EUR pricing for subscription businesses. Free up to 25 subscribers, Professional €1,990 a year, Advanced €3,990 a year. Zero percentage cut of your revenue.',
     h1: 'Predictable flat pricing with 0% revenue cut',
     aeoSummary:
-      'MYFUNDBOX offers transparent, flat EUR pricing based on active subscriber count—never taking a percentage of your gross revenue or transaction volume. Start free with up to 25 subscribers, scale to Professional (€199/mo billed annually) or Advanced (€399/mo billed annually) with unlimited subscribers.',
+      'MYFUNDBOX offers transparent, flat EUR pricing based on active subscriber count—never taking a percentage of your gross revenue or transaction volume. Start free with up to 25 subscribers, scale to Professional (€1,990 a year) or Advanced (€3,990 a year, unlimited subscribers). Yearly billing is 20% less than paying monthly.',
     breadcrumbs: [
       { label: 'Home', href: '/' },
       { label: 'Pricing', href: '/pricing' },
@@ -984,8 +855,8 @@ const CORE_PAGES: PageMetadataEntry[] = [
           headers: ['Plan Feature', 'Free Tier', 'Professional Tier', 'Advanced Tier'],
           rows: [
             ['Active Subscribers', 'Up to 25 subscribers', 'Up to 500 subscribers', 'Unlimited subscribers'],
-            ['Annual Price (Billed Annually)', '0 € / month', '199 € / month', '399 € / month'],
-            ['Monthly Price (Billed Monthly)', '0 € / month', '249 € / month', '499 € / month'],
+            ['Yearly price (billed yearly, 20% off)', '€0', '€1,990 a year', '€3,990 a year'],
+            ['Monthly price (billed monthly)', '€0', '€207 a month', '€416 a month'],
             ['Platform Revenue Cut', '0% (Keep 100% of revenue)', '0% (Keep 100% of revenue)', '0% (Keep 100% of revenue)'],
             ['Multi-Gateway Rails', 'Stripe, GoCardless, Mollie, PayPal', 'Stripe, GoCardless, Mollie, PayPal', 'All Gateways + Checkout.com'],
             ['Hosted Checkout & Pay Links', 'Included', 'Included (+ Custom Domain)', 'Included (+ Custom Domain)'],
@@ -1016,7 +887,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
       {
         question: 'Can I cancel or switch my plan at any time?',
         answer:
-          'Yes. Monthly plans can be cancelled at any time before the next billing cycle. Annual plans include a 20% discount (2 months free) and remain active through the prepaid annual term.',
+          'Yes. Monthly plans can be cancelled at any time before the next billing cycle. Yearly plans cost 20% less than paying monthly (€1,990 instead of €2,484 for Professional) and remain active through the prepaid year.',
       },
       {
         question: 'Is there a free trial for the paid plans?',
@@ -1127,47 +998,6 @@ const CORE_PAGES: PageMetadataEntry[] = [
           'Core compliance guides include an explicit Last Updated timestamp and undergo periodic technical review.',
       },
     ],
-  },
-  {
-    path: '/blog',
-    category: 'blog',
-    locale: 'en',
-    title: 'Finance & Revenue Accounting Blog | MYFUNDBOX',
-    description:
-      'Practical articles on European SaaS close automation, IFRS 15 audits, EU VAT treatment, and CFO forecasting.',
-    h1: 'MYFUNDBOX Finance & Revenue Accounting Blog',
-    aeoSummary:
-      'Read concise, practitioner-written briefs on European recurring revenue accounting, GoBD audit readiness, DATEV journal workflows, and unifying RevOps metrics with statutory general ledgers.',
-    breadcrumbs: [
-      { label: 'Home', href: '/' },
-      { label: 'Resources', href: '/resources' },
-      { label: 'Blog', href: '/blog' },
-    ],
-    lastUpdated: '2026-11-18',
-    authorId: DEFAULT_AUTHOR,
-    priority: 0.75,
-    sections: [
-      {
-        heading: 'Why billing exports alone fail IFRS 15 and HGB audits',
-        directAnswer:
-          'Billing exports capture invoice issuance and cash settlement—not the delivery of performance obligations over time. Closing books solely from Stripe or PSP CSVs leaves controllers reconciling credit notes, VAT rates, and multi-year prepayments manually.',
-        bullets: [
-          'Separate cash collection dates from revenue start and end service dates.',
-          'Isolate VAT liabilities across EU member states before calculating MRR.',
-          'Lock historical periods to preserve audit integrity.',
-        ],
-      },
-      {
-        heading: 'Aligning German DATEV workflows with SaaS ARR reporting',
-        directAnswer:
-          'German GmbHs frequently maintain statutory books in DATEV via an external Steuerberater while investors ask for real-time ARR waterfalls. A dedicated revenue sub-ledger bridges monthly Buchungsstapel journal exports with operational cohort analytics.',
-        bullets: [
-          'Keep Steuerberater workflows consistent while automating PRAP deferred revenue schedules.',
-          'Maintain a clear tie-out between monthly P&L revenue and board ARR decks.',
-        ],
-      },
-    ],
-    faqs: [],
   },
   {
     path: '/guides/what-is-revenue-management-software',
@@ -1549,11 +1379,11 @@ const CORE_PAGES: PageMetadataEntry[] = [
         ],
       },
       {
-        heading: 'Case study slot 02: [ADD: EU Membership / Digital Services Customer Name]',
+        heading: 'Case study slot 02: [ADD: EU Membership Customer Name]',
         directAnswer:
           '[ADD: Customer profile]. Challenge: [ADD: Annual prepaid membership prorations and multi-country EU VAT separation]. Outcome: [ADD: Verified audit & reporting impact].',
         bullets: [
-          'Industry: [ADD: Digital Services / Memberships]',
+          'Industry: [ADD: Memberships]',
           'ERP Export: [ADD: e.g., Exact Online / SAP / Xero]',
           'Verified Result: [ADD: Approved metric]',
         ],
@@ -1572,7 +1402,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
       'MYFUNDBOX is subscription billing software built in Germany. Learn what it does, who it is for, how it works with your payment providers and where your data is stored.',
     h1: 'About MYFUNDBOX',
     aeoSummary:
-      'MYFUNDBOX is subscription billing software built in Germany. It manages subscriptions, invoices, payments and failed-payment recovery for SaaS, AI, industrial and digital businesses, and it works with the payment providers and accounting tools those businesses already use. Customer and billing data is stored in Frankfurt.',
+      'MYFUNDBOX is subscription billing software built in Germany. It manages subscriptions, usage-based and hybrid billing, compliant e-invoices, payments and failed-payment recovery for SaaS, AI and industrial businesses, and it works with the payment providers and accounting tools those businesses already use. Customer and billing data is stored in Frankfurt.',
     breadcrumbs: [
       { label: 'Home', href: '/' },
       { label: 'About', href: '/about' },
@@ -1588,21 +1418,24 @@ const CORE_PAGES: PageMetadataEntry[] = [
         bullets: [
           'Subscriptions: plans, add-ons, coupons and free trials, managed in one place.',
           'Billing and invoicing: recurring, one-time, instalment, quantity-based and usage-based billing, with invoices sent automatically.',
+          'Hybrid pricing: base fees with included usage, overage, and tiered or volume prices.',
+          'Compliant e-invoices: XRechnung and ZUGFeRD, with the right EU VAT rate, reverse charge and VAT IDs on every invoice.',
           'Payments: connect Stripe, GoCardless, Mollie, PayPal and Checkout.com, one or several, and manage them in one place.',
           'Failed-payment recovery: failed card payments are retried automatically, and customers update their payment details in My Portal where supported.',
           'Revenue reporting: subscription revenue reports and billing information in one view.',
-          'Accounting: paid invoices go to DATEV, Lexware Office, sevdesk, QuickBooks or Xero through an integration.',
+          'Accounting: paid invoices go to Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks or Papierkram through an integration. DATEV is coming soon.',
+          'CRM: customer and billing data syncs with Salesforce.',
+          'API and webhooks: connect billing to your own product. Documentation on request.',
         ],
       },
       {
         heading: 'Who it is for',
         directAnswer:
-          'MYFUNDBOX is built for businesses that bill the same customers again and again, whatever they sell. The way you price stays yours: per seat, per machine, per site or per course.',
+          'MYFUNDBOX is built for businesses that bill the same customers again and again, whatever they sell. The way you price stays yours: per seat, per token, per machine or per site.',
         bullets: [
           'SaaS companies with per-seat plans, free trials and upgrades.',
-          'AI products sold on monthly or annual plans with team seats and add-ons.',
+          'AI startups that combine a subscription with usage: tokens, API calls or GPU minutes, with included usage, overage and tiered prices.',
           'Industrial companies billing service and equipment-as-a-service contracts per machine or per site.',
-          'Digital businesses selling courses, content and memberships through a pay link or hosted checkout.',
         ],
       },
       {
@@ -1969,11 +1802,11 @@ const LOCALIZED_HOME_PAGES: PageMetadataEntry[] = [
       'Abonnements, wiederkehrende Abrechnung, mengenbasierte Preise, Zahlungen und Umsatz-Reporting auf einer Plattform. Mit Stripe, GoCardless, Mollie, PayPal und Checkout.com.',
     h1: 'Jedes Umsatzmodell abrechnen. Über die Zahlungsanbieter kassieren, die Sie schon nutzen.',
     aeoSummary:
-      'MYFUNDBOX ist eine Revenue-Management-Plattform für moderne Unternehmen, darunter SaaS-, KI-, digitale und Industrieunternehmen. Sie vereint Abo-Verwaltung, einmalige und wiederkehrende Abrechnung, mengenbasierte Abonnements, Zahlungen über Stripe, GoCardless, Mollie, PayPal und Checkout.com, die automatische Wiederholung fehlgeschlagener Kartenzahlungen und Umsatz-Reporting an einem Ort.',
+      'MYFUNDBOX ist eine Revenue-Management-Plattform für moderne Unternehmen, darunter SaaS-, KI- und Industrieunternehmen. Sie vereint Abo-Verwaltung, einmalige, wiederkehrende und nutzungsbasierte Abrechnung mit hybriden Preisen, E-Rechnungen als XRechnung und ZUGFeRD, Zahlungen über Stripe, GoCardless, Mollie, PayPal und Checkout.com, die automatische Wiederholung fehlgeschlagener Kartenzahlungen und Umsatz-Reporting an einem Ort.',
     breadcrumbs: [{ label: 'Startseite', href: '/de' }],
     atAGlance: {
       whatItIs: 'Eine Revenue-Management-Plattform: Abonnements, wiederkehrende Abrechnung, mengenbasierte Preise, Zahlungen, Zahlungswiederherstellung und Umsatz-Reporting an einem Ort.',
-      whoItIsFor: 'SaaS-, KI-, digitale sowie Industrie- und Anlagenunternehmen und die Finanz- und Revenue-Operations-Teams, die ihre Abrechnung steuern.',
+      whoItIsFor: 'SaaS-Unternehmen, KI-Startups mit Abo plus Nutzung, Industrie- und Anlagenunternehmen und die Finanz- und Revenue-Operations-Teams, die ihre Abrechnung steuern.',
       keyCapabilities: [
         'Abo-Verwaltung mit Tarifen, Add-ons, Gutscheinen und Testphasen',
         'Einmalige und wiederkehrende Abrechnung mit automatischen Rechnungen',
@@ -1982,7 +1815,7 @@ const LOCALIZED_HOME_PAGES: PageMetadataEntry[] = [
       ],
       pricingModel: 'Kostenloser Tarif für bis zu 25 Abonnenten; kostenpflichtige Tarife monatlich oder jährlich. Aktuelle Tarife auf der Preisseite.',
       regionAndCompliance: 'Datenspeicherung in Frankfurt · Zwei-Faktor-Authentifizierung · 3D Secure, sofern von Zahlungsanbieter und kartenausgebender Bank unterstützt',
-      integrations: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, QuickBooks, Xero, sevdesk, Lexware Office, Avalara, Zapier',
+      integrations: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, Avalara, Zapier',
     },
     sections: [
       {
@@ -2016,7 +1849,7 @@ const LOCALIZED_HOME_PAGES: PageMetadataEntry[] = [
       {
         question: 'Für welche Unternehmen ist MYFUNDBOX gedacht?',
         answer:
-          'MYFUNDBOX ist für Unternehmen mit wiederkehrenden Umsätzen gebaut: SaaS-Unternehmen, KI-Unternehmen mit Abo-Tarifen, digitale Unternehmen mit Kursen, Inhalten oder Services sowie Industrie- und Anlagenunternehmen, die Serviceverträge pro Maschine oder Standort abrechnen.',
+          'MYFUNDBOX ist für Unternehmen mit wiederkehrenden Umsätzen gebaut: SaaS-Unternehmen, KI-Startups, die ein Abo mit Nutzung wie Tokens, API-Aufrufen oder GPU-Minuten kombinieren, sowie Industrie- und Anlagenunternehmen, die Serviceverträge pro Maschine oder Standort abrechnen.',
       },
       {
         question: 'Unterstützt MYFUNDBOX mengenbasierte Abonnements?',
@@ -2036,13 +1869,13 @@ const LOCALIZED_HOME_PAGES: PageMetadataEntry[] = [
       {
         question: 'Lässt sich MYFUNDBOX mit Buchhaltungssoftware verbinden?',
         answer:
-          'Ja. MYFUNDBOX lässt sich mit QuickBooks, Xero, sevdesk und Lexware Office verbinden, mit Avalara für Steuern und mit Zapier für Workflow-Automatisierung. Die Funktionen unterscheiden sich je nach Integration.',
+          'Ja. MYFUNDBOX lässt sich mit QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks und Papierkram verbinden, mit Avalara für Steuern und mit Zapier für Workflow-Automatisierung. Die Funktionen unterscheiden sich je nach Integration.',
       },
     ],
   },
 ];
 
-export const ALL_PAGES: PageMetadataEntry[] = [...CORE_PAGES, ...LOCALIZED_HOME_PAGES, ...STRATEGIC_PAGES];
+export const ALL_PAGES: PageMetadataEntry[] = [...CORE_PAGES, ...LOCALIZED_HOME_PAGES, ...STRATEGIC_PAGES, ...FEATURE_PAGES, ...BLOG_PAGES];
 
 const PAGES_BY_PATH = new Map(ALL_PAGES.map((p) => [p.path, p]));
 

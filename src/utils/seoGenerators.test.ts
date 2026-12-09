@@ -34,7 +34,7 @@ test('English lives at the root; no page path uses a legacy /en, /fr or /es pref
   assert.equal(home.locale, 'en');
   for (const page of ALL_PAGES) {
     assert.doesNotMatch(page.path, /^\/(en|fr|es)(\/|$)/, `Legacy prefix on ${page.path}`);
-    if (page.path.startsWith('/de')) assert.equal(page.locale, 'de', `${page.path} should be German`);
+    if (/^\/de(\/|$)/.test(page.path)) assert.equal(page.locale, 'de', `${page.path} should be German`);
     else assert.equal(page.locale, 'en', `${page.path} should be English`);
   }
 });
@@ -122,7 +122,9 @@ test('structured data, robots.txt and llms files never publish placeholders or i
   // The product-facts header (legacy inner pages listed under "Key Pages" are rebuilt in later phases).
   const facts = generateLlmsTxt(BASE).split('## Key Pages')[0];
   assert.ok(facts.includes('quantity-based subscriptions'));
-  assert.doesNotMatch(facts, /docs\.myfundbox\.com|DATEV|XRechnung|ZUGFeRD|usage-based|\[(ADD|CONFIRM)/i);
+  // XRechnung, ZUGFeRD, usage-based billing and the API were confirmed on 2026-12-03; DATEV only as coming soon.
+  assert.doesNotMatch(facts, /docs\.myfundbox\.com|prepaid credit|\[(ADD|CONFIRM)/i);
+  for (const line of facts.split('\n').filter((l) => /DATEV/.test(l))) assert.match(line, /DATEV coming soon/);
 });
 
 test('every page has a social share image and the Organization carries the official logo', () => {

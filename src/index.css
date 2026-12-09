@@ -937,3 +937,70 @@ html:not(.reveal-ready) .chart-bar { transform: none; }
   .marquee-track { animation: none !important; }
   .marquee-duplicate { display: none; }
 }
+
+/* ---------- Blog post body (Markdown rendered by scripts/build-blog.ts) ---------- */
+.blog-prose {
+  color: var(--color-muted);
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+.blog-prose > * + * { margin-top: 1.25em; }
+.blog-prose h2,
+.blog-prose h3,
+.blog-prose h4,
+.blog-prose h5,
+.blog-prose h6 {
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+.blog-prose h2 { font-size: 1.625rem; margin-top: 2.2em; }
+.blog-prose h3 { font-size: 1.3125rem; margin-top: 1.9em; }
+.blog-prose h4,
+.blog-prose h5,
+.blog-prose h6 { font-size: 1.125rem; margin-top: 1.6em; }
+.blog-prose h2 + *,
+.blog-prose h3 + *,
+.blog-prose h4 + * { margin-top: 0.75em; }
+.blog-prose strong { color: var(--color-ink); font-weight: 600; }
+.blog-prose a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.blog-prose a:hover { color: var(--color-accent-hover); }
+.blog-prose ul,
+.blog-prose ol { padding-left: 1.4em; }
+.blog-prose ul { list-style: disc; }
+.blog-prose ol { list-style: decimal; }
+.blog-prose li + li { margin-top: 0.45em; }
+.blog-prose li::marker { color: var(--color-subtle); }
+.blog-prose img {
+  border: 1px solid var(--color-line);
+  border-radius: 1rem;
+  height: auto;
+  max-width: 100%;
+}
+/* An image paragraph followed by its italic caption line. */
+.blog-prose p:has(> img:only-child) + p > em:only-child {
+  color: var(--color-subtle);
+  display: block;
+  font-size: 0.875rem;
+  margin-top: -0.5em;
+  text-align: center;
+}
+.blog-prose blockquote {
+  border-left: 3px solid var(--color-violet);
+  color: var(--color-ink);
+  padding-left: 1.1em;
+}
+.blog-prose hr { border-color: var(--color-line); margin: 2.5em 0; }
+.blog-prose table { border-collapse: collapse; display: block; overflow-x: auto; width: 100%; font-size: 0.9375rem; }
+.blog-prose th,
+.blog-prose td { border: 1px solid var(--color-line); padding: 0.55em 0.8em; text-align: left; }
+.blog-prose th { background: var(--color-soft); color: var(--color-ink); }
+.blog-prose code { background: var(--color-soft); border-radius: 0.3rem; font-size: 0.9em; padding: 0.1em 0.35em; }

@@ -76,14 +76,14 @@ test('redesign: business model tabs are an accessible tab set with sample pricin
     const start = html.indexOf('aria-labelledby="models-heading"');
     const section = html.slice(start, html.indexOf('</section>', start));
     assert.ok(section.includes('role="tablist"'));
-    assert.equal((section.match(/role="tab"/g) ?? []).length, 4, `${path}: four tabs`);
+    assert.equal((section.match(/role="tab"/g) ?? []).length, 3, `${path}: three tabs (Digital removed 2026-12-03)`);
     assert.equal((section.match(/aria-selected="true"/g) ?? []).length, 1, `${path}: one selected tab`);
     assert.ok(section.includes('role="tabpanel"'));
     assert.match(textOf(section), /Sample pricing|Beispielpreise/, `${path}: prices are labelled as samples`);
   }
 });
 
-test('redesign: no developer / API band until an API reference is published', () => {
+test('redesign: API is mentioned without a public reference or endpoints (docs on request)', () => {
   for (const path of ['/', '/de']) {
     const text = textOf(render(path));
     assert.doesNotMatch(text, /\/v1\/|billing API|API docs|Billing-API/i, `${path} mentions an API`);

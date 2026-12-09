@@ -135,7 +135,7 @@ export const QTC_STAGES: L<QtcStage[]> = {
       support: 'integration',
       title: 'Accounting',
       short: 'Into your books',
-      body: 'Billing data reaches your accounting through integrations with QuickBooks, Xero, sevdesk, Lexware Office and DATEV.',
+      body: 'Billing data reaches your accounting through integrations with QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks and Papierkram. DATEV is coming soon.',
       scope: 'What is transferred differs by integration. We show it for your setup in a demo.',
     },
   ],
@@ -198,7 +198,7 @@ export const QTC_STAGES: L<QtcStage[]> = {
       support: 'integration',
       title: 'Buchhaltung',
       short: 'In Ihre Bücher',
-      body: 'Abrechnungsdaten gelangen über Integrationen mit QuickBooks, Xero, sevdesk, Lexware Office und DATEV in Ihre Buchhaltung.',
+      body: 'Abrechnungsdaten gelangen über Integrationen mit QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks und Papierkram in Ihre Buchhaltung. DATEV folgt demnächst.',
       scope: 'Was übertragen wird, unterscheidet sich je Integration. Wir zeigen es für Ihr Setup in einer Demo.',
     },
   ],
@@ -320,11 +320,11 @@ export const GATEWAYS_COPY: L<{
 /* Accounting & DATEV                                                                          */
 /* ------------------------------------------------------------------------------------------ */
 
-export const ACCOUNTING_SLUGS: LiveIntegrationSlug[] = ['quickbooks', 'xero', 'sevdesk', 'lexware-office'];
+export const ACCOUNTING_SLUGS: LiveIntegrationSlug[] = ['quickbooks', 'xero', 'sevdesk', 'lexware-office', 'zoho-books', 'freshbooks', 'papierkram'];
 export const TAX_AUTOMATION_SLUGS: LiveIntegrationSlug[] = ['avalara', 'zapier'];
 
 /**
- * DATEV: admin-confirmed (brief), no export sample or demo yet. The copy names DATEV and its
+ * DATEV: COMING SOON (MYFUNDBOX team, 2026-12-03). Every mention says so. The copy names DATEV and its
  * business value only. It must NOT state a file format, an export/API/sync method, what data
  * is transferred, or an official DATEV partnership until the product team provides evidence.
  */
@@ -342,43 +342,43 @@ export const DATEV_COPY: L<{
 }> = {
   en: {
     eyebrow: 'DATEV',
-    heading: 'Billing in MYFUNDBOX, accounting with DATEV.',
-    body: 'Many businesses in Germany keep their books with a tax adviser who works in DATEV. MYFUNDBOX includes DATEV in its accounting integrations, so your subscription billing fits the accounting process you already have.',
-    valueHeading: 'Why it matters',
+    heading: 'DATEV integration: coming soon.',
+    body: 'Many businesses in Germany keep their books with a tax adviser who works in DATEV. A DATEV integration for MYFUNDBOX is coming soon, so your subscription billing will fit the accounting process you already have. Until then, paid invoices go to Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks or Papierkram.',
+    valueHeading: 'What it will mean for you',
     values: [
       { title: 'Keep your tax adviser’s process', body: 'Your adviser keeps working in DATEV. You keep billing in MYFUNDBOX.' },
       { title: 'Less re-typing', body: 'Billing data does not have to be copied into accounting by hand.' },
       { title: 'One source for billing', body: 'Subscriptions, invoices and payments stay in one system before they reach your books.' },
     ],
-    workflowHeading: 'How the work is split',
+    workflowHeading: 'How the work will be split',
     workflow: [
       { title: 'Bill in MYFUNDBOX', body: 'Subscriptions, invoices and payment follow-up.', support: 'native' },
-      { title: 'Hand over to accounting', body: 'Through the DATEV integration.', support: 'integration' },
+      { title: 'Hand over to accounting', body: 'Through the DATEV integration, coming soon.', support: 'integration' },
       { title: 'Book in DATEV', body: 'You or your tax adviser complete the bookkeeping.', support: 'yourTools' },
     ],
-    detailHeading: 'See the DATEV connection with your own setup',
-    detailBody: 'Which data is handed over, and how, depends on your setup. We walk you and your tax adviser through it in a demo.',
-    detailCta: 'Book a DATEV walkthrough',
+    detailHeading: 'Want to hear when DATEV is ready?',
+    detailBody: 'Tell us in a demo that you work with DATEV, and we will keep you and your tax adviser up to date on the release.',
+    detailCta: 'Book a demo',
   },
   de: {
     eyebrow: 'DATEV',
-    heading: 'Abrechnung in MYFUNDBOX, Buchhaltung mit DATEV.',
-    body: 'Viele Unternehmen in Deutschland buchen mit einer Steuerkanzlei, die in DATEV arbeitet. MYFUNDBOX hat DATEV in seine Buchhaltungs-Integrationen aufgenommen, damit Ihre Abo-Abrechnung zum bestehenden Buchhaltungsprozess passt.',
-    valueHeading: 'Warum das wichtig ist',
+    heading: 'DATEV-Integration: demnächst verfügbar.',
+    body: 'Viele Unternehmen in Deutschland buchen mit einer Steuerkanzlei, die in DATEV arbeitet. Eine DATEV-Integration für MYFUNDBOX kommt demnächst, damit Ihre Abo-Abrechnung zum bestehenden Buchhaltungsprozess passt. Bis dahin gehen bezahlte Rechnungen an Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks oder Papierkram.',
+    valueHeading: 'Was das für Sie bedeuten wird',
     values: [
       { title: 'Prozess der Steuerkanzlei bleibt', body: 'Ihre Kanzlei arbeitet weiter in DATEV. Sie rechnen weiter in MYFUNDBOX ab.' },
       { title: 'Weniger Abtippen', body: 'Abrechnungsdaten müssen nicht von Hand in die Buchhaltung übertragen werden.' },
       { title: 'Eine Quelle für die Abrechnung', body: 'Abonnements, Rechnungen und Zahlungen bleiben in einem System, bevor sie in Ihre Bücher gelangen.' },
     ],
-    workflowHeading: 'Wie die Arbeit aufgeteilt ist',
+    workflowHeading: 'Wie die Arbeit aufgeteilt sein wird',
     workflow: [
       { title: 'In MYFUNDBOX abrechnen', body: 'Abonnements, Rechnungen und Zahlungsnachverfolgung.', support: 'native' },
-      { title: 'An die Buchhaltung übergeben', body: 'Über die DATEV-Integration.', support: 'integration' },
+      { title: 'An die Buchhaltung übergeben', body: 'Über die DATEV-Integration, demnächst verfügbar.', support: 'integration' },
       { title: 'In DATEV buchen', body: 'Sie oder Ihre Steuerkanzlei schließen die Buchhaltung ab.', support: 'yourTools' },
     ],
-    detailHeading: 'Die DATEV-Anbindung mit Ihrem eigenen Setup sehen',
-    detailBody: 'Welche Daten wie übergeben werden, hängt von Ihrem Setup ab. Wir zeigen es Ihnen und Ihrer Steuerkanzlei in einer Demo.',
-    detailCta: 'DATEV-Demo buchen',
+    detailHeading: 'Informiert werden, wenn DATEV verfügbar ist?',
+    detailBody: 'Sagen Sie uns in einer Demo, dass Sie mit DATEV arbeiten, dann halten wir Sie und Ihre Steuerkanzlei über den Start auf dem Laufenden.',
+    detailCta: 'Demo buchen',
   },
 };
 
@@ -654,7 +654,7 @@ export const HUB_COPY: L<{ heading: string; items: Record<HubKey, { title: strin
     heading: 'Browse by category',
     items: {
       gateways: { title: 'Payment gateways', body: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Instamojo' },
-      accounting: { title: 'Accounting & DATEV', body: 'QuickBooks, Xero, sevdesk, Lexware Office, DATEV' },
+      accounting: { title: 'Accounting', body: 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram. DATEV coming soon' },
       cloud: { title: 'Cloud ecosystem', body: 'Google Cloud hosting · Azure Marketplace' },
     },
   },
@@ -662,7 +662,7 @@ export const HUB_COPY: L<{ heading: string; items: Record<HubKey, { title: strin
     heading: 'Nach Kategorie',
     items: {
       gateways: { title: 'Zahlungsanbieter', body: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Instamojo' },
-      accounting: { title: 'Buchhaltung & DATEV', body: 'QuickBooks, Xero, sevdesk, Lexware Office, DATEV' },
+      accounting: { title: 'Buchhaltung', body: 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram. DATEV demnächst' },
       cloud: { title: 'Cloud-Ökosystem', body: 'Google Cloud Hosting · Azure Marketplace' },
     },
   },
@@ -684,6 +684,47 @@ export const SHARED_COPY: L<{ faqHeading: string; faqIntro: string; ctaHeading: 
     ctaBody: 'Starten Sie kostenlos oder buchen Sie eine Demo, und wir gehen Abrechnung, Zahlungen und Buchhaltung mit Ihnen durch.',
     getStarted: 'Kostenlos starten',
     bookDemo: 'Demo buchen',
+  },
+};
+
+/* ------------------------------------------------------------------------------------------ */
+/* Further reading: blog posts shown at the end of the integration hubs                         */
+/* ------------------------------------------------------------------------------------------ */
+
+/**
+ * Blog slugs (content/blog/en) per hub. Only posts about team-confirmed integrations, and only
+ * posts without claims the truth rules block (certifications, currency counts, "trusted by").
+ * German hubs show the same English posts until German posts exist.
+ */
+export const INTEGRATION_READING: Partial<Record<(typeof STRATEGIC_PATHS)[keyof typeof STRATEGIC_PATHS], string[]>> = {
+  '/integrations/accounting': [
+    'the-secret-to-error-free-saas-accounting-myfundbox-quickbooks-explained',
+    'real-time-reconciliation-how-to-sync-billing-with-xero-like-a-pro',
+    'german-saas-compliance-made-simple-myfundbox-sevdesk-strategy',
+    'why-growing-startups-choose-myfundbox-lexware-office-for-smarter-finance',
+    'from-billing-to-books-how-myfundbox-syncs-with-zoho-books-in-real-time',
+    'the-hidden-power-of-connecting-myfundbox-with-freshbooks',
+    'from-chaos-to-clarity-connecting-myfundbox-with-papierkram-for-saas-accounting',
+    'the-10m-arr-trap-why-stripe-xero-break-at-scale',
+    'scaling-saas-in-2026-why-your-accounting-integration-matters-more-than-ever',
+  ],
+  '/integrations/payment-gateways': [
+    'why-do-saas-businesses-need-subscription-billing-with-multiple-payment-gateways',
+    'stripe-vs-mollie-for-saas-features-pricing-and-the-right-choice-for-scalable-subscription-businesses',
+    'how-to-choose-the-best-payment-gateway-for-your-subscription-billing-business',
+  ],
+};
+
+export const READING_COPY: L<{ heading: string; intro: string; viewAll: string }> = {
+  en: {
+    heading: 'Further reading',
+    intro: 'Articles from our blog on the tools on this page.',
+    viewAll: 'All blog articles',
+  },
+  de: {
+    heading: 'Weiterlesen',
+    intro: 'Artikel aus unserem Blog zu den Tools auf dieser Seite. Die Artikel sind derzeit auf Englisch.',
+    viewAll: 'Alle Blogartikel',
   },
 };
 

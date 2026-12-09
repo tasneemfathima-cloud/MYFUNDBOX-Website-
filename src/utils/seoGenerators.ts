@@ -6,17 +6,17 @@ import { SUPPORTED_LOCALES } from './formatting';
 /**
  * Factual product summary shared by llms.txt and llms-full.txt. Sourced from the live myfundbox.com
  * (2026-11-19), team confirmations (docs/PROJECT_PROGRESS.md §3) and the Phase 3A brief (2026-11-25).
- * Not listed until evidence exists (docs/PHASE-3A-outstanding-evidence.md): API scope and developer
- * docs (docs.myfundbox.com serves an empty page), usage-based metering, DATEV, XRechnung/ZUGFeRD,
- * AI-driven payment features, end-to-end Quote-to-Cash, certifications.
+ * Team-confirmed 2026-12-03: usage metering, hybrid pricing (base fee + overage, tiered, volume),
+ * XRechnung/ZUGFeRD, EU VAT handling, API & webhooks (docs on request), Salesforce live, DATEV coming soon.
+ * Not listed until evidence exists: public API reference, AI-driven payment features, certifications.
  */
 const PRODUCT_FACTS = [
   `- Positioning: ${SITE_CONFIG.tagline}`,
   '- Category: Subscription billing and revenue management platform (SaaS, web-based)',
-  '- Built for: SaaS businesses, AI businesses, digital businesses, industrial and equipment-based businesses, finance and revenue operations teams',
-  '- Core capabilities: subscription and plan management (add-ons, coupons, trials), one-time and recurring billing, quantity-based subscriptions (per seat, licence, unit or site), hosted checkout and embeddable iFrame, pay links, Smart Dunning with automatic retries for failed card payments, customer self-service portal, invoicing, tax handling with EU VAT validation, refunds, revenue reporting',
+  '- Built for: SaaS businesses, AI startups (hybrid subscription plus usage billing), industrial and equipment-based businesses, finance and revenue operations teams',
+  '- Core capabilities: subscription and plan management (add-ons, coupons, trials), one-time and recurring billing, quantity-based subscriptions (per seat, licence, unit or site), usage-based billing with usage metering, hybrid pricing (base fee with included usage and overage, tiered and volume pricing), hosted checkout and embeddable iFrame, pay links, Smart Dunning with automatic retries for failed card payments, customer self-service portal, invoicing with e-invoices in XRechnung and ZUGFeRD (Factur-X), EU VAT handling (VAT rates, reverse charge, VAT IDs on invoices), refunds, revenue reporting, API and webhooks (documentation on request)',
   '- Payment gateways: Stripe, GoCardless, Mollie, PayPal, Checkout.com; payment methods include cards, SEPA and ACH direct debit, bank transfer and open banking (availability depends on gateway and region)',
-  '- Accounting, tax and automation integrations: QuickBooks, Xero, sevdesk, Lexware Office, Avalara, Zapier',
+  '- Integrations: Salesforce (CRM), QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, Avalara, Zapier; DATEV coming soon',
   '- Security: two-factor authentication; 3D Secure where supported by the gateway and card issuer',
   '- Data location: Frankfurt, EU',
   '- Pricing: Free plan (up to 25 active subscribers), Professional and Advanced plans in EUR; see the pricing page',
@@ -164,7 +164,21 @@ export function buildJsonLdGraph(page: PageMetadataEntry, baseUrl: string): Reco
     });
   }
 
-  if (page.category === 'guide' || page.category === 'blog' || page.category === 'compare' || page.category === 'alternatives') {
+  if (page.article) {
+    // Blog post: real publication dates and the named author from the post.
+    graph.push({
+      '@type': 'BlogPosting',
+      headline: page.h1,
+      description: page.description,
+      datePublished: page.article.datePublished,
+      dateModified: page.article.dateModified,
+      mainEntityOfPage: canonicalUrl,
+      inLanguage: page.locale,
+      ...(page.article.image ? { image: absolute(baseUrl, page.article.image) } : {}),
+      author: { '@type': 'Person', name: page.article.authorName },
+      publisher: { '@id': `${baseUrl}/#organization` },
+    });
+  } else if (page.category === 'guide' || page.category === 'compare' || page.category === 'alternatives') {
     graph.push({
       '@type': 'Article',
       headline: page.h1,
@@ -287,7 +301,7 @@ Sitemap: ${baseUrl}/sitemap.xml
 }
 
 export function generateLlmsTxt(baseUrl: string): string {
-  const coreLinks = ALL_PAGES.filter((p) => p.locale === 'en' && !p.noindex)
+  const coreLinks = ALL_PAGES.filter((p) => p.locale === 'en' && !p.noindex && p.blog?.kind !== 'post' && !(p.blog?.kind === 'index' && p.blog.page > 1))
     .map((p) => `- [${p.h1}](${absolute(baseUrl, p.path)}): ${p.description}`)
     .join('\n');
 
@@ -306,7 +320,7 @@ ${coreLinks}
 }
 
 export function generateLlmsFullTxt(baseUrl: string): string {
-  const enPages = ALL_PAGES.filter((p) => p.locale === 'en' && !p.noindex);
+  const enPages = ALL_PAGES.filter((p) => p.locale === 'en' && !p.noindex && !p.blog);
   const pageBlocks = enPages.map((p) => generatePageMarkdown(p, baseUrl)).join('\n\n---\n\n');
 
   const compSummary = COMPETITORS.map(

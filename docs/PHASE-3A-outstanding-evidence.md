@@ -123,3 +123,21 @@ under-construction sites, AppSumo (marketplace) and E-ideas (its site's "logo" f
 
 - Hero and capability visuals are HTML mock-ups with clearly labelled sample data for a fictional business. Replace them with approved app screenshots when available.
 - Official SVG wordmarks for partner logos are still wanted (PNG icons from the live site are used now).
+
+## 10. Team confirmations (2026-12-03): AI billing, API, e-invoices, Salesforce, DATEV
+
+Confirmed by the MYFUNDBOX team on 2026-12-03 and now published (new pages in `src/data/featurePages.ts`):
+
+| Topic | Confirmed | Published as | Still not stated |
+|---|---|---|---|
+| Usage-based / hybrid billing | Usage metering; base fee with included usage and overage; tiered and volume pricing | `/solutions/ai-startups` (EN/DE), homepage AI tab and capabilities | **Prepaid credits / credit packs: NOT supported** (banned in `claimRules.ts`) |
+| API | API and webhooks available; documentation on request | `/developers` (EN/DE): "documentation on request", no endpoints named | Public API reference, endpoint names, SDKs, sandbox. `docs.myfundbox.com` stays unlinked |
+| E-invoices | XRechnung, ZUGFeRD / Factur-X, EU VAT handling (rates, reverse charge, VAT IDs on invoices) | `/e-invoicing` (EN/DE) | GoBD archiving, VIES VAT-ID validation, Peppol delivery |
+| Salesforce | Live | `/integrations/crm` (EN/DE), nav, homepage. Scope and setup steps from myfundbox.com/integrations/salesforce | Field-level sync details, sync direction or frequency |
+| DATEV | **Coming soon** (was presented as live) | Every DATEV mention now says "coming soon" / "demnächst"; the homepage track hands off to Lexware Office | Format, method, data scope, release date |
+
+Also on 2026-12-03:
+- Digital services removed as a segment: `/solutions/digital-services` deleted and 301'd to `/`, homepage Digital tab and nav item removed.
+- `/product/integrations-api` (legacy page promising DATEV exports and a REST API) deleted and 301'd to `/developers`.
+- The German e-invoicing timeline on `/e-invoicing` (receive from 1 Jan 2025; issue from 2027 above €800,000 prior-year turnover, from 2028 for all) is the statutory schedule, not a product claim. Have it checked with the tax adviser before launch.
+- Legacy comparison and blog pages still carry the old revenue-recognition positioning; their explicit DATEV export claims were changed to "coming soon", but the pages need a full rewrite (see §5).

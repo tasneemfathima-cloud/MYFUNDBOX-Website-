@@ -1,0 +1,27 @@
+Imported 156 en posts.
+
+Dropped links:
+6-best-practices-to-reduce-failed-payments-in-healthcare-subscriptions: https://dec-onenote.officeapps.live.com/o/onenoteframe.aspx?ui=en-GB&rs=en-US&wopisrc=https%3A%2F%2Fmyfundbox.sharepoint.com%2Fsites%2FMarketing%2F_vti_bin%2Fwopi.ashx%2Ffolders%2Fb9f2dfd2be5e46c7a7a97dcc5f79df1c&wd=target%28Subscription%20Blogs%2Eone%7Ce8a1d74f%2D8928%2D4fdd%2Dbe2d%2D3d4e2790fdb8%2FPublished%2D%20The%20Road%20Ahead%20Top%20Cloud%20Trends%20for%20%7C55bf595a%2Daa11%2D4d55%2Db0de%2Dcca5aa628b46%2F%29&wdorigin=NavigationUrl&wdenableroaming=1&mscc=1&hid=F48A8DA1-E015-C000-2A56-E840C95913EB.0&uih=sharepointcom&wdlcid=en-GB&dchat=1&sc=%7B%22pmo%22%3A%22https%3A%2F%2Fmyfundbox.sharepoint.com%22%2C%22pmshare%22%3Atrue%7D&wdhostclicktime=1742792184809&jsapi=1&jsapiver=v1&newsession=1&corrid=a57bab6c-4187-3015-ea83-8331a9758d8e&usid=a57bab6c-4187-3015-ea83-8331a9758d8e&sftc=1&sams=1&cac=1&mtf=1&sfp=1&hch=1&hwfh=1&uihit=docaspx&muv=1&wdredirectionreason=Force_SingleStepBoot&rct=Normal&ctp=LeastProtected#
+a-deep-dive-into-10-saas-customer-retention-essentials-with-examples: https://myfundbox.sharepoint.com/:li:/s/Marketing/E4R2YF_z58tOq16wPWlgu38BjShd30HFmfT4VTZXgHte-Q?e=YGOpgM
+a-deep-dive-into-10-saas-customer-retention-essentials-with-examples: https://myfundbox.sharepoint.com/:li:/s/Marketing/EzZ9QqLutkVAnYs7FcsrEEcBi1MAsitxAQeQ6q6kI-4UbA?e=OzWrMI
+a-deep-dive-into-10-saas-customer-retention-essentials-with-examples: https://myfundbox.sharepoint.com/:li:/s/Marketing/E3uKsQ4RYylGkmjQC71b0CkBURT7hbwU-V52NZTJciC86g?e=EmRj1l
+automate-dunning-to-reduce-churn-and-boost-revenue-in-your-subscription-business: https://blog.myfundbox.com/top-5-most-common-reasons-for-payment-failures
+automate-dunning-to-reduce-churn-and-boost-revenue-in-your-subscription-business: https://blog.myfundbox.com/how-to-avoid-involuntary-churn-with-dunning-management
+automate-dunning-to-reduce-churn-and-boost-revenue-in-your-subscription-business: https://www.myfundbox.com/post/7-expert-dunning-management-tips-for-telecom-businesses (post not published)
+cash-flow-or-churn-how-cfos-can-master-both-with-smart-subscription-billing: https://www.myfundbox.com/post/5-ways-saas-subscription-management-software-improves-customer-retention (post not published)
+cash-flow-or-churn-how-cfos-can-master-both-with-smart-subscription-billing: https://docs.myfundbox.com/dunning-management
+cash-flow-or-churn-how-cfos-can-master-both-with-smart-subscription-billing: https://blog.myfundbox.com/how-critical-is-churn-rate
+cash-flow-or-churn-how-cfos-can-master-both-with-smart-subscription-billing: https://blog.myfundbox.com/manual-vs-automated-invoice-which-is-better
+digital-health-in-2025-how-tech-is-transforming-patient-care: http://www.myfundbox.com/post/how-subscription-billing-can-reduce-healthcare-equipment-costs-and-improve-cash-flow (post not published)
+enhancing-saas-transaction-flow-for-crafting-seamless-checkout-experiences: https://www.myfundbox.com/post/5-ways-saas-subscription-management-software-improves-customer-retention (post not published)
+how-e-learning-platforms-can-reduce-churn-and-revolutionize-learning: https://blog.myfundbox.com/the-advantages-of-using-lms-for-your-e-learning-business?utm_content=252374576&utm_medium=social&utm_source=linkedin&hss_channel=lcp-9232262
+how-to-choose-the-best-payment-gateway-for-your-subscription-billing-business: https://blog.myfundbox.com/top-4-benefits-of-using-multiple-payment-gateways-in-your-business
+how-to-reduce-payment-failures-and-improve-cash-flow-in-healthcare-services: http://www.myfundbox.com/post/how-subscription-billing-can-reduce-healthcare-equipment-costs-and-improve-cash-flow (post not published)
+maximize-saas-revenue-potential-with-custom-domains-for-enhanced-growth: https://docs.myfundbox.com/custom-domain
+scaling-your-e-learning-business-globally-in-2025-the-role-of-payment-orchestration: https://blog.myfundbox.com/top-5-benefits-of-using-subscription-billing-software-for-your-e-learning-business
+scaling-your-saas-business-essential-growth-strategies-for-2025: https://docs.myfundbox.com/paypal
+subscription-based-healthcare-vs-traditional-models-which-is-right-for-your-practice-2: https://www.myfundbox.com/post/how-subscription-billing-can-reduce-healthcare-equipment-costs-and-improve-cash-flow (post not published)
+the-essential-role-of-multi-currency-payment-solutions-in-expanding-your-saas-business-worldwide: https://blog.myfundbox.com/top-4-benefits-of-using-multiple-payment-gateways-in-your-business
+why-do-saas-businesses-need-subscription-billing-with-multiple-payment-gateways: http://www.myfundbox.com/post/how-subscription-billing-can-reduce-healthcare-equipment-costs-and-improve-cash-flow (post not published)
+
+Images that could not be downloaded:

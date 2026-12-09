@@ -17,7 +17,6 @@ import {
   Layers,
   LayoutDashboard,
   Mail,
-  MonitorPlay,
   Newspaper,
   Percent,
   Plug,
@@ -28,6 +27,9 @@ import {
   ShieldCheck,
   Workflow,
   type LucideIcon,
+  Sparkles,
+  FileCheck2,
+  Users,
 } from 'lucide-react';
 import { useRouter } from '../context/RouterContext';
 import {
@@ -55,7 +57,9 @@ const ICONS: Record<NavIconKey, LucideIcon> = {
   analytics: BarChart3,
   saas: Layers,
   subscriptionBusiness: Boxes,
-  digital: MonitorPlay,
+  ai: Sparkles,
+  invoice: FileCheck2,
+  crm: Users,
   paymentIntegrations: Plug,
   accounting: Landmark,
   tax: Percent,

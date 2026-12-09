@@ -16,8 +16,10 @@ import {
   DATEV_ANCHOR,
   DATEV_COPY,
   GATEWAYS_COPY,
+  INTEGRATION_READING,
   PAYMENT_METHODS,
   PUBLISHED_GATEWAYS,
+  READING_COPY,
   SHARED_COPY,
   STRATEGIC_PATHS,
   TAX_AUTOMATION_SLUGS,
@@ -26,6 +28,8 @@ import {
   type CloudRelationship,
   type TrustGroupKey,
 } from '../data/strategicContent';
+import { BLOG_POSTS, BLOG_INDEX_PATH, type BlogPost } from '../data/blogPosts';
+import { BlogCard } from '../components/blog/BlogCard';
 
 /*
  * Pages added in the Phase 3A addendum (2026-11-27): Quote-to-Cash, payment gateways,
@@ -434,6 +438,36 @@ function TrustBody() {
 
 /* ---------------------------------- Page ---------------------------------- */
 
+/* ----------------------------- Further reading ----------------------------- */
+
+function FurtherReading({ suffix }: { suffix: string }) {
+  const { locale } = useRouter();
+  const localHref = useLocalHref();
+  const slugs = INTEGRATION_READING[suffix as keyof typeof INTEGRATION_READING] ?? [];
+  const posts = slugs
+    .map((slug) => BLOG_POSTS.find((p) => p.slug === slug && p.locale === locale) ?? BLOG_POSTS.find((p) => p.slug === slug && p.locale === 'en'))
+    .filter((p): p is BlogPost => !!p);
+  if (posts.length === 0) return null;
+  const copy = READING_COPY[locale];
+  return (
+    <section aria-labelledby="reading-heading">
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <SectionHeading id="reading-heading" title={copy.heading} intro={copy.intro} />
+        <a href={localHref(BLOG_INDEX_PATH)} className="link-arrow font-ui text-sm">
+          {copy.viewAll}
+        </a>
+      </div>
+      <ul className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {posts.map((post) => (
+          <li key={post.slug}>
+            <BlogCard post={post} locale={locale} />
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 export function StrategicPage({ page }: { page: PageMetadataEntry }) {
   const { locale } = useRouter();
   const localHref = useLocalHref();
@@ -466,6 +500,7 @@ export function StrategicPage({ page }: { page: PageMetadataEntry }) {
       />
       <div className="container-x space-y-16 py-14 md:space-y-20 md:py-20">
         {body}
+        <FurtherReading suffix={suffix} />
         <FAQSection faqs={page.faqs} heading={shared.faqHeading} intro={shared.faqIntro} />
         <ClosingCta />
       </div>

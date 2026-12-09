@@ -196,7 +196,8 @@ export const MEGA_MENU_SOLUTIONS: NavDropdownItem[] = [
 
 export type NavIconKey =
   | 'revenue' | 'subscriptions' | 'billing' | 'payments' | 'dunning' | 'analytics'
-  | 'saas' | 'subscriptionBusiness' | 'digital'
+  | 'saas' | 'subscriptionBusiness' | 'ai'
+  | 'invoice' | 'crm'
   | 'paymentIntegrations' | 'accounting' | 'tax' | 'integrations' | 'cloud'
   | 'quoteToCash' | 'trust'
   | 'blog' | 'guides' | 'docs' | 'faq'
@@ -253,11 +254,18 @@ export const INTEGRATION_HUB_ITEMS: NavMenuItem[] = [
     de: { label: 'Zahlungsanbieter', description: 'Stripe, GoCardless, Mollie, PayPal und mehr.' },
   },
   {
-    label: 'Accounting & DATEV',
-    description: 'QuickBooks, Xero, sevdesk, Lexware Office, DATEV.',
+    label: 'Accounting',
+    description: 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram. DATEV soon.',
     href: STRATEGIC_PATHS.accounting,
     icon: 'accounting',
-    de: { label: 'Buchhaltung & DATEV', description: 'QuickBooks, Xero, sevdesk, Lexware Office, DATEV.' },
+    de: { label: 'Buchhaltung', description: 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram. DATEV demnächst.' },
+  },
+  {
+    label: 'CRM & Salesforce',
+    description: 'Sync customer and billing data.',
+    href: '/integrations/crm',
+    icon: 'crm',
+    de: { label: 'CRM & Salesforce', description: 'Kunden- und Abrechnungsdaten synchronisieren.' },
   },
   {
     label: 'Cloud Ecosystem',
@@ -333,6 +341,20 @@ export const NAV_MENUS: NavMenu[] = [
         de: { label: 'Umsatz-Reporting', description: 'Umsatz, Abos und Zahlungen auf einen Blick.' },
       },
       {
+        label: 'E-Invoicing',
+        description: 'XRechnung, ZUGFeRD and EU VAT.',
+        href: '/e-invoicing',
+        icon: 'invoice',
+        de: { label: 'E-Rechnung', description: 'XRechnung, ZUGFeRD und EU-Umsatzsteuer.' },
+      },
+      {
+        label: 'API & Webhooks',
+        description: 'Connect billing to your product.',
+        href: '/developers',
+        icon: 'docs',
+        de: { label: 'API & Webhooks', description: 'Abrechnung mit Ihrem Produkt verbinden.' },
+      },
+      {
         label: 'Quote-to-Cash',
         description: 'Every revenue step, and where it happens.',
         href: STRATEGIC_PATHS.quoteToCash,
@@ -360,12 +382,11 @@ export const NAV_MENUS: NavMenu[] = [
         de: { label: 'Abo-Unternehmen', description: 'Boxen, Services und Mitgliedschaften.' },
       },
       {
-        label: 'Digital Businesses',
-        description: 'Courses, content and digital services.',
-        href: '/solutions/digital-businesses',
-        fallbackHref: '/solutions/digital-services',
-        icon: 'digital',
-        de: { label: 'Digitale Unternehmen', description: 'Kurse, Inhalte und digitale Services.' },
+        label: 'AI Startups',
+        description: 'Hybrid billing: subscription plus usage.',
+        href: '/solutions/ai-startups',
+        icon: 'ai',
+        de: { label: 'KI-Startups', description: 'Hybride Abrechnung: Abo plus Nutzung.' },
       },
     ],
   },
@@ -376,7 +397,7 @@ export const NAV_MENUS: NavMenu[] = [
       {
         label: 'Blog',
         description: 'Insights on billing and recurring revenue.',
-        href: '/blog',
+        href: '/blog-myfundbox',
         icon: 'blog',
         de: { label: 'Blog', description: 'Wissen rund um Abrechnung und wiederkehrende Umsätze.' },
       },

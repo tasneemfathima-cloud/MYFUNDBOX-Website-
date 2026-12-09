@@ -39,7 +39,7 @@ test('every integration link in the nav and footer is a built hub page or an exi
   const hubs = menu.items.filter((i) => i.href.startsWith('/'));
   assert.deepEqual(
     hubs.map((h) => h.href),
-    ['/integrations/payment-gateways', '/integrations/accounting', '/integrations/cloud']
+    ['/integrations/payment-gateways', '/integrations/accounting', '/integrations/crm', '/integrations/cloud']
   );
   const links = [...menu.items, ...(FOOTER_COLUMNS.find((c) => c.key === 'integrations')?.links ?? [])];
   for (const l of links) {

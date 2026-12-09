@@ -1,4 +1,6 @@
 import React, { useState } from 'react';
+import { PLAN_PRICES } from '../data/pricing';
+import { formatEUR } from '../utils/formatting';
 import { inLocale } from '../data/legacyPageEnglish';
 import {
   Check,
@@ -29,8 +31,7 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
     {
       name: 'Free',
       tagline: locale === 'de' ? 'Ideal zum Testen mit echten Kunden' : 'Perfect for new launches and side products',
-      priceMonthly: 0,
-      priceAnnual: 0,
+      price: PLAN_PRICES.free,
       subscribers: locale === 'de' ? 'Bis zu 25 Abonnenten' : 'Up to 25 active subscribers',
       features: [
         locale === 'de' ? 'Multi-Gateway (Stripe, GoCardless, PayPal, Mollie)' : 'Multi-Gateway (Stripe, GoCardless, PayPal, Mollie)',
@@ -46,8 +47,7 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
     {
       name: 'Professional',
       tagline: locale === 'de' ? 'Für wachsende SaaS- und Abo-Unternehmen' : 'For growing SaaS and subscription businesses',
-      priceMonthly: 249,
-      priceAnnual: 199,
+      price: PLAN_PRICES.professional,
       subscribers: locale === 'de' ? 'Bis zu 500 Abonnenten' : 'Up to 500 active subscribers',
       features: [
         locale === 'de' ? 'Alles aus dem Free-Tarif' : 'Everything in Free',
@@ -64,8 +64,7 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
     {
       name: 'Advanced',
       tagline: locale === 'de' ? 'Für etablierte Unternehmen mit hohem Volumen' : 'For established subscription businesses and scaleups',
-      priceMonthly: 499,
-      priceAnnual: 399,
+      price: PLAN_PRICES.advanced,
       subscribers: locale === 'de' ? 'Unbegrenzte Abonnenten' : 'Unlimited active subscribers',
       features: [
         locale === 'de' ? 'Alles aus Professional' : 'Everything in Professional',
@@ -159,7 +158,7 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
           <span className={`text-sm font-medium flex items-center gap-1.5 ${annualBilling ? 'text-ink' : 'text-muted'}`}>
             <span>{locale === 'de' ? 'Jährliche Abrechnung' : 'Annual billing'}</span>
             <span className="rounded-full bg-accent-soft px-2 py-0.5 text-xs font-semibold text-accent font-ui">
-              {locale === 'de' ? '2 Monate gratis' : 'Save 20%'}
+              {locale === 'de' ? '20 % sparen' : 'Save 20%'}
             </span>
           </span>
         </div>
@@ -168,7 +167,8 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
       {/* Pricing Cards */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
         {plans.map((p) => {
-          const price = annualBilling ? p.priceAnnual : p.priceMonthly;
+          const yearly = annualBilling && p.price.yearly > 0;
+          const amount = yearly ? p.price.yearly : p.price.monthly;
           return (
             <div
               key={p.name}
@@ -193,18 +193,24 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
                 <div className="border-t border-line pt-4">
                   <div className="flex items-baseline gap-1">
                     <span className="text-4xl font-display font-extrabold text-ink tabular-nums">
-                      {price} €
+                      {formatEUR(amount, locale)}
                     </span>
-                    <span className="text-sm text-muted">{locale === 'de' ? '/ Monat' : '/ month'}</span>
+                    <span className="text-sm text-muted">
+                      {yearly ? (locale === 'de' ? '/ Jahr' : '/ year') : locale === 'de' ? '/ Monat' : '/ month'}
+                    </span>
                   </div>
                   <div className="mt-1 text-xs font-semibold text-accent font-ui">
                     {p.subscribers}, {locale === 'de' ? '0 % Umsatzprovision' : 'no revenue share'}
                   </div>
-                  {annualBilling && p.priceAnnual > 0 && (
+                  {p.price.yearly > 0 && (
                     <div className="mt-1 text-[11px] text-subtle">
-                      {locale === 'de'
-                        ? `${price * 12} € jährlich abgerechnet`
-                        : `${price * 12} € billed annually`}
+                      {yearly
+                        ? locale === 'de'
+                          ? `Entspricht ${formatEUR(p.price.yearlyPerMonth, locale)} im Monat, jährlich abgerechnet`
+                          : `Works out at ${formatEUR(p.price.yearlyPerMonth, locale)} a month, billed yearly`
+                        : locale === 'de'
+                          ? `Oder ${formatEUR(p.price.yearly, locale)} im Jahr (20 % günstiger)`
+                          : `Or ${formatEUR(p.price.yearly, locale)} a year (20% less)`}
                     </div>
                   )}
                 </div>

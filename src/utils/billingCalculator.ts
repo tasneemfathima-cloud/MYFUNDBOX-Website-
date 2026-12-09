@@ -1,3 +1,4 @@
+import { PLAN_PRICES } from '../data/pricing';
 /**
  * Compares MYFUNDBOX's flat-rate subscriber pricing against %-of-revenue pricing models
  * from US-centric competitors (Stripe Billing, Paddle, Recurly).
@@ -43,17 +44,17 @@ export function calculateBillingComparison(
 
   // MYFUNDBOX flat pricing:
   // - Free: up to 25 subscribers = 0 €/mo
-  // - Professional: up to 500 subscribers = 199 €/mo (billed annually)
-  // - Advanced: unlimited subscribers = 399 €/mo (billed annually)
+  // - Professional: up to 500 subscribers = €1,990 a year (yearly plan, shown per month)
+  // - Advanced: unlimited subscribers = €3,990 a year (yearly plan, shown per month)
   let myfundboxPlanName = 'Free';
   let myfundboxMonthlyEur = 0;
 
   if (subscribersCount > 500) {
     myfundboxPlanName = 'Advanced';
-    myfundboxMonthlyEur = 399;
+    myfundboxMonthlyEur = PLAN_PRICES.advanced.yearlyPerMonth;
   } else if (subscribersCount > 25) {
     myfundboxPlanName = 'Professional';
-    myfundboxMonthlyEur = 199;
+    myfundboxMonthlyEur = PLAN_PRICES.professional.yearlyPerMonth;
   }
 
   // Stripe Billing: 0.7% of recurring volume
@@ -66,9 +67,12 @@ export function calculateBillingComparison(
   const recurlyVolumeFee = Math.max(0, monthlyRevenueEur - 40000) * 0.009;
   const recurlyMonthlyEur = Math.round(249 + recurlyVolumeFee);
 
-  const annualSavingsVsStripe = Math.max(0, (stripeBillingMonthlyEur - myfundboxMonthlyEur) * 12);
-  const annualSavingsVsPaddle = Math.max(0, (paddleMonthlyEur - myfundboxMonthlyEur) * 12);
-  const annualSavingsVsRecurly = Math.max(0, (recurlyMonthlyEur - myfundboxMonthlyEur) * 12);
+  // Yearly cost of the MYFUNDBOX plan (the yearly price itself, so savings carry no rounding error).
+  const myfundboxYearlyEur =
+    myfundboxPlanName === 'Advanced' ? PLAN_PRICES.advanced.yearly : myfundboxPlanName === 'Professional' ? PLAN_PRICES.professional.yearly : 0;
+  const annualSavingsVsStripe = Math.max(0, stripeBillingMonthlyEur * 12 - myfundboxYearlyEur);
+  const annualSavingsVsPaddle = Math.max(0, paddleMonthlyEur * 12 - myfundboxYearlyEur);
+  const annualSavingsVsRecurly = Math.max(0, recurlyMonthlyEur * 12 - myfundboxYearlyEur);
 
   return {
     monthlyRevenueEur,

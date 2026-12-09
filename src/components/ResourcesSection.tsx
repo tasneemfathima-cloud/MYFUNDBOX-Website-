@@ -2,16 +2,16 @@ import React from 'react';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { useRouter } from '../context/RouterContext';
 import { RESOURCES_COPY } from '../data/homeContent';
-import { articleDate, latestArticles, type BlogArticle } from '../data/blogArticles';
-import { resolveNavHref, useLocalHref } from '../utils/navLinks';
+import { BLOG_INDEX_URL, articleDate, latestArticles, type BlogArticle } from '../data/blogArticles';
+
 import { AppLink } from './ReusableBlocks';
 import { Reveal } from './motion';
 
 /*
- * Resources & insights: the three latest articles from the live MYFUNDBOX blog
- * (synced by `npm run sync:blog`), in an editorial layout: one featured story plus two compact ones.
- * Every card is server-rendered with one plain <a href> to the real post URL, using the article
- * title as anchor text, so links are crawlable without JavaScript.
+ * Resources & insights: the three latest posts from the MYFUNDBOX blog (content/blog/, see
+ * src/data/blogPosts.ts), in an editorial layout: one featured story plus two compact ones.
+ * Every card is server-rendered with one plain <a href> to the post page (/post/<slug>), using the
+ * article title as anchor text, so links are crawlable without JavaScript.
  */
 
 type Copy = (typeof RESOURCES_COPY)['en'];
@@ -124,11 +124,10 @@ function CompactCard({ a, copy, locale }: { a: BlogArticle; copy: Copy; locale: 
 
 export function ResourcesSection() {
   const { locale } = useRouter();
-  const localHref = useLocalHref();
   const copy = RESOURCES_COPY[locale] ?? RESOURCES_COPY.en;
   const articles = latestArticles(locale, 3);
-  // Same destination as the Resources item in the main navigation.
-  const resourcesHref = resolveNavHref({ href: '/resources' });
+  // "View all" opens the blog index.
+  const resourcesHref = BLOG_INDEX_URL[locale] ?? BLOG_INDEX_URL.en;
 
   if (articles.length === 0) return null;
   const [featured, ...rest] = articles;
@@ -155,7 +154,7 @@ export function ResourcesSection() {
           </Reveal>
           {resourcesHref && (
             <Reveal index={1} className="shrink-0">
-              <AppLink href={localHref(resourcesHref)} className="btn-secondary inline-flex items-center gap-2 px-5 py-2.5 font-ui text-[14.5px]">
+              <AppLink href={resourcesHref} className="btn-secondary inline-flex items-center gap-2 px-5 py-2.5 font-ui text-[14.5px]">
                 {copy.viewAll}
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </AppLink>

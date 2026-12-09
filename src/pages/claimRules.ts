@@ -25,11 +25,10 @@ export const BANNED_CLAIMS: RegExp[] = [
   /\bcertified\b|\bzertifiziert\b/i,
   /DATEV[- ](export|format|API|Schnittstelle|sync|CSV|ASCII|Unternehmen online|Rechnungsdatenservice|Marktplatz|partner)/i,
   /\b(CSV|XML|ASCII|EXTF)\b/,
-  /XRechnung/i,
-  /ZUGFeRD/i,
-  // "Usage-based billing" may be named (confirmed by the MYFUNDBOX administrator, 2026-11-30).
-  // Metering / rating mechanics still need product documentation before they are described.
-  /\bmetering\b|\bmetered\b/i,
+  // XRechnung, ZUGFeRD / Factur-X, EU VAT handling, usage metering, base fee + overage and
+  // tiered / volume pricing were confirmed by the MYFUNDBOX team on 2026-12-03 and may be named.
+  /prepaid credits?|credit packs?|Guthaben-?Pakete?/i, // not supported (team, 2026-12-03)
+  /docs\.myfundbox\.com/i, // empty placeholder; API docs are shared on request
   /AI[- ]driven/i,
   /KI-gestützt/i,
   /payment intelligence/i,

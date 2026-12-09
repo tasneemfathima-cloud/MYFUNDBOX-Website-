@@ -10,7 +10,8 @@ import type { LocaleCode } from '../utils/formatting';
  *   - "Collect through any gateway"         → "the gateways you already use" (six are confirmed)
  *   - Developer / billing API section       → removed (no published API reference; docs.myfundbox.com is empty)
  *   - e-invoices, EU VAT ID validation      → not stated (XRechnung / ZUGFeRD evidence pending)
- *   - "Paid invoice exported to DATEV"      → "passed to DATEV via integration" (no method or format)
+ *   - DATEV                                 → "coming soon" (team, 2026-12-03); the track hands off to Lexware Office
+ *   - Digital tab                           → removed (2026-12-03); AI tab shows hybrid subscription + usage pricing
  *   - "MYFUNDBOX GmbH, Wolfsburg"           → not stated (legal entity is still a placeholder)
  *   - "Hosted in Frankfurt"                 → "data stored in Frankfurt" (the confirmed wording)
  *   - "[YOUR PRICE] a month", "live in 30 minutes" → the confirmed free plan for up to 25 subscribers
@@ -22,7 +23,7 @@ import type { LocaleCode } from '../utils/formatting';
  */
 
 export type TrackTone = 'ink' | 'red' | 'green';
-export type ModelKey = 'saas' | 'ai' | 'industrial' | 'digital';
+export type ModelKey = 'saas' | 'ai' | 'industrial';
 
 export interface TrackStop {
   title: string;
@@ -75,7 +76,7 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
   en: {
     hero: {
       body:
-        'MYFUNDBOX manages subscriptions, invoices, payments and failed-payment recovery for SaaS, AI, industrial and digital businesses. Your data is stored in Frankfurt, and it connects to the payment providers and accounting tools you already use.',
+        'MYFUNDBOX manages subscriptions, usage-based billing, compliant invoices, payments and failed-payment recovery for SaaS, AI and industrial businesses. Your data is stored in Frankfurt, and it connects to the payment providers and accounting tools you already use.',
       primaryCta: 'Book a demo',
       secondaryCta: 'Start for free',
     },
@@ -94,12 +95,12 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
         { title: 'Invoice', owner: 'MYFUNDBOX', status: 'Issued', time: 'Dec 1', log: 'Invoice issued for €2,047.00 plus VAT' },
         { title: 'Payment', owner: 'Your gateway', status: 'Declined', tone: 'red', time: 'Dec 1', log: 'Card payment through Stripe declined' },
         { title: 'Recovery', owner: 'MYFUNDBOX', status: 'Recovered', tone: 'green', time: 'Dec 3', log: 'Customer updated the card in My Portal; the automatic retry succeeded' },
-        { title: 'Accounting', owner: 'Via integration', status: 'Booked', tone: 'green', time: 'Dec 3', log: 'Paid invoice passed to DATEV via integration' },
+        { title: 'Accounting', owner: 'Via integration', status: 'Booked', tone: 'green', time: 'Dec 3', log: 'Paid invoice passed to Lexware Office via integration' },
       ],
     },
     models: {
       heading: 'Charge the way your business actually sells.',
-      body: 'Per seat, per machine, per site, per course. Pick your model to see how it bills.',
+      body: 'Per seat, per token, per machine, per site. Pick your model to see how it bills.',
       tabsLabel: 'Business models',
       sample: 'Sample pricing',
       tabs: [
@@ -120,16 +121,16 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
         {
           key: 'ai',
           name: 'AI products',
-          title: 'Plans, team seats and add-ons',
-          blurb: 'Sell AI products on monthly or annual plans with extra seats and add-ons, without building billing yourself.',
+          title: 'Subscription plus usage, on one invoice',
+          blurb: 'Charge a monthly base fee with included usage, then overage per token, API call or GPU minute. Unit prices can drop in tiers at higher volumes.',
           rows: [
-            { label: 'Pro plan', value: '€39 a month' },
-            { label: 'Team, 5 seats', value: '€95 a month' },
-            { label: 'Priority add-on', value: '€20 a month' },
+            { label: 'Pro plan, 2M tokens included', value: '€99 a month' },
+            { label: 'Overage', value: '€3 per 100,000 tokens' },
+            { label: 'Above 50M tokens', value: '€2 per 100,000 tokens' },
           ],
-          total: 'Customers switch between monthly and annual',
-          href: '/book-a-demo',
-          link: 'Talk to us about your model',
+          total: 'One invoice: base fee plus usage',
+          href: '/solutions/ai-startups',
+          link: 'Hybrid billing for AI startups',
         },
         {
           key: 'industrial',
@@ -145,20 +146,6 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
           href: '/book-a-demo',
           link: 'Talk to us about your model',
         },
-        {
-          key: 'digital',
-          name: 'Digital',
-          title: 'Courses, content and memberships',
-          blurb: 'Take recurring payments through a pay link or hosted checkout and manage every subscriber in one place.',
-          rows: [
-            { label: 'Online course', value: '€29 a month' },
-            { label: 'Checkout', value: 'Pay link or hosted page' },
-            { label: 'Payment', value: 'Through your connected gateway' },
-          ],
-          total: 'No website changes needed to start',
-          href: '/solutions/digital-services',
-          link: 'Billing for digital businesses',
-        },
       ],
     },
     capabilities: {
@@ -168,10 +155,13 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
       items: [
         { title: 'Subscriptions', body: 'Plans, add-ons, coupons and free trials, managed in one place.', href: '/subscription-management' },
         { title: 'Billing and invoicing', body: 'Recurring, one-time, instalment, quantity-based and usage-based billing, with invoices sent automatically.', href: '/recurring-billing' },
+        { title: 'Hybrid and usage pricing', body: 'Base fees with included usage, overage, and tiered or volume prices for tokens, API calls or any unit you count.', href: '/solutions/ai-startups' },
+        { title: 'Compliant e-invoices', body: 'XRechnung and ZUGFeRD invoices with the right EU VAT rate, reverse charge and VAT IDs.', href: '/e-invoicing' },
         { title: 'Payment orchestration', body: 'Connect Stripe, GoCardless, Mollie, PayPal and Checkout.com, one or several, and manage them in one place.', href: '/integrations/payment-gateways' },
         { title: 'Failed-payment recovery', body: 'Failed card payments are retried automatically, and customers update their payment details in My Portal where supported.' },
         { title: 'Revenue reporting', body: 'Subscription revenue reports and billing information in one view.' },
-        { title: 'Accounting', body: 'Paid invoices go to DATEV, Lexware Office, sevdesk, QuickBooks or Xero through an integration.', href: '/integrations/accounting' },
+        { title: 'Accounting and CRM', body: 'Paid invoices go to Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks or Papierkram, and customer and billing data syncs with Salesforce. DATEV is coming soon.', href: '/integrations/accounting' },
+        { title: 'API and webhooks', body: 'Send usage from your product and react to billing events. Documentation on request.', href: '/developers' },
       ],
     },
     setup: {
@@ -188,8 +178,9 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
       all: 'All integrations',
       groups: [
         { title: 'Collect payments', body: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Instamojo', href: '/integrations/payment-gateways' },
-        { title: 'Book revenue', body: 'DATEV, Lexware Office, sevdesk, QuickBooks, Xero', href: '/integrations/accounting' },
-        { title: 'Tax and automation', body: 'Avalara for tax, Zapier for workflows' },
+        { title: 'Book revenue', body: 'Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks, Papierkram. DATEV coming soon', href: '/integrations/accounting' },
+        { title: 'Sync your CRM', body: 'Salesforce, for customer and billing data', href: '/integrations/crm' },
+        { title: 'Tax, automation and API', body: 'Avalara for tax, Zapier for workflows, API and webhooks for your product', href: '/developers' },
         { title: 'Cloud', body: 'Google Cloud hosting, with data stored in Frankfurt, EU', href: '/integrations/cloud' },
       ],
       note: 'Payment methods, currencies and features depend on your provider and region. Integrations are not official partnerships unless stated.',
@@ -218,7 +209,7 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
   de: {
     hero: {
       body:
-        'MYFUNDBOX verwaltet Abonnements, Rechnungen, Zahlungen und die Wiederherstellung fehlgeschlagener Zahlungen für SaaS-, KI-, Industrie- und Digitalunternehmen. Ihre Daten werden in Frankfurt gespeichert, und MYFUNDBOX verbindet sich mit den Zahlungsanbietern und Buchhaltungstools, die Sie bereits nutzen.',
+        'MYFUNDBOX verwaltet Abonnements, nutzungsbasierte Abrechnung, konforme Rechnungen, Zahlungen und die Wiederherstellung fehlgeschlagener Zahlungen für SaaS-, KI- und Industrieunternehmen. Ihre Daten werden in Frankfurt gespeichert, und MYFUNDBOX verbindet sich mit den Zahlungsanbietern und Buchhaltungstools, die Sie bereits nutzen.',
       primaryCta: 'Demo buchen',
       secondaryCta: 'Kostenlos starten',
     },
@@ -237,12 +228,12 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
         { title: 'Rechnung', owner: 'MYFUNDBOX', status: 'Erstellt', time: '1. Dez.', log: 'Rechnung über 2.047,00 € zzgl. USt. erstellt' },
         { title: 'Zahlung', owner: 'Ihr Zahlungsanbieter', status: 'Abgelehnt', tone: 'red', time: '1. Dez.', log: 'Kartenzahlung über Stripe abgelehnt' },
         { title: 'Wiederherstellung', owner: 'MYFUNDBOX', status: 'Wiederhergestellt', tone: 'green', time: '3. Dez.', log: 'Kunde hat die Karte in My Portal aktualisiert; der automatische neue Versuch war erfolgreich' },
-        { title: 'Buchhaltung', owner: 'Per Integration', status: 'Gebucht', tone: 'green', time: '3. Dez.', log: 'Bezahlte Rechnung per Integration an DATEV übergeben' },
+        { title: 'Buchhaltung', owner: 'Per Integration', status: 'Gebucht', tone: 'green', time: '3. Dez.', log: 'Bezahlte Rechnung per Integration an Lexware Office übergeben' },
       ],
     },
     models: {
       heading: 'Rechnen Sie so ab, wie Ihr Unternehmen verkauft.',
-      body: 'Pro Nutzer, pro Maschine, pro Standort, pro Kurs. Wählen Sie Ihr Modell und sehen Sie, wie es abgerechnet wird.',
+      body: 'Pro Nutzer, pro Token, pro Maschine, pro Standort. Wählen Sie Ihr Modell und sehen Sie, wie es abgerechnet wird.',
       tabsLabel: 'Geschäftsmodelle',
       sample: 'Beispielpreise',
       tabs: [
@@ -263,16 +254,16 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
         {
           key: 'ai',
           name: 'KI-Produkte',
-          title: 'Pläne, Team-Plätze und Add-ons',
-          blurb: 'Verkaufen Sie KI-Produkte mit Monats- oder Jahresplänen, zusätzlichen Plätzen und Add-ons, ohne die Abrechnung selbst zu bauen.',
+          title: 'Abo plus Nutzung, auf einer Rechnung',
+          blurb: 'Berechnen Sie eine monatliche Grundgebühr mit Inklusivvolumen und danach Mehrverbrauch pro Token, API-Aufruf oder GPU-Minute. Stückpreise können bei höherer Nutzung in Stufen sinken.',
           rows: [
-            { label: 'Pro-Plan', value: '39 € im Monat' },
-            { label: 'Team, 5 Plätze', value: '95 € im Monat' },
-            { label: 'Priority-Add-on', value: '20 € im Monat' },
+            { label: 'Pro-Plan, 2 Mio. Tokens inklusive', value: '99 € im Monat' },
+            { label: 'Mehrverbrauch', value: '3 € pro 100.000 Tokens' },
+            { label: 'Über 50 Mio. Tokens', value: '2 € pro 100.000 Tokens' },
           ],
-          total: 'Kunden wechseln zwischen monatlich und jährlich',
-          href: '/book-a-demo',
-          link: 'Sprechen Sie mit uns über Ihr Modell',
+          total: 'Eine Rechnung: Grundgebühr plus Nutzung',
+          href: '/solutions/ai-startups',
+          link: 'Hybride Abrechnung für KI-Startups',
         },
         {
           key: 'industrial',
@@ -288,20 +279,6 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
           href: '/book-a-demo',
           link: 'Sprechen Sie mit uns über Ihr Modell',
         },
-        {
-          key: 'digital',
-          name: 'Digital',
-          title: 'Kurse, Inhalte und Mitgliedschaften',
-          blurb: 'Nehmen Sie wiederkehrende Zahlungen über einen Pay Link oder Hosted Checkout an und verwalten Sie alle Abonnenten an einem Ort.',
-          rows: [
-            { label: 'Onlinekurs', value: '29 € im Monat' },
-            { label: 'Checkout', value: 'Pay Link oder gehostete Seite' },
-            { label: 'Zahlung', value: 'Über Ihren verbundenen Anbieter' },
-          ],
-          total: 'Zum Start sind keine Änderungen an der Website nötig',
-          href: '/solutions/digital-services',
-          link: 'Abrechnung für digitale Unternehmen',
-        },
       ],
     },
     capabilities: {
@@ -311,10 +288,13 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
       items: [
         { title: 'Abonnements', body: 'Pläne, Add-ons, Gutscheine und kostenlose Testphasen an einem Ort verwaltet.', href: '/subscription-management' },
         { title: 'Abrechnung und Rechnungen', body: 'Wiederkehrende, einmalige, Raten-, mengen- und nutzungsbasierte Abrechnung, mit automatischem Rechnungsversand.', href: '/recurring-billing' },
+        { title: 'Hybride und nutzungsbasierte Preise', body: 'Grundgebühren mit Inklusivvolumen, Mehrverbrauch sowie Staffel- oder Mengenpreise für Tokens, API-Aufrufe oder jede andere Einheit.', href: '/solutions/ai-startups' },
+        { title: 'Konforme E-Rechnungen', body: 'XRechnung und ZUGFeRD mit dem richtigen EU-Umsatzsteuersatz, Reverse Charge und USt-IdNr.', href: '/e-invoicing' },
         { title: 'Payment-Orchestrierung', body: 'Verbinden Sie Stripe, GoCardless, Mollie, PayPal und Checkout.com, einzeln oder mehrere, und verwalten Sie sie an einem Ort.', href: '/integrations/payment-gateways' },
         { title: 'Wiederherstellung fehlgeschlagener Zahlungen', body: 'Fehlgeschlagene Kartenzahlungen werden automatisch erneut versucht, und Kunden aktualisieren ihre Zahlungsdaten, sofern unterstützt, in My Portal.' },
         { title: 'Umsatz-Reporting', body: 'Abo-Umsatzberichte und Abrechnungsinformationen in einer Ansicht.' },
-        { title: 'Buchhaltung', body: 'Bezahlte Rechnungen gehen per Integration an DATEV, Lexware Office, sevdesk, QuickBooks oder Xero.', href: '/integrations/accounting' },
+        { title: 'Buchhaltung und CRM', body: 'Bezahlte Rechnungen gehen an Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks oder Papierkram, Kunden- und Abrechnungsdaten synchronisieren mit Salesforce. DATEV folgt demnächst.', href: '/integrations/accounting' },
+        { title: 'API und Webhooks', body: 'Senden Sie Nutzung aus Ihrem Produkt und reagieren Sie auf Abrechnungsereignisse. Dokumentation auf Anfrage.', href: '/developers' },
       ],
     },
     setup: {
@@ -331,8 +311,9 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
       all: 'Alle Integrationen',
       groups: [
         { title: 'Zahlungen einziehen', body: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Instamojo', href: '/integrations/payment-gateways' },
-        { title: 'Umsatz buchen', body: 'DATEV, Lexware Office, sevdesk, QuickBooks, Xero', href: '/integrations/accounting' },
-        { title: 'Steuern und Automatisierung', body: 'Avalara für Steuern, Zapier für Workflows' },
+        { title: 'Umsatz buchen', body: 'Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks, Papierkram. DATEV demnächst', href: '/integrations/accounting' },
+        { title: 'CRM synchronisieren', body: 'Salesforce, für Kunden- und Abrechnungsdaten', href: '/integrations/crm' },
+        { title: 'Steuern, Automatisierung und API', body: 'Avalara für Steuern, Zapier für Workflows, API und Webhooks für Ihr Produkt', href: '/developers' },
         { title: 'Cloud', body: 'Hosting auf Google Cloud, Datenspeicherung in Frankfurt, EU', href: '/integrations/cloud' },
       ],
       note: 'Zahlungsmethoden, Währungen und Funktionen hängen von Ihrem Anbieter und Ihrer Region ab. Integrationen sind keine offiziellen Partnerschaften, sofern nicht anders angegeben.',

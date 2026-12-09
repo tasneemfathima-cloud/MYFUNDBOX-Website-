@@ -1,24 +1,38 @@
 import type { LocaleCode } from '../utils/formatting';
-import { BLOG_ARTICLES } from './blogArticles.generated';
+import { BLOG_INDEX_PATH, BLOG_POSTS, postPath, type BlogPost } from './blogPosts';
 
 /**
- * Articles from the live MYFUNDBOX blog (myfundbox.com/blog-myfundbox), synced by
- * `npm run sync:blog` into blogArticles.generated.ts. URLs, titles, descriptions, images and
- * categories are taken verbatim from each post. Never add hand-written or placeholder articles.
+ * Article cards for the homepage Resources section, built from the migrated blog
+ * (content/blog/, see src/data/blogPosts.ts). URLs are local post pages (/post/<slug>).
  */
 export interface BlogArticle {
   locale: LocaleCode;
-  /** Absolute canonical URL of the post on myfundbox.com. */
+  /** Path of the post on this site, e.g. /post/<slug>. */
   url: string;
   title: string;
   description: string;
   image: string | null;
   category: string | null;
-  /** Real publication date (YYYY-MM-DD) if the post exposes one; null otherwise. */
+  /** Publication date (YYYY-MM-DD). */
   publishedAt: string | null;
-  /** Last-modified date (YYYY-MM-DD) from the live sitemap. */
+  /** Last-modified date (YYYY-MM-DD). */
   updatedAt: string | null;
 }
+
+export function toArticle(p: BlogPost): BlogArticle {
+  return {
+    locale: p.locale,
+    url: postPath(p),
+    title: p.title,
+    description: p.description,
+    image: (p.thumbnail ?? p.image)?.src ?? null,
+    category: p.category,
+    publishedAt: p.date,
+    updatedAt: p.updated,
+  };
+}
+
+export const BLOG_ARTICLES: BlogArticle[] = BLOG_POSTS.map(toArticle);
 
 /** The date a card shows, and whether it is a publication or a last-updated date. */
 export function articleDate(a: BlogArticle): { iso: string; kind: 'published' | 'updated' } | null {
@@ -38,8 +52,8 @@ export function latestArticles(locale: LocaleCode, count = 3, source: BlogArticl
   return own.length >= count || locale === 'en' ? own : pick('en');
 }
 
-/** Live blog index, per locale. */
+/** Blog index, per locale. */
 export const BLOG_INDEX_URL: Record<LocaleCode, string> = {
-  en: 'https://myfundbox.com/blog-myfundbox',
-  de: 'https://myfundbox.com/de/blog-myfundbox',
+  en: BLOG_INDEX_PATH,
+  de: `/de${BLOG_INDEX_PATH}`,
 };

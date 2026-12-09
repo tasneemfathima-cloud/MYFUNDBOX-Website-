@@ -13,6 +13,8 @@ import { ComparePage } from './pages/ComparePage';
 import { GenericContentPage } from './pages/GenericContentPage';
 import { STRATEGIC_PAGE_PATHS, StrategicPage } from './pages/StrategicPage';
 import { NotFoundPage } from './pages/NotFoundPage';
+import { BlogIndexPage } from './pages/BlogIndexPage';
+import { BlogPostPage } from './pages/BlogPostPage';
 
 function AppShell() {
   const { pathname } = useRouter();
@@ -21,6 +23,10 @@ function AppShell() {
   let content: React.ReactNode;
   if (!page) {
     content = <NotFoundPage />;
+  } else if (page.blog?.kind === 'index') {
+    content = <BlogIndexPage key={page.path} page={page} />;
+  } else if (page.blog?.kind === 'post') {
+    content = <BlogPostPage key={page.path} page={page} />;
   } else if (page.category === 'home') {
     content = <HomePage page={page} />;
   } else if (STRATEGIC_PAGE_PATHS.includes(page.path.replace(/^\/de(?=\/)/, ''))) {

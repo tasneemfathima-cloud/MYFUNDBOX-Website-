@@ -14,30 +14,30 @@ test('Free tier applies when subscribers count <= 25', () => {
   assert.ok(result.annualSavingsVsStripe > 0);
 });
 
-test('Professional tier applies for 26 to 500 subscribers at flat 199 EUR/mo', () => {
+test('Professional tier applies for 26 to 500 subscribers at €1,990 a year', () => {
   const result = calculateBillingComparison({
     monthlyRevenueEur: 80000,
     subscribersCount: 400,
   });
 
   assert.equal(result.myfundboxPlanName, 'Professional');
-  assert.equal(result.myfundboxMonthlyEur, 199);
+  assert.equal(result.myfundboxMonthlyEur, 166); // 1990 / 12, rounded
   assert.equal(result.stripeBillingMonthlyEur, 560); // 80000 * 0.007
-  // Savings vs Stripe: (560 - 199) * 12 = 4332 EUR / year
-  assert.equal(result.annualSavingsVsStripe, 4332);
+  // Savings vs Stripe: 560 * 12 - 1990 = 4730 EUR / year
+  assert.equal(result.annualSavingsVsStripe, 4730);
 });
 
-test('Advanced tier applies for > 500 subscribers with flat 399 EUR/mo', () => {
+test('Advanced tier applies for > 500 subscribers at €3,990 a year', () => {
   const result = calculateBillingComparison({
     monthlyRevenueEur: 150000,
     subscribersCount: 1200,
   });
 
   assert.equal(result.myfundboxPlanName, 'Advanced');
-  assert.equal(result.myfundboxMonthlyEur, 399);
+  assert.equal(result.myfundboxMonthlyEur, 333); // 3990 / 12, rounded
   assert.equal(result.stripeBillingMonthlyEur, 1050); // 150000 * 0.007
-  // Savings vs Stripe: (1050 - 399) * 12 = 7812 EUR / year
-  assert.equal(result.annualSavingsVsStripe, 7812);
+  // Savings vs Stripe: 1050 * 12 - 3990 = 8610 EUR / year
+  assert.equal(result.annualSavingsVsStripe, 8610);
   assert.ok(result.annualSavingsVsPaddle > 50000);
 });
 

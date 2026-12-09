@@ -68,7 +68,7 @@ export const COMPETITORS: CompetitorProfile[] = [
       { capability: 'Primary Focus', myfundbox: 'EU-first revenue management & sub-ledger', competitor: 'Enterprise quote-to-revenue suite' },
       { capability: 'Payment Processing / Billing', myfundbox: 'No (connects to existing billing tools)', competitor: 'Yes (via Zuora Billing)' },
       { capability: 'IFRS 15 / Deferred Revenue Rules', myfundbox: 'Included in core platform', competitor: 'Included via Zuora Revenue' },
-      { capability: 'EU Compliance (HGB / GoBD / DATEV focus)', myfundbox: 'Designed for EU & DACH controllers [CONFIRM exports]', competitor: 'Configured via enterprise SI partners' },
+      { capability: 'EU Compliance (HGB / GoBD / DATEV focus)', myfundbox: 'Built in Germany; DATEV integration coming soon', competitor: 'Configured via enterprise SI partners' },
       { capability: 'MRR / ARR / Cohort Analytics', myfundbox: 'Unified with recognized revenue ledger', competitor: 'Available across Zuora Analytics' },
       { capability: 'Typical Implementation Footprint', myfundbox: 'Finance-led onboarding [ADD: typical timeline]', competitor: 'Multi-month enterprise deployment' },
     ],
@@ -186,7 +186,7 @@ export const COMPETITORS: CompetitorProfile[] = [
       {
         question: 'Does Chargebee RevRec support German HGB and DATEV?',
         answer:
-          'Chargebee RevRec focuses primarily on ASC 606 and IFRS 15 journal exports for global ERPs; MYFUNDBOX is designed specifically around European compliance and accounting exports [CONFIRM exact DATEV spec].',
+          'Chargebee RevRec focuses primarily on ASC 606 and IFRS 15 journal exports for global ERPs; MYFUNDBOX is built in Germany for European businesses; a DATEV integration is coming soon.',
       },
       {
         question: 'Can MYFUNDBOX consolidate revenue from both Chargebee and custom enterprise invoices?',
@@ -369,7 +369,7 @@ export const COMPETITORS: CompetitorProfile[] = [
     lastReviewed: '2026-11-18',
     overlapNote: 'Direct overlap on rule-based IFRS 15 performance obligations, deferred revenue sub-ledgers, and revenue reclassification.',
     twoSentenceSummary:
-      'NetSuite Advanced Revenue Management (ARM) embeds IFRS 15 and ASC 606 revenue rules directly inside the Oracle NetSuite ERP environment. MYFUNDBOX gives European finance teams a faster, dedicated revenue management layer that works with any accounting/ERP system—including DATEV, Exact, Xero, SAP, or NetSuite—while adding modern SaaS KPIs and forecasting.',
+      'NetSuite Advanced Revenue Management (ARM) embeds IFRS 15 and ASC 606 revenue rules directly inside the Oracle NetSuite ERP environment. MYFUNDBOX gives European finance teams a faster, dedicated revenue management layer that works alongside your existing accounting system, such as Xero (a DATEV integration is coming soon), while adding modern SaaS KPIs and forecasting.',
     competitorStrengths: [
       'Natively lives inside the NetSuite general ledger for organizations fully committed to NetSuite ERP',
       'Strong multi-element fair value / SSP allocation and multi-book accounting',
@@ -413,7 +413,7 @@ export const COMPETITORS: CompetitorProfile[] = [
       {
         question: 'Do I need to replace my accounting software to use MYFUNDBOX?',
         answer:
-          'No. MYFUNDBOX acts as a specialized revenue sub-ledger that exports clean journal entries into DATEV, SAP, Xero, Exact, or NetSuite.',
+          'No. MYFUNDBOX works alongside your accounting system: paid invoices go to Xero, QuickBooks, sevdesk, Lexware Office, Zoho Books, FreshBooks or Papierkram today, and a DATEV integration is coming soon.',
       },
       {
         question: 'Can MYFUNDBOX work alongside NetSuite?',
@@ -428,7 +428,7 @@ export const COMPETITORS: CompetitorProfile[] = [
       {
         question: 'Is MYFUNDBOX suitable for German GmbHs using DATEV?',
         answer:
-          'Yes. MYFUNDBOX is designed in Germany with European chart-of-accounts structures and DATEV-compatible export workflows [CONFIRM exact DATEV format].',
+          'A DATEV integration is coming soon. Until then, paid invoices go to Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks or Papierkram through an integration.',
       },
       {
         question: 'How long does onboarding take compared to NetSuite ARM?',
@@ -465,7 +465,7 @@ export const COMPETITORS: CompetitorProfile[] = [
       { capability: 'EU Data Residency & Continental Compliance', myfundbox: 'German-built, GDPR & HGB/GoBD aligned', competitor: 'Strongest in US/UK GAAP markets' },
       { capability: 'IFRS 15 Recognition & Schedules', myfundbox: 'Included in core product', competitor: 'Available via Contracts add-on' },
       { capability: 'MRR / ARR / Churn / Expansion', myfundbox: 'Native real-time dashboards', competitor: 'Via Sage Intacct SaaS Intelligence / Board Book' },
-      { capability: 'Works with DATEV / Exact / Xero', myfundbox: 'Yes (exports clean journals)', competitor: 'Replaces your existing GL' },
+      { capability: 'Works with your accounting tool', myfundbox: 'Xero, QuickBooks, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram today; DATEV coming soon', competitor: 'Replaces your existing GL' },
       { capability: 'Revenue Forecasting', myfundbox: 'Contract backlog + scenario modeling', competitor: 'Basic contract forecasts; advanced via Sage Planning' },
     ],
     bestForMyfundbox: [
@@ -543,7 +543,7 @@ export const COMPETITORS: CompetitorProfile[] = [
       { capability: 'EU Data Residency & German HGB/GoBD', myfundbox: 'Core product pillar', competitor: 'Global SaaS compliance focus [Verify]' },
       { capability: 'IFRS 15 Revenue Recognition', myfundbox: 'Included with audit-ready trails', competitor: 'Supported for contract & usage models' },
       { capability: 'MRR / ARR / Cohort Analytics', myfundbox: 'Included across subscriptions & retainers', competitor: 'Focused on usage & B2B contract metrics' },
-      { capability: 'DATEV & European Accounting Alignment', myfundbox: 'Designed for EU controllers [CONFIRM specs]', competitor: 'General ERP integrations' },
+      { capability: 'DATEV & European Accounting Alignment', myfundbox: 'DATEV integration coming soon', competitor: 'General ERP integrations' },
       { capability: 'Billing / Metering Engine Role', myfundbox: 'None (pure revenue layer)', competitor: 'Includes billing & rating workflows' },
     ],
     bestForMyfundbox: [
@@ -662,7 +662,7 @@ export const COMPETITORS: CompetitorProfile[] = [
       {
         question: 'Does MYFUNDBOX support German DATEV workflows like DACH billing tools?',
         answer:
-          'Yes, MYFUNDBOX structures recognized and deferred journal exports for European accounting workflows including DATEV [CONFIRM exact DATEV export format].',
+          'A DATEV integration is coming soon. Today, paid invoices go to Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks or Papierkram through an integration.',
       },
       {
         question: 'When should a company look for a Billwerk+ alternative for revenue analytics?',

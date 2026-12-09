@@ -68,6 +68,9 @@ export const CONFIRMED_INTEGRATIONS: ConfirmedIntegration[] = [
   { name: 'Xero', slug: 'xero', category: 'accounting', logoSrc: LOGO('xero.png') },
   { name: 'sevdesk', slug: 'sevdesk', category: 'accounting', logoSrc: LOGO('sevdesk.png') },
   { name: 'Lexware Office', slug: 'lexware-office', category: 'accounting', logoSrc: LOGO('lexware.png') },
+  { name: 'Zoho Books', slug: 'zoho-books', category: 'accounting', logoSrc: LOGO('zoho-books.png') },
+  { name: 'FreshBooks', slug: 'freshbooks', category: 'accounting', logoSrc: LOGO('freshbooks.png') },
+  { name: 'Papierkram', slug: 'papierkram', category: 'accounting', logoSrc: LOGO('papierkram.png') },
   { name: 'Avalara', slug: 'avalara', category: 'tax', logoSrc: LOGO('avalara.png') },
   { name: 'Zapier', slug: 'zapier', category: 'automation', logoSrc: LOGO('zapier.svg') },
 ];

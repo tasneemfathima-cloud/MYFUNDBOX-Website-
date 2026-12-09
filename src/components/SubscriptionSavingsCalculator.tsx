@@ -120,8 +120,8 @@ export function SubscriptionSavingsCalculator() {
             </div>
             <p className="pl-6 text-[11px] text-subtle">
               {locale === 'de'
-                ? 'Bis 25 Abonnenten dauerhaft kostenlos. Bis 500 Kunden 199 €/Mo. Unbegrenzte Kunden 399 €/Mo.'
-                : 'Free up to 25 subscribers. €199/mo up to 500 subscribers. €399/mo for unlimited subscribers.'}
+                ? 'Bis 25 Abonnenten dauerhaft kostenlos. Bis 500 Abonnenten 1.990 € im Jahr. Unbegrenzte Abonnenten 3.990 € im Jahr.'
+                : 'Free up to 25 subscribers. €1,990 a year up to 500 subscribers. €3,990 a year for unlimited subscribers.'}
             </p>
           </div>
         </div>
@@ -161,17 +161,17 @@ export function SubscriptionSavingsCalculator() {
             </div>
 
             <div className="flex justify-between items-center text-sm py-1.5 border-b border-line/60 text-muted">
-              <span>Stripe Billing (0,7 % Volumen)</span>
+              <span>{locale === 'de' ? 'Stripe Billing (0,7 % Volumen)' : 'Stripe Billing (0.7% of volume)'}</span>
               <span className="font-ui tabular-nums">{formatEUR(result.stripeBillingMonthlyEur, locale)} / mo</span>
             </div>
 
             <div className="flex justify-between items-center text-sm py-1.5 border-b border-line/60 text-muted">
-              <span>Recurly (249 € + 0,9 % Überhang)</span>
+              <span>{locale === 'de' ? 'Recurly (249 € + 0,9 % Überhang)' : 'Recurly (€249 + 0.9% above €40,000)'}</span>
               <span className="font-ui tabular-nums">{formatEUR(result.recurlyMonthlyEur, locale)} / mo</span>
             </div>
 
             <div className="flex justify-between items-center text-sm py-1.5 text-muted">
-              <span>Paddle (5 % + 0,50 €/Transaktion)</span>
+              <span>{locale === 'de' ? 'Paddle (5 % + 0,50 €/Transaktion)' : 'Paddle (5% + €0.50 per transaction)'}</span>
               <span className="font-ui tabular-nums">{formatEUR(result.paddleMonthlyEur, locale)} / mo</span>
             </div>
           </div>
