@@ -11,11 +11,86 @@
  * redirect switches on automatically once the page is added to the registry.
  */
 
+/**
+ * Remaining live-site pages (myfundbox.com sitemap, read 2026-12-09), each to its closest new
+ * page. The /integrations index and /integrations/<slug> pages are NOT here: they must be rebuilt
+ * at the same paths (see src/data/liveSite.ts).
+ */
+export const LIVE_SITEMAP_REDIRECTS: Readonly<Record<string, string>> = {
+  // Product pages
+  '/subscription-billing': '/subscription-management',
+  '/customer-portal': '/subscription-management',
+  '/pay-links': '/recurring-billing',
+  '/how-it-works': '/product',
+  '/checkout': '/pricing',
+  '/product/enterprise': '/pricing',
+  '/product/premium': '/pricing',
+  '/product/professional': '/pricing',
+  '/startup-program': '/pricing',
+  '/myfundbox-vs-stripe': '/compare/myfundbox-vs-stripe-revenue-recognition',
+  // Payment partner pages
+  '/payment-gateways': '/integrations/payment-gateways',
+  '/mollie': '/integrations/payment-gateways',
+  '/gocardless-payment-partner': '/integrations/payment-gateways',
+  '/partner/global-partner': '/integrations/payment-gateways',
+  // Segment pages
+  '/saas': '/solutions/saas',
+  '/e-learning': '/solutions/memberships',
+  '/coaches': '/solutions/memberships',
+  '/membership-management': '/solutions/memberships',
+  '/pricing-pages/membership-management': '/solutions/memberships',
+  '/smbs': '/',
+  '/europe': '/',
+  '/other': '/',
+  // Retired fundraising products and their pricing pages
+  '/mfb-donate': '/',
+  '/money-pool': '/',
+  '/fb-campaign': '/',
+  '/water-well-management': '/',
+  '/school-management': '/',
+  '/sponsorship-management': '/',
+  '/pricing-pages/mfb-donate': '/',
+  '/pricing-pages/money-pool': '/',
+  '/pricing-pages/water-well': '/',
+  '/pricing-pages/school-management-pricing': '/',
+  '/pricing-pages/sponsorship-management': '/',
+  // Company pages
+  '/about-pages/company': '/about',
+  '/about-pages/history': '/about',
+  '/about-pages/leadership-team': '/about',
+  '/about-pages/achievements-recognition': '/about',
+  '/about-pages/products-services': '/about',
+  '/about-pages/contact': '/contact',
+  '/affiliate-program': '/contact',
+  '/agb': '/terms-of-service',
+  // E-books and standalone articles
+  '/e-book-myfundbox': '/resources',
+  '/the-future-of-healthcare-an-e-book-to-patient-centered-revolution': '/resources',
+  '/the-rise-of-e-learning-subscription-boxes-a-trend-worth-watching': '/blog-myfundbox',
+  '/how-subscription-billing-con-drive-growth-in-the-wellness': '/blog-myfundbox',
+  '/mastering-subscription-billing-for-business-growth': '/blog-myfundbox',
+  '/maximizing-recurring-revenue': '/blog-myfundbox',
+  // Author pages (the new blog has no author pages)
+  '/author/asma-zahra': '/blog-myfundbox',
+  '/author/asra-anjum': '/blog-myfundbox',
+  '/author/sajitha': '/blog-myfundbox',
+  '/author/yasmeen-thimir': '/blog-myfundbox',
+  // Legal pages exist in English only; these entries send /de/<page> to the English page.
+  '/imprint': '/imprint',
+  '/privacy-policy': '/privacy-policy',
+  '/terms-of-service': '/terms-of-service',
+  // Duplicate German posts on the live blog, merged into one post each (only the /de form exists).
+  '/post/warum-wachsende-startups-auf-myfundbox-lexware-office-fur-smartere-finanzen-setzen-2':
+    '/post/warum-wachsende-startups-auf-myfundbox-lexware-office-fur-smartere-finanzen-setzen',
+  '/post/von-start-ups-zu-giganten-wie-abonnementmodelle-das-unternehmenswachstum-neu-definieren':
+    '/post/von-startups-zu-giganten-wie-abonnementmodelle-das-unternehmenswachstum-neu-definieren',
+};
+
 /** Live-site path → new path. Applied to English paths and to the suffix of /de paths. */
 export const LIVE_SITE_REDIRECTS: Readonly<Record<string, string>> = {
   '/recurring-payments': '/recurring-billing',
-  '/manage-plans': '/plans-and-trials',
-  '/trial-management': '/plans-and-trials',
+  '/manage-plans': '/subscription-management',
+  '/trial-management': '/subscription-management',
   '/pricing-pages/subscription-billing': '/pricing',
   '/security-compliance': '/security',
   '/integrations': '/integrations/payments',
@@ -30,6 +105,8 @@ export const LIVE_SITE_REDIRECTS: Readonly<Record<string, string>> = {
   '/solutions/digital-businesses': '/',
   // The placeholder /blog page was replaced by the migrated Webflow blog (2026-12-09).
   '/blog': '/blog-myfundbox',
+
+  ...LIVE_SITEMAP_REDIRECTS,
 };
 
 /**
@@ -67,7 +144,8 @@ export function resolveRedirect(rawPath: string, pageExists: (path: string) => b
   if (de) {
     const suffix = de[1] || '/';
     const mapped = LIVE_SITE_REDIRECTS[suffix];
-    if (mapped) target = `/de${mapped}`;
+    // German page if it exists, otherwise the English one (better than a 404).
+    if (mapped) target = pageExists(`/de${mapped === '/' ? '' : mapped}`) ? `/de${mapped === '/' ? '' : mapped}` : mapped;
   } else if (LIVE_SITE_REDIRECTS[target]) {
     target = LIVE_SITE_REDIRECTS[target];
   }

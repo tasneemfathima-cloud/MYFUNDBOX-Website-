@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { APP_HANDOFF_PATHS, appendQuery, resolveRedirect } from './redirects';
+import { APP_HANDOFF_PATHS, LIVE_SITEMAP_REDIRECTS, appendQuery, resolveRedirect } from './redirects';
 import { APP_LINKS } from './siteConfig';
 import { pageExists } from './pagesRegistry';
 
@@ -23,7 +23,7 @@ test('moved live-site URLs map to their new pages, in English and German', () =>
   assert.equal(resolveRedirect('/recurring-payments', all), '/recurring-billing');
   assert.equal(resolveRedirect('/pricing-pages/subscription-billing', all), '/pricing');
   assert.equal(resolveRedirect('/de/recurring-payments', all), '/de/recurring-billing');
-  assert.equal(resolveRedirect('/en/manage-plans', all), '/plans-and-trials');
+  assert.equal(resolveRedirect('/en/manage-plans', all), '/subscription-management');
 });
 
 test('trailing slashes are removed, but the root is left alone', () => {
@@ -60,4 +60,22 @@ test('with the real registry: /en/pricing → /pricing, and unbuilt targets fall
   assert.equal(resolveRedirect('/en', pageExists), '/');
   // /recurring-billing is built in M3; until then the live URL is not redirected.
   assert.equal(resolveRedirect('/recurring-payments', pageExists), pageExists('/recurring-billing') ? '/recurring-billing' : null);
+});
+
+test('German old URLs fall back to the English page when there is no German one', () => {
+  assert.equal(resolveRedirect('/de/imprint', pageExists), '/imprint');
+  assert.equal(resolveRedirect('/de/recurring-payments', pageExists), '/recurring-billing');
+  assert.equal(resolveRedirect('/de/money-pool', pageExists), '/de');
+  assert.equal(resolveRedirect('/imprint', pageExists), null);
+});
+
+test('every redirect for a live sitemap page lands on a built page, in English and German', () => {
+  for (const from of Object.keys(LIVE_SITEMAP_REDIRECTS)) {
+    if (from.startsWith('/post/')) continue;
+    for (const path of [from, `/de${from}`]) {
+      if (pageExists(path)) continue;
+      const to = resolveRedirect(path, pageExists);
+      assert.ok(to && pageExists(to), `${path} has no working redirect (got ${to})`);
+    }
+  }
 });

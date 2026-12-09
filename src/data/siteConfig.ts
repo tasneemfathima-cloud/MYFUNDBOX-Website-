@@ -155,7 +155,7 @@ export const MEGA_MENU_PRODUCT: NavDropdownItem[] = [
   {
     label: 'Integrations',
     description: 'Payment gateways, accounting and tax tools.',
-    href: '/integrations/payments',
+    href: '/integrations/payment-gateways',
   },
 ];
 

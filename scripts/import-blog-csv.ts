@@ -16,6 +16,10 @@
  *    SharePoint / OneNote URLs are dropped, text kept;
  *  - heading levels are shifted so the highest one in a post becomes <h2> (the page owns <h1>).
  * Re-running is safe: images already on disk are not downloaded again, Markdown is overwritten.
+ * Manual edits made after the German import (2026-12-09) that a re-run would undo:
+ *  - two duplicate posts deleted and redirected instead (see '/post/' entries in src/data/redirects.ts);
+ *  - corrected `description` in four posts whose CMS summary belonged to another post:
+ *    7-beste-umsatzsteuer-konforme-…, der-boom-der-wellness-economy-…, warum-edtech-…, die-wahrheit-uber-heutige-fitnessstudio-…
  * Afterwards run `npm run build:blog` (also part of `npm run build`).
  */
 import fs from 'fs';
@@ -111,7 +115,9 @@ function rewriteAnchors(html: string, slug: string): string {
     const href = (attrs.match(/href="([^"]*)"/i)?.[1] ?? '').replace(/&amp;/g, '&');
     const post = href.match(POST_LINK);
     if (post) {
-      if (publishedSlugs.has(post[1])) return `<a href="/post/${post[1]}">${inner}</a>`;
+      if (publishedSlugs.has(post[1])) return `<a href="${locale === 'de' ? '/de' : ''}/post/${post[1]}">${inner}</a>`;
+      // A German post may link to an English post that is already imported.
+      if (locale === 'de' && fs.existsSync(path.join(ROOT, 'content', 'blog', 'en', `${post[1]}.md`))) return `<a href="/post/${post[1]}">${inner}</a>`;
       report.droppedLinks.push(`${slug}: ${href} (post not published)`);
       return inner;
     }

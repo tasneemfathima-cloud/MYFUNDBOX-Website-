@@ -17,7 +17,7 @@ import {
 import { buildJsonLdGraph, generateSitemapXml, renderHeadTagsHtml } from '../utils/seoGenerators';
 import { resolveRedirect } from '../data/redirects';
 import { latestArticles } from '../data/blogArticles';
-import { INTEGRATION_READING } from '../data/strategicContent';
+import { INTEGRATION_READING, INTEGRATION_READING_DE } from '../data/strategicContent';
 
 /*
  * The blog migrated from Webflow (2026-12-09): Markdown in content/blog/<locale>/, compiled by
@@ -135,9 +135,22 @@ test('Resources section articles are the newest local posts', () => {
 test('integration hubs link existing posts in their further-reading section', () => {
   for (const [hub, slugs] of Object.entries(INTEGRATION_READING)) {
     for (const slug of slugs ?? []) assert.ok(BLOG_POSTS.some((p) => p.slug === slug), `${hub}: unknown post ${slug}`);
-    for (const locale of ['', '/de']) {
-      const html = render(`${locale}${hub}`);
-      for (const slug of slugs ?? []) assert.ok(html.includes(`href="/post/${slug}"`), `${locale}${hub} does not link ${slug}`);
+    const en = render(hub);
+    for (const slug of slugs ?? []) assert.ok(en.includes(`href="/post/${slug}"`), `${hub} does not link ${slug}`);
+    const de = render(`/de${hub}`);
+    for (const slug of slugs ?? []) {
+      const deSlug = INTEGRATION_READING_DE[slug];
+      if (deSlug) assert.ok(BLOG_POSTS.some((p) => p.slug === deSlug && p.locale === 'de'), `unknown German post ${deSlug}`);
+      const href = deSlug ? `/de/post/${deSlug}` : `/post/${slug}`;
+      assert.ok(de.includes(`href="${href}"`), `/de${hub} does not link ${href}`);
     }
   }
+});
+
+test('German posts keep their live /de/post/ addresses', () => {
+  const de = BLOG_POSTS.filter((p) => p.locale === 'de');
+  assert.equal(de.length, 73); // 75 on the live blog, 2 duplicates merged by redirect
+  for (const p of de) assert.ok(!BLOG_POSTS.some((q) => q.locale === 'en' && q.slug === p.slug), `${p.slug} clashes with an English post`);
+  const html = render(`/de/post/${de[0].slug}`);
+  assert.ok(html.includes('lang="de"') || html.includes(de[0].title.slice(0, 20)), 'German post page does not render');
 });

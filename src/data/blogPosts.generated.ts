@@ -5,6 +5,1685 @@ import type { BlogPost } from './blogPosts';
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    "slug": "vom-chaos-zur-klarheit-wie-die-verknupfung-von-myfundbox-und-papierkram-die-saas-buchhaltung-revolutioniert",
+    "locale": "de",
+    "title": "Vom Chaos zur Klarheit: Wie die Verknüpfung von MYFUNDBOX und Papierkram die SaaS-Buchhaltung revolutioniert",
+    "description": "Optimieren Sie Ihre SaaS-Finanzprozesse mit der MYFUNDBOX- und Papierkram-Integration. Automatisieren Sie Rechnungsstellung, Zahlungsabgleich und Buchhaltung bei voller Compliance und Echtzeit-Transparenz.",
+    "date": "2026-06-17",
+    "updated": "2026-06-17",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/vom-chaos-zur-klarheit-wie-die-verknupfung-von-myfundbox-und-papierkram-die-saas-buchhaltung-revolutioniert/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/vom-chaos-zur-klarheit-wie-die-verknupfung-von-myfundbox-und-papierkram-die-saas-buchhaltung-revolutioniert/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "myfundbox+papierkam",
+    "wordCount": 747,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "umsatzlecks-stoppen-automatisierst-du-deine-abonnement-buchhaltung-richtig",
+    "locale": "de",
+    "title": "Umsatzlecks stoppen: Automatisierst du deine Abonnement-Buchhaltung richtig?",
+    "description": "Entdecken Sie die versteckten Umsatzverluste in Ihrem SaaS-Unternehmen. Erfahren Sie, wie automatisierte Subscription Accounting-Prozesse die Umsatzrealisierung verbessern, ungewollte Kündigungen reduzieren, die Rechnungsstellung optimieren und finanzielle Transparenz in Echtzeit schaffen.",
+    "date": "2026-06-02",
+    "updated": "2026-06-17",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/umsatzlecks-stoppen-automatisierst-du-deine-abonnement-buchhaltung-richtig/cover.png",
+      "width": 1280,
+      "height": 720
+    },
+    "thumbnail": {
+      "src": "/blog/umsatzlecks-stoppen-automatisierst-du-deine-abonnement-buchhaltung-richtig/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Umsatzlecks stoppen: Automatisierst du deine Abonnement-Buchhaltung richtig?",
+    "wordCount": 1123,
+    "readingMinutes": 5
+  },
+  {
+    "slug": "wie-myfundbox-komplexe-und-finanzamtskonforme-abrechnungen-in-deutschland-vereinfacht",
+    "locale": "de",
+    "title": "Wie MYFUNDBOX komplexe und finanzamtskonforme Abrechnungen in Deutschland vereinfacht",
+    "description": "Die deutsche SaaS-Abrechnung erfordert mehr als nur Rechnungen. Erfahren Sie, wie GoBD, VAT OSS und deutsche Rechnungsstandards Ihr Unternehmen beeinflussen und wie Sie Compliance und Wachstum vereinen.",
+    "date": "2026-06-01",
+    "updated": "2026-06-17",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/wie-myfundbox-komplexe-und-finanzamtskonforme-abrechnungen-in-deutschland-vereinfacht/cover.png",
+      "width": 1280,
+      "height": 720
+    },
+    "thumbnail": {
+      "src": "/blog/wie-myfundbox-komplexe-und-finanzamtskonforme-abrechnungen-in-deutschland-vereinfacht/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Wie MYFUNDBOX komplexe und finanzamtskonforme Abrechnungen in Deutschland vereinfacht",
+    "wordCount": 751,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "wie-fehlerfreie-abonnement-buchhaltung-im-jahr-2026-wirklich-aussieht",
+    "locale": "de",
+    "title": "Wie fehlerfreie Abonnement-Buchhaltung im Jahr 2026 wirklich aussieht",
+    "description": "Skalieren Sie Ihr SaaS-Unternehmen ohne finanzielle Komplexität. Erfahren Sie, wie kontinuierliche Genauigkeit, automatisierte Umsatzrealisierung und rechtskonforme Abonnement-Abrechnung 2026 den Monatsabschluss ersetzen.",
+    "date": "2026-05-20",
+    "updated": "2026-05-20",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/wie-fehlerfreie-abonnement-buchhaltung-im-jahr-2026-wirklich-aussieht/cover.png",
+      "width": 851,
+      "height": 315
+    },
+    "thumbnail": {
+      "src": "/blog/wie-fehlerfreie-abonnement-buchhaltung-im-jahr-2026-wirklich-aussieht/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Wie fehlerfreie Abonnement-Buchhaltung im Jahr 2026 wirklich aussieht",
+    "wordCount": 560,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "echtzeit-abgleich-so-synchronisieren-sie-die-abrechnung-mit-xero-wie-ein-profi",
+    "locale": "de",
+    "title": "Echtzeit-Abgleich: So synchronisieren Sie die Abrechnung mit Xero wie ein Profi",
+    "description": "Erfahren Sie, wie Echtzeit-Abstimmung mit Xero SaaS-Unternehmen dabei hilft, manuelle Buchhaltungsprozesse zu reduzieren, Abstimmungsfehler zu vermeiden und Finanzabläufe effizient zu skalieren.",
+    "date": "2026-05-18",
+    "updated": "2026-06-01",
+    "category": "Announcements",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/echtzeit-abgleich-so-synchronisieren-sie-die-abrechnung-mit-xero-wie-ein-profi/cover.png",
+      "width": 851,
+      "height": 315
+    },
+    "thumbnail": {
+      "src": "/blog/echtzeit-abgleich-so-synchronisieren-sie-die-abrechnung-mit-xero-wie-ein-profi/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "#XeroIntegration #SaaSFinanzen #Finanzautomatisierung #Abonnementverwaltung #EchtzeitBuchhaltung",
+    "wordCount": 970,
+    "readingMinutes": 4
+  },
+  {
+    "slug": "warum-wachsende-startups-auf-myfundbox-lexware-office-fur-smartere-finanzen-setzen",
+    "locale": "de",
+    "title": "Warum wachsende Startups auf MYFUNDBOX + Lexware Office für smartere Finanzen setzen",
+    "description": "Erfahren Sie, wie fehlerfreie Subscription-Buchhaltung im Jahr 2026 SaaS-Unternehmen dabei hilft, Abstimmungsprozesse zu eliminieren, Compliance zu verbessern und Echtzeit-Finanzgenauigkeit im großen Maßstab zu erreichen.",
+    "date": "2026-05-07",
+    "updated": "2026-05-14",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/warum-wachsende-startups-auf-myfundbox-lexware-office-fur-smartere-finanzen-setzen/cover.png",
+      "width": 851,
+      "height": 315
+    },
+    "thumbnail": {
+      "src": "/blog/warum-wachsende-startups-auf-myfundbox-lexware-office-fur-smartere-finanzen-setzen/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "MYFUNDBOX + Lexware Office",
+    "wordCount": 834,
+    "readingMinutes": 4
+  },
+  {
+    "slug": "deutsche-saas-compliance-leicht-gemacht-die-strategie-von-myfundbox-sevdesk",
+    "locale": "de",
+    "title": "Deutsche SaaS-Compliance leicht gemacht: Die Strategie von MYFUNDBOX + sevDesk",
+    "description": "Schließen Sie die Lücke zwischen Billing und Buchhaltung. Erfahren Sie, wie die Integration von MYFUNDBOX und sevDesk für GoBD-konforme Prozesse, automatisierte Umsatzsteuer-Logik und rechtssichere SaaS-Abrechnung in Deutschland sorgt.",
+    "date": "2026-05-05",
+    "updated": "2026-05-05",
+    "category": "Announcements",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/deutsche-saas-compliance-leicht-gemacht-die-strategie-von-myfundbox-sevdesk/cover.png",
+      "width": 1280,
+      "height": 720
+    },
+    "thumbnail": {
+      "src": "/blog/deutsche-saas-compliance-leicht-gemacht-die-strategie-von-myfundbox-sevdesk/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "MYFUNDBOX + sevDesk Strategie",
+    "wordCount": 596,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "5-best-practices-fur-das-management-von-abo-anderungen-im-wellness-bereich",
+    "locale": "de",
+    "title": "5 Best Practices für das Management von Abo-Änderungen im Wellness-Bereich",
+    "description": "Abo-Management ohne Frust: 5 Strategien für Wellness-Anbieter, um durch Transparenz, Flexibilität und Self-Service die Kundentreue nachhaltig zu stärken.",
+    "date": "2026-04-30",
+    "updated": "2026-04-30",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/5-best-practices-fur-das-management-von-abo-anderungen-im-wellness-bereich/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/5-best-practices-fur-das-management-von-abo-anderungen-im-wellness-bereich/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "5 Best Practices für das Management von Abo-Änderungen im Wellness-Bereich",
+    "wordCount": 564,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "optimierung-von-preismodellen-zur-umsatzmaximierung-bei-healthcare-abos",
+    "locale": "de",
+    "title": "Optimierung von Preismodellen zur Umsatzmaximierung bei Healthcare-Abos",
+    "description": "Optimieren Sie Ihre Healthcare-Abomodelle: Erfahren Sie, wie die richtige Preisstrategie Patientenzufriedenheit steigert, Churn senkt und Ihr Wachstum nachhaltig sichert.",
+    "date": "2026-04-30",
+    "updated": "2026-04-30",
+    "category": "Payments",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/optimierung-von-preismodellen-zur-umsatzmaximierung-bei-healthcare-abos/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/optimierung-von-preismodellen-zur-umsatzmaximierung-bei-healthcare-abos/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Optimierung von Preismodellen zur Umsatzmaximierung bei Healthcare-Abos",
+    "wordCount": 622,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "wie-coaches-wellness-experten-abo-modelle-auf-6-stellige-umsatze-skalieren-und-daruber-hinaus",
+    "locale": "de",
+    "title": "Wie Coaches & Wellness-Experten Abo-Modelle auf 6-stellige Umsätze skalieren (und darüber hinaus!)",
+    "description": "Skalieren Sie Ihr Coaching- oder Wellness-Business auf 6-stellige Umsätze. Entdecken Sie 6 Strategien für erfolgreiche Abo-Modelle und nachhaltiges Wachstum.",
+    "date": "2026-04-30",
+    "updated": "2026-04-30",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/wie-coaches-wellness-experten-abo-modelle-auf-6-stellige-umsatze-skalieren-und-daruber-hinaus/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/wie-coaches-wellness-experten-abo-modelle-auf-6-stellige-umsatze-skalieren-und-daruber-hinaus/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Wie Coaches & Wellness-Experten Abo-Modelle auf 6-stellige Umsätze skalieren (und darüber hinaus!)",
+    "wordCount": 674,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "die-verborgene-starke-der-vernetzung-myfundbox-mit-freshbooks",
+    "locale": "de",
+    "title": "Die verborgene Stärke der Vernetzung MYFUNDBOX mit FreshBooks",
+    "description": "Optimieren Sie Ihr Abo-Geschäft: MYFUNDBOX & FreshBooks bieten Echtzeit-Finanzdaten, automatisiertes Mahnwesen und saubere Buchhaltung für maximales Wachstum.",
+    "date": "2026-04-29",
+    "updated": "2026-04-30",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/die-verborgene-starke-der-vernetzung-myfundbox-mit-freshbooks/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/die-verborgene-starke-der-vernetzung-myfundbox-mit-freshbooks/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "The Hidden Power of Connecting MYFUNDBOX with FreshBooks",
+    "wordCount": 608,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "saas-skalierung-2026-warum-ihre-buchhaltungs-integration-wichtiger-ist-als-je-zuvor",
+    "locale": "de",
+    "title": "SaaS-Skalierung 2026? Warum Ihre Buchhaltungs-Integration wichtiger ist als je zuvor",
+    "description": "SaaS-Skalierung 2026: Warum Ihre Buchhaltungs-Integration über Ihre Unternehmensbewertung entscheidet. Vermeiden Sie Bewertungsabschläge durch fragmentierte Daten und führen Sie Ihr Finanzteam von der Datenpflege zur strategischen Wertschöpfung.",
+    "date": "2026-04-27",
+    "updated": "2026-04-27",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/saas-skalierung-2026-warum-ihre-buchhaltungs-integration-wichtiger-ist-als-je-zuvor/cover.png",
+      "width": 851,
+      "height": 315
+    },
+    "thumbnail": {
+      "src": "/blog/saas-skalierung-2026-warum-ihre-buchhaltungs-integration-wichtiger-ist-als-je-zuvor/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Why Your Accounting Integration Matters More Than Ever",
+    "wordCount": 543,
+    "readingMinutes": 2
+  },
+  {
+    "slug": "von-der-abrechnung-zur-buchhaltung-so-synchronisiert-myfundbox-mit-zoho-books-in-echtzeit",
+    "locale": "de",
+    "title": "Von der Abrechnung zur Buchhaltung: So synchronisiert MYFUNDBOX mit Zoho Books in Echtzeit",
+    "description": "Verbinden Sie MYFUNDBOX mit Zoho Books und automatisieren Sie Ihre Buchhaltung. Eliminieren Sie manuelle Dateneingaben, reduzieren Sie Fehler und synchronisieren Sie Ihre globalen Abonnements sowie Steuern in Echtzeit. Skalieren Sie Ihr Business statt Belege zu wälzen!",
+    "date": "2026-04-27",
+    "updated": "2026-04-27",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/von-der-abrechnung-zur-buchhaltung-so-synchronisiert-myfundbox-mit-zoho-books-in-echtzeit/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/von-der-abrechnung-zur-buchhaltung-so-synchronisiert-myfundbox-mit-zoho-books-in-echtzeit/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "From Billing to Books: How MYFUNDBOX Syncs with Zoho Books in Real Time",
+    "wordCount": 488,
+    "readingMinutes": 2
+  },
+  {
+    "slug": "der-aufstieg-von-microlearning-warum-kurzform-kurse-die-zukunft-der-online-bildung-sind",
+    "locale": "de",
+    "title": "Der Aufstieg von Microlearning: Warum Kurzform-Kurse die Zukunft der Online-Bildung sind",
+    "description": "Microlearning macht Lernen schneller und effektiver: Entdecken Sie, wie kurze Lerneinheiten Ihre Produktivität steigern, Wissen besser verankern und perfekt in Ihren Alltag passen.",
+    "date": "2026-04-25",
+    "updated": "2026-04-25",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/der-aufstieg-von-microlearning-warum-kurzform-kurse-die-zukunft-der-online-bildung-sind/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/der-aufstieg-von-microlearning-warum-kurzform-kurse-die-zukunft-der-online-bildung-sind/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "er Aufstieg von Microlearning: Warum Kurzform-Kurse die Zukunft der Online-Bildung sind",
+    "wordCount": 677,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "digitale-gesundheit-2025-wie-technologie-die-patientenversorgung-transformiert",
+    "locale": "de",
+    "title": "Digitale Gesundheit 2025: Wie Technologie die Patientenversorgung transformiert",
+    "description": "Digitale Gesundheit 2025: Entdecken Sie, wie KI, Telemedizin und vernetzte Systeme die Patientenversorgung verbessern und Gesundheitsdienste effizienter gestalten.",
+    "date": "2026-04-25",
+    "updated": "2026-04-25",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/digitale-gesundheit-2025-wie-technologie-die-patientenversorgung-transformiert/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/digitale-gesundheit-2025-wie-technologie-die-patientenversorgung-transformiert/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "multi currency",
+    "wordCount": 652,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "einleitung-warum-recurring-revenue-mehr-als-nur-ein-modell-ist---es-ist-ihr-wachstumsmotor",
+    "locale": "de",
+    "title": "Einleitung: Warum Recurring Revenue mehr als nur ein Modell ist – es ist Ihr Wachstumsmotor",
+    "description": "Erfahren Sie, wie wiederkehrende Umsätze Ihr Business skalierbar machen: Strategien, Modelle und Praxisbeispiele für nachhaltiges Wachstum in SaaS, Fitness und E-Learning.",
+    "date": "2026-04-25",
+    "updated": "2026-04-25",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/einleitung-warum-recurring-revenue-mehr-als-nur-ein-modell-ist---es-ist-ihr-wachstumsmotor/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/einleitung-warum-recurring-revenue-mehr-als-nur-ein-modell-ist---es-ist-ihr-wachstumsmotor/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Einleitung: Warum Recurring Revenue mehr als nur ein Modell ist – es ist Ihr Wachstumsmotor",
+    "wordCount": 960,
+    "readingMinutes": 4
+  },
+  {
+    "slug": "skalierung-eines-abo-basierten-fitnessprogramms-was-funktioniert-und-was-nicht",
+    "locale": "de",
+    "title": "Skalierung eines Abo-basierten Fitnessprogramms: Was funktioniert und was nicht",
+    "description": "Erfahren Sie, wie Sie ein abonnementbasiertes Fitnessprogramm erfolgreich skalieren – mit klarer Nische, starkem Content, Community-Aufbau und smarter Preisstrategie.",
+    "date": "2026-04-25",
+    "updated": "2026-04-25",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/skalierung-eines-abo-basierten-fitnessprogramms-was-funktioniert-und-was-nicht/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/skalierung-eines-abo-basierten-fitnessprogramms-was-funktioniert-und-was-nicht/thumbnail.png",
+      "width": 1640,
+      "height": 924
+    },
+    "imageAlt": "advantages of recurring billing",
+    "wordCount": 606,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "was-ist-nutzungsbasierte-preisgestaltung-eine-neue-ara-fur-saas",
+    "locale": "de",
+    "title": "Was ist nutzungsbasierte Preisgestaltung? Eine neue Ära für SaaS",
+    "description": "Was ist nutzungsbasierte Preisgestaltung (Usage-Based Pricing)? Erfahren Sie, wie dieses flexible SaaS-Modell Kosten an echte Nutzung koppelt, Wachstum fördert und Kundenzufriedenheit steigert.",
+    "date": "2026-04-25",
+    "updated": "2026-04-25",
+    "category": "Pricing",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/was-ist-nutzungsbasierte-preisgestaltung-eine-neue-ara-fur-saas/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/was-ist-nutzungsbasierte-preisgestaltung-eine-neue-ara-fur-saas/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Was ist nutzungsbasierte Preisgestaltung?",
+    "wordCount": 715,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "wie-wachstumsstarke-saas-startups-ihre-abonnement-abrechnung-fur-die-skalierung-optimieren",
+    "locale": "de",
+    "title": "Wie wachstumsstarke SaaS-Startups ihre Abonnement-Abrechnung für die Skalierung optimieren",
+    "description": "Optimieren Sie Ihre Abonnement-Abrechnung für skalierbares SaaS-Wachstum. Erfahren Sie, wie Automatisierung, flexible Preise und Integrationen Churn senken und Umsatz steigern.",
+    "date": "2026-04-25",
+    "updated": "2026-04-25",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/wie-wachstumsstarke-saas-startups-ihre-abonnement-abrechnung-fur-die-skalierung-optimieren/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/wie-wachstumsstarke-saas-startups-ihre-abonnement-abrechnung-fur-die-skalierung-optimieren/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Wie wachstumsstarke SaaS-Startups ihre Abonnement-Abrechnung für die Skalierung optimieren",
+    "wordCount": 612,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "der-boom-der-wellness-okonomie-was-er-fur-gesundheitsdienstleister-bedeutet",
+    "locale": "de",
+    "title": "Der Boom der Wellness-Ökonomie: Was er für Gesundheitsdienstleister bedeutet",
+    "description": "Der Boom der Wellness-Ökonomie: Erfahren Sie, wie sich das Gesundheitswesen durch Prävention, Personalisierung und digitale Innovation verändert – und was das für Anbieter bedeutet.",
+    "date": "2026-04-16",
+    "updated": "2026-04-16",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/der-boom-der-wellness-okonomie-was-er-fur-gesundheitsdienstleister-bedeutet/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/der-boom-der-wellness-okonomie-was-er-fur-gesundheitsdienstleister-bedeutet/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "The Wellness Economy Boom: What It Means for Healthcare Providers",
+    "wordCount": 697,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "abrechnung-fur-batches-bundles-und-bootcamps-ein-leitfaden-fur-edtech-grunder",
+    "locale": "de",
+    "title": "Abrechnung für Batches, Bundles und Bootcamps: Ein Leitfaden für EdTech-Gründer",
+    "description": "Abrechnung für Batches, Bundles und Bootcamps: Erfahren Sie, wie EdTech-Gründer Zahlungsprozesse vereinfachen, Flexibilität schaffen und Skalierung sowie Nutzerbindung verbessern.",
+    "date": "2026-04-15",
+    "updated": "2026-04-15",
+    "category": "Payments",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/abrechnung-fur-batches-bundles-und-bootcamps-ein-leitfaden-fur-edtech-grunder/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/abrechnung-fur-batches-bundles-und-bootcamps-ein-leitfaden-fur-edtech-grunder/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Billing for Batches, Bundles, and Bootcamps: A Guide for EdTech Founders",
+    "wordCount": 681,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "was-ist-saas-im-gesundheitswesen-wie-es-die-patientenversorgung-revolutioniert",
+    "locale": "de",
+    "title": "Was ist SaaS im Gesundheitswesen? Wie es die Patientenversorgung revolutioniert",
+    "description": "Was ist SaaS im Gesundheitswesen? Entdecken Sie, wie cloudbasierte Lösungen Kosten senken, Datensicherheit verbessern und die Patientenversorgung durch Skalierbarkeit und Effizienz revolutionieren.",
+    "date": "2026-04-15",
+    "updated": "2026-04-15",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/was-ist-saas-im-gesundheitswesen-wie-es-die-patientenversorgung-revolutioniert/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/was-ist-saas-im-gesundheitswesen-wie-es-die-patientenversorgung-revolutioniert/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "The Wellness Economy Boom",
+    "wordCount": 637,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "warum-abonnement-pausen-das-ultimative-kundenbindungsinstrument-sind",
+    "locale": "de",
+    "title": "Warum Abonnement-Pausen das ultimative Kundenbindungsinstrument sind",
+    "description": "Steigern Sie Ihre Kundenbindung mit Abonnement-Pausen: Erfahren Sie, wie flexible Pausenoptionen Kündigungen reduzieren, Loyalität stärken und nachhaltiges SaaS-Wachstum ermöglichen.",
+    "date": "2026-04-10",
+    "updated": "2026-04-10",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/warum-abonnement-pausen-das-ultimative-kundenbindungsinstrument-sind/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/warum-abonnement-pausen-das-ultimative-kundenbindungsinstrument-sind/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Warum Abonnement-Pausen das ultimative Kundenbindungsinstrument sind",
+    "wordCount": 1335,
+    "readingMinutes": 6
+  },
+  {
+    "slug": "7-beste-umsatzsteuer-konforme-subscription-billing-services-fur-saas-2026-leitfaden",
+    "locale": "de",
+    "title": "7 Beste umsatzsteuer-konforme Subscription-Billing-Services für SaaS (2026-Leitfaden)",
+    "description": "Sieben Abrechnungslösungen für SaaS im Vergleich: Wie gut decken Stripe, Chargebee, Billwerk+ und Co. Umsatzsteuer, EU-OSS, GoBD und Rechnungspflichten ab?",
+    "date": "2026-04-07",
+    "updated": "2026-04-07",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/7-beste-umsatzsteuer-konforme-subscription-billing-services-fur-saas-2026-leitfaden/cover.png",
+      "width": 1280,
+      "height": 720
+    },
+    "thumbnail": {
+      "src": "/blog/7-beste-umsatzsteuer-konforme-subscription-billing-services-fur-saas-2026-leitfaden/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "7 Beste umsatzsteuer-konforme Subscription-Billing-Services für SaaS (2026-Leitfaden)",
+    "wordCount": 682,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "subscription-billing-fur-course-creator-vom-content-zum-konstanten-cashflow",
+    "locale": "de",
+    "title": "Subscription-Billing für Course Creator: Vom Content zum konstanten Cashflow",
+    "description": "Optimieren Sie Ihr Online-Kurs-Business mit einer skalierbaren Subscription-Billing-Strategie: Automatisieren Sie Zahlungen, reduzieren Sie Churn und steigern Sie Ihren Umsatz mit einem nahtlosen Abrechnungssystem.",
+    "date": "2026-04-07",
+    "updated": "2026-04-07",
+    "category": "Payments",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/subscription-billing-fur-course-creator-vom-content-zum-konstanten-cashflow/cover.png",
+      "width": 1280,
+      "height": 720
+    },
+    "thumbnail": {
+      "src": "/blog/subscription-billing-fur-course-creator-vom-content-zum-konstanten-cashflow/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Vom Content zum konstanten Cashflow",
+    "wordCount": 818,
+    "readingMinutes": 4
+  },
+  {
+    "slug": "ki-native-saas-im-jahr-2026-wie-intelligente-software-die-zukunft-der-wirtschaft-neu-definieren-wird",
+    "locale": "de",
+    "title": "KI-native SaaS im Jahr 2026: Wie intelligente Software die Zukunft der Wirtschaft neu definieren wird",
+    "description": "AI-native SaaS definiert 2026 neu: Erfahren Sie, wie KI-zentrierte Plattformen Daten in Entscheidungen verwandeln, Prozesse automatisieren und Wettbewerbsvorteile schaffen.",
+    "date": "2026-03-27",
+    "updated": "2026-03-27",
+    "category": null,
+    "author": "sajitha",
+    "image": {
+      "src": "/blog/ki-native-saas-im-jahr-2026-wie-intelligente-software-die-zukunft-der-wirtschaft-neu-definieren-wird/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/ki-native-saas-im-jahr-2026-wie-intelligente-software-die-zukunft-der-wirtschaft-neu-definieren-wird/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "KI-native SaaS im Jahr 2026: Wie intelligente Software die Zukunft der Wirtschaft neu definieren wird",
+    "wordCount": 523,
+    "readingMinutes": 2
+  },
+  {
+    "slug": "verlieren-sie-patienten-aufgrund-von-zahlungsschwierigkeiten-so-konnen-sie-das-problem-beheben",
+    "locale": "de",
+    "title": "Verlieren Sie Patienten aufgrund von Zahlungsschwierigkeiten? So können Sie das Problem beheben.",
+    "description": "Warum verlassen Patienten Ihre Praxis wegen Zahlungsproblemen? Lernen Sie, wie transparente, sichere und flexible Zahlungssysteme das Patientenerlebnis transformieren.",
+    "date": "2026-03-27",
+    "updated": "2026-03-27",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/verlieren-sie-patienten-aufgrund-von-zahlungsschwierigkeiten-so-konnen-sie-das-problem-beheben/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/verlieren-sie-patienten-aufgrund-von-zahlungsschwierigkeiten-so-konnen-sie-das-problem-beheben/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Verlieren Sie Patienten aufgrund von Zahlungsschwierigkeiten? So können Sie das Problem beheben.",
+    "wordCount": 842,
+    "readingMinutes": 4
+  },
+  {
+    "slug": "der-aufstieg-von-praventions-abonnements---und-wie-sie-sie-monetarisieren-konnen",
+    "locale": "de",
+    "title": "Der Aufstieg von Präventions-Abonnements – und wie Sie sie monetarisieren können",
+    "description": "Präventions-Abonnements verändern das Gesundheitswesen: Entdecken Sie, wie private Kliniken, Wellness-Unternehmer und digitale Health-Startups Präventionsleistungen monetarisieren, wiederkehrende Einnahmen aufbauen und langfristige Patiententreue schaffen.",
+    "date": "2026-03-18",
+    "updated": "2026-03-18",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/der-aufstieg-von-praventions-abonnements---und-wie-sie-sie-monetarisieren-konnen/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/der-aufstieg-von-praventions-abonnements---und-wie-sie-sie-monetarisieren-konnen/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "wie Sie sie monetarisieren können",
+    "wordCount": 678,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "automatisieren-sie-ihr-dunning-um-churn-zu-reduzieren-und-den-umsatz-in-ihrem-abonnementgeschaft-zu-steigern-2",
+    "locale": "de",
+    "title": "Automatisieren Sie Ihr Dunning, um Churn zu reduzieren und den Umsatz in Ihrem Abonnementgeschäft zu steigern",
+    "description": "Automatisiertes Mahnwesen hilft Abonnementunternehmen, fehlgeschlagene Zahlungen zurückzugewinnen, unfreiwilligen Churn zu reduzieren und den Umsatz zu steigern. Erfahren Sie, wie eine datengetriebene Mahnstrategie mit MYFUNDBOX Ihre Zahlungsrückgewinnung effizient automatisiert.",
+    "date": "2026-03-11",
+    "updated": "2026-03-17",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/automatisieren-sie-ihr-dunning-um-churn-zu-reduzieren-und-den-umsatz-in-ihrem-abonnementgeschaft-zu-steigern-2/cover.png",
+      "width": 940,
+      "height": 788
+    },
+    "thumbnail": {
+      "src": "/blog/automatisieren-sie-ihr-dunning-um-churn-zu-reduzieren-und-den-umsatz-in-ihrem-abonnementgeschaft-zu-steigern-2/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Automatisieren Sie Ihr Dunning, um Churn zu reduzieren und den Umsatz in Ihrem Abonnementgeschäft zu steigern",
+    "wordCount": 990,
+    "readingMinutes": 5
+  },
+  {
+    "slug": "was-die-meisten-saas-grunder-beim-aufbau-eines-rechtskonformen-finance-stacks-ubersehen",
+    "locale": "de",
+    "title": "Was die meisten SaaS-Gründer beim Aufbau eines rechtskonformen Finance-Stacks übersehen",
+    "description": "Skalieren Sie Ihr SaaS über 1 Mio. € ARR? Erfahren Sie, welche versteckten Lücken im Finance-Stack zu Abstimmungsrisiken, Steuerpflichten und Bewertungsverlusten führen – und wie eine konforme Billing-Architektur Ihr Unternehmen „diligence-ready“ macht.",
+    "date": "2026-03-11",
+    "updated": "2026-03-16",
+    "category": null,
+    "author": null,
+    "image": {
+      "src": "/blog/was-die-meisten-saas-grunder-beim-aufbau-eines-rechtskonformen-finance-stacks-ubersehen/cover.png",
+      "width": 1280,
+      "height": 720
+    },
+    "thumbnail": {
+      "src": "/blog/was-die-meisten-saas-grunder-beim-aufbau-eines-rechtskonformen-finance-stacks-ubersehen/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Was die meisten SaaS-Gründer beim Aufbau eines rechtskonformen Finance-Stacks übersehen",
+    "wordCount": 577,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "die-reconciliation-lucke-warum-ihre-stripe-zu-xero-anbindung-bei-10-mio-arr-scheitern-wird",
+    "locale": "de",
+    "title": "Die Reconciliation-Lücke: Warum Ihre Stripe-zu-Xero-Anbindung bei 10 Mio. $ ARR scheitern wird",
+    "description": "Skalieren Sie über 1 Mio. ARR hinaus? Entdecken Sie die verborgenen Lücken im Finanz-Tech-Stack, die in SaaS-Unternehmen zu Abstimmungsrisiken, Steuerexposition und Problemen bei der Umsatzrealisierung führen können – und erfahren Sie, wie eine compliance-konforme Billing-Architektur Ihr Unternehmen jederzeit Due-Diligence-bereit hält.",
+    "date": "2026-03-04",
+    "updated": "2026-03-13",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/die-reconciliation-lucke-warum-ihre-stripe-zu-xero-anbindung-bei-10-mio-arr-scheitern-wird/cover.png",
+      "width": 1280,
+      "height": 720
+    },
+    "thumbnail": {
+      "src": "/blog/die-reconciliation-lucke-warum-ihre-stripe-zu-xero-anbindung-bei-10-mio-arr-scheitern-wird/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Die Reconciliation-Lücke: Warum Ihre Stripe-zu-Xero-Anbindung bei 10 Mio. $ ARR scheitern wird",
+    "wordCount": 621,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "mrr-churn-und-mehr-die-wichtigsten-kennzahlen-im-saas-billing",
+    "locale": "de",
+    "title": "MRR, Churn und mehr: Die wichtigsten Kennzahlen im SaaS-Billing",
+    "description": "Stagnierender Umsatz im SaaS? Lernen Sie die wichtigsten Kennzahlen wie MRR, Churn und CLTV kennen – und schaffen Sie die Basis für nachhaltiges, datengetriebenes Wachstum.",
+    "date": "2026-03-04",
+    "updated": "2026-03-04",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/mrr-churn-und-mehr-die-wichtigsten-kennzahlen-im-saas-billing/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/mrr-churn-und-mehr-die-wichtigsten-kennzahlen-im-saas-billing/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "MRR, Churn und mehr: Die wichtigsten Kennzahlen im SaaS-Billing",
+    "wordCount": 929,
+    "readingMinutes": 4
+  },
+  {
+    "slug": "von-startups-zu-giganten-wie-abonnementmodelle-das-unternehmenswachstum-neu-definieren",
+    "locale": "de",
+    "title": "Von Startups zu Giganten: Wie Abonnementmodelle das Unternehmenswachstum neu definieren",
+    "description": "Von Netflix bis SaaS: Erfahren Sie, wie Abonnementmodelle planbare Einnahmen, höhere Kundenbindung und Skalierbarkeit ermöglichen – mit MYFUNDBOX als smarter Lösung.",
+    "date": "2026-03-03",
+    "updated": "2026-03-11",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/von-startups-zu-giganten-wie-abonnementmodelle-das-unternehmenswachstum-neu-definieren/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/von-startups-zu-giganten-wie-abonnementmodelle-das-unternehmenswachstum-neu-definieren/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Von Startups zu Giganten: Wie Abonnementmodelle das Unternehmenswachstum neu definieren",
+    "wordCount": 842,
+    "readingMinutes": 4
+  },
+  {
+    "slug": "wie-zahlungsorchestrierung-die-abrechnung-von-abonnements-fur-saas-unternehmen-verbessert",
+    "locale": "de",
+    "title": "Wie Zahlungsorchestrierung die Abrechnung von Abonnements für SaaS-Unternehmen verbessert",
+    "description": "Skalieren Sie Ihr SaaS-Geschäft ohne Zahlungsausfälle und Abrechnungsfehler. Erfahren Sie, wie Payment Orchestration mit intelligenter Wiederholungslogik, dynamischem Routing und lokalen Zahlungsmethoden Ihre Conversion steigert, Abwanderung reduziert und globales Wachstum ermöglicht – mit MYFUNDBOX als leistungsstarker All-in-One-Lösung",
+    "date": "2026-03-02",
+    "updated": "2026-03-02",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/wie-zahlungsorchestrierung-die-abrechnung-von-abonnements-fur-saas-unternehmen-verbessert/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/wie-zahlungsorchestrierung-die-abrechnung-von-abonnements-fur-saas-unternehmen-verbessert/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Wie Zahlungsorchestrierung die Abrechnung von Abonnements für SaaS-Unternehmen verbessert",
+    "wordCount": 1145,
+    "readingMinutes": 5
+  },
+  {
+    "slug": "automatisierte-abrechnungslosungen-zur-verbesserung-ihres-wellness-abonnementmodells",
+    "locale": "de",
+    "title": "Automatisierte Abrechnungslösungen zur Verbesserung Ihres Wellness-Abonnementmodells",
+    "description": "Manuelle Rechnungsstellung bremst Ihr Wellness-Business? Erfahren Sie, wie automatisierte Abrechnung Cashflow, MRR und Kundenbindung verbessert.",
+    "date": "2026-02-17",
+    "updated": "2026-03-11",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/automatisierte-abrechnungslosungen-zur-verbesserung-ihres-wellness-abonnementmodells/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/automatisierte-abrechnungslosungen-zur-verbesserung-ihres-wellness-abonnementmodells/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Automatisierte Abrechnungslösungen zur Verbesserung Ihres Wellness-Abonnementmodells",
+    "wordCount": 1078,
+    "readingMinutes": 5
+  },
+  {
+    "slug": "das-geheimnis-fur-fehlerfreie-saas-buchhaltung-myfundbox-quickbooks-erklart",
+    "locale": "de",
+    "title": "Das Geheimnis für fehlerfreie SaaS-Buchhaltung: MYFUNDBOX + QuickBooks erklärt",
+    "description": "US- & AU-SaaS-Gründer: Mit MYFUNDBOX + QuickBooks automatisiert ihr MRR, Sales Tax & GST – für compliance-sichere, skalierbare Buchhaltung.",
+    "date": "2026-02-05",
+    "updated": "2026-03-04",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/das-geheimnis-fur-fehlerfreie-saas-buchhaltung-myfundbox-quickbooks-erklart/cover.png",
+      "width": 1280,
+      "height": 720
+    },
+    "thumbnail": {
+      "src": "/blog/das-geheimnis-fur-fehlerfreie-saas-buchhaltung-myfundbox-quickbooks-erklart/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Das Geheimnis für fehlerfreie SaaS-Buchhaltung: MYFUNDBOX + QuickBooks erklärt",
+    "wordCount": 649,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "warum-abonnementmodelle-die-zukunft-des-digitalen-publizierens-sind",
+    "locale": "de",
+    "title": "Warum Abonnementmodelle die Zukunft des digitalen Publizierens sind",
+    "description": "Manuelle Rechnungsstellung bremst Ihr Wellness-Business? Erfahren Sie, wie automatisierte Abrechnung Cashflow, MRR und Kundenbindung verbessert.",
+    "date": "2026-02-03",
+    "updated": "2026-03-04",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/warum-abonnementmodelle-die-zukunft-des-digitalen-publizierens-sind/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/warum-abonnementmodelle-die-zukunft-des-digitalen-publizierens-sind/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Warum Abonnementmodelle die Zukunft des digitalen Publizierens sind",
+    "wordCount": 880,
+    "readingMinutes": 4
+  },
+  {
+    "slug": "eine-uberlebensgeschichte-von-pulsecore----erzahlt-in-eigenen-worten",
+    "locale": "de",
+    "title": "Eine Überlebensgeschichte von PulseCore — erzählt in eigenen Worten.",
+    "description": "Eine fesselnde SaaS-Story über Wachstum, Ausfälle und Resilienz: Lernen Sie, wie PulseCore durch besseres Onboarding, Infrastruktur und Kundenfokus zukunftssicher wurde.",
+    "date": "2026-02-02",
+    "updated": "2026-04-20",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/eine-uberlebensgeschichte-von-pulsecore----erzahlt-in-eigenen-worten/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/eine-uberlebensgeschichte-von-pulsecore----erzahlt-in-eigenen-worten/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Wie ich einen SaaS-Meltdown überlebte – und mich für die Zukunft rüstete",
+    "wordCount": 817,
+    "readingMinutes": 4
+  },
+  {
+    "slug": "wie-konnen-sie-zahlungen-und-abonnements-effizent-verwalten",
+    "locale": "de",
+    "title": "Wie konnen Sie Zahlungen und Abonnements effizent verwalten?",
+    "description": "Optimieren Sie Ihr Abonnementmanagement, reduzieren Sie unfreiwilligen Churn und skalieren Sie global. Entdecken Sie, wie automatisierte Abrechnung Ihr Wachstum nachhaltig antreibt.",
+    "date": "2026-01-07",
+    "updated": "2026-03-24",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/wie-konnen-sie-zahlungen-und-abonnements-effizent-verwalten/cover.png",
+      "width": 1280,
+      "height": 720
+    },
+    "thumbnail": {
+      "src": "/blog/wie-konnen-sie-zahlungen-und-abonnements-effizent-verwalten/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Wie konnen Sie Zahlungen und Abonnements effizent verwalten?",
+    "wordCount": 587,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "warum-scheitern-7-von-10-publishern-bei-der-abonnentenbindung",
+    "locale": "de",
+    "title": "Warum scheitern 7 von 10 Publishern bei der Abonnentenbindung?",
+    "description": "Sichern Sie den Erfolg Ihres Abo-Modells: Erfahren Sie, warum Abonnenten abwandern und wie Sie durch Onboarding, Personalisierung und Transparenz die Churn-Rate senken.",
+    "date": "2025-12-24",
+    "updated": "2026-04-30",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/warum-scheitern-7-von-10-publishern-bei-der-abonnentenbindung/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/warum-scheitern-7-von-10-publishern-bei-der-abonnentenbindung/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Warum scheitern 7 von 10 Publishern bei der Abonnentenbindung?",
+    "wordCount": 552,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "die-wahrheit-uber-heutige-fitnessstudio-mitglieder-was-sie-wirklich-wollen-und-was-nicht-mehr-funktioniert",
+    "locale": "de",
+    "title": "Die Wahrheit über heutige Fitnessstudio-Mitglieder: Was sie wirklich wollen (und was nicht mehr funktioniert)",
+    "description": "Was Fitnessstudio-Mitglieder heute wirklich wollen: flexible Verträge, digitale Angebote, Community und Wellness – und welche alten Annahmen nicht mehr gelten.",
+    "date": "2025-11-27",
+    "updated": "2026-04-07",
+    "category": null,
+    "author": null,
+    "image": {
+      "src": "/blog/die-wahrheit-uber-heutige-fitnessstudio-mitglieder-was-sie-wirklich-wollen-und-was-nicht-mehr-funktioniert/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/die-wahrheit-uber-heutige-fitnessstudio-mitglieder-was-sie-wirklich-wollen-und-was-nicht-mehr-funktioniert/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Die Wahrheit über heutige  Fitnessstudio-Mitglieder: Was sie wirklich wollen (und was nicht mehr funktioniert)",
+    "wordCount": 1548,
+    "readingMinutes": 7
+  },
+  {
+    "slug": "digital-publishing-abos-boosten-durch-flexible-zahlungsoptionen",
+    "locale": "de",
+    "title": "Digital Publishing: Abos boosten durch flexible Zahlungsoptionen",
+    "description": "Maximieren Sie Ihre Abonnentenzahlen im Digital Publishing: Erfahren Sie, wie flexible Zahlungsoptionen und gestaffelte Abomodelle die Conversion steigern und Churn senken.",
+    "date": "2025-11-17",
+    "updated": "2026-04-30",
+    "category": "Product",
+    "author": null,
+    "image": {
+      "src": "/blog/digital-publishing-abos-boosten-durch-flexible-zahlungsoptionen/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/digital-publishing-abos-boosten-durch-flexible-zahlungsoptionen/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Digital Publishing: Abos boosten durch flexible Zahlungsoptionen",
+    "wordCount": 654,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "gamification-im-e-learning-wie-man-lernen-suchtig-macht-auf-die-gute-art",
+    "locale": "de",
+    "title": "Gamification im E-Learning: Wie man Lernen „süchtig“ macht (auf die gute Art)",
+    "description": "Gamification im E-Learning: Entdecken Sie, wie spielerische Elemente Motivation steigern, Engagement erhöhen und Lernen durch interaktive Erlebnisse effektiver und nachhaltiger machen.",
+    "date": "2025-11-04",
+    "updated": "2026-04-16",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/gamification-im-e-learning-wie-man-lernen-suchtig-macht-auf-die-gute-art/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/gamification-im-e-learning-wie-man-lernen-suchtig-macht-auf-die-gute-art/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Gamification im E-Learning: Wie man Lernen „süchtig“ macht (auf die gute Art)",
+    "wordCount": 773,
+    "readingMinutes": 4
+  },
+  {
+    "slug": "wie-e-learning-plattformen-ihren-umsatz-mit-intelligenten-abonnementmodellen-maximieren",
+    "locale": "de",
+    "title": "Wie E-Learning-Plattformen ihren Umsatz mit intelligenten Abonnementmodellen maximieren",
+    "description": "Maximieren Sie den Umsatz Ihrer E-Learning-Plattform mit intelligenten Abonnementmodellen. Entdecken Sie Strategien für höhere Retention, besseren LTV und skalierbares Wachstum.",
+    "date": "2025-10-31",
+    "updated": "2026-04-16",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/wie-e-learning-plattformen-ihren-umsatz-mit-intelligenten-abonnementmodellen-maximieren/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/wie-e-learning-plattformen-ihren-umsatz-mit-intelligenten-abonnementmodellen-maximieren/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Wie E-Learning-Plattformen ihren Umsatz mit intelligenten Abonnementmodellen maximieren",
+    "wordCount": 691,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "die-richtige-multi-wahrungs-zahlungslosung-fur-e-learning-wahlen-so-finden-sie-die-beste-losung",
+    "locale": "de",
+    "title": "Die richtige Multi-Währungs-Zahlungslösung für E-Learning wählen: So finden Sie die beste Lösung",
+    "description": "Maximieren Sie Ihr E-Learning-Wachstum: Erfahren Sie, warum Multi-Währungs-Zahlungen entscheidend für Ihre globale Expansion sind und wie Sie Conversion-Abbrüche vermeiden.",
+    "date": "2025-10-21",
+    "updated": "2026-04-08",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/die-richtige-multi-wahrungs-zahlungslosung-fur-e-learning-wahlen-so-finden-sie-die-beste-losung/cover.png",
+      "width": 580,
+      "height": 400
+    },
+    "thumbnail": {
+      "src": "/blog/die-richtige-multi-wahrungs-zahlungslosung-fur-e-learning-wahlen-so-finden-sie-die-beste-losung/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Die richtige Multi-Währungs-Zahlungslösung für E-Learning wählen: So finden Sie die beste Lösung",
+    "wordCount": 1034,
+    "readingMinutes": 5
+  },
+  {
+    "slug": "warum-die-checkout-com-integration-ein-game-changer-fur-saas-ist",
+    "locale": "de",
+    "title": "Warum die Checkout.com-Integration ein Game-Changer für SaaS ist",
+    "description": "Erfahren Sie, warum die Checkout.com-Integration ein Game-Changer für SaaS ist. Vereinfachen Sie globale Zahlungen, automatisieren Sie Abrechnung und steigern Sie Konversionen mit einer skalierbaren Lösung.",
+    "date": "2025-10-20",
+    "updated": "2026-04-14",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/warum-die-checkout-com-integration-ein-game-changer-fur-saas-ist/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/warum-die-checkout-com-integration-ein-game-changer-fur-saas-ist/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Warum die Checkout.com-Integration ein Game-Changer für SaaS ist",
+    "wordCount": 644,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "die-vorteile-von-abonnementdiensten-paketen-und-mitgliedschaftsabrechnung-fur-ihr-wellnesszentrum",
+    "locale": "de",
+    "title": "Die Vorteile von Abonnementdiensten, Paketen und Mitgliedschaftsabrechnung für Ihr Wellnesszentrum",
+    "description": "Verwandeln Sie Januar-Aussteiger in treue Mitglieder: Entdecken Sie, wie Abonnementdienste, flexible Pakete und Mitgliedschaftsabrechnung nachhaltiges Wachstum für Ihr Wellnesszentrum schaffen.",
+    "date": "2025-10-16",
+    "updated": "2026-04-06",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/die-vorteile-von-abonnementdiensten-paketen-und-mitgliedschaftsabrechnung-fur-ihr-wellnesszentrum/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/die-vorteile-von-abonnementdiensten-paketen-und-mitgliedschaftsabrechnung-fur-ihr-wellnesszentrum/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Die Vorteile von Abonnementdiensten, Paketen und Mitgliedschaftsabrechnung für Ihr Wellnesszentrum",
+    "wordCount": 779,
+    "readingMinutes": 4
+  },
+  {
+    "slug": "warum-individuelle-abrechnungszyklen-fur-e-learning-plattformen-wichtig-sind",
+    "locale": "de",
+    "title": "Warum individuelle Abrechnungszyklen für E-Learning-Plattformen wichtig sind",
+    "description": "Flexible Zahlungsmodelle für E-Learning-Plattformen: Mehr Bindung, planbare Einnahmen und geringere Abwanderung mit MYFUNDBOX.",
+    "date": "2025-05-07",
+    "updated": "2025-05-07",
+    "category": "Pricing",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/warum-individuelle-abrechnungszyklen-fur-e-learning-plattformen-wichtig-sind/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/warum-individuelle-abrechnungszyklen-fur-e-learning-plattformen-wichtig-sind/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "saas pricing",
+    "wordCount": 1079,
+    "readingMinutes": 5
+  },
+  {
+    "slug": "hipaa-konforme-abrechnung-was-jede-wellness-abo-plattform-wissen-muss",
+    "locale": "de",
+    "title": "HIPAA-konforme Abrechnung: Was jede Wellness-Abo-Plattform wissen muss",
+    "description": "HIPAA-konforme Abrechnung für Wellness-Plattformen: Erfahren Sie, wie Sie sensible Gesundheitsdaten schützen, Compliance sicherstellen und Vertrauen durch sichere Zahlungsprozesse aufbauen.",
+    "date": "2024-02-28",
+    "updated": "2024-02-29",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/hipaa-konforme-abrechnung-was-jede-wellness-abo-plattform-wissen-muss/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/hipaa-konforme-abrechnung-was-jede-wellness-abo-plattform-wissen-muss/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "telemedicine subscriptions",
+    "wordCount": 627,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "wie-anteilige-und-gestufte-abrechnung-die-lms-kosten-senken---zahlen-sie-zu-viel-fur-ihre-weiterbildung",
+    "locale": "de",
+    "title": "Wie anteilige und gestufte Abrechnung die LMS-Kosten senken – Zahlen Sie zu viel für Ihre Weiterbildung?",
+    "description": "Senken Sie Ihre LMS-Kosten mit anteiliger und gestufter Abrechnung. Erfahren Sie, wie nutzungsbasierte Modelle Überzahlungen vermeiden, den ROI steigern und skalierbares Wachstum im E-Learning ermöglichen.",
+    "date": "2024-02-06",
+    "updated": "2024-02-07",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/wie-anteilige-und-gestufte-abrechnung-die-lms-kosten-senken---zahlen-sie-zu-viel-fur-ihre-weiterbildung/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/wie-anteilige-und-gestufte-abrechnung-die-lms-kosten-senken---zahlen-sie-zu-viel-fur-ihre-weiterbildung/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Zahlen Sie zu viel für Ihre Weiterbildung?",
+    "wordCount": 549,
+    "readingMinutes": 2
+  },
+  {
+    "slug": "wiederkehrende-umsatze-im-gesundheitswesen-wie-abonnementmodelle-die-wellness-services-neu-gestalten",
+    "locale": "de",
+    "title": "Wiederkehrende Umsätze im Gesundheitswesen: Wie Abonnementmodelle die Wellness-Services neu gestalten",
+    "description": "Wie Abonnementmodelle das Gesundheitswesen verändern: Erfahren Sie, wie wiederkehrende Umsätze Wellness-Services stärken, Patientenbindung erhöhen und planbares Wachstum ermöglichen.",
+    "date": "2024-01-22",
+    "updated": "2024-01-22",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/wiederkehrende-umsatze-im-gesundheitswesen-wie-abonnementmodelle-die-wellness-services-neu-gestalten/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/wiederkehrende-umsatze-im-gesundheitswesen-wie-abonnementmodelle-die-wellness-services-neu-gestalten/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Wiederkehrende Umsätze im Gesundheitswesen: Wie Abonnementmodelle die Wellness-Services neu gestalten",
+    "wordCount": 606,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "warum-brechen-fast-70-der-online-shopper-ihren-warenkorb-ab",
+    "locale": "de",
+    "title": "Warum brechen fast 70 % der Online-Shopper ihren Warenkorb ab?",
+    "description": "Optimieren Sie Ihren Checkout-Prozess und reduzieren Sie Kaufabbrüche: Entdecken Sie 10 bewährte Strategien für mehr Conversions, Vertrauen und ein nahtloses Zahlungserlebnis mit MYFUNDBOX.",
+    "date": "2023-10-05",
+    "updated": "2023-11-13",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/warum-brechen-fast-70-der-online-shopper-ihren-warenkorb-ab/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/warum-brechen-fast-70-der-online-shopper-ihren-warenkorb-ab/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Warum brechen fast 70 % der Online-Shopper ihren Warenkorb ab?",
+    "wordCount": 684,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "wie-ki-die-zukunft-des-online-lernens-im-jahr-2026-pragt",
+    "locale": "de",
+    "title": "Wie KI die Zukunft des Online-Lernens im Jahr 2026 prägt",
+    "description": "Wie KI das Online-Lernen 2026 revolutioniert: Entdecken Sie personalisierte Lernpfade, virtuelle Simulationen und intelligente Tutoren, die Bildung interaktiver, effizienter und praxisnah machen.",
+    "date": "2023-07-04",
+    "updated": "2023-11-16",
+    "category": "Product",
+    "author": "sajitha",
+    "image": {
+      "src": "/blog/wie-ki-die-zukunft-des-online-lernens-im-jahr-2026-pragt/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/wie-ki-die-zukunft-des-online-lernens-im-jahr-2026-pragt/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Wie KI die Zukunft des Online-Lernens im Jahr 2026 prägt",
+    "wordCount": 778,
+    "readingMinutes": 4
+  },
+  {
+    "slug": "warum-saas-unternehmen-abonnementabrechnung-mit-mehreren-zahlungsanbietern-benotigen",
+    "locale": "de",
+    "title": "Warum SaaS-Unternehmen Abonnementabrechnung mit mehreren Zahlungsanbietern benötigen",
+    "description": "Warum verlieren SaaS-Unternehmen wiederkehrende Umsätze? Erfahren Sie, wie Multi-Gateway-Abrechnung, Smart Routing und automatisiertes Mahnwesen Zahlungsausfälle reduzieren und Wachstum sichern.",
+    "date": "2022-11-25",
+    "updated": "2022-12-06",
+    "category": "Product",
+    "author": null,
+    "image": {
+      "src": "/blog/warum-saas-unternehmen-abonnementabrechnung-mit-mehreren-zahlungsanbietern-benotigen/cover.png",
+      "width": 1280,
+      "height": 720
+    },
+    "thumbnail": {
+      "src": "/blog/warum-saas-unternehmen-abonnementabrechnung-mit-mehreren-zahlungsanbietern-benotigen/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Warum SaaS-Unternehmen Abonnementabrechnung mit mehreren Zahlungsanbietern benötigen",
+    "wordCount": 550,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "bearbeiten-sie-zahlungen-immer-noch-manuell-automatisieren-sie-die-abrechnung-ihrer-klinik-um-den-verwaltungsaufwand-zu-reduzieren",
+    "locale": "de",
+    "title": "Bearbeiten Sie Zahlungen immer noch manuell? Automatisieren Sie die Abrechnung Ihrer Klinik, um den Verwaltungsaufwand zu reduzieren.",
+    "description": "Für Führungskräfte im Gesundheitswesen zählt jede strategische Entscheidung – besonders im Revenue Cycle. Erfahren Sie, wie automatisierte Abrechnung manuelle Fehler reduziert, Cashflow beschleunigt und Verwaltungsaufwand minimiert. Mit integrierten Zahlungslösungen und MYFUNDBOX stärken Sie Effizienz, Rentabilität und Patientenzufriedenheit nachhaltig.",
+    "date": "2022-08-19",
+    "updated": "2023-08-09",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/bearbeiten-sie-zahlungen-immer-noch-manuell-automatisieren-sie-die-abrechnung-ihrer-klinik-um-den-verwaltungsaufwand-zu-reduzieren/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/bearbeiten-sie-zahlungen-immer-noch-manuell-automatisieren-sie-die-abrechnung-ihrer-klinik-um-den-verwaltungsaufwand-zu-reduzieren/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Bearbeiten Sie Zahlungen immer noch manuell?",
+    "wordCount": 824,
+    "readingMinutes": 4
+  },
+  {
+    "slug": "dsgvo-checkliste-ein-praktischer-leitfaden-fur-saas--abo-unternehmen",
+    "locale": "de",
+    "title": "DSGVO-Checkliste: Ein praktischer Leitfaden für SaaS- & Abo-Unternehmen",
+    "description": "DSGVO-Checkliste für SaaS- und Abo-Unternehmen: Erfahren Sie, wie Sie Datenschutz sichern, Bußgelder vermeiden und mit klaren Prozessen Vertrauen und nachhaltiges Wachstum aufbauen.",
+    "date": "2022-08-12",
+    "updated": "2022-08-12",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/dsgvo-checkliste-ein-praktischer-leitfaden-fur-saas--abo-unternehmen/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/dsgvo-checkliste-ein-praktischer-leitfaden-fur-saas--abo-unternehmen/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "recurringrevenue",
+    "wordCount": 635,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "die-zukunft-von-saas-7-bahnbrechende-trends-die-die-branche-bis-2026-neu-definieren-werden",
+    "locale": "de",
+    "title": "Die Zukunft von SaaS: 7 bahnbrechende Trends, die die Branche bis 2026 neu definieren werden",
+    "description": "Die Zukunft von SaaS bis 2026: Entdecken Sie 7 Trends wie KI, Vertical SaaS, APIs und Green Tech, die Wachstum, Innovation und Wettbewerb neu definieren.",
+    "date": "2022-08-08",
+    "updated": "2022-08-08",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/die-zukunft-von-saas-7-bahnbrechende-trends-die-die-branche-bis-2026-neu-definieren-werden/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/die-zukunft-von-saas-7-bahnbrechende-trends-die-die-branche-bis-2026-neu-definieren-werden/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "fasttrack-business",
+    "wordCount": 623,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "es-war-einmal-eine-zeit-in-der-die-monetarisierung-von-wissen-nur-eines-bedeutete",
+    "locale": "de",
+    "title": "Es war einmal eine Zeit, in der die Monetarisierung von Wissen nur eines bedeutete:",
+    "description": "Wie Creator 2026 Wissen monetarisieren: Warum Orientierung, Vertrauen und kontinuierlicher Mehrwert wichtiger sind als klassische Kurse und einmalige Verkäufe.",
+    "date": "2022-04-18",
+    "updated": "2022-04-18",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/es-war-einmal-eine-zeit-in-der-die-monetarisierung-von-wissen-nur-eines-bedeutete/cover.png",
+      "width": 1280,
+      "height": 720
+    },
+    "thumbnail": {
+      "src": "/blog/es-war-einmal-eine-zeit-in-der-die-monetarisierung-von-wissen-nur-eines-bedeutete/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "image",
+    "wordCount": 434,
+    "readingMinutes": 2
+  },
+  {
+    "slug": "abonnementbasierte-gesundheitsversorgung-vs-traditionelle-modelle-welche-ist-die-richtige-fur-ihre-praxis",
+    "locale": "de",
+    "title": "Abonnementbasierte Gesundheitsversorgung vs. traditionelle Modelle: Welche ist die richtige für Ihre Praxis?",
+    "description": "Abonnement vs. Tradition: Welches Gesundheitsmodell passt zu Ihrer Praxis? Vergleichen Sie Finanzen, Patientenzufriedenheit und Rechtssicherheit für Ihr Wachstum.",
+    "date": "2022-02-14",
+    "updated": "2022-04-18",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/abonnementbasierte-gesundheitsversorgung-vs-traditionelle-modelle-welche-ist-die-richtige-fur-ihre-praxis/cover.png",
+      "width": 1280,
+      "height": 720
+    },
+    "thumbnail": {
+      "src": "/blog/abonnementbasierte-gesundheitsversorgung-vs-traditionelle-modelle-welche-ist-die-richtige-fur-ihre-praxis/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Abonnementbasierte Gesundheitsversorgung vs. traditionelle Modelle",
+    "wordCount": 1190,
+    "readingMinutes": 5
+  },
+  {
+    "slug": "der-boom-der-wellness-economy-was-er-fur-gesundheitsdienstleister-bedeutet",
+    "locale": "de",
+    "title": "Der Boom der Wellness-Economy: Was er für Gesundheitsdienstleister bedeutet",
+    "description": "Der Wellness-Markt wächst rasant. Was das für Gesundheitsdienstleister bedeutet: neue Patientenerwartungen, Prävention, Daten und Partnerschaften.",
+    "date": "2022-02-08",
+    "updated": "2022-04-18",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/der-boom-der-wellness-economy-was-er-fur-gesundheitsdienstleister-bedeutet/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/der-boom-der-wellness-economy-was-er-fur-gesundheitsdienstleister-bedeutet/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "image",
+    "wordCount": 634,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "e-learner-langfristig-binden-durch-flexible-abrechnung-und-familientarife---ist-eine-starre-zahlungslogik-der-grund-fur-ihren-churn",
+    "locale": "de",
+    "title": "E-Learner langfristig binden durch flexible Abrechnung und Familientarife – Ist eine starre Zahlungslogik der Grund für Ihren Churn?",
+    "description": "Reduzieren Sie Churn im E-Learning durch flexible Abrechnung und Familientarife. Erfahren Sie, wie anpassbare Zahlungsmodelle die Nutzerbindung stärken und langfristiges Wachstum fördern.",
+    "date": "2021-10-29",
+    "updated": "2022-04-18",
+    "category": null,
+    "author": null,
+    "image": {
+      "src": "/blog/e-learner-langfristig-binden-durch-flexible-abrechnung-und-familientarife---ist-eine-starre-zahlungslogik-der-grund-fur-ihren-churn/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/e-learner-langfristig-binden-durch-flexible-abrechnung-und-familientarife---ist-eine-starre-zahlungslogik-der-grund-fur-ihren-churn/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "subscription billings",
+    "wordCount": 570,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "der-aufstieg-von-microlearning-warum-kurze-die-neue-intelligenz-ist",
+    "locale": "de",
+    "title": "Der Aufstieg von Microlearning: Warum Kürze die neue Intelligenz ist",
+    "description": "Microlearning revolutioniert das Lernen: Entdecken Sie, wie kurze, fokussierte Inhalte Engagement steigern, Wissen besser verankern und modernes Lernen effizienter machen.",
+    "date": "2021-07-27",
+    "updated": "2022-04-18",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/der-aufstieg-von-microlearning-warum-kurze-die-neue-intelligenz-ist/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/der-aufstieg-von-microlearning-warum-kurze-die-neue-intelligenz-ist/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "The Rise of Microlearning: Why Short Is the New Smart",
+    "wordCount": 555,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "die-top-wellness-trends-2025-biohacking-emotional-fitness-ganzheitliche-pflege---ein-tiefer-einblick",
+    "locale": "de",
+    "title": "Die Top-Wellness-Trends 2025: Biohacking, Emotional Fitness & ganzheitliche Pflege – Ein tiefer Einblick",
+    "description": "Wellness 2025 neu gedacht: Entdecken Sie Biohacking, Emotional Fitness und ganzheitliche Gesundheit – für mehr Energie, Balance und personalisiertes Wohlbefinden.",
+    "date": "2021-05-27",
+    "updated": "2022-04-18",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/die-top-wellness-trends-2025-biohacking-emotional-fitness-ganzheitliche-pflege---ein-tiefer-einblick/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/die-top-wellness-trends-2025-biohacking-emotional-fitness-ganzheitliche-pflege---ein-tiefer-einblick/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Die Top-Wellness-Trends 2025: Biohacking, Emotional Fitness & ganzheitliche Pflege – Ein tiefer Einblick",
+    "wordCount": 571,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "zahlungen-zukunftssicher-machen-5-best-practices-fur-skalierbares-wachstum",
+    "locale": "de",
+    "title": "Zahlungen zukunftssicher machen: 5 Best Practices für skalierbares Wachstum",
+    "description": "Machen Sie Ihr Business zukunftssicher: Erfahren Sie 5 Best Practices für skalierbare Zahlungssysteme, um Churn zu senken und die globale Expansion zu meistern.",
+    "date": "2021-05-27",
+    "updated": "2022-04-18",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/zahlungen-zukunftssicher-machen-5-best-practices-fur-skalierbares-wachstum/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/zahlungen-zukunftssicher-machen-5-best-practices-fur-skalierbares-wachstum/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "5 Best Practices für skalierbares Wachstum",
+    "wordCount": 560,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "integration-alternativer-zahlungsmethoden-fur-nahtlose-gesundheitsabonnements",
+    "locale": "de",
+    "title": "Integration alternativer Zahlungsmethoden für nahtlose Gesundheitsabonnements",
+    "description": "Alternative Zahlungsmethoden verändern das Gesundheitswesen. Erfahren Sie, wie digitale Wallets, Direktüberweisungen und mobile Zahlungen das Patientenerlebnis verbessern, Vertrauen stärken und Abrechnungsprozesse mit MYFUNDBOX effizienter machen.",
+    "date": "2019-09-12",
+    "updated": "2022-04-18",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/integration-alternativer-zahlungsmethoden-fur-nahtlose-gesundheitsabonnements/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/integration-alternativer-zahlungsmethoden-fur-nahtlose-gesundheitsabonnements/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Integration alternativer Zahlungsmethoden",
+    "wordCount": 692,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "wie-sie-die-retention-und-user-experience-verbessern",
+    "locale": "de",
+    "title": "Wie Sie die Retention und User Experience verbessern",
+    "description": "Reibungsloses SaaS-Onboarding entscheidet über Erfolg oder Abwanderung: Erfahren Sie, wie Sie Time-to-Value verkürzen, Churn reduzieren und Nutzer langfristig binden.",
+    "date": "2019-07-26",
+    "updated": "2022-04-18",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/wie-sie-die-retention-und-user-experience-verbessern/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/wie-sie-die-retention-und-user-experience-verbessern/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Reibungsloses SaaS-Onboarding: Wie Sie die Retention und User Experience verbessern",
+    "wordCount": 899,
+    "readingMinutes": 4
+  },
+  {
+    "slug": "warum-edtech-die-geheimwaffe-fur-betriebliches-gesundheitsmanagement-sein-konnte",
+    "locale": "de",
+    "title": "Warum EdTech die Geheimwaffe für betriebliches Gesundheitsmanagement sein könnte",
+    "description": "Wie Lernplattformen Achtsamkeit, Stressmanagement und mentale Gesundheit in den Arbeitsalltag bringen und betriebliche Wellness-Programme verändern.",
+    "date": "2019-07-04",
+    "updated": "2022-04-18",
+    "category": "Product",
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/warum-edtech-die-geheimwaffe-fur-betriebliches-gesundheitsmanagement-sein-konnte/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/warum-edtech-die-geheimwaffe-fur-betriebliches-gesundheitsmanagement-sein-konnte/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Warum EdTech die Geheimwaffe für betriebliches Gesundheitsmanagement sein könnte",
+    "wordCount": 494,
+    "readingMinutes": 2
+  },
+  {
+    "slug": "abonnement-basierte-gesundheitsversorgung-warum-patienten-mitgliedschaftsmodelle-der-versicherung-vorziehen",
+    "locale": "de",
+    "title": "Abonnement-basierte Gesundheitsversorgung: Warum Patienten Mitgliedschaftsmodelle der Versicherung vorziehen",
+    "description": "Erfahren Sie, warum immer mehr Patienten abonnementbasierte Gesundheitsversorgung traditionellen Versicherungen vorziehen – mit klaren Kosten, besserem Zugang und persönlicher Betreuung.",
+    "date": "2019-07-03",
+    "updated": "2022-04-18",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/abonnement-basierte-gesundheitsversorgung-warum-patienten-mitgliedschaftsmodelle-der-versicherung-vorziehen/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/abonnement-basierte-gesundheitsversorgung-warum-patienten-mitgliedschaftsmodelle-der-versicherung-vorziehen/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Subscription-Based Healthcare",
+    "wordCount": 636,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "zugang-ist-das-neue-eigentum---wie-myfundbox-die-nachste-umsatz-revolution-anfuhrt",
+    "locale": "de",
+    "title": "Zugang ist das neue Eigentum – Wie MYFUNDBOX die nächste Umsatz-Revolution anführt",
+    "description": "Access statt Besitz: Erfahren Sie, wie die Access Economy Branchen transformiert und Unternehmen auf wiederkehrende Umsätze umstellen. Entdecken Sie, wie MYFUNDBOX flexible Abrechnung, Kundenbindung und nachhaltiges Wachstum ermöglicht",
+    "date": "2019-06-15",
+    "updated": "2023-08-08",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/zugang-ist-das-neue-eigentum---wie-myfundbox-die-nachste-umsatz-revolution-anfuhrt/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/zugang-ist-das-neue-eigentum---wie-myfundbox-die-nachste-umsatz-revolution-anfuhrt/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Wie MYFUNDBOX die nächste Umsatz-Revolution anführt",
+    "wordCount": 507,
+    "readingMinutes": 2
+  },
+  {
+    "slug": "vereinfachen-sie-das-preismodell-ihres-health-saas-mit-flexiblen-abos---schadet-unklarheit-ihren-conversions",
+    "locale": "de",
+    "title": "Vereinfachen Sie das Preismodell Ihres Health-SaaS mit flexiblen Abos – Schadet Unklarheit Ihren Conversions?",
+    "description": "Vereinfachen Sie Ihre SaaS-Preisstrategie im Gesundheitswesen: Erfahren Sie, wie transparente und flexible Abonnement-Modelle Conversions steigern, Vertrauen stärken und Churn reduzieren.",
+    "date": "2019-05-31",
+    "updated": "2022-04-18",
+    "category": null,
+    "author": null,
+    "image": {
+      "src": "/blog/vereinfachen-sie-das-preismodell-ihres-health-saas-mit-flexiblen-abos---schadet-unklarheit-ihren-conversions/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/vereinfachen-sie-das-preismodell-ihres-health-saas-mit-flexiblen-abos---schadet-unklarheit-ihren-conversions/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "subscribe.png",
+    "wordCount": 627,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "das-geheimnis-der-studentenbindung-es-konnte-an-ihrem-abrechnungsprozess-liegen-",
+    "locale": "de",
+    "title": "Das Geheimnis der Studentenbindung? Es könnte an Ihrem Abrechnungsprozess liegen",
+    "description": "Studentenbindung beginnt bei der Abrechnung: Erfahren Sie, wie ein transparentes, flexibles und automatisiertes Billing-System Stress reduziert, verspätete Zahlungen senkt und die Retention steigert.",
+    "date": "2019-05-27",
+    "updated": "2022-04-18",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/das-geheimnis-der-studentenbindung-es-konnte-an-ihrem-abrechnungsprozess-liegen-/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/das-geheimnis-der-studentenbindung-es-konnte-an-ihrem-abrechnungsprozess-liegen-/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "crowdfunding.png",
+    "wordCount": 661,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "warum-die-integrierte-abrechnung-ihre-lms-entscheidung-leiten-sollte---kann-ihre-plattform-ohne-sie-skalieren",
+    "locale": "de",
+    "title": "Warum die integrierte Abrechnung Ihre LMS-Entscheidung leiten sollte – Kann Ihre Plattform ohne sie skalieren?",
+    "description": "Warum integrierte Abrechnung entscheidend für Ihr LMS ist: Erfahren Sie, wie nahtlose Billing-Systeme Skalierung ermöglichen, Prozesse automatisieren und die Nutzererfahrung verbessern.",
+    "date": "2019-05-20",
+    "updated": "2022-04-18",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/warum-die-integrierte-abrechnung-ihre-lms-entscheidung-leiten-sollte---kann-ihre-plattform-ohne-sie-skalieren/cover.png",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/warum-die-integrierte-abrechnung-ihre-lms-entscheidung-leiten-sollte---kann-ihre-plattform-ohne-sie-skalieren/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Warum die integrierte Abrechnung Ihre LMS-Entscheidung leiten sollte – Kann Ihre Plattform ohne sie skalieren?",
+    "wordCount": 716,
+    "readingMinutes": 3
+  },
+  {
+    "slug": "die-zukunft-des-lernens-ist-abonnementbasiert---ist-ihre-plattform-bereit",
+    "locale": "de",
+    "title": "Die Zukunft des Lernens ist abonnementbasiert – Ist Ihre Plattform bereit?",
+    "description": "Die Zukunft des Lernens ist abonnementbasiert: Erfahren Sie, wie flexible Modelle, bessere User Experience und datengetriebene Entscheidungen Ihre E-Learning-Plattform wettbewerbsfähig machen.",
+    "date": "2018-07-09",
+    "updated": "2022-04-18",
+    "category": null,
+    "author": "asra-anjum",
+    "image": {
+      "src": "/blog/die-zukunft-des-lernens-ist-abonnementbasiert---ist-ihre-plattform-bereit/cover.jpg",
+      "width": 1640,
+      "height": 924
+    },
+    "thumbnail": {
+      "src": "/blog/die-zukunft-des-lernens-ist-abonnementbasiert---ist-ihre-plattform-bereit/thumbnail.png",
+      "width": 580,
+      "height": 400
+    },
+    "imageAlt": "Die Zukunft des Lernens ist abonnementbasiert – Ist Ihre Plattform bereit?",
+    "wordCount": 611,
+    "readingMinutes": 3
+  },
+  {
     "slug": "from-chaos-to-clarity-connecting-myfundbox-with-papierkram-for-saas-accounting",
     "locale": "en",
     "title": "From Chaos to Clarity: Connecting MYFUNDBOX with Papierkram for SaaS Accounting",

@@ -17,6 +17,7 @@ import {
   DATEV_COPY,
   GATEWAYS_COPY,
   INTEGRATION_READING,
+  INTEGRATION_READING_DE,
   PAYMENT_METHODS,
   PUBLISHED_GATEWAYS,
   READING_COPY,
@@ -445,14 +446,18 @@ function FurtherReading({ suffix }: { suffix: string }) {
   const localHref = useLocalHref();
   const slugs = INTEGRATION_READING[suffix as keyof typeof INTEGRATION_READING] ?? [];
   const posts = slugs
-    .map((slug) => BLOG_POSTS.find((p) => p.slug === slug && p.locale === locale) ?? BLOG_POSTS.find((p) => p.slug === slug && p.locale === 'en'))
+    .map((slug) => {
+      const localSlug = locale === 'de' ? (INTEGRATION_READING_DE[slug] ?? slug) : slug;
+      return BLOG_POSTS.find((p) => p.slug === localSlug && p.locale === locale) ?? BLOG_POSTS.find((p) => p.slug === slug && p.locale === 'en');
+    })
     .filter((p): p is BlogPost => !!p);
   if (posts.length === 0) return null;
   const copy = READING_COPY[locale];
+  const intro = copy.intro + (posts.some((p) => p.locale !== locale) ? copy.englishNote : '');
   return (
     <section aria-labelledby="reading-heading">
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <SectionHeading id="reading-heading" title={copy.heading} intro={copy.intro} />
+        <SectionHeading id="reading-heading" title={copy.heading} intro={intro} />
         <a href={localHref(BLOG_INDEX_PATH)} className="link-arrow font-ui text-sm">
           {copy.viewAll}
         </a>

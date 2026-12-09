@@ -715,15 +715,31 @@ export const INTEGRATION_READING: Partial<Record<(typeof STRATEGIC_PATHS)[keyof 
   ],
 };
 
-export const READING_COPY: L<{ heading: string; intro: string; viewAll: string }> = {
+/** German version of a further-reading post, where one exists (English slug → German slug). */
+export const INTEGRATION_READING_DE: Record<string, string> = {
+  'the-secret-to-error-free-saas-accounting-myfundbox-quickbooks-explained': 'das-geheimnis-fur-fehlerfreie-saas-buchhaltung-myfundbox-quickbooks-erklart',
+  'real-time-reconciliation-how-to-sync-billing-with-xero-like-a-pro': 'echtzeit-abgleich-so-synchronisieren-sie-die-abrechnung-mit-xero-wie-ein-profi',
+  'german-saas-compliance-made-simple-myfundbox-sevdesk-strategy': 'deutsche-saas-compliance-leicht-gemacht-die-strategie-von-myfundbox-sevdesk',
+  'why-growing-startups-choose-myfundbox-lexware-office-for-smarter-finance': 'warum-wachsende-startups-auf-myfundbox-lexware-office-fur-smartere-finanzen-setzen',
+  'from-billing-to-books-how-myfundbox-syncs-with-zoho-books-in-real-time': 'von-der-abrechnung-zur-buchhaltung-so-synchronisiert-myfundbox-mit-zoho-books-in-echtzeit',
+  'the-hidden-power-of-connecting-myfundbox-with-freshbooks': 'die-verborgene-starke-der-vernetzung-myfundbox-mit-freshbooks',
+  'from-chaos-to-clarity-connecting-myfundbox-with-papierkram-for-saas-accounting': 'vom-chaos-zur-klarheit-wie-die-verknupfung-von-myfundbox-und-papierkram-die-saas-buchhaltung-revolutioniert',
+  'the-10m-arr-trap-why-stripe-xero-break-at-scale': 'die-reconciliation-lucke-warum-ihre-stripe-zu-xero-anbindung-bei-10-mio-arr-scheitern-wird',
+  'scaling-saas-in-2026-why-your-accounting-integration-matters-more-than-ever': 'saas-skalierung-2026-warum-ihre-buchhaltungs-integration-wichtiger-ist-als-je-zuvor',
+  'why-do-saas-businesses-need-subscription-billing-with-multiple-payment-gateways': 'warum-saas-unternehmen-abonnementabrechnung-mit-mehreren-zahlungsanbietern-benotigen',
+};
+
+export const READING_COPY: L<{ heading: string; intro: string; englishNote: string; viewAll: string }> = {
   en: {
     heading: 'Further reading',
     intro: 'Articles from our blog on the tools on this page.',
+    englishNote: '',
     viewAll: 'All blog articles',
   },
   de: {
     heading: 'Weiterlesen',
-    intro: 'Artikel aus unserem Blog zu den Tools auf dieser Seite. Die Artikel sind derzeit auf Englisch.',
+    intro: 'Artikel aus unserem Blog zu den Tools auf dieser Seite.',
+    englishNote: ' Einige Artikel gibt es bisher nur auf Englisch.',
     viewAll: 'Alle Blogartikel',
   },
 };
