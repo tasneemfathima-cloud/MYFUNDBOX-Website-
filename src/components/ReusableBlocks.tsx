@@ -1,3 +1,4 @@
+import { VaultOrbit } from './VaultScene';
 import React, { useState } from 'react';
 import { ChevronRight, Plus, ShieldCheck } from 'lucide-react';
 import { useRouter } from '../context/RouterContext';
@@ -120,9 +121,10 @@ export function PageHero({
   children?: React.ReactNode;
 }) {
   return (
-    <section className="dark relative bg-canvas text-ink">
+    <section className="dark vault-page-hero relative overflow-hidden bg-canvas text-ink">
+      <VaultOrbit className="hidden lg:block" />
       <div className="container-x relative pb-14 pt-10 md:pb-20 md:pt-14">
-        <div className="max-w-4xl">
+        <div className="vault-hero-copy max-w-4xl lg:max-w-[calc(100%-22rem)]">
           {breadcrumbs && breadcrumbs.length > 0 && <BreadcrumbNav items={breadcrumbs} />}
           <h1 className="display-lg max-w-[22ch] text-ink">{title}</h1>
           {summary && (

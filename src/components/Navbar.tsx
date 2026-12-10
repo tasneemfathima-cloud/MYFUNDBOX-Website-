@@ -125,8 +125,8 @@ function NavItemLink({
         <span
           className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border transition-all duration-300 ${
             active
-              ? 'border-transparent bg-[#5b3fe0] text-white'
-              : 'border-transparent bg-[#2e2866] text-[#c9bfff] group-hover/item:bg-[#5b3fe0] group-hover/item:text-white'
+              ? 'border-transparent bg-[#9c5530] text-white'
+              : 'border-transparent bg-[#2a221d] text-[#e9cfa8] group-hover/item:bg-[#9c5530] group-hover/item:text-white'
           }`}
           aria-hidden="true"
         >
@@ -137,10 +137,10 @@ function NavItemLink({
         <span className="flex items-center gap-1 text-[15px] font-semibold text-white">
           {label}
           {external && (
-            <ArrowUpRight className="h-3.5 w-3.5 text-[#a8a3c2]" aria-hidden="true" />
+            <ArrowUpRight className="h-3.5 w-3.5 text-[#ada295]" aria-hidden="true" />
           )}
         </span>
-        {!compact && <span className="mt-0.5 block text-[12.5px] leading-snug text-[#a8a3c2]">{description}</span>}
+        {!compact && <span className="mt-0.5 block text-[12.5px] leading-snug text-[#ada295]">{description}</span>}
       </span>
     </>
   );
@@ -286,8 +286,8 @@ export function Navbar() {
   return (
     <header
       ref={headerRef}
-      // Ink bar in both themes (2026-12-02 redesign): solid #1C1838 with a 1px rule underneath.
-      className={`dark sticky top-0 z-50 border-b border-[#3a3560] bg-[#1c1838] transition-shadow duration-300 ${
+      // Ink bar in both themes (2026-12-02 redesign): solid #14110F with a 1px rule underneath.
+      className={`dark sticky top-0 z-50 border-b border-[#3a322c] bg-[#14110f] transition-shadow duration-300 ${
         solid ? 'shadow-[0_8px_24px_-16px_rgba(0,0,0,0.6)]' : ''
       }`}
     >
@@ -351,7 +351,7 @@ export function Navbar() {
                     }}
                     onKeyDown={(e) => onTriggerKeyDown(e, m.key)}
                     className={`relative inline-flex items-center gap-1 rounded-lg px-3.5 py-2 transition-colors duration-200 cursor-pointer ${
-                      isOpen || containsActive ? 'text-white' : 'text-[#d9d5ea] hover:text-white'
+                      isOpen || containsActive ? 'text-white' : 'text-[#dad0c2] hover:text-white'
                     }`}
                   >
                     {m.label}
@@ -360,7 +360,7 @@ export function Navbar() {
                       aria-hidden="true"
                     />
                     {containsActive && (
-                      <span className="absolute inset-x-3.5 -bottom-[13px] h-0.5 bg-[#a99bff]" aria-hidden="true" />
+                      <span className="absolute inset-x-3.5 -bottom-[13px] h-0.5 bg-[#d08a5b]" aria-hidden="true" />
                     )}
                   </button>
 
@@ -374,7 +374,7 @@ export function Navbar() {
                     }`}
                   >
                     <div
-                      className={`relative overflow-hidden rounded-xl border border-[#3a3560] bg-[#1c1838] p-2 shadow-[0_24px_48px_-20px_rgba(0,0,0,0.7)] ${PANEL_WIDTH[m.key]}`}
+                      className={`relative overflow-hidden rounded-xl border border-[#3a322c] bg-[#14110f] p-2 shadow-[0_24px_48px_-20px_rgba(0,0,0,0.7)] ${PANEL_WIDTH[m.key]}`}
                     >
 
                       <ul className={`relative grid gap-0.5 ${TWO_COLUMN.has(m.key) ? 'grid-cols-2' : 'grid-cols-1'}`}>
@@ -397,8 +397,8 @@ export function Navbar() {
                       </ul>
 
                       {m.key === 'platform' && (
-                        <div className="relative mt-1.5 flex items-center justify-between gap-4 rounded-lg border border-[#3a3560] bg-[#12102a] px-4 py-3 text-[13px]">
-                          <span className="text-[#c9c5dc]">
+                        <div className="relative mt-1.5 flex items-center justify-between gap-4 rounded-lg border border-[#3a322c] bg-[#0d0b0a] px-4 py-3 text-[13px]">
+                          <span className="text-[#cfc5b7]">
                             {de ? 'Die Revenue-Infrastruktur für moderne Unternehmen.' : 'The revenue infrastructure for modern businesses.'}
                           </span>
                           <AppLink href={localHref('/book-a-demo')} className="link-arrow shrink-0" onClick={() => setOpenMenu(null)}>
@@ -407,7 +407,7 @@ export function Navbar() {
                         </div>
                       )}
                       {m.key === 'integrations' && (
-                        <p className="relative mt-1.5 rounded-lg border border-[#3a3560] bg-[#12102a] px-4 py-2.5 text-[12px] text-[#c9c5dc]">
+                        <p className="relative mt-1.5 rounded-lg border border-[#3a322c] bg-[#0d0b0a] px-4 py-2.5 text-[12px] text-[#cfc5b7]">
                           {de
                             ? 'Funktionen und Verfügbarkeit unterscheiden sich je nach Integration und Region.'
                             : 'Capabilities and availability differ by integration and region.'}
@@ -436,12 +436,12 @@ export function Navbar() {
                   href={localHref(pricingHref)}
                   aria-current={pricingActive ? 'page' : undefined}
                   className={`relative inline-flex items-center rounded-lg px-3.5 py-2 transition-colors duration-200 ${
-                    pricingActive ? 'text-white' : 'text-[#d9d5ea] hover:text-white'
+                    pricingActive ? 'text-white' : 'text-[#dad0c2] hover:text-white'
                   }`}
                 >
                   {copy.nav.pricing}
                   {pricingActive && (
-                    <span className="absolute inset-x-3.5 -bottom-[13px] h-0.5 bg-[#a99bff]" aria-hidden="true" />
+                    <span className="absolute inset-x-3.5 -bottom-[13px] h-0.5 bg-[#d08a5b]" aria-hidden="true" />
                   )}
                 </AppLink>
               </li>
@@ -454,7 +454,7 @@ export function Navbar() {
           {/* Login keeps the existing application flow (APP_LINKS.login). */}
           <a
             href={APP_LINKS.login}
-            className="hidden rounded-lg px-3 py-2 text-[15px] font-medium text-[#d9d5ea] transition-colors duration-200 hover:text-white sm:inline-flex"
+            className="hidden rounded-lg px-3 py-2 text-[15px] font-medium text-[#dad0c2] transition-colors duration-200 hover:text-white sm:inline-flex"
           >
             {copy.nav.login}
           </a>
@@ -465,7 +465,7 @@ export function Navbar() {
           {/* Animated hamburger (mobile/tablet) */}
           <button
             type="button"
-            className="relative ml-1 inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#3a3560] bg-transparent text-white transition-colors hover:bg-white/[0.08] cursor-pointer lg:hidden"
+            className="relative ml-1 inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#3a322c] bg-transparent text-white transition-colors hover:bg-white/[0.08] cursor-pointer lg:hidden"
             aria-label={mobileOpen ? (de ? 'Menü schließen' : 'Close menu') : de ? 'Menü öffnen' : 'Open menu'}
             aria-expanded={mobileOpen}
             aria-controls="mobile-menu"
@@ -496,12 +496,12 @@ export function Navbar() {
       <div
         id="mobile-menu"
         inert={!mobileOpen}
-        className={`absolute inset-x-0 top-full h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain border-t border-[#3a3560] bg-[#1c1838] transition-[opacity,translate,visibility] duration-300 ease-out lg:hidden ${
+        className={`absolute inset-x-0 top-full h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain border-t border-[#3a322c] bg-[#14110f] transition-[opacity,translate,visibility] duration-300 ease-out lg:hidden ${
           mobileOpen ? 'visible translate-y-0 opacity-100' : 'invisible -translate-y-2 opacity-0'
         }`}
       >
         <nav aria-label={de ? 'Mobile Navigation' : 'Mobile'} className="container-x relative pb-10 pt-4">
-          <ul className="divide-y divide-[#3a3560]">
+          <ul className="divide-y divide-[#3a322c]">
             {menus.map((m, idx) => {
               const expanded = mobileSection === m.key;
               const sectionId = `mobile-section-${m.key}`;
@@ -520,7 +520,7 @@ export function Navbar() {
                   >
                     {m.label}
                     <ChevronDown
-                      className={`h-4 w-4 text-[#a8a3c2] transition-transform duration-300 ${expanded ? 'rotate-180' : ''}`}
+                      className={`h-4 w-4 text-[#ada295] transition-transform duration-300 ${expanded ? 'rotate-180' : ''}`}
                       aria-hidden="true"
                     />
                   </button>
@@ -583,7 +583,7 @@ export function Navbar() {
             </a>
             <a
               href={APP_LINKS.login}
-              className="inline-flex items-center justify-center py-3 text-[15px] font-medium text-[#d9d5ea] transition-colors hover:text-white"
+              className="inline-flex items-center justify-center py-3 text-[15px] font-medium text-[#dad0c2] transition-colors hover:text-white"
             >
               {copy.nav.login}
             </a>

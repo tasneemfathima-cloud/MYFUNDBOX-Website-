@@ -13,7 +13,7 @@ export function NotFoundPage() {
   const links = SUGGESTIONS.filter((s) => resolveNavHref(s) !== null);
 
   return (
-    <div className="relative mx-auto max-w-2xl px-4 py-24 text-center sm:px-6">
+    <div className="vault-header relative mx-auto max-w-2xl px-4 py-24 text-center sm:px-6">
       <div className="pointer-events-none absolute inset-0 grid-pattern-light" aria-hidden="true" />
       <p className="relative font-display text-7xl font-bold tracking-tight text-accent">404</p>
       <h1 className="relative display-md mt-4 text-ink">We couldn't find that page</h1>

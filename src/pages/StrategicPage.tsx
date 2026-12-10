@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, ArrowUpRight, BadgeCheck, Check, FileCheck2, Landmark, Minus, ServerCog, ShieldCheck } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, BadgeCheck, Banknote, Check, FileCheck2, Landmark, Lock, Minus, ServerCog, ShieldCheck } from 'lucide-react';
 import { useRouter } from '../context/RouterContext';
 import { useLocalHref } from '../utils/navLinks';
 import { AppLink, FAQSection, PageHero } from '../components/ReusableBlocks';
@@ -16,6 +16,9 @@ import {
   DATEV_ANCHOR,
   DATEV_COPY,
   GATEWAYS_COPY,
+  GATEWAY_ASSURANCES,
+  SHOW_BAFIN_REFERENCE,
+  type GatewayAssurance,
   INTEGRATION_READING,
   INTEGRATION_READING_DE,
   PAYMENT_METHODS,
@@ -41,7 +44,13 @@ import { BlogCard } from '../components/blog/BlogCard';
 
 export const STRATEGIC_PAGE_PATHS: readonly string[] = Object.values(STRATEGIC_PATHS);
 
-const LOGO_PLATE = 'flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-white p-1.5 ring-1 ring-[#dcd9e8]';
+const ASSURANCE_ICONS: Record<GatewayAssurance['key'], React.ComponentType<{ className?: string }>> = {
+  escrow: Banknote,
+  einvoice: FileCheck2,
+  gdpr: Lock,
+};
+
+const LOGO_PLATE = 'flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-white p-1.5 ring-1 ring-[#ddd3c5]';
 
 function SectionHeading({ id, title, intro }: { id: string; title: string; intro?: string }) {
   return (
@@ -78,7 +87,7 @@ function PartnerCard({
           {logoSrc ? (
             <img src={logoSrc} alt="" width={128} height={128} loading="lazy" decoding="async" className="h-full w-full object-contain" />
           ) : (
-            <span className="font-display text-[11px] font-bold tracking-tight text-[#1c1838]">{name}</span>
+            <span className="font-display text-[11px] font-bold tracking-tight text-[#14110f]">{name}</span>
           )}
         </span>
         {href && <ArrowUpRight className="h-4 w-4 text-subtle transition-colors group-hover/card:text-accent" aria-hidden="true" />}
@@ -113,7 +122,7 @@ function ClosingCta() {
           <h2 id="page-cta-heading" className="font-display text-2xl font-bold tracking-[-0.03em] text-white md:text-3xl">
             {copy.ctaHeading}
           </h2>
-          <p className="mt-3 text-[15px] leading-relaxed text-[#c9c5dc]">{copy.ctaBody}</p>
+          <p className="mt-3 text-[15px] leading-relaxed text-[#cfc5b7]">{copy.ctaBody}</p>
         </div>
         <div className="flex flex-wrap gap-3 font-ui">
           <a href={APP_LINKS.signUp} className="btn-primary inline-flex items-center gap-2 px-5 py-3 text-sm">
@@ -134,8 +143,31 @@ function PaymentGatewaysBody() {
   const { locale } = useRouter();
   const localHref = useLocalHref();
   const copy = GATEWAYS_COPY[locale];
+  const assurances = GATEWAY_ASSURANCES[locale];
   return (
     <>
+      <section aria-label={assurances.label}>
+        <ul className="grid grid-cols-1 gap-4 md:grid-cols-3">
+          {assurances.items.map((a, i) => {
+            const Icon = ASSURANCE_ICONS[a.key];
+            return (
+              <Reveal as="li" key={a.key} index={i} className="card flex gap-4 p-6">
+                <span className="icon-tile shrink-0" aria-hidden="true">
+                  <Icon className="h-5 w-5" />
+                </span>
+                <span>
+                  <h2 className="font-display text-[17px] font-semibold tracking-[-0.015em] text-ink">
+                    {a.title}
+                    {a.key === 'escrow' && SHOW_BAFIN_REFERENCE && <> {assurances.bafin}</>}
+                  </h2>
+                  <p className="mt-1.5 text-[14.5px] leading-relaxed text-muted">{a.body}</p>
+                </span>
+              </Reveal>
+            );
+          })}
+        </ul>
+      </section>
+
       <section aria-labelledby="gateways-heading">
         <SectionHeading id="gateways-heading" title={copy.listHeading} intro={copy.listIntro} />
         <ul className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">

@@ -45,7 +45,7 @@ export function RevenueTrack({ copy }: { copy: HomeRedesignCopy['track'] }) {
   const recoveredAt = copy.stops.findIndex((s) => s.tone === 'green');
 
   return (
-    <div className="mt-14 overflow-hidden rounded-[14px] border border-ink bg-canvas">
+    <div className="vault-panel mt-14 overflow-hidden rounded-[14px] border border-ink bg-canvas">
       <div className="flex flex-wrap items-center justify-between gap-4 border-b border-line bg-surface px-5 py-4 sm:px-6">
         <p className="m-0 text-[15px] font-semibold text-ink">{copy.caption}</p>
         <button
@@ -82,11 +82,11 @@ export function RevenueTrack({ copy }: { copy: HomeRedesignCopy['track'] }) {
               )}
               <div
                 aria-hidden="true"
-                className="absolute left-0 top-0 box-border h-5 w-5 rounded-full border-2 lg:relative transition-[background-color,border-color,box-shadow] duration-300 motion-reduce:transition-none"
+                className={`vault-dot ${latest ? "is-latest" : ""} absolute left-0 top-0 box-border h-5 w-5 rounded-full border-2 lg:relative transition-[background-color,border-color,box-shadow] duration-300 motion-reduce:transition-none`}
                 style={{
                   borderColor: done ? color : 'var(--mfb-line-strong)',
                   background: done ? color : 'var(--mfb-surface)',
-                  boxShadow: latest ? '0 0 0 6px rgba(91, 63, 224, 0.18)' : 'none',
+                  boxShadow: latest ? '0 0 0 6px rgba(208, 138, 91, 0.18)' : 'none',
                 }}
               />
               <p className="mb-0.5 mt-0 font-display text-[19px] font-bold leading-5 tracking-[-0.01em] text-ink lg:mt-3.5 lg:text-[17px] xl:text-[19px]">{s.title}</p>

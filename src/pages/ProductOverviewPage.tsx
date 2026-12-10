@@ -129,7 +129,7 @@ export function ProductOverviewPage({ page }: { page: PageMetadataEntry }) {
   return (
     <div className="mx-auto max-w-6xl px-4 sm:px-6 py-10 md:py-14 space-y-16">
       {/* Header */}
-      <header className="max-w-4xl space-y-4">
+      <header className="vault-header max-w-4xl space-y-4">
         <BreadcrumbNav items={page.breadcrumbs} />
         <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-ink leading-tight">
           {page.h1}

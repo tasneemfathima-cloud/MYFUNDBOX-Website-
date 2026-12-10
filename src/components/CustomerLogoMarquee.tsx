@@ -16,8 +16,8 @@ function LogoTile({ c, alt }: { c: CustomerLogo; alt: string }) {
     <li
       className={`flex h-[4.5rem] w-[11rem] shrink-0 items-center justify-center rounded-xl border px-6 sm:h-20 sm:w-[12.5rem] ${
         c.tile === 'dark'
-          ? 'border-[#2e2866] bg-[#1c1838]'
-          : 'border-[#dcd9e8] bg-white'
+          ? 'border-[#2a221d] bg-[#14110f]'
+          : 'border-[#ddd3c5] bg-white'
       }`}
     >
       <img

@@ -27,7 +27,7 @@ export function DifferentiationSection() {
       className="dark relative overflow-hidden text-ink"
       style={{
         background:
-          'radial-gradient(40% 60% at 10% 0%, rgba(91, 63, 224,0.20) 0%, transparent 70%), radial-gradient(35% 55% at 95% 100%, rgba(169, 155, 255,0.10) 0%, transparent 70%), linear-gradient(180deg, #14112b 0%, #121236 100%)',
+          'radial-gradient(40% 60% at 10% 0%, rgba(208, 138, 91,0.20) 0%, transparent 70%), radial-gradient(35% 55% at 95% 100%, rgba(233, 207, 168,0.10) 0%, transparent 70%), linear-gradient(180deg, #0f0d0b 0%, #121236 100%)',
       }}
     >
       <div className="hairline-top absolute inset-x-0 top-0" aria-hidden="true" />
@@ -45,7 +45,7 @@ export function DifferentiationSection() {
             </h2>
           </Reveal>
           <Reveal index={1} className="lg:col-span-5">
-            <p className="max-w-md text-[15.5px] leading-relaxed text-[#c9c5dc]">{copy.body}</p>
+            <p className="max-w-md text-[15.5px] leading-relaxed text-[#cfc5b7]">{copy.body}</p>
           </Reveal>
         </div>
 
@@ -62,14 +62,14 @@ export function DifferentiationSection() {
               >
                 {/* Violet hover line */}
                 <span
-                  className="absolute -top-px left-0 h-px w-full origin-left scale-x-0 bg-gradient-to-r from-[#7b63f0] to-[#a99bff] transition-transform duration-500 ease-out group-hover/diff:scale-x-100"
+                  className="absolute -top-px left-0 h-px w-full origin-left scale-x-0 bg-gradient-to-r from-[#b8703f] to-[#d08a5b] transition-transform duration-500 ease-out group-hover/diff:scale-x-100"
                   aria-hidden="true"
                 />
                 <div className="flex items-center justify-between">
-                  <span className="flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/[0.04] text-[#b29dff] transition-colors duration-300 group-hover/diff:text-[#c9bfff]" aria-hidden="true">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/[0.04] text-[#d9996b] transition-colors duration-300 group-hover/diff:text-[#e9cfa8]" aria-hidden="true">
                     <Icon className="h-[17px] w-[17px]" strokeWidth={1.6} />
                   </span>
-                  <span className="font-ui text-[12px] font-semibold tabular-nums tracking-[0.08em] text-[#6f7391]" aria-hidden="true">
+                  <span className="font-ui text-[12px] font-semibold tabular-nums tracking-[0.08em] text-[#73695f]" aria-hidden="true">
                     {String(i + 1).padStart(2, '0')}
                   </span>
                 </div>

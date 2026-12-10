@@ -30,24 +30,24 @@ const SUPPORT_ICON: Record<StageSupport, typeof Sparkles> = {
 /** Chip styles per support type, for dark and light surfaces. */
 const CHIP: Record<StageSupport, { dark: string; light: string; dot: string }> = {
   native: {
-    dark: 'border-[#7b63f0]/40 bg-[#5b3fe0]/20 text-[#d9d0ff]',
-    light: 'border-[#5b3fe0]/25 bg-[#ece8ff] text-[#4a33c4]',
+    dark: 'border-[#b8703f]/40 bg-[#9c5530]/20 text-[#f0dec4]',
+    light: 'border-[#9c5530]/25 bg-[#f4e6d6] text-[#4a33c4]',
     dot: 'bg-violet',
   },
   nativeWithProvider: {
-    dark: 'border-[#7fa8ff]/35 bg-[#4a2fd0]/15 text-[#d3e0ff]',
-    light: 'border-[#4a2fd0]/25 bg-[#e6eeff] text-[#2b4fb8]',
-    dot: 'bg-[#5b3fe0]',
+    dark: 'border-[#7fa8ff]/35 bg-[#7e4122]/15 text-[#d3e0ff]',
+    light: 'border-[#7e4122]/25 bg-[#e6eeff] text-[#2b4fb8]',
+    dot: 'bg-[#9c5530]',
   },
   integration: {
-    dark: 'border-[#a99bff]/35 bg-[#a99bff]/12 text-[#c9f6fc]',
+    dark: 'border-[#d08a5b]/35 bg-[#d08a5b]/12 text-[#c9f6fc]',
     light: 'border-[#14a3b8]/25 bg-[#e3f8fb] text-[#0d7484]',
-    dot: 'bg-[#a99bff]',
+    dot: 'bg-[#d08a5b]',
   },
   yourTools: {
-    dark: 'border-dashed border-white/25 bg-white/[0.03] text-[#c9c5dc]',
+    dark: 'border-dashed border-white/25 bg-white/[0.03] text-[#cfc5b7]',
     light: 'border-dashed border-[#c9cbd8] bg-white text-[#555a73]',
-    dot: 'border border-[#a8a3c2] bg-transparent',
+    dot: 'border border-[#ada295] bg-transparent',
   },
 };
 
@@ -77,10 +77,10 @@ export function SupportLegend({ tone, title }: { tone: 'dark' | 'light'; title: 
   const { locale } = useRouter();
   return (
     <div>
-      <p className={`font-ui text-[13px] font-semibold ${tone === 'dark' ? 'text-[#a8a3c2]' : 'text-subtle'}`}>{title}</p>
+      <p className={`font-ui text-[13px] font-semibold ${tone === 'dark' ? 'text-[#ada295]' : 'text-subtle'}`}>{title}</p>
       <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2.5">
         {SUPPORT_ORDER.map((s) => (
-          <li key={s} className={`flex items-center gap-2 text-[13px] ${tone === 'dark' ? 'text-[#c9c5dc]' : 'text-muted'}`}>
+          <li key={s} className={`flex items-center gap-2 text-[13px] ${tone === 'dark' ? 'text-[#cfc5b7]' : 'text-muted'}`}>
             <span className={`h-2.5 w-2.5 shrink-0 rounded-full ${CHIP[s].dot}`} aria-hidden="true" />
             {SUPPORT_LABELS[locale][s].legend}
           </li>
@@ -104,7 +104,7 @@ export function QuoteToCashSection() {
       className="dark relative overflow-hidden text-ink"
       style={{
         background:
-          '#1c1838',
+          '#14110f',
       }}
     >
       <div className="pointer-events-none absolute inset-0 grid-pattern opacity-40" aria-hidden="true" />
@@ -120,7 +120,7 @@ export function QuoteToCashSection() {
             >
               {copy.heading}
             </h2>
-            <p className="mt-5 max-w-2xl text-[1.0625rem] leading-relaxed text-[#c9c5dc]">{copy.body}</p>
+            <p className="mt-5 max-w-2xl text-[1.0625rem] leading-relaxed text-[#cfc5b7]">{copy.body}</p>
           </div>
           <div className="lg:col-span-4 lg:text-right">
             <AppLink href={localHref(STRATEGIC_PATHS.quoteToCash)} className="btn-light inline-flex items-center gap-2 px-5 py-3 font-ui text-sm">
@@ -134,7 +134,7 @@ export function QuoteToCashSection() {
         <ol className="relative mt-12 grid grid-cols-2 gap-3 md:grid-cols-4 xl:grid-cols-8">
           {/* Connector rail behind the cards (wide screens only) */}
           <span
-            className="pointer-events-none absolute inset-x-6 top-[1.6rem] hidden h-px bg-[#3a3560] xl:block"
+            className="pointer-events-none absolute inset-x-6 top-[1.6rem] hidden h-px bg-[#3a322c] xl:block"
             aria-hidden="true"
           />
           {stages.map((s, i) => (
@@ -145,13 +145,13 @@ export function QuoteToCashSection() {
               className={`relative flex flex-col rounded-2xl border p-4 backdrop-blur-sm transition-colors duration-300 ${
                 s.support === 'yourTools'
                   ? 'border-dashed border-white/15 bg-white/[0.02]'
-                  : 'border-white/[0.09] bg-[#151a3d]/80 hover:border-[#7b63f0]/45'
+                  : 'border-white/[0.09] bg-[#151a3d]/80 hover:border-[#b8703f]/45'
               }`}
             >
               <span className="flex items-center justify-between gap-2">
                 <span
                   className={`flex h-6 w-6 items-center justify-center rounded-full font-ui text-[11px] font-semibold ${
-                    s.support === 'yourTools' ? 'border border-white/25 text-[#c9c5dc]' : 'bg-violet text-white'
+                    s.support === 'yourTools' ? 'border border-white/25 text-[#cfc5b7]' : 'bg-violet text-white'
                   }`}
                   aria-hidden="true"
                 >
@@ -160,7 +160,7 @@ export function QuoteToCashSection() {
                 <span className={`h-2 w-2 rounded-full ${CHIP[s.support].dot}`} aria-hidden="true" />
               </span>
               <h3 className="mt-4 font-display text-[15px] font-semibold leading-snug tracking-[-0.015em] text-white">{s.title}</h3>
-              <p className="mt-1 flex-1 text-[12.5px] leading-snug text-[#a8a3c2]">{s.short}</p>
+              <p className="mt-1 flex-1 text-[12.5px] leading-snug text-[#ada295]">{s.short}</p>
               <span className="mt-3">
                 <SupportChip support={s.support} tone="dark" short />
               </span>
@@ -170,7 +170,7 @@ export function QuoteToCashSection() {
 
         <Reveal index={2} className="mt-10 flex flex-col gap-6 border-t border-white/[0.08] pt-6 lg:flex-row lg:items-start lg:justify-between">
           <SupportLegend tone="dark" title={copy.legendTitle} />
-          <p className="max-w-sm font-ui text-[12px] leading-relaxed text-[#a8a3c2]">{copy.note}</p>
+          <p className="max-w-sm font-ui text-[12px] leading-relaxed text-[#ada295]">{copy.note}</p>
         </Reveal>
       </div>
     </section>
@@ -204,7 +204,7 @@ export function QuoteToCashTimeline() {
               className={`relative z-[1] mt-5 flex h-9 w-9 items-center justify-center rounded-full font-ui text-xs font-semibold md:h-11 md:w-11 md:text-sm ${
                 s.support === 'yourTools'
                   ? 'border border-dashed border-line-strong bg-canvas text-muted'
-                  : 'bg-violet text-white shadow-[0_8px_20px_-8px_rgba(91, 63, 224,0.7)]'
+                  : 'bg-violet text-white shadow-[0_8px_20px_-8px_rgba(208, 138, 91,0.7)]'
               }`}
               aria-hidden="true"
             >

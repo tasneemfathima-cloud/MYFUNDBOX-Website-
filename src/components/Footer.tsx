@@ -26,19 +26,19 @@ const SOCIAL_ICONS: Record<(typeof SOCIAL_LINKS)[number]['key'], string> = {
 
 /** Link text with a violet hover indicator (underline grows from the left, dot fades in). */
 const LINK =
-  'group/fl relative inline-flex items-center gap-2 text-[14px] text-[#c9c5dc] transition-colors duration-300 hover:text-white focus-visible:text-white focus-visible:outline-none';
+  'group/fl relative inline-flex items-center gap-2 text-[14px] text-[#cfc5b7] transition-colors duration-300 hover:text-white focus-visible:text-white focus-visible:outline-none';
 
 function LinkInner({ children }: { children: React.ReactNode }) {
   return (
     <>
       <span
-        className="h-1 w-1 -ml-3 shrink-0 rounded-full bg-[#b8aaff] opacity-0 transition-all duration-300 group-hover/fl:ml-0 group-hover/fl:opacity-100 group-focus-visible/fl:ml-0 group-focus-visible/fl:opacity-100"
+        className="h-1 w-1 -ml-3 shrink-0 rounded-full bg-[#e0a77f] opacity-0 transition-all duration-300 group-hover/fl:ml-0 group-hover/fl:opacity-100 group-focus-visible/fl:ml-0 group-focus-visible/fl:opacity-100"
         aria-hidden="true"
       />
       <span className="relative">
         {children}
         <span
-          className="absolute -bottom-0.5 left-0 h-px w-full origin-left scale-x-0 bg-[#b8aaff] transition-transform duration-300 group-hover/fl:scale-x-100 group-focus-visible/fl:scale-x-100"
+          className="absolute -bottom-0.5 left-0 h-px w-full origin-left scale-x-0 bg-[#e0a77f] transition-transform duration-300 group-hover/fl:scale-x-100 group-focus-visible/fl:scale-x-100"
           aria-hidden="true"
         />
       </span>
@@ -81,7 +81,7 @@ export function Footer() {
 
   return (
     // `dark` keeps the footer ink in both themes.
-    <footer className="dark relative bg-[#1c1838] text-[#c9c5dc]">
+    <footer className="dark relative bg-[#14110f] text-[#cfc5b7]">
 
       <div className="container-x relative pb-10 pt-16 md:pt-20">
         <div className="grid grid-cols-2 gap-x-8 gap-y-12 md:grid-cols-3 lg:grid-cols-[1.7fr_repeat(5,minmax(0,1fr))] lg:gap-x-10">
@@ -90,7 +90,7 @@ export function Footer() {
             <AppLink href={localHref('/')} aria-label="MYFUNDBOX home" className="inline-flex">
               <BrandLogoStacked tone="light" className="h-[4.5rem] w-auto" />
             </AppLink>
-            <p className="mt-5 max-w-xs text-[14.5px] leading-relaxed text-[#c9c5dc]">{copy.description}</p>
+            <p className="mt-5 max-w-xs text-[14.5px] leading-relaxed text-[#cfc5b7]">{copy.description}</p>
             <ul className="mt-7 flex items-center gap-2.5" aria-label={copy.followUs}>
               {SOCIAL_LINKS.map((s) => (
                 <li key={s.key}>
@@ -99,7 +99,7 @@ export function Footer() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`${s.label} (opens in a new tab)`}
-                    className="flex h-9 w-9 items-center justify-center rounded-full border border-[#3a3560] text-[#c9c5dc] transition-colors duration-200 hover:border-white hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#7b63f0]/60"
+                    className="flex h-9 w-9 items-center justify-center rounded-full border border-[#3a322c] text-[#cfc5b7] transition-colors duration-200 hover:border-white hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#b8703f]/60"
                   >
                     <svg viewBox="0 0 24 24" className="h-[15px] w-[15px] fill-current" aria-hidden="true">
                       <path d={SOCIAL_ICONS[s.key]} />
@@ -126,10 +126,10 @@ export function Footer() {
         </div>
 
         {/* Legal + utilities */}
-        <div className="mt-16 border-t border-[#3a3560] pt-7">
+        <div className="mt-16 border-t border-[#3a322c] pt-7">
           <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
             <div className="flex flex-col gap-3 md:flex-row md:flex-wrap md:items-center md:gap-x-6">
-              <span className="text-[13px] text-[#a8a3c2]">
+              <span className="text-[13px] text-[#ada295]">
                 © {new Date().getFullYear()} {SITE_CONFIG.brandName}. {copy.rights}
               </span>
               <nav aria-label={copy.legal}>
@@ -151,7 +151,7 @@ export function Footer() {
             </div>
 
             <div className="flex items-center gap-3 font-ui">
-              <div role="group" aria-label="Language" className="inline-flex rounded-lg border border-[#3a3560] p-0.5">
+              <div role="group" aria-label="Language" className="inline-flex rounded-lg border border-[#3a322c] p-0.5">
                 {SUPPORTED_LOCALES.map((loc) => (
                   <button
                     key={loc}
@@ -161,7 +161,7 @@ export function Footer() {
                     aria-pressed={locale === loc}
                     aria-label={LOCALE_UI_COPY[loc].languageName}
                     className={`cursor-pointer rounded-md px-2.5 py-1 text-xs font-semibold uppercase transition-colors ${
-                      locale === loc ? 'bg-[#5b3fe0] text-white' : 'text-[#c9c5dc] hover:text-white'
+                      locale === loc ? 'bg-[#9c5530] text-white' : 'text-[#cfc5b7] hover:text-white'
                     }`}
                   >
                     {loc}
@@ -172,7 +172,7 @@ export function Footer() {
                 type="button"
                 onClick={toggleTheme}
                 aria-label={theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'}
-                className="inline-flex cursor-pointer items-center justify-center rounded-lg border border-[#3a3560] p-1.5 text-[#c9c5dc] transition-colors hover:border-white hover:text-white"
+                className="inline-flex cursor-pointer items-center justify-center rounded-lg border border-[#3a322c] p-1.5 text-[#cfc5b7] transition-colors hover:border-white hover:text-white"
               >
                 {theme === 'dark' ? <Sun className="h-4 w-4" aria-hidden="true" /> : <Moon className="h-4 w-4" aria-hidden="true" />}
               </button>

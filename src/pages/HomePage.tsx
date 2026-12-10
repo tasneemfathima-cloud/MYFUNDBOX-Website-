@@ -7,6 +7,7 @@ import { AppLink } from '../components/ReusableBlocks';
 import { CustomerLogoMarquee } from '../components/CustomerLogoMarquee';
 import { RevenueTrack } from '../components/home/RevenueTrack';
 import { ModelTabs } from '../components/home/ModelTabs';
+import { VaultStack, layersFromTrack } from '../components/VaultScene';
 import type { PageMetadataEntry } from '../data/pagesRegistry';
 import { APP_LINKS } from '../data/siteConfig';
 import { LIVE_SITE_ORIGIN } from '../data/liveSite';
@@ -44,16 +45,17 @@ export function HomePage({ page }: { page: PageMetadataEntry }) {
   return (
     <div className="text-[17px] leading-[1.55]">
       {/* Hero */}
-      <section aria-labelledby="home-hero-heading" className="dark bg-canvas px-0 pb-16 pt-14 md:pt-[72px]">
+      <section aria-labelledby="home-hero-heading" className="dark vault-hero bg-canvas px-0 pb-16 pt-14 md:pt-[72px]">
         <div className="container-x max-w-[77.5rem]">
-          <div className="flex flex-wrap items-end gap-x-16 gap-y-10">
+          <div className="grid grid-cols-1 items-center gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)]">
+            <div className="vault-hero-copy">
             <h1
               id="home-hero-heading"
-              className="m-0 flex-[999_1_560px] font-display text-[clamp(2.625rem,6.2vw,5.5rem)] font-extrabold leading-[0.98] tracking-[-0.035em] text-ink"
+              className="m-0 font-display text-[clamp(2.5rem,4.6vw,4.25rem)] font-extrabold leading-[1.02] tracking-[-0.035em] text-ink"
             >
               {page.h1}
             </h1>
-            <div className="max-w-[440px] flex-[1_1_340px]">
+            <div className="mt-7 max-w-[520px]">
               <p className="mb-6 mt-0 text-[19px] text-muted">{copy.hero.body}</p>
               <div className="flex flex-wrap gap-3">
                 <AppLink href={localHref('/book-a-demo')} className="btn-primary px-[22px] py-3.5">
@@ -64,6 +66,8 @@ export function HomePage({ page }: { page: PageMetadataEntry }) {
                 </a>
               </div>
             </div>
+            </div>
+            <VaultStack layers={layersFromTrack(copy.track.stops)} />
           </div>
 
           <RevenueTrack copy={copy.track} />
@@ -81,7 +85,7 @@ export function HomePage({ page }: { page: PageMetadataEntry }) {
             {copy.models.heading}
           </h2>
           <p className="mb-9 mt-0 max-w-[620px] text-muted">{copy.models.body}</p>
-          <ModelTabs copy={copy.models} />
+          <div className="vault-reveal"><ModelTabs copy={copy.models} /></div>
         </div>
       </section>
 
@@ -99,7 +103,7 @@ export function HomePage({ page }: { page: PageMetadataEntry }) {
           </div>
           <dl className="m-0 grid flex-[999_1_560px] grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-x-10">
             {copy.capabilities.items.map((item) => (
-              <div key={item.title} className={`${RULE} pb-[26px] pt-[18px]`}>
+              <div key={item.title} className={`${RULE} vault-card pb-[26px] pt-[18px]`}>
                 <dt className="mb-1.5 text-[19px] font-semibold text-ink">
                   {item.href ? (
                     <AppLink href={localHref(item.href)} className="text-ink underline decoration-1 underline-offset-[3px] hover:text-accent">
@@ -124,7 +128,7 @@ export function HomePage({ page }: { page: PageMetadataEntry }) {
           </h2>
           <ol className="m-0 grid list-none grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-8 p-0">
             {copy.setup.steps.map((s, i) => (
-              <li key={s.title} className="border-t-[3px] border-violet pt-[18px] dark:border-electric">
+              <li key={s.title} className="vault-step border-t-[3px] border-violet pt-[18px] dark:border-electric">
                 <p className="mb-1 mt-0 font-display text-[40px] font-extrabold leading-none text-violet dark:text-electric" aria-hidden="true">
                   {i + 1}
                 </p>
@@ -149,7 +153,7 @@ export function HomePage({ page }: { page: PageMetadataEntry }) {
           </div>
           <div className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-x-10">
             {copy.integrations.groups.map((g) => (
-              <div key={g.title} className={`${RULE} pb-6 pt-[18px]`}>
+              <div key={g.title} className={`${RULE} vault-card pb-6 pt-[18px]`}>
                 <h3 className="mb-2 mt-0 font-sans text-[17px] font-semibold tracking-normal text-ink">
                   {g.href ? (
                     <AppLink href={localHref(g.href)} className="text-ink underline decoration-1 underline-offset-[3px] hover:text-accent">
@@ -181,7 +185,7 @@ export function HomePage({ page }: { page: PageMetadataEntry }) {
           </div>
           <ul className="m-0 grid flex-[999_1_560px] list-none grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-x-10 p-0">
             {copy.trust.items.map((t) => (
-              <li key={t.title} className={`${RULE} pb-6 pt-[18px]`}>
+              <li key={t.title} className={`${RULE} vault-card pb-6 pt-[18px]`}>
                 <h3 className="mb-1.5 mt-0 font-sans text-[17px] font-semibold tracking-normal text-ink">{t.title}</h3>
                 <p className="m-0 text-muted">{t.body}</p>
               </li>
@@ -197,7 +201,7 @@ export function HomePage({ page }: { page: PageMetadataEntry }) {
             {copy.faq.heading}
           </h2>
           {page.faqs.map((f, i) => (
-            <details key={f.question} className={`group ${RULE} py-[18px] ${i === page.faqs.length - 1 ? 'border-b' : ''}`}>
+            <details key={f.question} className={`group vault-faq ${RULE} py-[18px] ${i === page.faqs.length - 1 ? 'border-b' : ''}`}>
               <summary className="flex min-h-7 cursor-pointer list-none justify-between gap-4 text-[18px] font-semibold text-ink [&::-webkit-details-marker]:hidden">
                 {f.question}
                 <Plus className="h-6 w-6 shrink-0 text-violet transition-transform duration-200 group-open:rotate-45 motion-reduce:transition-none dark:text-electric" aria-hidden="true" />
@@ -215,13 +219,13 @@ export function HomePage({ page }: { page: PageMetadataEntry }) {
       </section>
 
       {/* Final CTA */}
-      <section aria-labelledby="final-cta-heading" className="bg-violet py-20 text-white md:py-[88px]">
+      <section aria-labelledby="final-cta-heading" className="vault-cta bg-violet py-20 text-white md:py-[88px]">
         <div className="container-x flex max-w-[77.5rem] flex-wrap items-end justify-between gap-8">
           <div className="max-w-[720px]">
             <h2 id="final-cta-heading" className="mb-3.5 mt-0 font-display text-[clamp(2.25rem,4.6vw,4rem)] font-extrabold leading-none tracking-[-0.035em] text-white">
               {copy.cta.heading}
             </h2>
-            <p className="m-0 text-[18px] text-[#ece8ff]">
+            <p className="m-0 text-[18px] text-[#f4e6d6]">
               {copy.cta.body}{' '}
               <AppLink href={localHref('/pricing')} className="font-semibold text-white underline underline-offset-[3px]">
                 {copy.cta.pricingLink}

@@ -36,24 +36,24 @@ function SecurityIllustration({ chips }: { chips: (typeof SECURITY_COPY)['en']['
         <svg viewBox={`0 0 ${S} ${S}`} className="absolute inset-0 h-full w-full">
           <defs>
             <radialGradient id="sec-halo" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stopColor="#5b3fe0" stopOpacity="0.45" />
-              <stop offset="55%" stopColor="#5b3fe0" stopOpacity="0.12" />
-              <stop offset="100%" stopColor="#a99bff" stopOpacity="0" />
+              <stop offset="0%" stopColor="#9c5530" stopOpacity="0.45" />
+              <stop offset="55%" stopColor="#9c5530" stopOpacity="0.12" />
+              <stop offset="100%" stopColor="#d08a5b" stopOpacity="0" />
             </radialGradient>
             <linearGradient id="sec-shield-fill" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#2a2470" />
+              <stop offset="0%" stopColor="#33271f" />
               <stop offset="60%" stopColor="#171640" />
               <stop offset="100%" stopColor="#0f1230" />
             </linearGradient>
             <linearGradient id="sec-edge" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stopColor="#b29dff" />
-              <stop offset="55%" stopColor="#7b63f0" />
-              <stop offset="100%" stopColor="#a99bff" />
+              <stop offset="0%" stopColor="#d9996b" />
+              <stop offset="55%" stopColor="#b8703f" />
+              <stop offset="100%" stopColor="#d08a5b" />
             </linearGradient>
             <linearGradient id="sec-scan-grad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#a99bff" stopOpacity="0" />
-              <stop offset="70%" stopColor="#a99bff" stopOpacity="0.28" />
-              <stop offset="100%" stopColor="#f0edff" stopOpacity="0.7" />
+              <stop offset="0%" stopColor="#d08a5b" stopOpacity="0" />
+              <stop offset="70%" stopColor="#d08a5b" stopOpacity="0.28" />
+              <stop offset="100%" stopColor="#f6ecdf" stopOpacity="0.7" />
             </linearGradient>
             <radialGradient id="sec-fade" cx="50%" cy="50%" r="50%">
               <stop offset="35%" stopColor="#fff" stopOpacity="1" />
@@ -63,7 +63,7 @@ function SecurityIllustration({ chips }: { chips: (typeof SECURITY_COPY)['en']['
               <rect width={S} height={S} fill="url(#sec-fade)" />
             </mask>
             <pattern id="sec-dots" width="18" height="18" patternUnits="userSpaceOnUse">
-              <circle cx="9" cy="9" r="0.9" fill="#c9c5dc" fillOpacity="0.35" />
+              <circle cx="9" cy="9" r="0.9" fill="#cfc5b7" fillOpacity="0.35" />
             </pattern>
             <clipPath id="sec-shield-clip">
               <path d={SHIELD} />
@@ -80,9 +80,9 @@ function SecurityIllustration({ chips }: { chips: (typeof SECURITY_COPY)['en']['
           <circle cx={C} cy={C} r="190" fill="url(#sec-halo)" className="sec-breathe" />
 
           {/* Concentric rings */}
-          <circle cx={C} cy={C} r="140" fill="none" stroke="#b29dff" strokeOpacity="0.14" />
-          <circle cx={C} cy={C} r="178" fill="none" stroke="#c9c5dc" strokeOpacity="0.1" />
-          <circle cx={C} cy={C} r="218" fill="none" stroke="#c9c5dc" strokeOpacity="0.16" strokeDasharray="2 9" strokeLinecap="round" />
+          <circle cx={C} cy={C} r="140" fill="none" stroke="#d9996b" strokeOpacity="0.14" />
+          <circle cx={C} cy={C} r="178" fill="none" stroke="#cfc5b7" strokeOpacity="0.1" />
+          <circle cx={C} cy={C} r="218" fill="none" stroke="#cfc5b7" strokeOpacity="0.16" strokeDasharray="2 9" strokeLinecap="round" />
 
           {/* Counter-rotating arc segments on the middle ring */}
           <g className="sec-orbit-rev" style={{ transformOrigin: `${C}px ${C}px` }}>
@@ -99,8 +99,8 @@ function SecurityIllustration({ chips }: { chips: (typeof SECURITY_COPY)['en']['
               const violet = i % 2 === 0;
               return (
                 <g key={a} className="sec-node" style={{ ['--i' as string]: i } as React.CSSProperties}>
-                  <circle cx={x} cy={y} r="9" fill={violet ? '#7b63f0' : '#a99bff'} opacity="0.45" filter="url(#sec-glow)" />
-                  <circle cx={x} cy={y} r="3.4" fill={violet ? '#ffffff' : '#f0edff'} />
+                  <circle cx={x} cy={y} r="9" fill={violet ? '#b8703f' : '#d08a5b'} opacity="0.45" filter="url(#sec-glow)" />
+                  <circle cx={x} cy={y} r="3.4" fill={violet ? '#ffffff' : '#f6ecdf'} />
                 </g>
               );
             })}
@@ -109,7 +109,7 @@ function SecurityIllustration({ chips }: { chips: (typeof SECURITY_COPY)['en']['
           {/* Shield body */}
           <path d={SHIELD} fill="url(#sec-shield-fill)" />
           <path d={SHIELD} fill="none" stroke="url(#sec-edge)" strokeWidth="2" strokeLinejoin="round" pathLength={1} className="sec-draw" />
-          <path d={SHIELD_INNER} fill="none" stroke="#b29dff" strokeOpacity="0.28" strokeWidth="1" strokeLinejoin="round" pathLength={1} className="sec-draw sec-draw-late" />
+          <path d={SHIELD_INNER} fill="none" stroke="#d9996b" strokeOpacity="0.28" strokeWidth="1" strokeLinejoin="round" pathLength={1} className="sec-draw sec-draw-late" />
 
           {/* Scan sweep, clipped to the shield */}
           <g clipPath="url(#sec-shield-clip)">
@@ -118,35 +118,35 @@ function SecurityIllustration({ chips }: { chips: (typeof SECURITY_COPY)['en']['
 
           {/* Lock */}
           <g className="sec-lock">
-            <circle cx={C} cy="276" r="58" fill="#7b63f0" opacity="0.18" filter="url(#sec-glow)" />
-            <path d="M238 262 V244 a22 22 0 0 1 44 0 V262" fill="none" stroke="#d9d0ff" strokeWidth="6" strokeLinecap="round" />
+            <circle cx={C} cy="276" r="58" fill="#b8703f" opacity="0.18" filter="url(#sec-glow)" />
+            <path d="M238 262 V244 a22 22 0 0 1 44 0 V262" fill="none" stroke="#f0dec4" strokeWidth="6" strokeLinecap="round" />
             <rect x="222" y="258" width="76" height="60" rx="13" fill="#221d5c" stroke="url(#sec-edge)" strokeWidth="2" />
-            <circle cx={C} cy="283" r="6.5" fill="#f0edff" />
-            <rect x="257" y="285" width="6" height="16" rx="3" fill="#f0edff" />
+            <circle cx={C} cy="283" r="6.5" fill="#f6ecdf" />
+            <rect x="257" y="285" width="6" height="16" rx="3" fill="#f6ecdf" />
           </g>
         </svg>
 
         {/* Floating glass chips (decorative) */}
-        <div className="sec-chip absolute right-[1%] top-[13%] animate-float rounded-xl border border-white/10 bg-[#12102a]/80 px-3 py-2 shadow-[0_12px_30px_-12px_rgba(0,0,0,0.7)] backdrop-blur-md sm:right-[3%]">
-          <div className="flex items-center gap-2 font-ui text-[11px] font-medium text-[#d3cfe3]">
-            <KeyRound className="h-3.5 w-3.5 text-[#b29dff]" />
+        <div className="sec-chip absolute right-[1%] top-[13%] animate-float rounded-xl border border-white/10 bg-[#0d0b0a]/80 px-3 py-2 shadow-[0_12px_30px_-12px_rgba(0,0,0,0.7)] backdrop-blur-md sm:right-[3%]">
+          <div className="flex items-center gap-2 font-ui text-[11px] font-medium text-[#d4c9ba]">
+            <KeyRound className="h-3.5 w-3.5 text-[#d9996b]" />
             {chips.twoFactor}
           </div>
           <div className="mt-1.5 flex gap-1">
             {Array.from({ length: 6 }).map((_, i) => (
-              <span key={i} className="sec-code-dot h-1.5 w-1.5 rounded-full bg-[#b29dff]" style={{ ['--i' as string]: i } as React.CSSProperties} />
+              <span key={i} className="sec-code-dot h-1.5 w-1.5 rounded-full bg-[#d9996b]" style={{ ['--i' as string]: i } as React.CSSProperties} />
             ))}
           </div>
         </div>
 
-        <div className="sec-chip absolute bottom-[12%] left-[1%] animate-float-slow rounded-xl border border-white/10 bg-[#12102a]/80 px-3 py-2 shadow-[0_12px_30px_-12px_rgba(0,0,0,0.7)] backdrop-blur-md sm:left-[3%]">
+        <div className="sec-chip absolute bottom-[12%] left-[1%] animate-float-slow rounded-xl border border-white/10 bg-[#0d0b0a]/80 px-3 py-2 shadow-[0_12px_30px_-12px_rgba(0,0,0,0.7)] backdrop-blur-md sm:left-[3%]">
           <div className="flex items-center gap-2">
-            <span className="flex h-6 w-6 items-center justify-center rounded-lg bg-[#a99bff]/15 text-[#c9bfff]">
+            <span className="flex h-6 w-6 items-center justify-center rounded-lg bg-[#d08a5b]/15 text-[#e9cfa8]">
               <LockKeyhole className="h-3.5 w-3.5" />
             </span>
             <span>
               <span className="block font-display text-[12px] font-semibold text-white">{chips.threeDS}</span>
-              <span className="block font-ui text-[10.5px] text-[#a8a3c2]">{chips.threeDSDetail}</span>
+              <span className="block font-ui text-[10.5px] text-[#ada295]">{chips.threeDSDetail}</span>
             </span>
           </div>
         </div>
@@ -168,13 +168,13 @@ export function SecuritySection() {
       className="dark relative overflow-hidden text-ink"
       style={{
         background:
-          'radial-gradient(50% 55% at 25% 50%, rgba(91, 63, 224,0.20) 0%, transparent 70%), radial-gradient(40% 45% at 90% 15%, rgba(169, 155, 255,0.09) 0%, transparent 70%), linear-gradient(180deg, #0a0c1d 0%, #0e1128 55%, #121236 100%)',
+          'radial-gradient(50% 55% at 25% 50%, rgba(208, 138, 91,0.20) 0%, transparent 70%), radial-gradient(40% 45% at 90% 15%, rgba(233, 207, 168,0.09) 0%, transparent 70%), linear-gradient(180deg, #0a0c1d 0%, #0e1128 55%, #121236 100%)',
       }}
     >
       {/* Ambient light */}
       <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-        <div className="animate-drift absolute -left-24 top-1/4 h-80 w-80 rounded-full bg-[#5b3fe0]/20 blur-3xl" />
-        <div className="animate-drift-slow absolute -right-16 bottom-0 h-72 w-72 rounded-full bg-[#a99bff]/10 blur-3xl" />
+        <div className="animate-drift absolute -left-24 top-1/4 h-80 w-80 rounded-full bg-[#9c5530]/20 blur-3xl" />
+        <div className="animate-drift-slow absolute -right-16 bottom-0 h-72 w-72 rounded-full bg-[#d08a5b]/10 blur-3xl" />
       </div>
       <div className="pointer-events-none absolute inset-0 grid-pattern opacity-40" aria-hidden="true" />
       <div className="hairline-top absolute inset-x-0 top-0" aria-hidden="true" />
@@ -195,7 +195,7 @@ export function SecuritySection() {
             >
               {copy.heading}
             </h2>
-            <p className="mt-5 max-w-xl text-[1.0625rem] leading-relaxed text-[#c9c5dc] md:text-lg">{copy.body}</p>
+            <p className="mt-5 max-w-xl text-[1.0625rem] leading-relaxed text-[#cfc5b7] md:text-lg">{copy.body}</p>
           </Reveal>
 
           <ul className="mt-9 border-t border-white/[0.08]">
@@ -209,14 +209,14 @@ export function SecuritySection() {
                   className="group/sec flex items-center gap-4 border-b border-white/[0.08] py-4"
                 >
                   <span
-                    className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-[#b29dff] transition-all duration-300 group-hover/sec:border-[#7b63f0]/50 group-hover/sec:text-[#c9bfff] group-hover/sec:shadow-[0_0_18px_-4px_rgba(91, 63, 224,0.7)]"
+                    className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-[#d9996b] transition-all duration-300 group-hover/sec:border-[#b8703f]/50 group-hover/sec:text-[#e9cfa8] group-hover/sec:shadow-[0_0_18px_-4px_rgba(208, 138, 91,0.7)]"
                     aria-hidden="true"
                   >
                     <Icon className="h-[17px] w-[17px]" />
                   </span>
                   <span className="min-w-0">
                     <span className="block font-display text-[15.5px] font-semibold tracking-[-0.015em] text-white">{f.title}</span>
-                    <span className="mt-0.5 block text-[13.5px] leading-relaxed text-[#a8a3c2]">{f.body}</span>
+                    <span className="mt-0.5 block text-[13.5px] leading-relaxed text-[#ada295]">{f.body}</span>
                   </span>
                 </Reveal>
               );
@@ -224,7 +224,7 @@ export function SecuritySection() {
           </ul>
 
           <Reveal index={2}>
-            <p className="mt-6 max-w-lg font-ui text-[12px] leading-relaxed text-[#a8a3c2]">{copy.note}</p>
+            <p className="mt-6 max-w-lg font-ui text-[12px] leading-relaxed text-[#ada295]">{copy.note}</p>
             <AppLink href={localHref(STRATEGIC_PATHS.trust)} className="link-arrow mt-6 inline-flex font-ui text-sm">
               {TRUST_COPY[locale].homeCta}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

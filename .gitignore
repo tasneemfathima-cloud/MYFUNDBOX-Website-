@@ -6,3 +6,6 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Stray nested clone of this repo (not part of the project)
+/MYFUNDBOX-Website-/

@@ -272,6 +272,69 @@ export const PAYMENT_METHODS: L<string[]> = {
   de: ['Karte', 'SEPA-Lastschrift', 'iDEAL', 'ACH', 'Überweisung', 'Open Banking'],
 };
 
+/**
+ * Payment-gateways assurance strip (2026-12-10). The team confirmed these three features apply to
+ * subscription customers too (first written for donations). Rewritten for subscription billing:
+ * - Zero escrow: payments go from the customer's own connected provider to their own account.
+ * - The donation-receipt tile (§ 50 EStDV) becomes automatic ZUGFeRD/XRechnung e-invoices, the
+ *   subscription equivalent (brief §5 facts). No donation wording on this site (brief §1).
+ * - The GDPR tile states only confirmed facts: Frankfurt storage and the DPA (brief §9). No
+ *   Art. 9 (donor/religious data) reference and no "highest standard" superlative.
+ */
+// TODO(confirm): BaFin reference for zero escrow (regulatory claim). Shown only when this is true.
+export const SHOW_BAFIN_REFERENCE = false;
+
+export interface GatewayAssurance {
+  key: 'escrow' | 'einvoice' | 'gdpr';
+  title: string;
+  body: string;
+}
+
+export const GATEWAY_ASSURANCES: L<{ label: string; bafin: string; items: GatewayAssurance[] }> = {
+  de: {
+    label: 'Zahlungen, Rechnungen und Datenschutz',
+    bafin: '(BaFin)',
+    items: [
+      {
+        key: 'escrow',
+        title: 'Ohne Treuhandkonto',
+        body: 'Zahlungen fließen über Ihren angebundenen Zahlungsanbieter direkt auf Ihr eigenes Konto. Kein Treuhandkonto, kein Insolvenzrisiko.',
+      },
+      {
+        key: 'einvoice',
+        title: 'E-Rechnungen automatisch',
+        body: 'ZUGFeRD- und XRechnung-Rechnungen werden automatisch erstellt und gegen EN 16931 validiert.',
+      },
+      {
+        key: 'gdpr',
+        title: 'DSGVO-Datenschutz',
+        body: 'Kunden- und Abrechnungsdaten werden in Frankfurt (EU) gespeichert. Ein Auftragsverarbeitungsvertrag steht bereit.',
+      },
+    ],
+  },
+  en: {
+    label: 'Payments, invoices and data protection',
+    bafin: '(BaFin)',
+    items: [
+      {
+        key: 'escrow',
+        title: 'Zero escrow',
+        body: 'Payments go through your connected payment provider straight to your own account. No escrow account and no insolvency risk.',
+      },
+      {
+        key: 'einvoice',
+        title: 'Automatic e-invoices',
+        body: 'ZUGFeRD and XRechnung invoices are issued automatically and validated against EN 16931.',
+      },
+      {
+        key: 'gdpr',
+        title: 'GDPR data protection',
+        body: 'Customer and billing data is stored in Frankfurt (EU). A data processing agreement (DPA) is available.',
+      },
+    ],
+  },
+};
+
 export const GATEWAYS_COPY: L<{
   listHeading: string;
   listIntro: string;

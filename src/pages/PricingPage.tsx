@@ -124,7 +124,7 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
   return (
     <div className="mx-auto max-w-6xl px-4 sm:px-6 py-10 md:py-14 space-y-16">
       {/* Header */}
-      <header className="text-center max-w-3xl mx-auto space-y-4">
+      <header className="vault-header text-center max-w-3xl mx-auto space-y-4">
         <div className="flex justify-center">
           <BreadcrumbNav items={page.breadcrumbs} />
         </div>
