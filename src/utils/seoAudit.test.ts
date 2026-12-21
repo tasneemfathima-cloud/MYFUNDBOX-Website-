@@ -13,7 +13,7 @@ import { render, textOf } from '../pages/claimRules';
  */
 
 const BASE = 'https://web.myfundbox.com';
-const PLACEHOLDER_PAGES = ['/imprint', '/privacy-policy', '/terms-of-service', '/cookies', '/dpa', '/changelog'];
+const PLACEHOLDER_PAGES = ['/privacy-policy', '/terms-of-service', '/cookies', '/dpa', '/changelog', '/case-studies'];
 
 test('every page title is between 30 and 60 characters', () => {
   for (const p of ALL_PAGES) {
@@ -53,6 +53,15 @@ test('placeholder pages are noindex and left out of the sitemap and llms.txt', (
 test('indexable pages carry no robots noindex tag', () => {
   for (const p of ALL_PAGES.filter((x) => !x.noindex)) {
     assert.doesNotMatch(renderHeadTagsHtml(p, BASE), /noindex/, `${p.path} is noindex`);
+  }
+});
+
+test('/imprint is complete: indexable, real company details, no placeholders', () => {
+  const html = render('/imprint');
+  const main = textOf(html.slice(html.indexOf('id="main-content"'), html.indexOf('<footer')));
+  assert.doesNotMatch(main, /\[(ADD|CONFIRM)/);
+  for (const fact of ['MYFUNDBOX GmbH', 'Porschestraße 2c, 38440 Wolfsburg', 'HRB 207466', 'DE 320324101', 'Aafreen Kauser']) {
+    assert.ok(main.includes(fact), `imprint is missing ${fact}`);
   }
 });
 

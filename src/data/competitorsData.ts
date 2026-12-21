@@ -1,3 +1,4 @@
+import { HOSTING } from './hosting';
 export interface ComparisonFeatureRow {
   capability: string;
   myfundbox: string;
@@ -229,7 +230,7 @@ export const COMPETITORS: CompetitorProfile[] = [
       { capability: 'MRR / ARR / Churn / Expansion Bridges', myfundbox: 'Included in EUR & multi-currency', competitor: 'Included (SaaSOptics heritage)' },
       { capability: 'Deferred Revenue & Accruals', myfundbox: 'Automated schedules & roll-forwards', competitor: 'Automated schedules & waterfalls' },
       { capability: 'EU VAT Separation in Revenue Reports', myfundbox: 'Native net revenue vs. VAT handling', competitor: 'Requires tax/ERP configuration' },
-      { capability: 'Data Residency', myfundbox: 'EU-based hosting [CONFIRM Frankfurt]', competitor: 'US / multi-region hosting' },
+      { capability: 'Data Residency', myfundbox: HOSTING.label.en, competitor: 'US / multi-region hosting' },
     ],
     bestForMyfundbox: [
       'European B2B SaaS companies needing GDPR-native EU residency and IFRS 15 / HGB compliance',

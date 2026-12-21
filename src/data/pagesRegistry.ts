@@ -4,6 +4,7 @@ import { STRATEGIC_PAGES } from './strategicPages';
 import { FEATURE_PAGES } from './featurePages';
 import { BLOG_PAGES } from './blogPages';
 import type { LocaleCode } from '../utils/formatting';
+import { HOSTING } from './hosting';
 
 export type PageCategory =
   | 'home'
@@ -114,7 +115,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
         'Payments through several gateways, with automatic retries for failed card payments',
       ],
       pricingModel: 'Free plan for up to 25 subscribers; paid plans billed monthly or annually. See the pricing page for current plans.',
-      regionAndCompliance: 'Data stored in Frankfurt, Germany · Two-factor authentication · 3D Secure where supported by the gateway and card issuer',
+      regionAndCompliance: `${HOSTING.label.en} · Two-factor authentication · 3D Secure where supported by the gateway and card issuer`,
       integrations: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, Avalara, Zapier',
     },
     sections: [
@@ -207,7 +208,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
         'European VAT ID validation and accounting sync (sevDesk, Lexware, Xero, QBO)',
       ],
       pricingModel: 'Free tier up to 25 subscribers; Professional €1,990 a year; Advanced €3,990 a year (20% off monthly billing). 0% volume cut.',
-      regionAndCompliance: 'Frankfurt am Maln, Germany · GDPR Data Processing Agreement · 3DS2 & 2FA',
+      regionAndCompliance: `${HOSTING.label.en} · GDPR Data Processing Agreement · 3DS2 & 2FA`,
       integrations: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, QuickBooks, Xero, sevDesk, Lexware, Avalara, REST API & Webhooks',
     },
     sections: [
@@ -271,7 +272,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
         'Multi-gateway routing (Stripe, GoCardless, PayPal, Mollie)',
       ],
       pricingModel: 'Free up to 25 subscribers; Professional €1,990 a year; Advanced €3,990 a year (20% off monthly billing). 0% volume fees.',
-      regionAndCompliance: 'Frankfurt, Germany · GDPR compliant · 2FA & 3D Secure 2',
+      regionAndCompliance: `${HOSTING.label.en} · GDPR compliant · 2FA & 3D Secure 2`,
       integrations: 'Stripe, GoCardless, Mollie, PayPal, sevDesk, Lexware, QuickBooks, Xero, REST API & Webhooks',
     },
     sections: [
@@ -338,7 +339,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
         'Two-way accounting sync with sevDesk and Lexware',
       ],
       pricingModel: 'Included in all MYFUNDBOX plans. Flat subscriber pricing with 0% cut.',
-      regionAndCompliance: 'Frankfurt data residency · EU VAT Directive compliant · GoBD ready',
+      regionAndCompliance: `${HOSTING.label.en} · EU VAT Directive compliant · GoBD ready`,
       integrations: 'Stripe, GoCardless (SEPA), Mollie, PayPal, sevDesk, Lexware, QuickBooks, Xero',
     },
     sections: [
@@ -1367,6 +1368,9 @@ const CORE_PAGES: PageMetadataEntry[] = [
     lastUpdated: '2026-11-18',
     authorId: DEFAULT_AUTHOR,
     priority: 0.7,
+    // Only placeholder slots until approved customer stories exist: kept out of search, the sitemap,
+    // llms.txt and all menus.
+    noindex: true,
     sections: [
       {
         heading: 'Case study slot 01: [ADD: European B2B SaaS Customer Name]',
@@ -1402,7 +1406,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
       'MYFUNDBOX is subscription billing software built in Germany. Learn what it does, who it is for, how it works with your payment providers and where your data is stored.',
     h1: 'About MYFUNDBOX',
     aeoSummary:
-      'MYFUNDBOX is subscription billing software built in Germany. It manages subscriptions, usage-based and hybrid billing, compliant e-invoices, payments and failed-payment recovery for SaaS, AI and industrial businesses, and it works with the payment providers and accounting tools those businesses already use. Customer and billing data is stored in Frankfurt.',
+      `MYFUNDBOX is subscription billing software built in Germany. It manages subscriptions, usage-based and hybrid billing, compliant e-invoices, payments and failed-payment recovery for SaaS, AI and industrial businesses, and it works with the payment providers and accounting tools those businesses already use. ${HOSTING.sentence.en}`,
     breadcrumbs: [
       { label: 'Home', href: '/' },
       { label: 'About', href: '/about' },
@@ -1452,9 +1456,9 @@ const CORE_PAGES: PageMetadataEntry[] = [
       {
         heading: 'Where your data lives',
         directAnswer:
-          'Customer and billing data is stored in Frankfurt, Germany, so it stays in the EU. Card payments are processed by your connected payment provider.',
+          `${HOSTING.sentence.en} Card payments are processed by your connected payment provider.`,
         bullets: [
-          'Data stored in Frankfurt, Germany.',
+          `${HOSTING.short.en}.`,
           'A data processing agreement is available for every customer.',
           'Two-factor sign-in adds an extra check before anyone opens your account.',
           '3D Secure cardholder authentication where your gateway and the card issuer support it.',
@@ -1618,31 +1622,29 @@ const CORE_PAGES: PageMetadataEntry[] = [
     category: 'legal',
     locale: 'en',
     title: 'Imprint (Impressum) | MYFUNDBOX',
-    description: 'Statutory corporate information and Impressum disclosures pursuant to § 5 DDG / German law for MYFUNDBOX.',
+    description: 'Imprint (Impressum) of MYFUNDBOX GmbH, Wolfsburg: company details pursuant to § 5 DDG.',
     h1: 'Imprint (Impressum)',
     aeoSummary:
-      'Statutory corporate disclosures pursuant to § 5 DDG (Digitale-Dienste-Gesetz) and § 18 MStV for MYFUNDBOX. Replace all bracketed [ADD: ...] fields with verified German Handelsregister and USt-IdNr. details prior to public production launch.',
+      'MYFUNDBOX GmbH, Schiller40 Coworking Space, Porschestraße 2c, 38440 Wolfsburg, Germany. Registered at Braunschweig District Court (Amtsgericht Braunschweig), HRB 207466. Managing Director: Aafreen Kauser.',
     breadcrumbs: [
       { label: 'Home', href: '/' },
       { label: 'Legal', href: '/imprint' },
       { label: 'Imprint', href: '/imprint' },
     ],
-    lastUpdated: '2026-11-18',
+    lastUpdated: '2026-12-16',
     authorId: DEFAULT_AUTHOR,
     priority: 0.4,
-    // Placeholder legal text: kept out of search until counsel-approved copy replaces the [ADD] fields.
-    noindex: true,
     sections: [
       {
-        heading: 'Mandatory Statutory Disclosures (§ 5 DDG)',
-        directAnswer: 'Complete verified German corporate registry details below prior to production go-live.',
+        heading: 'Information pursuant to § 5 DDG',
+        directAnswer: 'MYFUNDBOX is operated by MYFUNDBOX GmbH, Wolfsburg, Germany.',
         bullets: [
-          `Company Name: ${SITE_CONFIG.legalEntityName}`,
-          `Registered Address: ${SITE_CONFIG.headquartersLocation}`,
-          'Managing Directors (Geschäftsführer): [ADD: Full Name(s)]',
-          'Commercial Register (Handelsregister): [ADD: Amtsgericht & HRB Number]',
-          'VAT ID (USt-IdNr. pursuant to § 27a UStG): [ADD: DE XXXXXXXXX]',
-          `Contact Email & Phone: ${SITE_CONFIG.contactEmail} · [ADD: +49 ...]`,
+          `Company: ${SITE_CONFIG.legalEntityName}`,
+          `Address: ${SITE_CONFIG.headquartersLocation}`,
+          'Managing Director (Geschäftsführerin): Aafreen Kauser',
+          'Commercial Register: Braunschweig District Court (Amtsgericht Braunschweig), HRB 207466',
+          'VAT ID (USt-IdNr. pursuant to § 27a UStG): DE 320324101',
+          `Email: ${SITE_CONFIG.contactEmail}`,
         ],
       },
     ],
@@ -1671,7 +1673,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
       {
         heading: 'Controller, legal bases, and data subject rights',
         directAnswer:
-          'Personal data submitted via demo forms is processed solely under Art. 6(1)(a) / (b) GDPR to fulfill your inquiry without third-party brokerage. [ADD: Full legal review by EU counsel before launch].',
+          'Personal data submitted via demo forms is processed solely under Art. 6(1)(a) / (b) GDPR to fulfill your inquiry without third-party brokerage..',
         bullets: [
           `Data Controller: ${SITE_CONFIG.legalEntityName}, ${SITE_CONFIG.headquartersLocation}`,
           `Data Protection Contact: ${SITE_CONFIG.dpoEmail}`,
@@ -1814,7 +1816,7 @@ const LOCALIZED_HOME_PAGES: PageMetadataEntry[] = [
         'Zahlungen über mehrere Anbieter, mit automatischer Wiederholung fehlgeschlagener Kartenzahlungen',
       ],
       pricingModel: 'Kostenloser Tarif für bis zu 25 Abonnenten; kostenpflichtige Tarife monatlich oder jährlich. Aktuelle Tarife auf der Preisseite.',
-      regionAndCompliance: 'Datenspeicherung in Frankfurt · Zwei-Faktor-Authentifizierung · 3D Secure, sofern von Zahlungsanbieter und kartenausgebender Bank unterstützt',
+      regionAndCompliance: `${HOSTING.label.de} · Zwei-Faktor-Authentifizierung · 3D Secure, sofern von Zahlungsanbieter und kartenausgebender Bank unterstützt`,
       integrations: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, Avalara, Zapier',
     },
     sections: [

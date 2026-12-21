@@ -2,6 +2,7 @@ import { ALL_PAGES, pageExists, pathForLocale, splitLocale, type PageMetadataEnt
 import { SITE_CONFIG } from '../data/siteConfig';
 import { COMPETITORS, COMPETITOR_DISCLAIMER } from '../data/competitorsData';
 import { SUPPORTED_LOCALES } from './formatting';
+import { HOSTING } from '../data/hosting';
 
 /**
  * Factual product summary shared by llms.txt and llms-full.txt. Sourced from the live myfundbox.com
@@ -18,7 +19,7 @@ const PRODUCT_FACTS = [
   '- Payment gateways: Stripe, GoCardless, Mollie, PayPal, Checkout.com; payment methods include cards, SEPA and ACH direct debit, bank transfer and open banking (availability depends on gateway and region)',
   '- Integrations: Salesforce (CRM), QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, Avalara, Zapier; DATEV coming soon',
   '- Security: two-factor authentication; 3D Secure where supported by the gateway and card issuer',
-  '- Data location: Frankfurt, EU',
+  `- Hosting: ${HOSTING.label.en}`,
   '- Pricing: Free plan (up to 25 active subscribers), Professional and Advanced plans in EUR; see the pricing page',
 ].join('\n');
 
@@ -113,7 +114,7 @@ export function buildJsonLdGraph(page: PageMetadataEntry, baseUrl: string): Reco
   if (!isPlaceholder(SITE_CONFIG.legalEntityName)) organization.legalName = SITE_CONFIG.legalEntityName;
   if (!isPlaceholder(SITE_CONFIG.foundingYear)) organization.foundingDate = SITE_CONFIG.foundingYear;
   if (!isPlaceholder(SITE_CONFIG.headquartersLocation)) {
-    organization.address = { '@type': 'PostalAddress', addressCountry: 'DE', streetAddress: SITE_CONFIG.headquartersLocation };
+    organization.address = { '@type': 'PostalAddress', ...SITE_CONFIG.headquartersAddress };
   }
 
   const graph: Record<string, unknown>[] = [

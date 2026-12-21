@@ -33,6 +33,24 @@ export function BrandLogoStacked({ className = 'h-16 w-auto', tone = 'light' }: 
   );
 }
 
+/**
+ * The handwritten "mfb" signature on its own (top half of the official stacked logo, without the
+ * "MY FUND B◆X" line or the box). Chosen by the MYFUNDBOX team on 2026-12-21 as the short-form logo.
+ * Source crop is 189×103, so keep it at roughly 60px tall or smaller to stay sharp.
+ * `tone="light"` = white artwork for dark backgrounds; `tone="dark"` = charcoal for light backgrounds.
+ */
+export function BrandSignature({ className = 'h-10 w-auto', tone = 'light' }: { className?: string; tone?: 'light' | 'dark' }) {
+  return (
+    <img
+      src={tone === 'light' ? '/assets/brand/signature-mfb-light.png' : '/assets/brand/signature-mfb-dark.png'}
+      alt="MYFUNDBOX"
+      width={189}
+      height={103}
+      className={className}
+    />
+  );
+}
+
 export function BrandLogo({ className = 'h-[18px] md:h-5' }: { className?: string }) {
   return (
     <>

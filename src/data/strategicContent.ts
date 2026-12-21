@@ -1,5 +1,6 @@
 import type { LocaleCode } from '../utils/formatting';
 import { CONFIRMED_INTEGRATIONS, type ConfirmedIntegration, type LiveIntegrationSlug } from './liveSite';
+import { HOSTING } from './hosting';
 
 /**
  * Phase 3A addendum (2026-11-27): Quote-to-Cash, cloud ecosystem, payment gateways,
@@ -308,7 +309,7 @@ export const GATEWAY_ASSURANCES: L<{ label: string; bafin: string; items: Gatewa
       {
         key: 'gdpr',
         title: 'DSGVO-Datenschutz',
-        body: 'Kunden- und Abrechnungsdaten werden in Frankfurt (EU) gespeichert. Ein Auftragsverarbeitungsvertrag steht bereit.',
+        body: `${HOSTING.sentence.de} Ein Auftragsverarbeitungsvertrag steht bereit.`,
       },
     ],
   },
@@ -329,7 +330,7 @@ export const GATEWAY_ASSURANCES: L<{ label: string; bafin: string; items: Gatewa
       {
         key: 'gdpr',
         title: 'GDPR data protection',
-        body: 'Customer and billing data is stored in Frankfurt (EU). A data processing agreement (DPA) is available.',
+        body: `${HOSTING.sentence.en} A data processing agreement (DPA) is available.`,
       },
     ],
   },
@@ -499,8 +500,8 @@ export const CLOUD_PROVIDERS: CloudProvider[] = [
     relationships: ['hosting'],
     summary: { en: 'Cloud hosting · Frankfurt, EU', de: 'Cloud-Hosting · Frankfurt, EU' },
     detail: {
-      en: 'MYFUNDBOX runs on Google Cloud, and your data is stored in Frankfurt, in the EU.',
-      de: 'MYFUNDBOX läuft auf Google Cloud, und Ihre Daten werden in Frankfurt in der EU gespeichert.',
+      en: HOSTING.sentence.en,
+      de: HOSTING.sentence.de,
     },
   },
   {
@@ -547,7 +548,7 @@ export const CLOUD_COPY: L<{
     notClaimed: 'Not claimed',
     legend: '“Not claimed” means we do not state this relationship on our website.',
     dataHeading: 'Where your data is stored',
-    dataBody: 'Data is stored in Frankfurt, in the EU.',
+    dataBody: HOSTING.sentence.en,
     homeCta: 'Explore the cloud ecosystem',
   },
   de: {
@@ -567,7 +568,7 @@ export const CLOUD_COPY: L<{
     notClaimed: 'Nicht beansprucht',
     legend: '„Nicht beansprucht“ bedeutet, dass wir diese Beziehung auf unserer Website nicht angeben.',
     dataHeading: 'Wo Ihre Daten gespeichert werden',
-    dataBody: 'Daten werden in Frankfurt in der EU gespeichert.',
+    dataBody: HOSTING.sentence.de,
     homeCta: 'Cloud-Ökosystem entdecken',
   },
 };

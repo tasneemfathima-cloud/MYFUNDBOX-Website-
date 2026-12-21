@@ -27,7 +27,7 @@ export function HeroBillingPreview() {
               {locale === 'de' ? 'Abrechnungs-Dashboard' : 'Live Billing Engine'}
             </span>
             <span className="rounded-full bg-soft px-2 py-0.5 text-[10px] font-mono text-subtle">
-              EU-Central (Frankfurt)
+              Google Cloud · Frankfurt, EU
             </span>
           </div>
           <div className="mt-1 flex items-baseline gap-3">

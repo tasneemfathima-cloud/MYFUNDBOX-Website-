@@ -1,5 +1,6 @@
 import type { PageMetadataEntry } from './pagesRegistry';
 import { SITE_CONFIG } from './siteConfig';
+import { HOSTING } from './hosting';
 
 /**
  * Registry entries for the Phase 3A addendum pages (2026-11-27), EN + DE.
@@ -193,7 +194,7 @@ const EN: PageMetadataEntry[] = [
     faqs: [
       {
         question: 'Where is MYFUNDBOX data stored?',
-        answer: 'Data is stored in Frankfurt, in the EU, on Google Cloud.',
+        answer: HOSTING.sentence.en,
       },
       {
         question: 'Can I buy MYFUNDBOX through Microsoft?',
@@ -243,7 +244,7 @@ const EN: PageMetadataEntry[] = [
     faqs: [
       {
         question: 'Where is my data stored?',
-        answer: 'Data is stored in Frankfurt, in the EU.',
+        answer: HOSTING.sentence.en,
       },
       {
         question: 'Does MYFUNDBOX support 3D Secure?',
@@ -432,7 +433,7 @@ const DE: PageMetadataEntry[] = [
     faqs: [
       {
         question: 'Wo werden die Daten von MYFUNDBOX gespeichert?',
-        answer: 'Daten werden in Frankfurt in der EU auf Google Cloud gespeichert.',
+        answer: HOSTING.sentence.de,
       },
       {
         question: 'Kann ich MYFUNDBOX über Microsoft beziehen?',
@@ -479,7 +480,7 @@ const DE: PageMetadataEntry[] = [
     faqs: [
       {
         question: 'Wo werden meine Daten gespeichert?',
-        answer: 'Daten werden in Frankfurt in der EU gespeichert.',
+        answer: HOSTING.sentence.de,
       },
       {
         question: 'Unterstützt MYFUNDBOX 3D Secure?',

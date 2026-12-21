@@ -5,6 +5,7 @@ import { SITE_CONFIG } from '../data/siteConfig';
 import { AppLink } from './ReusableBlocks';
 import { useLocalHref } from '../utils/navLinks';
 import { useRouter } from '../context/RouterContext';
+import { HOSTING } from '../data/hosting';
 
 const INITIAL_FORM: DemoRequestPayload = {
   fullName: '',
@@ -297,7 +298,7 @@ export function DemoRequestForm() {
                 <AppLink href={localHref('/privacy-policy')} className="underline hover:text-ink">
                   Datenschutzerklärung
                 </AppLink>{' '}
-                verarbeitet. Keine Weitergabe an Werbedritte.
+                verarbeitet. {HOSTING.sentence.de} Keine Weitergabe an Werbedritte.
               </>
             ) : (
               <>
@@ -305,7 +306,7 @@ export function DemoRequestForm() {
                 <AppLink href={localHref('/privacy-policy')} className="underline hover:text-ink">
                   Privacy Policy
                 </AppLink>
-                . Data is stored in Frankfurt, Germany with zero third-party advertising tracking.
+                . {HOSTING.sentence.en} No third-party advertising tracking.
               </>
             )}
           </span>
@@ -329,7 +330,7 @@ export function DemoRequestForm() {
 
       <div className="flex items-center justify-center gap-2 text-xs text-subtle pt-1">
         <ShieldCheck className="h-4 w-4 text-positive" aria-hidden="true" />
-        <span>{locale === 'de' ? 'Daten werden in Frankfurt am Main gespeichert' : 'Data stored in Frankfurt, Germany'}</span>
+        <span>{locale === 'de' ? HOSTING.short.de : HOSTING.short.en}</span>
       </div>
     </form>
   );

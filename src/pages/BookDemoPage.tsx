@@ -5,6 +5,7 @@ import { useRouter } from '../context/RouterContext';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { BreadcrumbNav, AuthorMetaLine } from '../components/ReusableBlocks';
 import { DemoRequestForm } from '../components/DemoRequestForm';
+import { HOSTING } from '../data/hosting';
 
 export function BookDemoPage({ page }: { page: PageMetadataEntry }) {
   const { locale } = useRouter();
@@ -103,7 +104,7 @@ export function BookDemoPage({ page }: { page: PageMetadataEntry }) {
           <div className="border-t border-line pt-4 space-y-2 text-xs text-subtle">
             <div className="flex items-center gap-2">
               <ShieldCheck className="h-4 w-4 text-positive shrink-0" />
-              <span>{locale === 'de' ? 'Daten werden in Frankfurt am Main gespeichert' : 'Data stored in Frankfurt, Germany'}</span>
+              <span>{locale === 'de' ? HOSTING.short.de : HOSTING.short.en}</span>
             </div>
             <div>{locale === 'de' ? 'Auftragsverarbeitungsvertrag (AVV) verfügbar' : 'Data processing agreement available'}</div>
             <div>{locale === 'de' ? 'Keine Umsatzbeteiligung in allen Tarifen' : 'No revenue share on any plan'}</div>

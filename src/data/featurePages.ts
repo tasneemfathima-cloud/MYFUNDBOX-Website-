@@ -1,5 +1,6 @@
 import type { PageMetadataEntry } from './pagesRegistry';
 import { SITE_CONFIG } from './siteConfig';
+import { HOSTING } from './hosting';
 
 /**
  * Feature pages added 2026-12-03, EN + DE: hybrid billing for AI companies, API & webhooks,
@@ -115,7 +116,7 @@ const EN: PageMetadataEntry[] = [
           'E-invoices in XRechnung and ZUGFeRD for business customers in Germany, with EU VAT, reverse charge and VAT IDs on every invoice.',
           'Salesforce integration, so sales and finance work from the same customer and billing data.',
           'API and webhooks to connect billing to your product.',
-          'Data stored in Frankfurt, Germany, and no revenue share on any plan. Start free for up to 25 subscribers.',
+          `${HOSTING.sentence.en} No revenue share on any plan. Start free for up to 25 subscribers.`,
         ],
       },
     ],
@@ -466,7 +467,7 @@ const DE: PageMetadataEntry[] = [
           'E-Rechnungen als XRechnung und ZUGFeRD für Geschäftskunden in Deutschland, mit EU-Umsatzsteuer, Reverse Charge und USt-IdNr. auf jeder Rechnung.',
           'Salesforce-Integration, damit Vertrieb und Finanzen mit denselben Kunden- und Abrechnungsdaten arbeiten.',
           'API und Webhooks, um die Abrechnung mit Ihrem Produkt zu verbinden.',
-          'Datenspeicherung in Frankfurt und keine Umsatzbeteiligung in allen Tarifen. Kostenlos starten für bis zu 25 Abonnenten.',
+          `${HOSTING.sentence.de} Keine Umsatzbeteiligung in allen Tarifen. Kostenlos starten für bis zu 25 Abonnenten.`,
         ],
       },
     ],

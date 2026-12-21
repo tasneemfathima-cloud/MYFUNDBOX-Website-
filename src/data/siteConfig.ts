@@ -1,6 +1,7 @@
 import type { LocaleCode } from '../utils/formatting';
 import { CONFIRMED_INTEGRATIONS, liveIntegrationUrl, type ConfirmedIntegration } from './liveSite';
 import { STRATEGIC_PATHS } from './strategicContent';
+import { HOSTING } from './hosting';
 
 export interface AuthorProfile {
   id: string;
@@ -12,17 +13,26 @@ export interface AuthorProfile {
 
 export const SITE_CONFIG = {
   brandName: 'MYFUNDBOX',
-  legalEntityName: '[ADD: MYFUNDBOX Legal Entity GmbH]',
+  legalEntityName: 'MYFUNDBOX GmbH',
   /** Positioning approved for Phase 3A (2026-11-25). Used in structured data and llms.txt. */
   tagline: 'The Revenue Infrastructure for Modern Businesses.',
   oneLineDescription:
     'MYFUNDBOX is a revenue management platform for modern businesses: subscription management, recurring billing, quantity-based subscriptions, payments across multiple gateways, failed-payment recovery and revenue reporting in one place.',
-  headquartersLocation: 'Germany [ADD: City & Street Address]',
+  headquartersLocation: 'Schiller40 Coworking Space, Porschestraße 2c, 38440 Wolfsburg, Germany',
+  /** Structured form of headquartersLocation, used for schema.org PostalAddress. */
+  headquartersAddress: {
+    streetAddress: 'Schiller40 Coworking Space, Porschestraße 2c',
+    postalCode: '38440',
+    addressLocality: 'Wolfsburg',
+    addressCountry: 'DE',
+  },
   foundingYear: '[ADD: Founding Year]',
-  euDataResidency: '[CONFIRM: Frankfurt am Main, Germany (AWS eu-central-1 / EU ISO-27001 region)]',
+  euDataResidency: HOSTING.label.en,
   defaultCurrency: 'EUR' as const,
-  contactEmail: '[ADD: finance-team@myfundbox.example]',
-  dpoEmail: '[ADD: privacy@myfundbox.example]',
+  contactEmail: 'support@myfundbox.com',
+  // The live imprint lists support@ as the only contact address; swap in a dedicated privacy
+  // address here if one is set up.
+  dpoEmail: 'support@myfundbox.com',
   // On a static host (GitHub Pages) there is no /api, so set VITE_DEMO_ENDPOINT at build time
   // to a form service that accepts JSON POSTs (e.g. https://formspree.io/f/xxxx).
   demoEndpoint:

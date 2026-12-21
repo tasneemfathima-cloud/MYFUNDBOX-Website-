@@ -1,4 +1,5 @@
 import type { LocaleCode } from '../utils/formatting';
+import { HOSTING } from './hosting';
 
 /**
  * Homepage copy (EN/DE) that isn't part of the SEO page entry in pagesRegistry.ts.
@@ -309,7 +310,7 @@ export const GLOBAL_PAYMENTS_COPY: Record<
     ],
     gatewaysLabel: 'Supported gateways include',
     andMore: 'and more',
-    pins: { frankfurt: 'Data hosted in Frankfurt', europe: 'SEPA · iDEAL', us: 'ACH', india: 'Instamojo' },
+    pins: { frankfurt: HOSTING.short.en, europe: 'SEPA · iDEAL', us: 'ACH', india: 'Instamojo' },
     note: 'Currencies, payment methods and availability depend on your payment gateway and region.',
     mapCaption: 'Illustrative. Pins show examples, not a coverage map.',
   },
@@ -326,7 +327,7 @@ export const GLOBAL_PAYMENTS_COPY: Record<
     ],
     gatewaysLabel: 'Unterstützte Gateways, u. a.',
     andMore: 'und weitere',
-    pins: { frankfurt: 'Datenspeicherung in Frankfurt', europe: 'SEPA · iDEAL', us: 'ACH', india: 'Instamojo' },
+    pins: { frankfurt: HOSTING.short.de, europe: 'SEPA · iDEAL', us: 'ACH', india: 'Instamojo' },
     note: 'Währungen, Zahlarten und Verfügbarkeit hängen von Ihrem Zahlungsanbieter und Ihrer Region ab.',
     mapCaption: 'Illustrativ. Die Punkte zeigen Beispiele, keine Abdeckungskarte.',
   },
@@ -965,11 +966,11 @@ export const HOME_COPY: Record<LocaleCode, HomeCopy> = {
         { value: 5, label: 'payment gateways supported' },
         { value: 5, label: 'accounting & tax integrations' },
         { value: 0, prefix: '€', label: 'to start on the Free plan' },
-        { value: null, text: 'FRA', label: 'data stored in Frankfurt' },
+        { value: null, text: 'FRA', label: 'data stored in Frankfurt, EU' },
       ],
       points: [
         { title: 'No gateway lock-in', body: 'Use several payment providers at once and change them without rebuilding your billing.' },
-        { title: 'EU data protection', body: 'Data stored in Frankfurt, with a Data Processing Agreement for GDPR.' },
+        { title: 'EU data protection', body: `${HOSTING.sentence.en} A Data Processing Agreement for GDPR is available.` },
         { title: 'Secure access', body: 'Two-factor authentication protects every account.' },
         { title: 'Developer-ready', body: 'A REST API and webhooks on every plan.' },
       ],
@@ -1112,11 +1113,11 @@ export const HOME_COPY: Record<LocaleCode, HomeCopy> = {
         { value: 5, label: 'unterstützte Zahlungsanbieter' },
         { value: 5, label: 'Buchhaltungs- & Steuer-Integrationen' },
         { value: 0, prefix: '€', label: 'zum Start im kostenlosen Tarif' },
-        { value: null, text: 'FRA', label: 'Datenspeicherung in Frankfurt' },
+        { value: null, text: 'FRA', label: HOSTING.short.de },
       ],
       points: [
         { title: 'Keine Gateway-Bindung', body: 'Mehrere Zahlungsanbieter gleichzeitig nutzen und wechseln, ohne die Abrechnung neu aufzubauen.' },
-        { title: 'EU-Datenschutz', body: 'Datenspeicherung in Frankfurt, mit Auftragsverarbeitungsvertrag nach DSGVO.' },
+        { title: 'EU-Datenschutz', body: `${HOSTING.sentence.de} Ein Auftragsverarbeitungsvertrag nach DSGVO steht bereit.` },
         { title: 'Sicherer Zugang', body: 'Zwei-Faktor-Authentifizierung schützt jedes Konto.' },
         { title: 'Bereit für Entwickler', body: 'REST-API und Webhooks in jedem Tarif.' },
       ],

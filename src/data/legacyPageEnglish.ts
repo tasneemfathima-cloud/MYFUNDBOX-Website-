@@ -34,7 +34,7 @@ const EN: Record<string, string> = {
   'Steuer- und Währungstrennung nach europäischen Richtlinien': 'Tax and currency shown separately, following EU rules',
   'Direkte Schnittstelle zu sevDesk und Lexware': 'Direct connection to sevDesk and Lexware',
   'Schnittstellen zu QuickBooks und Xero': 'Connections to QuickBooks and Xero',
-  '0 % Umsatzabzug · Deutsches Hosting': '0% revenue cut, hosted in Germany',
+  '0 % Umsatzabzug · Datenspeicherung in Frankfurt, EU': '0% revenue cut · Data stored in Frankfurt, EU',
 
   // Pricing page: comparison table
   'Aktive Abonnenten': 'Active subscribers',

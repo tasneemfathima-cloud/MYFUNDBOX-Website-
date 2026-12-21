@@ -5,7 +5,7 @@ import { FOOTER_COLUMNS, FOOTER_COPY, LEGAL_LINKS, LOCALE_UI_COPY, SITE_CONFIG, 
 import { SUPPORTED_LOCALES } from '../utils/formatting';
 import { isExternalHref, resolveNavHref, useLocalHref } from '../utils/navLinks';
 import { AppLink } from './ReusableBlocks';
-import { BrandLogoStacked } from './BrandLogo';
+import { BrandSignature } from './BrandLogo';
 
 /*
  * Site footer: brand + five link columns (Platform, Solutions, Integrations, Resources, Company),
@@ -26,13 +26,14 @@ const SOCIAL_ICONS: Record<(typeof SOCIAL_LINKS)[number]['key'], string> = {
 
 /** Link text with a violet hover indicator (underline grows from the left, dot fades in). */
 const LINK =
-  'group/fl relative inline-flex items-center gap-2 text-[14px] text-[#cfc5b7] transition-colors duration-300 hover:text-white focus-visible:text-white focus-visible:outline-none';
+  'group/fl relative inline-flex items-center text-[14px] text-[#cfc5b7] transition-colors duration-300 hover:text-white focus-visible:text-white focus-visible:outline-none';
 
 function LinkInner({ children }: { children: React.ReactNode }) {
   return (
     <>
       <span
-        className="h-1 w-1 -ml-3 shrink-0 rounded-full bg-[#e0a77f] opacity-0 transition-all duration-300 group-hover/fl:ml-0 group-hover/fl:opacity-100 group-focus-visible/fl:ml-0 group-focus-visible/fl:opacity-100"
+        // Absolutely positioned so the hover state never shifts layout (a moving link flickers under the pointer).
+        className="pointer-events-none absolute -left-3 top-1/2 h-1 w-1 -translate-x-1 -translate-y-1/2 rounded-full bg-[#e0a77f] opacity-0 transition-[opacity,transform] duration-300 group-hover/fl:translate-x-0 group-hover/fl:opacity-100 group-focus-visible/fl:translate-x-0 group-focus-visible/fl:opacity-100"
         aria-hidden="true"
       />
       <span className="relative">
@@ -88,7 +89,7 @@ export function Footer() {
           {/* 1. Brand */}
           <div className="col-span-2 md:col-span-3 lg:col-span-1 lg:pr-6">
             <AppLink href={localHref('/')} aria-label="MYFUNDBOX home" className="inline-flex">
-              <BrandLogoStacked tone="light" className="h-[4.5rem] w-auto" />
+              <BrandSignature tone="light" className="h-12 w-auto" />
             </AppLink>
             <p className="mt-5 max-w-xs text-[14.5px] leading-relaxed text-[#cfc5b7]">{copy.description}</p>
             <ul className="mt-7 flex items-center gap-2.5" aria-label={copy.followUs}>

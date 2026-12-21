@@ -226,7 +226,7 @@ export function ProductOverviewPage({ page }: { page: PageMetadataEntry }) {
 
             <div className="pt-4 border-t border-line flex flex-wrap items-center justify-between gap-4">
               <span className="text-xs text-subtle font-ui">
-                {l('0 % Umsatzabzug · Deutsches Hosting')}
+                {l('0 % Umsatzabzug · Datenspeicherung in Frankfurt, EU')}
               </span>
               <a
                 href={APP_LINKS.signUp}

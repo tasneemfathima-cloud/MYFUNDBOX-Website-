@@ -56,7 +56,7 @@ export const ECOSYSTEM_ITEMS: EcosystemItem[] = [
 
   // Platform & infrastructure
   { name: 'Microsoft Azure', group: 'platform', logoSrc: LOGO('azure.svg'), role: { en: 'Azure Marketplace', de: 'Azure Marketplace' } },
-  { name: 'Google Cloud', group: 'platform', mark: 'googlecloud', logoSrc: LOGO('googlecloud.png'), role: { en: 'Hosting · Frankfurt', de: 'Hosting · Frankfurt' } },
+  { name: 'Google Cloud', group: 'platform', mark: 'googlecloud', logoSrc: LOGO('googlecloud.png'), role: { en: 'Hosting · Frankfurt, EU', de: 'Hosting · Frankfurt, EU' } },
 
   // Ready but hidden: their role (hosting, code, marketplace, …) still needs confirming,
   // so we don't put them on the page with a guessed caption.

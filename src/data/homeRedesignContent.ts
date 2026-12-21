@@ -1,4 +1,5 @@
 import type { LocaleCode } from '../utils/formatting';
+import { HOSTING } from './hosting';
 
 /**
  * Homepage copy for the 2026-12-02 redesign ("Ink & Violet"), built from the
@@ -76,7 +77,7 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
   en: {
     hero: {
       body:
-        'MYFUNDBOX manages subscriptions, usage-based billing, compliant invoices, payments and failed-payment recovery for SaaS, AI and industrial businesses. Your data is stored in Frankfurt, and it connects to the payment providers and accounting tools you already use.',
+        `MYFUNDBOX manages subscriptions, usage-based billing, compliant invoices, payments and failed-payment recovery for SaaS, AI and industrial businesses, and connects to the payment providers and accounting tools you already use. ${HOSTING.sentence.en}`,
       primaryCta: 'Book a demo',
       secondaryCta: 'Start for free',
     },
@@ -181,16 +182,16 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
         { title: 'Book revenue', body: 'Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks, Papierkram. DATEV coming soon', href: '/integrations/accounting' },
         { title: 'Sync your CRM', body: 'Salesforce, for customer and billing data', href: '/integrations/crm' },
         { title: 'Tax, automation and API', body: 'Avalara for tax, Zapier for workflows, API and webhooks for your product', href: '/developers' },
-        { title: 'Cloud', body: 'Google Cloud hosting, with data stored in Frankfurt, EU', href: '/integrations/cloud' },
+        { title: 'Cloud', body: HOSTING.label.en, href: '/integrations/cloud' },
       ],
       note: 'Payment methods, currencies and features depend on your provider and region. Integrations are not official partnerships unless stated.',
     },
     trust: {
       heading: 'Billing data that stays in the EU.',
-      body: 'Customer and billing data is stored in Frankfurt. Card payments are processed by your connected payment provider.',
+      body: `${HOSTING.sentence.en} Card payments are processed by your connected payment provider.`,
       link: 'Trust and compliance',
       items: [
-        { title: 'Data stored in Frankfurt', body: 'Customer and billing data stays in the EU.' },
+        { title: HOSTING.short.en, body: 'Customer and billing data stays in the EU.' },
         { title: 'Data processing agreement', body: 'A DPA is available for every customer.' },
         { title: 'Two-factor sign-in', body: 'An extra check before anyone opens your account.' },
         { title: '3D Secure', body: 'Cardholder authentication where your gateway and the card issuer support it.' },
@@ -209,7 +210,7 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
   de: {
     hero: {
       body:
-        'MYFUNDBOX verwaltet Abonnements, nutzungsbasierte Abrechnung, konforme Rechnungen, Zahlungen und die Wiederherstellung fehlgeschlagener Zahlungen für SaaS-, KI- und Industrieunternehmen. Ihre Daten werden in Frankfurt gespeichert, und MYFUNDBOX verbindet sich mit den Zahlungsanbietern und Buchhaltungstools, die Sie bereits nutzen.',
+        `MYFUNDBOX verwaltet Abonnements, nutzungsbasierte Abrechnung, konforme Rechnungen, Zahlungen und die Wiederherstellung fehlgeschlagener Zahlungen für SaaS-, KI- und Industrieunternehmen und verbindet sich mit den Zahlungsanbietern und Buchhaltungstools, die Sie bereits nutzen. ${HOSTING.sentence.de}`,
       primaryCta: 'Demo buchen',
       secondaryCta: 'Kostenlos starten',
     },
@@ -314,16 +315,16 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
         { title: 'Umsatz buchen', body: 'Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks, Papierkram. DATEV demnächst', href: '/integrations/accounting' },
         { title: 'CRM synchronisieren', body: 'Salesforce, für Kunden- und Abrechnungsdaten', href: '/integrations/crm' },
         { title: 'Steuern, Automatisierung und API', body: 'Avalara für Steuern, Zapier für Workflows, API und Webhooks für Ihr Produkt', href: '/developers' },
-        { title: 'Cloud', body: 'Hosting auf Google Cloud, Datenspeicherung in Frankfurt, EU', href: '/integrations/cloud' },
+        { title: 'Cloud', body: HOSTING.label.de, href: '/integrations/cloud' },
       ],
       note: 'Zahlungsmethoden, Währungen und Funktionen hängen von Ihrem Anbieter und Ihrer Region ab. Integrationen sind keine offiziellen Partnerschaften, sofern nicht anders angegeben.',
     },
     trust: {
       heading: 'Abrechnungsdaten, die in der EU bleiben.',
-      body: 'Kunden- und Abrechnungsdaten werden in Frankfurt gespeichert. Kartenzahlungen wickelt Ihr verbundener Zahlungsanbieter ab.',
+      body: `${HOSTING.sentence.de} Kartenzahlungen wickelt Ihr verbundener Zahlungsanbieter ab.`,
       link: 'Vertrauen und Compliance',
       items: [
-        { title: 'Datenspeicherung in Frankfurt', body: 'Kunden- und Abrechnungsdaten bleiben in der EU.' },
+        { title: HOSTING.short.de, body: 'Kunden- und Abrechnungsdaten bleiben in der EU.' },
         { title: 'Auftragsverarbeitungsvertrag', body: 'Ein AVV steht jedem Kunden zur Verfügung.' },
         { title: 'Zwei-Faktor-Anmeldung', body: 'Eine zusätzliche Prüfung, bevor jemand Ihr Konto öffnet.' },
         { title: '3D Secure', body: 'Authentifizierung des Karteninhabers, sofern Ihr Zahlungsanbieter und die kartenausgebende Bank sie unterstützen.' },
