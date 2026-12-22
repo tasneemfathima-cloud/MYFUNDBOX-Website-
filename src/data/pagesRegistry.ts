@@ -2,6 +2,7 @@ import { COMPETITORS, type CompetitorProfile } from './competitorsData';
 import { SITE_CONFIG } from './siteConfig';
 import { STRATEGIC_PAGES } from './strategicPages';
 import { FEATURE_PAGES } from './featurePages';
+import { INTEGRATIONS_PAGES } from './integrationsPages';
 import { BLOG_PAGES } from './blogPages';
 import type { LocaleCode } from '../utils/formatting';
 import { HOSTING } from './hosting';
@@ -1877,7 +1878,7 @@ const LOCALIZED_HOME_PAGES: PageMetadataEntry[] = [
   },
 ];
 
-export const ALL_PAGES: PageMetadataEntry[] = [...CORE_PAGES, ...LOCALIZED_HOME_PAGES, ...STRATEGIC_PAGES, ...FEATURE_PAGES, ...BLOG_PAGES];
+export const ALL_PAGES: PageMetadataEntry[] = [...CORE_PAGES, ...LOCALIZED_HOME_PAGES, ...STRATEGIC_PAGES, ...FEATURE_PAGES, ...INTEGRATIONS_PAGES, ...BLOG_PAGES];
 
 const PAGES_BY_PATH = new Map(ALL_PAGES.map((p) => [p.path, p]));
 

@@ -9,7 +9,7 @@ import type { BrandMarkKey } from './brandMarks';
  *
  * Sources: Stripe, PayPal, Mollie, GoCardless, QuickBooks, sevdesk, Avalara, Azure
  * Marketplace and Google Cloud hosting are on the live myfundbox.com site (checked
- * 2026-11-19). Instamojo and Zapier were confirmed as verified integrations by the
+ * 2026-11-19). Zapier was confirmed as a verified integration by the
  * MYFUNDBOX team on 2026-11-19.
  */
 
@@ -31,7 +31,6 @@ export interface EcosystemItem {
  * Logos (public/assets/integrations/, original brand colours, 2026-11-20):
  * - Stripe, PayPal, Mollie, GoCardless, Checkout.com, QuickBooks, Xero, sevdesk, Lexware, Avalara,
  *   Google Cloud: the icons MYFUNDBOX already publishes on myfundbox.com, resized to 128px.
- * - Instamojo: the official site icon from instamojo.com.
  * - Microsoft Azure: Microsoft's official Azure icon (Wikimedia Commons, Microsoft_Azure.svg).
  * - Zapier: the official Zapier logomark (Simple Icons) in Zapier orange #FF4F00.
  */
@@ -44,7 +43,6 @@ export const ECOSYSTEM_ITEMS: EcosystemItem[] = [
   { name: 'Mollie', group: 'payments', logoSrc: LOGO('mollie.png'), role: { en: 'Payment gateway · EU', de: 'Zahlungsanbieter · EU' } },
   { name: 'GoCardless', group: 'payments', logoSrc: LOGO('gocardless.png'), role: { en: 'Direct debit', de: 'Lastschrift' } },
   { name: 'Checkout.com', group: 'payments', logoSrc: LOGO('checkout.png'), role: { en: 'Payment gateway', de: 'Zahlungsanbieter' } },
-  { name: 'Instamojo', group: 'payments', logoSrc: LOGO('instamojo.png'), role: { en: 'Payment gateway · India', de: 'Zahlungsanbieter · Indien' } },
 
   // Business tools
   { name: 'QuickBooks', group: 'business', mark: 'quickbooks', logoSrc: LOGO('quickbooks.png'), role: { en: 'Accounting', de: 'Buchhaltung' } },

@@ -164,8 +164,8 @@ export const MEGA_MENU_PRODUCT: NavDropdownItem[] = [
   },
   {
     label: 'Integrations',
-    description: 'Payment gateways, accounting and tax tools.',
-    href: '/integrations/payment-gateways',
+    description: 'Payments, accounting, CRM and more, by category.',
+    href: '/integrations',
   },
 ];
 
@@ -288,14 +288,16 @@ export const INTEGRATION_HUB_ITEMS: NavMenuItem[] = [
 
 const INTEGRATION_MENU_ITEMS: NavMenuItem[] = [
   ...INTEGRATION_HUB_ITEMS,
-  ...CONFIRMED_INTEGRATIONS.filter((i) => i.category === 'tax' || i.category === 'automation').map(liveIntegrationItem),
+  ...CONFIRMED_INTEGRATIONS.filter((i) => i.category === 'tax' || i.category === 'automation').map((i) =>
+    // Avalara has its own page in this repo (2026-12-22); the others still link to the live site.
+    i.slug === 'avalara' ? { ...liveIntegrationItem(i), href: '/integrations/avalara', deHref: undefined } : liveIntegrationItem(i)
+  ),
   {
     label: 'All integrations',
-    description: 'Browse the full integrations directory.',
-    href: liveIntegrationUrl(null, 'en'),
-    deHref: liveIntegrationUrl(null, 'de'),
+    description: 'Payments, accounting, CRM, marketing and more, by category.',
+    href: '/integrations',
     icon: 'integrations',
-    de: { label: 'Alle Integrationen', description: 'Das vollständige Integrationsverzeichnis.' },
+    de: { label: 'Alle Integrationen', description: 'Zahlungen, Buchhaltung, CRM, Marketing und mehr, nach Kategorie.' },
   },
 ];
 

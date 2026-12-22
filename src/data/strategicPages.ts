@@ -44,7 +44,7 @@ const EN: PageMetadataEntry[] = [
             ['Subscription', 'MYFUNDBOX'],
             ['Billing & usage rating', 'MYFUNDBOX (recurring, one-time, quantity-based and usage-based charges, with included usage, overage, tiered and volume prices)'],
             ['Invoice', 'MYFUNDBOX (PDF, XRechnung or ZUGFeRD, with EU VAT and reverse charge)'],
-            ['Payment', 'MYFUNDBOX with your payment provider (Stripe, GoCardless, Mollie, PayPal, Checkout.com, Instamojo)'],
+            ['Payment', 'MYFUNDBOX with your payment provider (Stripe, GoCardless, Mollie, PayPal, Checkout.com)'],
             ['Dunning', 'MYFUNDBOX (automatic retries of failed card payments)'],
             ['Accounting', 'Integrations: QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram (DATEV coming soon)'],
           ],
@@ -65,7 +65,7 @@ const EN: PageMetadataEntry[] = [
       {
         question: 'Who processes the payments?',
         answer:
-          'Your connected payment provider, for example Stripe, GoCardless, Mollie, PayPal, Checkout.com or Instamojo. MYFUNDBOX manages the subscriptions, invoices and failed-payment follow-up around those payments.',
+          'Your connected payment provider, for example Stripe, GoCardless, Mollie, PayPal or Checkout.com. MYFUNDBOX manages the subscriptions, invoices and failed-payment follow-up around those payments.',
       },
       {
         question: 'How does billing data reach accounting?',
@@ -80,10 +80,10 @@ const EN: PageMetadataEntry[] = [
     locale: 'en',
     title: 'Payment Gateway Integrations | MYFUNDBOX',
     description:
-      'Connect Stripe, GoCardless, Mollie, PayPal, Checkout.com or Instamojo to MYFUNDBOX and manage subscriptions, invoices and failed-payment follow-up in one place.',
+      'Connect Stripe, GoCardless, Mollie, PayPal or Checkout.com to MYFUNDBOX and manage subscriptions, invoices and failed-payment follow-up in one place.',
     h1: 'Payment gateway integrations',
     aeoSummary:
-      'MYFUNDBOX connects to Stripe, GoCardless, Mollie, PayPal, Checkout.com and Instamojo. You can connect more than one provider and offer card, SEPA Direct Debit, iDEAL, ACH, bank transfer and open banking through them. Your payment provider processes each payment; MYFUNDBOX manages the billing around it.',
+      'MYFUNDBOX connects to Stripe, GoCardless, Mollie, PayPal and Checkout.com. You can connect more than one provider and offer card, SEPA Direct Debit, iDEAL, ACH, bank transfer and open banking through them. Your payment provider processes each payment; MYFUNDBOX manages the billing around it.',
     breadcrumbs: [
       { label: 'Home', href: '/' },
       { label: 'Payment gateways', href: '/integrations/payment-gateways' },
@@ -94,7 +94,7 @@ const EN: PageMetadataEntry[] = [
     sections: [
       {
         heading: 'Which payment gateways work with MYFUNDBOX?',
-        directAnswer: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com and Instamojo. You can connect several and manage them in one place.',
+        directAnswer: 'Stripe, GoCardless, Mollie, PayPal and Checkout.com. You can connect several and manage them in one place.',
         bullets: [
           'Payment methods through your providers: card, SEPA Direct Debit, iDEAL, ACH, bank transfer and open banking.',
           'Available methods, currencies and authentication depend on the provider, your region and your configuration.',
@@ -292,7 +292,7 @@ const DE: PageMetadataEntry[] = [
             ['Abonnement', 'MYFUNDBOX'],
             ['Abrechnung & Nutzungsbewertung', 'MYFUNDBOX (wiederkehrende, einmalige und mengenbasierte Beträge)'],
             ['Rechnung', 'MYFUNDBOX'],
-            ['Zahlung', 'MYFUNDBOX mit Ihrem Zahlungsanbieter (Stripe, GoCardless, Mollie, PayPal, Checkout.com, Instamojo)'],
+            ['Zahlung', 'MYFUNDBOX mit Ihrem Zahlungsanbieter (Stripe, GoCardless, Mollie, PayPal, Checkout.com)'],
             ['Mahnwesen', 'MYFUNDBOX (automatische Wiederholung fehlgeschlagener Kartenzahlungen)'],
             ['Buchhaltung', 'Integrationen: QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram (DATEV demnächst)'],
           ],
@@ -313,7 +313,7 @@ const DE: PageMetadataEntry[] = [
       {
         question: 'Wer wickelt die Zahlungen ab?',
         answer:
-          'Ihr verbundener Zahlungsanbieter, etwa Stripe, GoCardless, Mollie, PayPal, Checkout.com oder Instamojo. MYFUNDBOX steuert Abonnements, Rechnungen und die Nachverfolgung fehlgeschlagener Zahlungen rund um diese Zahlungen.',
+          'Ihr verbundener Zahlungsanbieter, etwa Stripe, GoCardless, Mollie, PayPal oder Checkout.com. MYFUNDBOX steuert Abonnements, Rechnungen und die Nachverfolgung fehlgeschlagener Zahlungen rund um diese Zahlungen.',
       },
       {
         question: 'Wie gelangen Abrechnungsdaten in die Buchhaltung?',
@@ -328,10 +328,10 @@ const DE: PageMetadataEntry[] = [
     locale: 'de',
     title: 'Payment-Gateway-Integrationen | MYFUNDBOX',
     description:
-      'Verbinden Sie Stripe, GoCardless, Mollie, PayPal, Checkout.com oder Instamojo mit MYFUNDBOX und steuern Sie Abonnements, Rechnungen und fehlgeschlagene Zahlungen an einem Ort.',
+      'Verbinden Sie Stripe, GoCardless, Mollie, PayPal oder Checkout.com mit MYFUNDBOX und steuern Sie Abonnements, Rechnungen und fehlgeschlagene Zahlungen an einem Ort.',
     h1: 'Zahlungsanbieter-Integrationen',
     aeoSummary:
-      'MYFUNDBOX verbindet sich mit Stripe, GoCardless, Mollie, PayPal, Checkout.com und Instamojo. Sie können mehrere Anbieter verbinden und darüber Karte, SEPA-Lastschrift, iDEAL, ACH, Überweisung und Open Banking anbieten. Ihr Zahlungsanbieter wickelt jede Zahlung ab; MYFUNDBOX steuert die Abrechnung drumherum.',
+      'MYFUNDBOX verbindet sich mit Stripe, GoCardless, Mollie, PayPal und Checkout.com. Sie können mehrere Anbieter verbinden und darüber Karte, SEPA-Lastschrift, iDEAL, ACH, Überweisung und Open Banking anbieten. Ihr Zahlungsanbieter wickelt jede Zahlung ab; MYFUNDBOX steuert die Abrechnung drumherum.',
     breadcrumbs: [
       { label: 'Startseite', href: '/de' },
       { label: 'Zahlungsanbieter', href: '/de/integrations/payment-gateways' },
@@ -339,7 +339,7 @@ const DE: PageMetadataEntry[] = [
     sections: [
       {
         heading: 'Welche Zahlungsanbieter funktionieren mit MYFUNDBOX?',
-        directAnswer: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com und Instamojo. Sie können mehrere verbinden und an einem Ort steuern.',
+        directAnswer: 'Stripe, GoCardless, Mollie, PayPal und Checkout.com. Sie können mehrere verbinden und an einem Ort steuern.',
         bullets: [
           'Zahlarten über Ihre Anbieter: Karte, SEPA-Lastschrift, iDEAL, ACH, Überweisung und Open Banking.',
           'Verfügbare Zahlarten, Währungen und Authentifizierung hängen von Anbieter, Region und Konfiguration ab.',

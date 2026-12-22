@@ -9,7 +9,7 @@ import { Reveal } from './motion';
 /*
  * Global payments section with a hand-built globe (orthographic projection, no map data).
  * Pins sit at real coordinates but only mark examples backed by the live site:
- * Frankfurt hosting, SEPA/iDEAL in Europe, ACH in the US and Instamojo in India.
+ * Frankfurt hosting, SEPA/iDEAL in Europe, ACH in the US and Razorpay in India.
  * No country/currency counts are shown (see GLOBAL_PAYMENTS_COPY note).
  */
 

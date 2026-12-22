@@ -178,7 +178,7 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
       heading: 'Works with the tools your money already moves through.',
       all: 'All integrations',
       groups: [
-        { title: 'Collect payments', body: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Instamojo', href: '/integrations/payment-gateways' },
+        { title: 'Collect payments', body: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com', href: '/integrations/payment-gateways' },
         { title: 'Book revenue', body: 'Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks, Papierkram. DATEV coming soon', href: '/integrations/accounting' },
         { title: 'Sync your CRM', body: 'Salesforce, for customer and billing data', href: '/integrations/crm' },
         { title: 'Tax, automation and API', body: 'Avalara for tax, Zapier for workflows, API and webhooks for your product', href: '/developers' },
@@ -311,7 +311,7 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
       heading: 'Funktioniert mit den Tools, über die Ihr Geld bereits fließt.',
       all: 'Alle Integrationen',
       groups: [
-        { title: 'Zahlungen einziehen', body: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Instamojo', href: '/integrations/payment-gateways' },
+        { title: 'Zahlungen einziehen', body: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com', href: '/integrations/payment-gateways' },
         { title: 'Umsatz buchen', body: 'Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks, Papierkram. DATEV demnächst', href: '/integrations/accounting' },
         { title: 'CRM synchronisieren', body: 'Salesforce, für Kunden- und Abrechnungsdaten', href: '/integrations/crm' },
         { title: 'Steuern, Automatisierung und API', body: 'Avalara für Steuern, Zapier für Workflows, API und Webhooks für Ihr Produkt', href: '/developers' },

@@ -85,7 +85,7 @@ test('homepage shows the Quote-to-Cash flow and links the new hub pages', () => 
 test('payment gateways: only team-confirmed providers are published', () => {
   assert.deepEqual(
     PUBLISHED_GATEWAYS.map((g) => g.name),
-    ['Stripe', 'GoCardless', 'Mollie', 'PayPal', 'Checkout.com', 'Instamojo']
+    ['Stripe', 'GoCardless', 'Mollie', 'PayPal', 'Checkout.com']
   );
 });
 

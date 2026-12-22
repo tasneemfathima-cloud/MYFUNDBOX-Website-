@@ -2,7 +2,7 @@
  * Official brand marks (24x24 SVG paths) copied unmodified from Simple Icons v16.36.0
  * (https://simpleicons.org, icon data CC0-1.0). Generated, do not edit by hand.
  * Trademarks belong to their owners; use follows each brand's guidelines (see `guidelines`).
- * Brands not in Simple Icons (Mollie, GoCardless, Instamojo, sevdesk, Avalara, Microsoft Azure)
+ * Brands not in Simple Icons (Mollie, GoCardless, sevdesk, Avalara, Microsoft Azure)
  * render as a name lockup until official logo files are added to public/assets/integrations/.
  */
 export interface BrandMark {

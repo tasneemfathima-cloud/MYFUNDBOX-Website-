@@ -365,7 +365,7 @@ const EN: PageMetadataEntry[] = [
           headers: ['Category', 'Integrations', 'Status'],
           rows: [
             ['CRM', 'Salesforce', 'Live'],
-            ['Payments', 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Instamojo', 'Live'],
+            ['Payments', 'Stripe, GoCardless, Mollie, PayPal, Checkout.com', 'Live'],
             ['Accounting', 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram', 'Live'],
             ['Accounting', 'DATEV', 'Coming soon'],
             ['Tax', 'Avalara', 'Live'],
@@ -642,7 +642,7 @@ const DE: PageMetadataEntry[] = [
           headers: ['Kategorie', 'Integrationen', 'Status'],
           rows: [
             ['CRM', 'Salesforce', 'Verfügbar'],
-            ['Zahlungen', 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Instamojo', 'Verfügbar'],
+            ['Zahlungen', 'Stripe, GoCardless, Mollie, PayPal, Checkout.com', 'Verfügbar'],
             ['Buchhaltung', 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram', 'Verfügbar'],
             ['Buchhaltung', 'DATEV', 'Demnächst'],
             ['Steuern', 'Avalara', 'Verfügbar'],

@@ -93,7 +93,6 @@ export const LIVE_SITE_REDIRECTS: Readonly<Record<string, string>> = {
   '/trial-management': '/subscription-management',
   '/pricing-pages/subscription-billing': '/pricing',
   '/security-compliance': '/security',
-  '/integrations': '/integrations/payments',
   // Retired legacy rev-rec sub-ledger paths redirected to matching billing pages
   '/product/revenue-recognition': '/subscription-management',
   '/product/revenue-reporting': '/revenue-analytics',

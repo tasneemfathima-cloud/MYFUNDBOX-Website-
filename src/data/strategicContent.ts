@@ -121,7 +121,7 @@ export const QTC_STAGES: L<QtcStage[]> = {
       support: 'nativeWithProvider',
       title: 'Payment',
       short: 'Collected via your gateways',
-      body: 'Payments are collected through the providers you connect: Stripe, GoCardless, Mollie, PayPal, Checkout.com or Instamojo. You can connect more than one.',
+      body: 'Payments are collected through the providers you connect: Stripe, GoCardless, Mollie, PayPal or Checkout.com. You can connect more than one.',
       scope: 'Your payment provider processes the payment. Available payment methods depend on the provider and your region.',
     },
     {
@@ -184,7 +184,7 @@ export const QTC_STAGES: L<QtcStage[]> = {
       support: 'nativeWithProvider',
       title: 'Zahlung',
       short: 'Über Ihre Zahlungsanbieter',
-      body: 'Zahlungen laufen über die Anbieter, die Sie verbinden: Stripe, GoCardless, Mollie, PayPal, Checkout.com oder Instamojo. Sie können mehrere verbinden.',
+      body: 'Zahlungen laufen über die Anbieter, die Sie verbinden: Stripe, GoCardless, Mollie, PayPal oder Checkout.com. Sie können mehrere verbinden.',
       scope: 'Ihr Zahlungsanbieter wickelt die Zahlung ab. Verfügbare Zahlarten hängen von Anbieter und Region ab.',
     },
     {
@@ -256,7 +256,6 @@ const payments = (slug: LiveIntegrationSlug) => CONFIRMED_INTEGRATIONS.find((i) 
 
 /**
  * Published as active: team-confirmed (PROJECT_PROGRESS §3) AND shown on the live site.
- * Instamojo is team-confirmed but has no live page, so it is listed without a link.
  */
 export const PUBLISHED_GATEWAYS: PublishedGateway[] = [
   { name: 'Stripe', slug: 'stripe', logoSrc: payments('stripe').logoSrc, role: { en: 'Cards and local payment methods', de: 'Karten und lokale Zahlarten' } },
@@ -264,7 +263,6 @@ export const PUBLISHED_GATEWAYS: PublishedGateway[] = [
   { name: 'Mollie', slug: 'mollie', logoSrc: payments('mollie').logoSrc, role: { en: 'European payment methods', de: 'Europäische Zahlarten' } },
   { name: 'PayPal', slug: 'paypal', logoSrc: payments('paypal').logoSrc, role: { en: 'PayPal payments', de: 'PayPal-Zahlungen' } },
   { name: 'Checkout.com', slug: 'Checkout', logoSrc: payments('Checkout').logoSrc, role: { en: 'Card payments', de: 'Kartenzahlungen' } },
-  { name: 'Instamojo', logoSrc: '/assets/integrations/instamojo.png', role: { en: 'Payments in India', de: 'Zahlungen in Indien' } },
 ];
 
 /** Payment methods named on the live site (offered through the connected providers). */
@@ -717,7 +715,7 @@ export const HUB_COPY: L<{ heading: string; items: Record<HubKey, { title: strin
   en: {
     heading: 'Browse by category',
     items: {
-      gateways: { title: 'Payment gateways', body: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Instamojo' },
+      gateways: { title: 'Payment gateways', body: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com' },
       accounting: { title: 'Accounting', body: 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram. DATEV coming soon' },
       cloud: { title: 'Cloud ecosystem', body: 'Google Cloud hosting · Azure Marketplace' },
     },
@@ -725,7 +723,7 @@ export const HUB_COPY: L<{ heading: string; items: Record<HubKey, { title: strin
   de: {
     heading: 'Nach Kategorie',
     items: {
-      gateways: { title: 'Zahlungsanbieter', body: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Instamojo' },
+      gateways: { title: 'Zahlungsanbieter', body: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com' },
       accounting: { title: 'Buchhaltung', body: 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram. DATEV demnächst' },
       cloud: { title: 'Cloud-Ökosystem', body: 'Google Cloud Hosting · Azure Marketplace' },
     },

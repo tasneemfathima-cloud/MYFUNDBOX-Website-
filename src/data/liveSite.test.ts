@@ -22,14 +22,18 @@ test('no redirect touches any live /integrations/<slug> page, even once every ta
 });
 
 test('the /integrations index is not redirected with the current page registry', () => {
-  // NOTE: redirects.ts still maps /integrations → /integrations/payments, which would switch on
-  // once that page is built. Flagged in docs/PHASE-3A-outstanding-evidence.md for a decision.
+  // /integrations is a real page since 2026-12-22 (the old → /integrations/payments mapping was removed).
   assert.equal(resolveRedirect('/integrations', pageExists), null);
   assert.equal(resolveRedirect('/de/integrations', pageExists), null);
 });
 
-test('this repo does not shadow any live integration URL with a new route', () => {
-  for (const path of LIVE_INTEGRATION_PATHS) assert.equal(pageExists(path), false, `${path} is defined in this repo`);
+/** Live URLs deliberately rebuilt here at the same path (2026-12-22: the live versions return 404). */
+const REBUILT_HERE = new Set(['/integrations', '/de/integrations', '/integrations/avalara', '/de/integrations/avalara']);
+
+test('only the deliberately rebuilt live integration URLs are defined in this repo', () => {
+  for (const path of LIVE_INTEGRATION_PATHS) {
+    assert.equal(pageExists(path), REBUILT_HERE.has(path), `${path}: unexpected page status`);
+  }
 });
 
 test('every integration link in the nav and footer is a built hub page or an existing live integration page', () => {
@@ -39,7 +43,7 @@ test('every integration link in the nav and footer is a built hub page or an exi
   const hubs = menu.items.filter((i) => i.href.startsWith('/'));
   assert.deepEqual(
     hubs.map((h) => h.href),
-    ['/integrations/payment-gateways', '/integrations/accounting', '/integrations/crm', '/integrations/cloud']
+    ['/integrations/payment-gateways', '/integrations/accounting', '/integrations/crm', '/integrations/cloud', '/integrations/avalara', '/integrations']
   );
   const links = [...menu.items, ...(FOOTER_COLUMNS.find((c) => c.key === 'integrations')?.links ?? [])];
   for (const l of links) {

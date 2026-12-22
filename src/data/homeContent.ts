@@ -279,7 +279,7 @@ export const SOLUTIONS_SECTION_COPY: Record<
  * verified against product documentation (docs.myfundbox.com returned no content on 2026-11-20),
  * and the live site itself is inconsistent (homepage says 135+ currencies, /other says 100+).
  * Map pins show only examples backed by the live site: Frankfurt hosting, SEPA/iDEAL (Europe),
- * ACH (US) and Instamojo (India). They are not a coverage map.
+ * ACH (US) and Razorpay (India). They are not a coverage map.
  */
 export type GlobalCapabilityIcon = 'gateways' | 'methods' | 'currencies' | 'global' | 'central';
 
@@ -310,7 +310,7 @@ export const GLOBAL_PAYMENTS_COPY: Record<
     ],
     gatewaysLabel: 'Supported gateways include',
     andMore: 'and more',
-    pins: { frankfurt: HOSTING.short.en, europe: 'SEPA · iDEAL', us: 'ACH', india: 'Instamojo' },
+    pins: { frankfurt: HOSTING.short.en, europe: 'SEPA · iDEAL', us: 'ACH', india: 'Razorpay' },
     note: 'Currencies, payment methods and availability depend on your payment gateway and region.',
     mapCaption: 'Illustrative. Pins show examples, not a coverage map.',
   },
@@ -327,7 +327,7 @@ export const GLOBAL_PAYMENTS_COPY: Record<
     ],
     gatewaysLabel: 'Unterstützte Gateways, u. a.',
     andMore: 'und weitere',
-    pins: { frankfurt: HOSTING.short.de, europe: 'SEPA · iDEAL', us: 'ACH', india: 'Instamojo' },
+    pins: { frankfurt: HOSTING.short.de, europe: 'SEPA · iDEAL', us: 'ACH', india: 'Razorpay' },
     note: 'Währungen, Zahlarten und Verfügbarkeit hängen von Ihrem Zahlungsanbieter und Ihrer Region ab.',
     mapCaption: 'Illustrativ. Die Punkte zeigen Beispiele, keine Abdeckungskarte.',
   },

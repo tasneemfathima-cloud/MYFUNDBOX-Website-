@@ -15,6 +15,7 @@ import { STRATEGIC_PAGE_PATHS, StrategicPage } from './pages/StrategicPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 import { BlogIndexPage } from './pages/BlogIndexPage';
 import { BlogPostPage } from './pages/BlogPostPage';
+import { IntegrationsPage } from './pages/IntegrationsPage';
 
 function AppShell() {
   const { pathname } = useRouter();
@@ -31,6 +32,8 @@ function AppShell() {
     content = <HomePage page={page} />;
   } else if (STRATEGIC_PAGE_PATHS.includes(page.path.replace(/^\/de(?=\/)/, ''))) {
     content = <StrategicPage page={page} />;
+  } else if (page.path === '/integrations' || page.path === '/de/integrations') {
+    content = <IntegrationsPage page={page} />;
   } else if (page.path === '/product') {
     content = <ProductOverviewPage page={page} />;
   } else if (page.path === '/pricing') {
