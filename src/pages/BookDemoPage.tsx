@@ -4,7 +4,7 @@ import type { PageMetadataEntry } from '../data/pagesRegistry';
 import { useRouter } from '../context/RouterContext';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { BreadcrumbNav, AuthorMetaLine } from '../components/ReusableBlocks';
-import { DemoRequestForm } from '../components/DemoRequestForm';
+import { DemoBookingCard } from '../components/DemoBookingCard';
 import { HOSTING } from '../data/hosting';
 
 export function BookDemoPage({ page }: { page: PageMetadataEntry }) {
@@ -28,7 +28,7 @@ export function BookDemoPage({ page }: { page: PageMetadataEntry }) {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         {/* Form Column */}
         <div className="lg:col-span-7">
-          <DemoRequestForm />
+          <DemoBookingCard />
         </div>
 
         {/* Aside Column: What happens during walkthrough */}

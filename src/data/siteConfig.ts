@@ -37,6 +37,9 @@ export const SITE_CONFIG = {
   // to a form service that accepts JSON POSTs (e.g. https://formspree.io/f/xxxx).
   demoEndpoint:
     ((import.meta as { env?: Record<string, string | undefined> }).env?.VITE_DEMO_ENDPOINT) || '/api/demo-request',
+  // Demo bookings go to the team's Microsoft Bookings page (2026-12-22). Booking notifications are
+  // configured in Microsoft Bookings itself, not on this site.
+  demoBookingUrl: 'https://bookings.cloud.microsoft/book/MYFUNDBOXOnboarding@myfundbox.com/',
   lastUpdatedIso: '2026-11-18',
   // Official profiles linked from the live myfundbox.com footer (checked 2026-11-19).
   // Review-site profiles (G2 etc.) are left out until their exact URLs are confirmed.

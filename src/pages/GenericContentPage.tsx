@@ -13,7 +13,7 @@ import {
   PageHero,
 } from '../components/ReusableBlocks';
 import { Reveal } from '../components/motion';
-import { DemoRequestForm } from '../components/DemoRequestForm';
+import { DemoBookingCard } from '../components/DemoBookingCard';
 
 export function GenericContentPage({ page }: { page: PageMetadataEntry }) {
   const { locale, navigate } = useRouter();
@@ -59,7 +59,7 @@ export function GenericContentPage({ page }: { page: PageMetadataEntry }) {
       {page.category === 'contact' && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           <div className="lg:col-span-7">
-            <DemoRequestForm />
+            <DemoBookingCard />
           </div>
           <aside className="lg:col-span-5 card card-glow p-6 md:p-8 space-y-5">
             <h2 className="text-lg font-semibold text-ink">
