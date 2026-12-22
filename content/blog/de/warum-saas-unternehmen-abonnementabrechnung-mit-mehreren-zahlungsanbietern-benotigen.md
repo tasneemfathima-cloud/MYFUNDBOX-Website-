@@ -7,8 +7,8 @@ date: "2022-11-25"
 updated: "2022-12-06"
 category: "Product"
 author: null
-image: "/blog/warum-saas-unternehmen-abonnementabrechnung-mit-mehreren-zahlungsanbietern-benotigen/cover.png"
-thumbnail: "/blog/warum-saas-unternehmen-abonnementabrechnung-mit-mehreren-zahlungsanbietern-benotigen/thumbnail.png"
+image: "/blog/warum-saas-unternehmen-abonnementabrechnung-mit-mehreren-zahlungsanbietern-benotigen/cover.webp"
+thumbnail: "/blog/warum-saas-unternehmen-abonnementabrechnung-mit-mehreren-zahlungsanbietern-benotigen/thumbnail.webp"
 imageAlt: "Warum SaaS-Unternehmen Abonnementabrechnung mit mehreren Zahlungsanbietern benötigen"
 ---
 Was ist der wahre Grund, warum SaaS-Unternehmen wiederkehrende Umsätze verlieren? Es liegt selten daran, dass Kundinnen und Kunden den Wert des Produkts nicht mehr sehen. Häufiger scheitert die Zahlung — durch abgelaufene Karten, temporäre Bankprobleme oder regionale Einschränkungen — und das Abrechnungssystem ist nicht intelligent genug, um sie erfolgreich wiederherzustellen.
@@ -19,7 +19,7 @@ In einer Abonnementwirtschaft ist Ihr Abrechnungssystem nicht nur eine Backoffic
 
 Unfreiwillige Kündigungen entstehen, wenn Kundinnen und Kunden nicht wegen Unzufriedenheit abspringen, sondern aufgrund fehlgeschlagener Zahlungen. Studien zeigen, dass **30–40 % der SaaS-Kündigungen unfreiwillig sind**, was sie zur teuersten — und zugleich am einfachsten vermeidbaren — Form von Umsatzverlust macht.
 
-![Die Mathematik der unfreiwilligen Kündigungen](/blog/warum-saas-unternehmen-abonnementabrechnung-mit-mehreren-zahlungsanbietern-benotigen/the-math-of-involuntary-churn-infographics-1.png)
+![Die Mathematik der unfreiwilligen Kündigungen](/blog/warum-saas-unternehmen-abonnementabrechnung-mit-mehreren-zahlungsanbietern-benotigen/the-math-of-involuntary-churn-infographics-1.webp)
 *Die Mathematik der unfreiwilligen Kündigungen*
 
 Wenn Sie mehrere Zahlungsanbieter unterstützen, kann Ihr System **Smart Routing** einsetzen. Wird eine Transaktion von Anbieter A aufgrund einer regionalen „Soft Decline“-Ablehnung zurückgewiesen, wird sie automatisch über Anbieter B erneut versucht — ohne dass der Kunde die Störung überhaupt bemerkt.

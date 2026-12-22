@@ -7,8 +7,8 @@ date: "2026-06-17"
 updated: "2026-06-17"
 category: null
 author: "asra-anjum"
-image: "/blog/vom-chaos-zur-klarheit-wie-die-verknupfung-von-myfundbox-und-papierkram-die-saas-buchhaltung-revolutioniert/cover.png"
-thumbnail: "/blog/vom-chaos-zur-klarheit-wie-die-verknupfung-von-myfundbox-und-papierkram-die-saas-buchhaltung-revolutioniert/thumbnail.png"
+image: "/blog/vom-chaos-zur-klarheit-wie-die-verknupfung-von-myfundbox-und-papierkram-die-saas-buchhaltung-revolutioniert/cover.webp"
+thumbnail: "/blog/vom-chaos-zur-klarheit-wie-die-verknupfung-von-myfundbox-und-papierkram-die-saas-buchhaltung-revolutioniert/thumbnail.webp"
 imageAlt: "myfundbox+papierkam"
 ---
 Für wachsende B2B-SaaS-Unternehmen, Startups und digitale Dienstleister sind wiederkehrende Umsätze (Recurring Revenue) das Lebenselixier des Wachstums. Die schiere Masse an Abonnementzyklen, Tarif-Upgrades, Downgrades und grenzüberschreitenden Transaktionen kann das finanzielle Backoffice jedoch schnell in ein undurchsichtiges Geflecht aus manuellen Abstimmungen verwandeln.

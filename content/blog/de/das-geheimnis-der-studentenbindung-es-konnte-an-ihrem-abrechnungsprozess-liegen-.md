@@ -7,8 +7,8 @@ date: "2019-05-27"
 updated: "2022-04-18"
 category: null
 author: "asra-anjum"
-image: "/blog/das-geheimnis-der-studentenbindung-es-konnte-an-ihrem-abrechnungsprozess-liegen-/cover.png"
-thumbnail: "/blog/das-geheimnis-der-studentenbindung-es-konnte-an-ihrem-abrechnungsprozess-liegen-/thumbnail.png"
+image: "/blog/das-geheimnis-der-studentenbindung-es-konnte-an-ihrem-abrechnungsprozess-liegen-/cover.webp"
+thumbnail: "/blog/das-geheimnis-der-studentenbindung-es-konnte-an-ihrem-abrechnungsprozess-liegen-/thumbnail.webp"
 imageAlt: "crowdfunding.png"
 ---
 Im Hochschulsektor stehen die **Retention-Raten** (Studentenbindung) unter Druck. Das *National Student Clearinghouse Research Center* berichtete, dass nur 62 % der Studierenden, die 2017 ihr Studium begannen, innerhalb von sechs Jahren ihren Abschluss machten. Während viele Faktoren dazu beitragen – von akademischen Leistungen bis hin zu persönlichen Umständen –, ist ein überraschend einflussreicher, aber oft übersehener Faktor der **Abrechnungsprozess**.
@@ -58,7 +58,7 @@ Im Lebenszyklus eines Studierenden ist die **Abrechnung ein Kontaktpunkt, den ma
 
 **Häufige Herausforderungen und ihre versteckten Kosten**
 
-![Häufige Herausforderungen und ihre versteckten Kosten](/blog/das-geheimnis-der-studentenbindung-es-konnte-an-ihrem-abrechnungsprozess-liegen-/chatgpt-image-apr-15-2026-11-25-06-am.png)
+![Häufige Herausforderungen und ihre versteckten Kosten](/blog/das-geheimnis-der-studentenbindung-es-konnte-an-ihrem-abrechnungsprozess-liegen-/chatgpt-image-apr-15-2026-11-25-06-am.webp)
 *Häufige Herausforderungen und ihre versteckten Kosten*
 
 Die wahren Kosten einer schlechten Abrechnung sind nicht nur verspätete Zahlungen – es sind **verlorene Studierende** und ein **geschädigter Ruf**.
@@ -90,7 +90,7 @@ Eine Universität erhielt über 40 % der Zahlungen verspätet, was zu Cashflow-P
 
 Wenn Ihr Abrechnungsprozess noch manuell, fragmentiert oder frustrierend ist, ist es Zeit für eine Modernisierung.
 
-Mit [**MYFUNDBOX**](http://www.myfundbox.de/) können Sie:
+Mit [**MYFUNDBOX**](/de) können Sie:
 
 -   Rechnungen und Erinnerungen automatisieren.
 -   Flexible Zahlungspläne anbieten.

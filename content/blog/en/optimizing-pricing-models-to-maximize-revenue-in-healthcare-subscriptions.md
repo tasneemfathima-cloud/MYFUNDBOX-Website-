@@ -93,4 +93,4 @@ Optimizing pricing models is not merely a financial exercise; it's a strategic i
 
 Ready to take your healthcare subscription pricing strategy to the next level and unlock its full revenue potential? Start by evaluating your current model against these proven strategies and commit to data-driven experimentation.
 
-For more expert insights into scaling your healthcare business, stay tuned for our upcoming blogs or contact us for a personalized consultation tailored to your specific needs at [MYFUNDBOX](https://calendly.com/myfundbox/15min?month=2024-06).
+For more expert insights into scaling your healthcare business, stay tuned for our upcoming blogs or contact us for a personalized consultation tailored to your specific needs at [MYFUNDBOX](/book-a-demo).

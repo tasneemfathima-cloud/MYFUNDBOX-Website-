@@ -116,4 +116,4 @@ In subscription businesses, revenue leakage rarely happens in one catastrophic m
 
 **Stop the Leaks Today**
 
-Don't let your hard-earned growth slip through the cracks of manual workflows. Ready to uncover hidden revenue drains and build a bulletproof financial foundation? [**\[Book a 15-minute billing audit with our team today\]**](https://calendly.com/myfundbox/15min?month=2024-06) to see how automated subscription accounting can transform your back office.
+Don't let your hard-earned growth slip through the cracks of manual workflows. Ready to uncover hidden revenue drains and build a bulletproof financial foundation? [**\[Book a 15-minute billing audit with our team today\]**](/book-a-demo) to see how automated subscription accounting can transform your back office.

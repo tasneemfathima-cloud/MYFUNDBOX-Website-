@@ -7,8 +7,8 @@ date: "2024-02-28"
 updated: "2024-02-29"
 category: "Product"
 author: "asra-anjum"
-image: "/blog/hipaa-konforme-abrechnung-was-jede-wellness-abo-plattform-wissen-muss/cover.png"
-thumbnail: "/blog/hipaa-konforme-abrechnung-was-jede-wellness-abo-plattform-wissen-muss/thumbnail.png"
+image: "/blog/hipaa-konforme-abrechnung-was-jede-wellness-abo-plattform-wissen-muss/cover.webp"
+thumbnail: "/blog/hipaa-konforme-abrechnung-was-jede-wellness-abo-plattform-wissen-muss/thumbnail.webp"
 imageAlt: "telemedicine subscriptions"
 ---
 Hallo an alle Wellness-Innovatoren!
@@ -69,4 +69,4 @@ HIPAA ist nicht nur bürokratischer Aufwand – es ist ein Blaupause für den Ve
 
 Bevor Sie Ihre Plattform skalieren, stellen Sie sicher, dass Ihre Abrechnungspraktiken genauso professionell gestaltet sind wie Ihre Programme. Denn Nutzer verdienen erstklassigen Datenschutz.
 
-[**MYFUNDBOX**](http://www.myfundbox.de/) hilft Ihnen dabei, Ihre Abrechnung zu optimieren, Fehler zu reduzieren und Vertrauen aufzubauen – mit sicheren, automatisierten Zahlungen, die mit Ihrem Unternehmen mitwachsen.
+[**MYFUNDBOX**](/de) hilft Ihnen dabei, Ihre Abrechnung zu optimieren, Fehler zu reduzieren und Vertrauen aufzubauen – mit sicheren, automatisierten Zahlungen, die mit Ihrem Unternehmen mitwachsen.

@@ -66,4 +66,4 @@ Conversely, an LMS with truly integrated billing clears the path for growth. It 
 **Ready to scale your LMS without the billing headaches?**  
 With [**MYFUNDBOX**](https://www.myfundbox.com/), you get a seamless, all-in-one subscription billing platform tailored for education businesses. From automated invoicing to global payment integrations, MYFUNDBOX powers your growth—so you can focus on delivering learning, not chasing payments.
 
-[**Book a demo today**](https://calendly.com/myfundbox/15min?month=2024-06) **and see how MYFUNDBOX can accelerate your LMS journey.**
+[**Book a demo today**](/book-a-demo) **and see how MYFUNDBOX can accelerate your LMS journey.**

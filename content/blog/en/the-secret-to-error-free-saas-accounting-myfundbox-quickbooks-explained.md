@@ -140,5 +140,5 @@ Your accounting should be predictable too.
 If you’re a US or Australian SaaS founder ready to reduce reconciliation friction and bring clarity between billing and accounting, start with MYFUNDBOX.
 
 [Book a demo.  
-](https://calendly.com/myfundbox/15min?month=2024-06)See the QuickBooks integration live.  
+](/book-a-demo)See the QuickBooks integration live.  
 And let your financial systems scale with your ambition.

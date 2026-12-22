@@ -7,8 +7,8 @@ date: "2019-05-20"
 updated: "2022-04-18"
 category: null
 author: "asra-anjum"
-image: "/blog/warum-die-integrierte-abrechnung-ihre-lms-entscheidung-leiten-sollte---kann-ihre-plattform-ohne-sie-skalieren/cover.png"
-thumbnail: "/blog/warum-die-integrierte-abrechnung-ihre-lms-entscheidung-leiten-sollte---kann-ihre-plattform-ohne-sie-skalieren/thumbnail.png"
+image: "/blog/warum-die-integrierte-abrechnung-ihre-lms-entscheidung-leiten-sollte---kann-ihre-plattform-ohne-sie-skalieren/cover.webp"
+thumbnail: "/blog/warum-die-integrierte-abrechnung-ihre-lms-entscheidung-leiten-sollte---kann-ihre-plattform-ohne-sie-skalieren/thumbnail.webp"
 imageAlt: "Warum die integrierte Abrechnung Ihre LMS-Entscheidung leiten sollte – Kann Ihre Plattform ohne sie skalieren?"
 ---
 Kann Ihr LMS wirklich wachsen, wenn die Abrechnung nur ein Nebengedanke ist?
@@ -65,6 +65,6 @@ Lassen Sie bei der Abwägung zwischen „Build vs. Buy“ die integrierte Abrech
 
 **Bereit, Ihr LMS ohne Abrechnungs-Stress zu skalieren?**
 
-Mit [**MYFUNDBOX**](http://www.myfundbox.de/) erhalten Sie eine nahtlose All-in-One-Plattform für Abonnement-Abrechnungen, die speziell auf Bildungsunternehmen zugeschnitten ist. Von der automatisierten Rechnungsstellung bis hin zu globalen Zahlungsintegrationen – MYFUNDBOX treibt Ihr Wachstum voran.
+Mit [**MYFUNDBOX**](/de) erhalten Sie eine nahtlose All-in-One-Plattform für Abonnement-Abrechnungen, die speziell auf Bildungsunternehmen zugeschnitten ist. Von der automatisierten Rechnungsstellung bis hin zu globalen Zahlungsintegrationen – MYFUNDBOX treibt Ihr Wachstum voran.
 
 **Buchen Sie noch heute eine Demo** und erfahren Sie, wie MYFUNDBOX Ihre LMS-Reise beschleunigen kann.

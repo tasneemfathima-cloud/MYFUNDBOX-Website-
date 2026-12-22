@@ -141,4 +141,4 @@ The decline of advertising revenue is undeniable. But subscription models **offe
 
 The **subscription economy is projected to grow up to $3 trillion**, and **publishers who act now will lead the industry**. If you’re ready to future-proof your digital publishing business, **subscriptions are the way forward.**
 
-**Need to know more?** Contact us today for a free consultation at [MYFUNDBOX](https://www.myfundbox.com/) by [scheduling a demo](https://calendly.com/myfundbox/15min).
+**Need to know more?** Contact us today for a free consultation at [MYFUNDBOX](https://www.myfundbox.com/) by [scheduling a demo](/book-a-demo).

@@ -98,7 +98,7 @@ Most businesses don’t lose control because they lack data.
 
 They lose control because their data arrives too late to trust.
 
-Connecting [MYFUNDBOX](http://www.myfundbox.com/) with [FreshBooks](https://www.google.com/aclk?sa=L&ai=DChsSEwjmz93hvZKUAxUbhmYCHY9gI-QYACICCAEQABoCc20&ae=2&aspm=1&co=1&ase=2&gclid=CjwKCAjwtcHPBhADEiwAWo3sJjBoyeNi8XzUvfPfW9_z4wlqviocR2-KcsoY5w0hNYjKJ0WIYWu1sBoCfAUQAvD_BwE&ei=1avxaaPEB8K1wcsPpITd8Q8&cid=CAAS0gHkaOoFlMobwYLgL2vb9nW47nb_SeDHdL_8p0R1ietT2cUmu9ikEDTle-_c7rY-YFS-185_jKVsbXBjuldaMh2vnAAu4DlOo7Vui_0Ezwfdpyn1q7BfDBVC4baoa9TJMjVc4NmmCiawo7kirenO7L6W2GxsjncIzR6coZFdw20F5LFadg_dTV_QscdrTwOsZa6QeKDnHuPOrtzgL1zYZh_H6zcLS0lNpIJntnaenweq7A6t5NHb3oJZ7XeJ8U0fDl1jbeRAiiKL5QqsMed0LPKT9HA&cce=2&category=acrcp_v1_35&sig=AOD64_3hr3WXc4ocd5da44R5C7OhVgFriQ&q&sqi=2&nis=4&adurl&ved=2ahUKEwjjgtPhvZKUAxXCWnADHSRCN_4Q0Qx6BAgLEAE) eliminates that delay. It turns financial operations from a reporting function into a real-time control system.
+Connecting [MYFUNDBOX](http://www.myfundbox.com/) with [FreshBooks](https://www.freshbooks.com/) eliminates that delay. It turns financial operations from a reporting function into a real-time control system.
 
 Because in a subscription business, the risk isn’t missed revenue—
 

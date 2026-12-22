@@ -7,8 +7,8 @@ date: "2026-03-04"
 updated: "2026-03-13"
 category: null
 author: "asra-anjum"
-image: "/blog/die-reconciliation-lucke-warum-ihre-stripe-zu-xero-anbindung-bei-10-mio-arr-scheitern-wird/cover.png"
-thumbnail: "/blog/die-reconciliation-lucke-warum-ihre-stripe-zu-xero-anbindung-bei-10-mio-arr-scheitern-wird/thumbnail.png"
+image: "/blog/die-reconciliation-lucke-warum-ihre-stripe-zu-xero-anbindung-bei-10-mio-arr-scheitern-wird/cover.webp"
+thumbnail: "/blog/die-reconciliation-lucke-warum-ihre-stripe-zu-xero-anbindung-bei-10-mio-arr-scheitern-wird/thumbnail.webp"
 imageAlt: "Die Reconciliation-Lücke: Warum Ihre Stripe-zu-Xero-Anbindung bei 10 Mio. $ ARR scheitern wird"
 ---
 **Sind Ihre Umsatzdaten eine verlässliche Quelle – oder eine Quelle der Angst?**
@@ -123,7 +123,7 @@ Wenn die Eigenkapitaldaten inkonsistent sind, verlieren Investoren schnell das V
 
 Es ist nicht ein einzelnes Tool. Es ist ein geschichtetes System:
 
-![](/blog/die-reconciliation-lucke-warum-ihre-stripe-zu-xero-anbindung-bei-10-mio-arr-scheitern-wird/what-a-compliant-saas-stack-actually-looks-like-infographics.png)
+![](/blog/die-reconciliation-lucke-warum-ihre-stripe-zu-xero-anbindung-bei-10-mio-arr-scheitern-wird/what-a-compliant-saas-stack-actually-looks-like-infographics.webp)
 
 Der Fehler vieler Gründer ist es, Tools einzeln zu kaufen – ohne zu planen, wie die Daten zwischen ihnen fließen. **Compliance ist architektonisch.**
 

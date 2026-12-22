@@ -7,8 +7,8 @@ date: "2026-03-02"
 updated: "2026-03-02"
 category: "Product"
 author: "asra-anjum"
-image: "/blog/wie-zahlungsorchestrierung-die-abrechnung-von-abonnements-fur-saas-unternehmen-verbessert/cover.png"
-thumbnail: "/blog/wie-zahlungsorchestrierung-die-abrechnung-von-abonnements-fur-saas-unternehmen-verbessert/thumbnail.png"
+image: "/blog/wie-zahlungsorchestrierung-die-abrechnung-von-abonnements-fur-saas-unternehmen-verbessert/cover.webp"
+thumbnail: "/blog/wie-zahlungsorchestrierung-die-abrechnung-von-abonnements-fur-saas-unternehmen-verbessert/thumbnail.webp"
 imageAlt: "Wie Zahlungsorchestrierung die Abrechnung von Abonnements für SaaS-Unternehmen verbessert"
 ---
 Sehr geehrte SaaS-Führungskräfte,

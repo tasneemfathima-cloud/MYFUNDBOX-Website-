@@ -7,8 +7,8 @@ date: "2026-02-05"
 updated: "2026-03-04"
 category: "Product"
 author: "asra-anjum"
-image: "/blog/das-geheimnis-fur-fehlerfreie-saas-buchhaltung-myfundbox-quickbooks-erklart/cover.png"
-thumbnail: "/blog/das-geheimnis-fur-fehlerfreie-saas-buchhaltung-myfundbox-quickbooks-erklart/thumbnail.png"
+image: "/blog/das-geheimnis-fur-fehlerfreie-saas-buchhaltung-myfundbox-quickbooks-erklart/cover.webp"
+thumbnail: "/blog/das-geheimnis-fur-fehlerfreie-saas-buchhaltung-myfundbox-quickbooks-erklart/thumbnail.webp"
 imageAlt: "Das Geheimnis für fehlerfreie SaaS-Buchhaltung: MYFUNDBOX + QuickBooks erklärt"
 ---
 **SaaS-Founder: Wenn eure Zahlen nicht übereinstimmen, skaliert ihr im Blindflug.**

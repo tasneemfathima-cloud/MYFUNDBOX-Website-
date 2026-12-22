@@ -7,8 +7,8 @@ date: "2026-04-25"
 updated: "2026-04-25"
 category: null
 author: "asra-anjum"
-image: "/blog/digitale-gesundheit-2025-wie-technologie-die-patientenversorgung-transformiert/cover.png"
-thumbnail: "/blog/digitale-gesundheit-2025-wie-technologie-die-patientenversorgung-transformiert/thumbnail.png"
+image: "/blog/digitale-gesundheit-2025-wie-technologie-die-patientenversorgung-transformiert/cover.webp"
+thumbnail: "/blog/digitale-gesundheit-2025-wie-technologie-die-patientenversorgung-transformiert/thumbnail.webp"
 imageAlt: "multi currency"
 ---
 Reagiert Ihr Gesundheitssystem immer noch auf Probleme, anstatt sie zu verhindern?
@@ -80,4 +80,4 @@ Egal, ob Sie **abonnementbasierte Telemedizin-Dienste** anbieten, die Fernüberw
 
 Machen Sie den nächsten Schritt zur Modernisierung Ihrer Gesundheitsdienste.
 
-**Besuchen Sie** [**MYFUNDBOX**](http://www.myfundbox.de/) und entdecken Sie den intelligenteren Weg, Zahlungen im Gesundheitswesen zu verwalten.
+**Besuchen Sie** [**MYFUNDBOX**](/de) und entdecken Sie den intelligenteren Weg, Zahlungen im Gesundheitswesen zu verwalten.

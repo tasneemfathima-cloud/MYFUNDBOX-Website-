@@ -313,4 +313,4 @@ Choosing between subscription-based healthcare and traditional models is a criti
 
 Ultimately, the right healthcare model for your practice depends on your ability to adapt to changing patient expectations and healthcare trends. Whether you opt for a subscription-based approach or stick with traditional models, prioritize delivering high-quality care, maintaining operational efficiency, and staying compliant with legal and regulatory requirements. By carefully evaluating your options and aligning your choice with your practice's vision, you can create a sustainable and patient-centered healthcare delivery system that thrives in today's evolving medical landscape.
 
-To know more, schedule a demo at [MYFUNDBOX.](https://calendly.com/myfundbox/15min?month=2024-06)
+To know more, schedule a demo at [MYFUNDBOX.](/book-a-demo)

@@ -7,8 +7,8 @@ date: "2021-07-27"
 updated: "2022-04-18"
 category: "Product"
 author: "asra-anjum"
-image: "/blog/der-aufstieg-von-microlearning-warum-kurze-die-neue-intelligenz-ist/cover.png"
-thumbnail: "/blog/der-aufstieg-von-microlearning-warum-kurze-die-neue-intelligenz-ist/thumbnail.png"
+image: "/blog/der-aufstieg-von-microlearning-warum-kurze-die-neue-intelligenz-ist/cover.webp"
+thumbnail: "/blog/der-aufstieg-von-microlearning-warum-kurze-die-neue-intelligenz-ist/thumbnail.webp"
 imageAlt: "The Rise of Microlearning: Why Short Is the New Smart"
 ---
 Was wäre, wenn der beste Weg zu lernen nicht aus längeren Sitzungen bestünde – sondern aus kürzeren Lektionen?

@@ -7,8 +7,8 @@ date: "2025-11-27"
 updated: "2026-04-07"
 category: null
 author: null
-image: "/blog/die-wahrheit-uber-heutige-fitnessstudio-mitglieder-was-sie-wirklich-wollen-und-was-nicht-mehr-funktioniert/cover.png"
-thumbnail: "/blog/die-wahrheit-uber-heutige-fitnessstudio-mitglieder-was-sie-wirklich-wollen-und-was-nicht-mehr-funktioniert/thumbnail.png"
+image: "/blog/die-wahrheit-uber-heutige-fitnessstudio-mitglieder-was-sie-wirklich-wollen-und-was-nicht-mehr-funktioniert/cover.webp"
+thumbnail: "/blog/die-wahrheit-uber-heutige-fitnessstudio-mitglieder-was-sie-wirklich-wollen-und-was-nicht-mehr-funktioniert/thumbnail.webp"
 imageAlt: "Die Wahrheit über heutige  Fitnessstudio-Mitglieder: Was sie wirklich wollen (und was nicht mehr funktioniert)"
 ---
 Die Trends bei Fitnessstudio-Mitgliedschaften erleben eine Revolution, die nur wenige Branchenexperten vorhergesehen haben. Der Coaching- und Wellnessmarkt soll bis 2028 weltweit über 25 Milliarden US-Dollar erreichen. Was früher als Standardpraxis für Fitnessstudios galt, funktioniert heute nicht mehr.

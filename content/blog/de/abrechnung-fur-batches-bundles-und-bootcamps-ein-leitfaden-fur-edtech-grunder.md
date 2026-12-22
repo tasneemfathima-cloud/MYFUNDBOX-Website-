@@ -7,8 +7,8 @@ date: "2026-04-15"
 updated: "2026-04-15"
 category: "Payments"
 author: "asra-anjum"
-image: "/blog/abrechnung-fur-batches-bundles-und-bootcamps-ein-leitfaden-fur-edtech-grunder/cover.png"
-thumbnail: "/blog/abrechnung-fur-batches-bundles-und-bootcamps-ein-leitfaden-fur-edtech-grunder/thumbnail.png"
+image: "/blog/abrechnung-fur-batches-bundles-und-bootcamps-ein-leitfaden-fur-edtech-grunder/cover.webp"
+thumbnail: "/blog/abrechnung-fur-batches-bundles-und-bootcamps-ein-leitfaden-fur-edtech-grunder/thumbnail.webp"
 imageAlt: "Billing for Batches, Bundles, and Bootcamps: A Guide for EdTech Founders"
 ---
 Einleitung
@@ -84,4 +84,4 @@ Indem Sie die Abrechnung vereinfachen, schaffen Sie Vertrauen und können sich v
 
 **Bereit, Ihre EdTech-Abrechnung zu vereinfachen und zu skalieren?**
 
-Testen Sie [**MYFUNDBOX**](http://www.myfundbox.de/) – die flexible, sichere und globale Plattform für Abonnement-Abrechnungen, die speziell für Ihr Wachstum entwickelt wurde.
+Testen Sie [**MYFUNDBOX**](/de) – die flexible, sichere und globale Plattform für Abonnement-Abrechnungen, die speziell für Ihr Wachstum entwickelt wurde.

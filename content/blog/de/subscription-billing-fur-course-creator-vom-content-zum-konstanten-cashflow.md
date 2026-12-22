@@ -7,8 +7,8 @@ date: "2026-04-07"
 updated: "2026-04-07"
 category: "Payments"
 author: "asra-anjum"
-image: "/blog/subscription-billing-fur-course-creator-vom-content-zum-konstanten-cashflow/cover.png"
-thumbnail: "/blog/subscription-billing-fur-course-creator-vom-content-zum-konstanten-cashflow/thumbnail.png"
+image: "/blog/subscription-billing-fur-course-creator-vom-content-zum-konstanten-cashflow/cover.webp"
+thumbnail: "/blog/subscription-billing-fur-course-creator-vom-content-zum-konstanten-cashflow/thumbnail.webp"
 imageAlt: "Vom Content zum konstanten Cashflow"
 ---
 Wenn Sie einen Online-Kurs aufbauen, kann Ihr Content erstklassig sein – doch ohne ein leistungsstarkes Abonnement-Abrechnungssystem wird Ihr Umsatz niemals sein volles Potenzial erreichen. Verpasste Zahlungen, fehlgeschlagene Verlängerungen und manuelle Nachfassaktionen bremsen das Wachstum still und leise, selbst wenn Lernende Ihre Inhalte lieben.
@@ -121,4 +121,4 @@ Nutzen Sie diese schnelle Prüfung:
 Für Course Creator bedeutet Subscription Billing, ein planbares und skalierbares Business aufzubauen. Die richtige Einrichtung senkt die Churn-Rate, verbessert den Cashflow und gibt Ihnen die Freiheit, sich auf das Wesentliche zu konzentrieren: wirkungsvolle Lernerlebnisse zu schaffen.
 
 **Bereit, Ihren Umsatz zu automatisieren?**  
-Wenn Sie Subscription Billing vereinfachen, Verlängerungen automatisieren und globale Steuer-Compliance ohne Kopfschmerzen abwickeln möchten, unterstützt [**MYFUNDBOX**](http://www.myfundbox.de/) Course Creator dabei, den gesamten Abrechnungszyklus über ein einziges leistungsstarkes Dashboard zu verwalten.
+Wenn Sie Subscription Billing vereinfachen, Verlängerungen automatisieren und globale Steuer-Compliance ohne Kopfschmerzen abwickeln möchten, unterstützt [**MYFUNDBOX**](/de) Course Creator dabei, den gesamten Abrechnungszyklus über ein einziges leistungsstarkes Dashboard zu verwalten.

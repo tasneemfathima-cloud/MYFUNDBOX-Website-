@@ -87,7 +87,7 @@ Let’s take a look at real examples of businesses winning with recurring models
 
 -   **SaaS:** [*Salesforce*](https://login.salesforce.com/?locale=in) nails recurring growth with tiered plans, upsells, and features that scale with the customer.
 -   **Fitness:** [*Peloton*](https://www.onepeloton.com/) turned a hardware purchase into a recurring lifestyle subscription—with classes, challenges, and an engaged community.
--   **Education:** [*Coursera*](https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChsSEwiej8LQoIyOAxUsEYMDHei3J8EYACICCAEQABoCc2Y&co=1&gclid=CjwKCAjwvO7CBhAqEiwA9q2YJV_8LU3x4Xy7obvlwnC73fQyWMUqJvedooydzhRUNeFfuqo-X81SNBoCyeQQAvD_BwE&ohost=www.google.com&cid=CAESVuD2nt8avp4oUiNUM-wJ2M7Y7fUNTOk7a_H3M8Hjk6OSi3_Kdmxd8RRZgQTbf5tFnVOQfVCufrX699CshPTF6J_aWtYZmAlfoMYczuKh4mH7HOUqxxI5&category=acrcp_v1_40&sig=AOD64_03uFotIoQXyUj3On77DhuRzwXZ-g&q&adurl&ved=2ahUKEwi0pL7QoIyOAxV7zDgGHRveDKYQ0Qx6BAgNEAE) offers free learning paths but monetizes through subscriptions, certifications, and premium content.
+-   **Education:** [*Coursera*](https://www.coursera.org/) offers free learning paths but monetizes through subscriptions, certifications, and premium content.
 
 Even smaller brands—from indie language tutors to yoga instructors—are thriving with well-structured, **value-driven subscriptions**.
 
@@ -135,4 +135,4 @@ Use [MYFUNDBOX](https://www.myfundbox.com/) to simplify billing, send branded in
 Track KPIs like churn rate, MRR, LTV, and CAC. Your metrics should guide every iteration.
 
 **Want a smoother path to recurring success?**  
-[**Book a demo with MYFUNDBOX**](https://calendly.com/myfundbox/15min?month=2024-06) or sign up for a free trial to experience how easy it is to manage, scale, and succeed with recurring billing.
+[**Book a demo with MYFUNDBOX**](/book-a-demo) or sign up for a free trial to experience how easy it is to manage, scale, and succeed with recurring billing.

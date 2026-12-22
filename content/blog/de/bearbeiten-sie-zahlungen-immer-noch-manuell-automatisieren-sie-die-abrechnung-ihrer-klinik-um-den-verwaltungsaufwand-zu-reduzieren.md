@@ -7,8 +7,8 @@ date: "2022-08-19"
 updated: "2023-08-09"
 category: null
 author: "asra-anjum"
-image: "/blog/bearbeiten-sie-zahlungen-immer-noch-manuell-automatisieren-sie-die-abrechnung-ihrer-klinik-um-den-verwaltungsaufwand-zu-reduzieren/cover.png"
-thumbnail: "/blog/bearbeiten-sie-zahlungen-immer-noch-manuell-automatisieren-sie-die-abrechnung-ihrer-klinik-um-den-verwaltungsaufwand-zu-reduzieren/thumbnail.png"
+image: "/blog/bearbeiten-sie-zahlungen-immer-noch-manuell-automatisieren-sie-die-abrechnung-ihrer-klinik-um-den-verwaltungsaufwand-zu-reduzieren/cover.webp"
+thumbnail: "/blog/bearbeiten-sie-zahlungen-immer-noch-manuell-automatisieren-sie-die-abrechnung-ihrer-klinik-um-den-verwaltungsaufwand-zu-reduzieren/thumbnail.webp"
 imageAlt: "Bearbeiten Sie Zahlungen immer noch manuell?"
 ---
 Für Führungskräfte im Gesundheitswesen liegt der Fokus auf einer strategischen Balance aus operativer Exzellenz, hochwertiger Patientenversorgung und nachhaltigem Wachstum. Dennoch werden viele Organisationen durch eine versteckte Schwachstelle in den eigenen Abläufen ausgebremst: manuelle Abrechnungsprozesse. Dies ist nicht nur ein administrativer Aufwand, sondern ein zentraler Engpass im Revenue Cycle, der sich direkt auf die finanzielle Stabilität und Skalierbarkeit Ihrer Organisation auswirkt.

@@ -7,8 +7,8 @@ date: "2026-04-29"
 updated: "2026-04-30"
 category: null
 author: "asra-anjum"
-image: "/blog/die-verborgene-starke-der-vernetzung-myfundbox-mit-freshbooks/cover.png"
-thumbnail: "/blog/die-verborgene-starke-der-vernetzung-myfundbox-mit-freshbooks/thumbnail.png"
+image: "/blog/die-verborgene-starke-der-vernetzung-myfundbox-mit-freshbooks/cover.webp"
+thumbnail: "/blog/die-verborgene-starke-der-vernetzung-myfundbox-mit-freshbooks/thumbnail.webp"
 imageAlt: "The Hidden Power of Connecting MYFUNDBOX with FreshBooks"
 ---
 Integrität statt bloßer Automatisierung: Die neue Basis für Ihr Abo-Geschäft

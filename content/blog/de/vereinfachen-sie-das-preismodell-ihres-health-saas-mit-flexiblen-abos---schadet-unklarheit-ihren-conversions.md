@@ -7,8 +7,8 @@ date: "2019-05-31"
 updated: "2022-04-18"
 category: null
 author: null
-image: "/blog/vereinfachen-sie-das-preismodell-ihres-health-saas-mit-flexiblen-abos---schadet-unklarheit-ihren-conversions/cover.png"
-thumbnail: "/blog/vereinfachen-sie-das-preismodell-ihres-health-saas-mit-flexiblen-abos---schadet-unklarheit-ihren-conversions/thumbnail.png"
+image: "/blog/vereinfachen-sie-das-preismodell-ihres-health-saas-mit-flexiblen-abos---schadet-unklarheit-ihren-conversions/cover.webp"
+thumbnail: "/blog/vereinfachen-sie-das-preismodell-ihres-health-saas-mit-flexiblen-abos---schadet-unklarheit-ihren-conversions/thumbnail.webp"
 imageAlt: "subscribe.png"
 ---
 Für viele Healthcare-SaaS-Unternehmen ist die Preisseite ein Konversions-Flaschenhals. Unübersichtliche Tarife, versteckte Kosten und mangelnde Flexibilität können potenzielle Kunden überfordern und dazu führen, dass sie den Kaufprozess komplett abbrechen.
@@ -44,7 +44,7 @@ Ein vereinfachtes Modell ist nicht nur benutzerfreundlich – es ist ein **Wachs
 
 Bieten Sie einige klar unterscheidbare Stufen an, die sich an der Größe und den Bedürfnissen der Kunden orientieren.
 
-![Gestuftes, wertbasiertes Pricing (Tiered Pricing)](/blog/vereinfachen-sie-das-preismodell-ihres-health-saas-mit-flexiblen-abos---schadet-unklarheit-ihren-conversions/green-minimalist-problem-and-solution-table-graph.png)
+![Gestuftes, wertbasiertes Pricing (Tiered Pricing)](/blog/vereinfachen-sie-das-preismodell-ihres-health-saas-mit-flexiblen-abos---schadet-unklarheit-ihren-conversions/green-minimalist-problem-and-solution-table-graph.webp)
 *Gestuftes, wertbasiertes Pricing (Tiered Pricing)*
 
 **Tipp:** Vermeiden Sie Formulierungen wie „Pro Nutzer, pro Modul, zzgl. Gebühren für API-Aufrufe“. Setzen Sie stattdessen auf Inklusiv-Pakete.
@@ -83,6 +83,6 @@ Wenn Ihre Preise Sinn ergeben, folgen die Conversions ganz automatisch. Denn am 
 
 **Bereit, Ihr SaaS-Pricing zu vereinfachen?**
 
-Entdecken Sie [**MYFUNDBOX**](http://www.myfundbox.de/) – die Plattform für Health-SaaS-Anbieter, die flexible, transparente und skalierbare Abonnement-Modelle erstellen wollen.
+Entdecken Sie [**MYFUNDBOX**](/de) – die Plattform für Health-SaaS-Anbieter, die flexible, transparente und skalierbare Abonnement-Modelle erstellen wollen.
 
 👉 **Beginnen Sie heute damit, Ihre Preisgestaltung zu optimieren und machen Sie Ihre Preisseite zu Ihrem stärksten Wachstumshebel.**

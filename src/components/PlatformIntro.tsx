@@ -19,8 +19,8 @@ import { Reveal } from './motion';
  * Links only where a real page with current content exists (verified 2026-11-30):
  * subscriptions → /subscription-management, billing → /recurring-billing, orchestration →
  * /integrations/payment-gateways, integrations → the live myfundbox.com integrations index.
- * No link for Smart Dunning (no page) or Revenue Reporting (/product/revenue-reporting still
- * carries the retired revenue-recognition copy). Add them when those pages/sections exist.
+ * No link for Smart Dunning (no page) or Revenue Reporting (no page yet; the old
+ * /product/revenue-reporting page was deleted 2026-12-22). Add them when those pages exist.
  */
 
 const ICONS: Record<PlatformKey, LucideIcon> = {

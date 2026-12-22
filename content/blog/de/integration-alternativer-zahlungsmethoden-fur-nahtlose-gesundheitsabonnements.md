@@ -7,8 +7,8 @@ date: "2019-09-12"
 updated: "2022-04-18"
 category: null
 author: "asra-anjum"
-image: "/blog/integration-alternativer-zahlungsmethoden-fur-nahtlose-gesundheitsabonnements/cover.png"
-thumbnail: "/blog/integration-alternativer-zahlungsmethoden-fur-nahtlose-gesundheitsabonnements/thumbnail.png"
+image: "/blog/integration-alternativer-zahlungsmethoden-fur-nahtlose-gesundheitsabonnements/cover.webp"
+thumbnail: "/blog/integration-alternativer-zahlungsmethoden-fur-nahtlose-gesundheitsabonnements/thumbnail.webp"
 imageAlt: "Integration alternativer Zahlungsmethoden"
 ---
 In der heutigen zunehmend digitalen und patientenorientierten Welt ist Bequemlichkeit kein Extra mehr – sie ist eine Erwartung. Sie beeinflusst direkt, wie zufrieden und engagiert sich Ihre Patientinnen und Patienten fühlen. Fast 60 % der Patientinnen und Patienten geben an, dass sie von der Komplexität der Abrechnungs- und Zahlungsprozesse im Gesundheitswesen frustriert sind.
@@ -59,4 +59,4 @@ Sind Sie bereit, Ihren Zahlungsprozess zu modernisieren? Beginnen Sie mit einer 
 
 **MYFUNDBOX** macht diese Transformation einfach. Mit sicheren Integrationen, automatisierter Abrechnung und einer benutzerfreundlichen Oberfläche können Sie Ihren Patientinnen und Patienten die Zahlungsflexibilität bieten, die sie erwarten – und gleichzeitig die operative Effizienz Ihrer Praxis steigern.
 
-Entdecken Sie, wie [**MYFUNDBOX**](https://myfundbox.de) Ihrer Praxis zu einem reibungsloseren und intelligenteren Zahlungserlebnis verhelfen kann – starten Sie Ihre Reise noch heute.
+Entdecken Sie, wie [**MYFUNDBOX**](/de) Ihrer Praxis zu einem reibungsloseren und intelligenteren Zahlungserlebnis verhelfen kann – starten Sie Ihre Reise noch heute.

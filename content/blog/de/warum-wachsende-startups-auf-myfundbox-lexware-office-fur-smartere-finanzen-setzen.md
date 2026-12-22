@@ -7,8 +7,8 @@ date: "2026-05-07"
 updated: "2026-05-14"
 category: null
 author: "asra-anjum"
-image: "/blog/warum-wachsende-startups-auf-myfundbox-lexware-office-fur-smartere-finanzen-setzen/cover.png"
-thumbnail: "/blog/warum-wachsende-startups-auf-myfundbox-lexware-office-fur-smartere-finanzen-setzen/thumbnail.png"
+image: "/blog/warum-wachsende-startups-auf-myfundbox-lexware-office-fur-smartere-finanzen-setzen/cover.webp"
+thumbnail: "/blog/warum-wachsende-startups-auf-myfundbox-lexware-office-fur-smartere-finanzen-setzen/thumbnail.webp"
 imageAlt: "MYFUNDBOX + Lexware Office"
 ---
 Was passiert, wenn Ihr Startup schneller skaliert, als Ihre Finanzsysteme mithalten können?
@@ -77,7 +77,7 @@ Wenn diese strukturierten Daten in Lexware Office fließen, spiegeln Ihre Finanz
 
 Expansion bringt Komplexität mit sich, besonders im Bereich Compliance. Unterschiedliche Regionen erfordern unterschiedliche Rechnungsformate, Steuerregeln und Berichtsstandards.
 
-Mit [MYFUNDBOX + Lexware](http://myfundbox%20+%20lexware/) Office:
+Mit [MYFUNDBOX + Lexware](/de/integrations/accounting) Office:
 
 -   Passen sich Rechnungen automatisch an regionale Anforderungen an.
 -   Werden Steuerregeln präzise angewendet.

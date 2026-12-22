@@ -63,7 +63,7 @@ With data analytics and reporting features, it’s easy to monitor patient trend
 
 Implementing a subscription model might sound complex, but with the right tools, it’s straightforward:
 
-![Subscription billing integration](/blog/how-subscription-models-enhance-patient-engagement-and-improve-healthcare-outcomes/black-and-blue-3d-gradient-business-innovation-infographic.svg)
+![Subscription billing integration](/blog/how-subscription-models-enhance-patient-engagement-and-improve-healthcare-outcomes/black-and-blue-3d-gradient-business-innovation-infographic.webp)
 *Subscription billing integration*
 
 -   **Automated Billing and Payments:** One of the primary reasons patients miss appointments or fall behind on care is billing friction. Automated billing ensures payments are prompt, reminders are sent on time, and the payment process is secure and stress-free. Patients stay on track, and you spend less time chasing payments.

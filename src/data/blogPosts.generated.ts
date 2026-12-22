@@ -14,12 +14,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/vom-chaos-zur-klarheit-wie-die-verknupfung-von-myfundbox-und-papierkram-die-saas-buchhaltung-revolutioniert/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/vom-chaos-zur-klarheit-wie-die-verknupfung-von-myfundbox-und-papierkram-die-saas-buchhaltung-revolutioniert/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/vom-chaos-zur-klarheit-wie-die-verknupfung-von-myfundbox-und-papierkram-die-saas-buchhaltung-revolutioniert/thumbnail.png",
+      "src": "/blog/vom-chaos-zur-klarheit-wie-die-verknupfung-von-myfundbox-und-papierkram-die-saas-buchhaltung-revolutioniert/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -37,12 +37,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/umsatzlecks-stoppen-automatisierst-du-deine-abonnement-buchhaltung-richtig/cover.png",
+      "src": "/blog/umsatzlecks-stoppen-automatisierst-du-deine-abonnement-buchhaltung-richtig/cover.webp",
       "width": 1280,
       "height": 720
     },
     "thumbnail": {
-      "src": "/blog/umsatzlecks-stoppen-automatisierst-du-deine-abonnement-buchhaltung-richtig/thumbnail.png",
+      "src": "/blog/umsatzlecks-stoppen-automatisierst-du-deine-abonnement-buchhaltung-richtig/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -60,12 +60,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/wie-myfundbox-komplexe-und-finanzamtskonforme-abrechnungen-in-deutschland-vereinfacht/cover.png",
+      "src": "/blog/wie-myfundbox-komplexe-und-finanzamtskonforme-abrechnungen-in-deutschland-vereinfacht/cover.webp",
       "width": 1280,
       "height": 720
     },
     "thumbnail": {
-      "src": "/blog/wie-myfundbox-komplexe-und-finanzamtskonforme-abrechnungen-in-deutschland-vereinfacht/thumbnail.png",
+      "src": "/blog/wie-myfundbox-komplexe-und-finanzamtskonforme-abrechnungen-in-deutschland-vereinfacht/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -83,12 +83,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/wie-fehlerfreie-abonnement-buchhaltung-im-jahr-2026-wirklich-aussieht/cover.png",
+      "src": "/blog/wie-fehlerfreie-abonnement-buchhaltung-im-jahr-2026-wirklich-aussieht/cover.webp",
       "width": 851,
       "height": 315
     },
     "thumbnail": {
-      "src": "/blog/wie-fehlerfreie-abonnement-buchhaltung-im-jahr-2026-wirklich-aussieht/thumbnail.png",
+      "src": "/blog/wie-fehlerfreie-abonnement-buchhaltung-im-jahr-2026-wirklich-aussieht/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -106,12 +106,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Announcements",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/echtzeit-abgleich-so-synchronisieren-sie-die-abrechnung-mit-xero-wie-ein-profi/cover.png",
+      "src": "/blog/echtzeit-abgleich-so-synchronisieren-sie-die-abrechnung-mit-xero-wie-ein-profi/cover.webp",
       "width": 851,
       "height": 315
     },
     "thumbnail": {
-      "src": "/blog/echtzeit-abgleich-so-synchronisieren-sie-die-abrechnung-mit-xero-wie-ein-profi/thumbnail.png",
+      "src": "/blog/echtzeit-abgleich-so-synchronisieren-sie-die-abrechnung-mit-xero-wie-ein-profi/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -129,12 +129,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/warum-wachsende-startups-auf-myfundbox-lexware-office-fur-smartere-finanzen-setzen/cover.png",
+      "src": "/blog/warum-wachsende-startups-auf-myfundbox-lexware-office-fur-smartere-finanzen-setzen/cover.webp",
       "width": 851,
       "height": 315
     },
     "thumbnail": {
-      "src": "/blog/warum-wachsende-startups-auf-myfundbox-lexware-office-fur-smartere-finanzen-setzen/thumbnail.png",
+      "src": "/blog/warum-wachsende-startups-auf-myfundbox-lexware-office-fur-smartere-finanzen-setzen/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -152,12 +152,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Announcements",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/deutsche-saas-compliance-leicht-gemacht-die-strategie-von-myfundbox-sevdesk/cover.png",
+      "src": "/blog/deutsche-saas-compliance-leicht-gemacht-die-strategie-von-myfundbox-sevdesk/cover.webp",
       "width": 1280,
       "height": 720
     },
     "thumbnail": {
-      "src": "/blog/deutsche-saas-compliance-leicht-gemacht-die-strategie-von-myfundbox-sevdesk/thumbnail.png",
+      "src": "/blog/deutsche-saas-compliance-leicht-gemacht-die-strategie-von-myfundbox-sevdesk/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -175,12 +175,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/5-best-practices-fur-das-management-von-abo-anderungen-im-wellness-bereich/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/5-best-practices-fur-das-management-von-abo-anderungen-im-wellness-bereich/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/5-best-practices-fur-das-management-von-abo-anderungen-im-wellness-bereich/thumbnail.png",
+      "src": "/blog/5-best-practices-fur-das-management-von-abo-anderungen-im-wellness-bereich/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -198,12 +198,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Payments",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/optimierung-von-preismodellen-zur-umsatzmaximierung-bei-healthcare-abos/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/optimierung-von-preismodellen-zur-umsatzmaximierung-bei-healthcare-abos/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/optimierung-von-preismodellen-zur-umsatzmaximierung-bei-healthcare-abos/thumbnail.png",
+      "src": "/blog/optimierung-von-preismodellen-zur-umsatzmaximierung-bei-healthcare-abos/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -221,12 +221,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/wie-coaches-wellness-experten-abo-modelle-auf-6-stellige-umsatze-skalieren-und-daruber-hinaus/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/wie-coaches-wellness-experten-abo-modelle-auf-6-stellige-umsatze-skalieren-und-daruber-hinaus/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/wie-coaches-wellness-experten-abo-modelle-auf-6-stellige-umsatze-skalieren-und-daruber-hinaus/thumbnail.png",
+      "src": "/blog/wie-coaches-wellness-experten-abo-modelle-auf-6-stellige-umsatze-skalieren-und-daruber-hinaus/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -244,12 +244,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/die-verborgene-starke-der-vernetzung-myfundbox-mit-freshbooks/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/die-verborgene-starke-der-vernetzung-myfundbox-mit-freshbooks/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/die-verborgene-starke-der-vernetzung-myfundbox-mit-freshbooks/thumbnail.png",
+      "src": "/blog/die-verborgene-starke-der-vernetzung-myfundbox-mit-freshbooks/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -267,12 +267,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/saas-skalierung-2026-warum-ihre-buchhaltungs-integration-wichtiger-ist-als-je-zuvor/cover.png",
+      "src": "/blog/saas-skalierung-2026-warum-ihre-buchhaltungs-integration-wichtiger-ist-als-je-zuvor/cover.webp",
       "width": 851,
       "height": 315
     },
     "thumbnail": {
-      "src": "/blog/saas-skalierung-2026-warum-ihre-buchhaltungs-integration-wichtiger-ist-als-je-zuvor/thumbnail.png",
+      "src": "/blog/saas-skalierung-2026-warum-ihre-buchhaltungs-integration-wichtiger-ist-als-je-zuvor/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -290,12 +290,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/von-der-abrechnung-zur-buchhaltung-so-synchronisiert-myfundbox-mit-zoho-books-in-echtzeit/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/von-der-abrechnung-zur-buchhaltung-so-synchronisiert-myfundbox-mit-zoho-books-in-echtzeit/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/von-der-abrechnung-zur-buchhaltung-so-synchronisiert-myfundbox-mit-zoho-books-in-echtzeit/thumbnail.png",
+      "src": "/blog/von-der-abrechnung-zur-buchhaltung-so-synchronisiert-myfundbox-mit-zoho-books-in-echtzeit/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -313,12 +313,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/der-aufstieg-von-microlearning-warum-kurzform-kurse-die-zukunft-der-online-bildung-sind/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/der-aufstieg-von-microlearning-warum-kurzform-kurse-die-zukunft-der-online-bildung-sind/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/der-aufstieg-von-microlearning-warum-kurzform-kurse-die-zukunft-der-online-bildung-sind/thumbnail.png",
+      "src": "/blog/der-aufstieg-von-microlearning-warum-kurzform-kurse-die-zukunft-der-online-bildung-sind/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -336,12 +336,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/digitale-gesundheit-2025-wie-technologie-die-patientenversorgung-transformiert/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/digitale-gesundheit-2025-wie-technologie-die-patientenversorgung-transformiert/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/digitale-gesundheit-2025-wie-technologie-die-patientenversorgung-transformiert/thumbnail.png",
+      "src": "/blog/digitale-gesundheit-2025-wie-technologie-die-patientenversorgung-transformiert/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -359,12 +359,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/einleitung-warum-recurring-revenue-mehr-als-nur-ein-modell-ist---es-ist-ihr-wachstumsmotor/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/einleitung-warum-recurring-revenue-mehr-als-nur-ein-modell-ist---es-ist-ihr-wachstumsmotor/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/einleitung-warum-recurring-revenue-mehr-als-nur-ein-modell-ist---es-ist-ihr-wachstumsmotor/thumbnail.png",
+      "src": "/blog/einleitung-warum-recurring-revenue-mehr-als-nur-ein-modell-ist---es-ist-ihr-wachstumsmotor/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -382,14 +382,14 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/skalierung-eines-abo-basierten-fitnessprogramms-was-funktioniert-und-was-nicht/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/skalierung-eines-abo-basierten-fitnessprogramms-was-funktioniert-und-was-nicht/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/skalierung-eines-abo-basierten-fitnessprogramms-was-funktioniert-und-was-nicht/thumbnail.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/skalierung-eines-abo-basierten-fitnessprogramms-was-funktioniert-und-was-nicht/thumbnail.webp",
+      "width": 800,
+      "height": 451
     },
     "imageAlt": "advantages of recurring billing",
     "wordCount": 606,
@@ -405,12 +405,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Pricing",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/was-ist-nutzungsbasierte-preisgestaltung-eine-neue-ara-fur-saas/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/was-ist-nutzungsbasierte-preisgestaltung-eine-neue-ara-fur-saas/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/was-ist-nutzungsbasierte-preisgestaltung-eine-neue-ara-fur-saas/thumbnail.png",
+      "src": "/blog/was-ist-nutzungsbasierte-preisgestaltung-eine-neue-ara-fur-saas/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -428,12 +428,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/wie-wachstumsstarke-saas-startups-ihre-abonnement-abrechnung-fur-die-skalierung-optimieren/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/wie-wachstumsstarke-saas-startups-ihre-abonnement-abrechnung-fur-die-skalierung-optimieren/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/wie-wachstumsstarke-saas-startups-ihre-abonnement-abrechnung-fur-die-skalierung-optimieren/thumbnail.png",
+      "src": "/blog/wie-wachstumsstarke-saas-startups-ihre-abonnement-abrechnung-fur-die-skalierung-optimieren/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -451,12 +451,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/der-boom-der-wellness-okonomie-was-er-fur-gesundheitsdienstleister-bedeutet/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/der-boom-der-wellness-okonomie-was-er-fur-gesundheitsdienstleister-bedeutet/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/der-boom-der-wellness-okonomie-was-er-fur-gesundheitsdienstleister-bedeutet/thumbnail.png",
+      "src": "/blog/der-boom-der-wellness-okonomie-was-er-fur-gesundheitsdienstleister-bedeutet/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -474,12 +474,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Payments",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/abrechnung-fur-batches-bundles-und-bootcamps-ein-leitfaden-fur-edtech-grunder/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/abrechnung-fur-batches-bundles-und-bootcamps-ein-leitfaden-fur-edtech-grunder/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/abrechnung-fur-batches-bundles-und-bootcamps-ein-leitfaden-fur-edtech-grunder/thumbnail.png",
+      "src": "/blog/abrechnung-fur-batches-bundles-und-bootcamps-ein-leitfaden-fur-edtech-grunder/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -497,12 +497,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/was-ist-saas-im-gesundheitswesen-wie-es-die-patientenversorgung-revolutioniert/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/was-ist-saas-im-gesundheitswesen-wie-es-die-patientenversorgung-revolutioniert/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/was-ist-saas-im-gesundheitswesen-wie-es-die-patientenversorgung-revolutioniert/thumbnail.png",
+      "src": "/blog/was-ist-saas-im-gesundheitswesen-wie-es-die-patientenversorgung-revolutioniert/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -520,12 +520,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/warum-abonnement-pausen-das-ultimative-kundenbindungsinstrument-sind/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/warum-abonnement-pausen-das-ultimative-kundenbindungsinstrument-sind/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/warum-abonnement-pausen-das-ultimative-kundenbindungsinstrument-sind/thumbnail.png",
+      "src": "/blog/warum-abonnement-pausen-das-ultimative-kundenbindungsinstrument-sind/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -543,12 +543,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/7-beste-umsatzsteuer-konforme-subscription-billing-services-fur-saas-2026-leitfaden/cover.png",
+      "src": "/blog/7-beste-umsatzsteuer-konforme-subscription-billing-services-fur-saas-2026-leitfaden/cover.webp",
       "width": 1280,
       "height": 720
     },
     "thumbnail": {
-      "src": "/blog/7-beste-umsatzsteuer-konforme-subscription-billing-services-fur-saas-2026-leitfaden/thumbnail.png",
+      "src": "/blog/7-beste-umsatzsteuer-konforme-subscription-billing-services-fur-saas-2026-leitfaden/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -566,12 +566,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Payments",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/subscription-billing-fur-course-creator-vom-content-zum-konstanten-cashflow/cover.png",
+      "src": "/blog/subscription-billing-fur-course-creator-vom-content-zum-konstanten-cashflow/cover.webp",
       "width": 1280,
       "height": 720
     },
     "thumbnail": {
-      "src": "/blog/subscription-billing-fur-course-creator-vom-content-zum-konstanten-cashflow/thumbnail.png",
+      "src": "/blog/subscription-billing-fur-course-creator-vom-content-zum-konstanten-cashflow/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -589,12 +589,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "sajitha",
     "image": {
-      "src": "/blog/ki-native-saas-im-jahr-2026-wie-intelligente-software-die-zukunft-der-wirtschaft-neu-definieren-wird/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/ki-native-saas-im-jahr-2026-wie-intelligente-software-die-zukunft-der-wirtschaft-neu-definieren-wird/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/ki-native-saas-im-jahr-2026-wie-intelligente-software-die-zukunft-der-wirtschaft-neu-definieren-wird/thumbnail.png",
+      "src": "/blog/ki-native-saas-im-jahr-2026-wie-intelligente-software-die-zukunft-der-wirtschaft-neu-definieren-wird/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -612,12 +612,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/verlieren-sie-patienten-aufgrund-von-zahlungsschwierigkeiten-so-konnen-sie-das-problem-beheben/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/verlieren-sie-patienten-aufgrund-von-zahlungsschwierigkeiten-so-konnen-sie-das-problem-beheben/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/verlieren-sie-patienten-aufgrund-von-zahlungsschwierigkeiten-so-konnen-sie-das-problem-beheben/thumbnail.png",
+      "src": "/blog/verlieren-sie-patienten-aufgrund-von-zahlungsschwierigkeiten-so-konnen-sie-das-problem-beheben/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -635,12 +635,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/der-aufstieg-von-praventions-abonnements---und-wie-sie-sie-monetarisieren-konnen/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/der-aufstieg-von-praventions-abonnements---und-wie-sie-sie-monetarisieren-konnen/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/der-aufstieg-von-praventions-abonnements---und-wie-sie-sie-monetarisieren-konnen/thumbnail.png",
+      "src": "/blog/der-aufstieg-von-praventions-abonnements---und-wie-sie-sie-monetarisieren-konnen/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -658,12 +658,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/automatisieren-sie-ihr-dunning-um-churn-zu-reduzieren-und-den-umsatz-in-ihrem-abonnementgeschaft-zu-steigern-2/cover.png",
+      "src": "/blog/automatisieren-sie-ihr-dunning-um-churn-zu-reduzieren-und-den-umsatz-in-ihrem-abonnementgeschaft-zu-steigern-2/cover.webp",
       "width": 940,
       "height": 788
     },
     "thumbnail": {
-      "src": "/blog/automatisieren-sie-ihr-dunning-um-churn-zu-reduzieren-und-den-umsatz-in-ihrem-abonnementgeschaft-zu-steigern-2/thumbnail.png",
+      "src": "/blog/automatisieren-sie-ihr-dunning-um-churn-zu-reduzieren-und-den-umsatz-in-ihrem-abonnementgeschaft-zu-steigern-2/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -681,12 +681,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": null,
     "image": {
-      "src": "/blog/was-die-meisten-saas-grunder-beim-aufbau-eines-rechtskonformen-finance-stacks-ubersehen/cover.png",
+      "src": "/blog/was-die-meisten-saas-grunder-beim-aufbau-eines-rechtskonformen-finance-stacks-ubersehen/cover.webp",
       "width": 1280,
       "height": 720
     },
     "thumbnail": {
-      "src": "/blog/was-die-meisten-saas-grunder-beim-aufbau-eines-rechtskonformen-finance-stacks-ubersehen/thumbnail.png",
+      "src": "/blog/was-die-meisten-saas-grunder-beim-aufbau-eines-rechtskonformen-finance-stacks-ubersehen/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -704,12 +704,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/die-reconciliation-lucke-warum-ihre-stripe-zu-xero-anbindung-bei-10-mio-arr-scheitern-wird/cover.png",
+      "src": "/blog/die-reconciliation-lucke-warum-ihre-stripe-zu-xero-anbindung-bei-10-mio-arr-scheitern-wird/cover.webp",
       "width": 1280,
       "height": 720
     },
     "thumbnail": {
-      "src": "/blog/die-reconciliation-lucke-warum-ihre-stripe-zu-xero-anbindung-bei-10-mio-arr-scheitern-wird/thumbnail.png",
+      "src": "/blog/die-reconciliation-lucke-warum-ihre-stripe-zu-xero-anbindung-bei-10-mio-arr-scheitern-wird/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -727,12 +727,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/mrr-churn-und-mehr-die-wichtigsten-kennzahlen-im-saas-billing/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/mrr-churn-und-mehr-die-wichtigsten-kennzahlen-im-saas-billing/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/mrr-churn-und-mehr-die-wichtigsten-kennzahlen-im-saas-billing/thumbnail.png",
+      "src": "/blog/mrr-churn-und-mehr-die-wichtigsten-kennzahlen-im-saas-billing/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -750,12 +750,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/von-startups-zu-giganten-wie-abonnementmodelle-das-unternehmenswachstum-neu-definieren/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/von-startups-zu-giganten-wie-abonnementmodelle-das-unternehmenswachstum-neu-definieren/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/von-startups-zu-giganten-wie-abonnementmodelle-das-unternehmenswachstum-neu-definieren/thumbnail.png",
+      "src": "/blog/von-startups-zu-giganten-wie-abonnementmodelle-das-unternehmenswachstum-neu-definieren/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -773,12 +773,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/wie-zahlungsorchestrierung-die-abrechnung-von-abonnements-fur-saas-unternehmen-verbessert/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/wie-zahlungsorchestrierung-die-abrechnung-von-abonnements-fur-saas-unternehmen-verbessert/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/wie-zahlungsorchestrierung-die-abrechnung-von-abonnements-fur-saas-unternehmen-verbessert/thumbnail.png",
+      "src": "/blog/wie-zahlungsorchestrierung-die-abrechnung-von-abonnements-fur-saas-unternehmen-verbessert/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -796,12 +796,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/automatisierte-abrechnungslosungen-zur-verbesserung-ihres-wellness-abonnementmodells/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/automatisierte-abrechnungslosungen-zur-verbesserung-ihres-wellness-abonnementmodells/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/automatisierte-abrechnungslosungen-zur-verbesserung-ihres-wellness-abonnementmodells/thumbnail.png",
+      "src": "/blog/automatisierte-abrechnungslosungen-zur-verbesserung-ihres-wellness-abonnementmodells/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -819,12 +819,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/das-geheimnis-fur-fehlerfreie-saas-buchhaltung-myfundbox-quickbooks-erklart/cover.png",
+      "src": "/blog/das-geheimnis-fur-fehlerfreie-saas-buchhaltung-myfundbox-quickbooks-erklart/cover.webp",
       "width": 1280,
       "height": 720
     },
     "thumbnail": {
-      "src": "/blog/das-geheimnis-fur-fehlerfreie-saas-buchhaltung-myfundbox-quickbooks-erklart/thumbnail.png",
+      "src": "/blog/das-geheimnis-fur-fehlerfreie-saas-buchhaltung-myfundbox-quickbooks-erklart/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -836,18 +836,18 @@ export const BLOG_POSTS: BlogPost[] = [
     "slug": "warum-abonnementmodelle-die-zukunft-des-digitalen-publizierens-sind",
     "locale": "de",
     "title": "Warum Abonnementmodelle die Zukunft des digitalen Publizierens sind",
-    "description": "Manuelle Rechnungsstellung bremst Ihr Wellness-Business? Erfahren Sie, wie automatisierte Abrechnung Cashflow, MRR und Kundenbindung verbessert.",
+    "description": "Weniger Werbung, mehr Qualität: Warum Verlage wie die New York Times und Substack auf Abonnements setzen und wie Leser-finanzierte Inhalte nachhaltig wachsen.",
     "date": "2026-02-03",
     "updated": "2026-03-04",
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/warum-abonnementmodelle-die-zukunft-des-digitalen-publizierens-sind/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/warum-abonnementmodelle-die-zukunft-des-digitalen-publizierens-sind/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/warum-abonnementmodelle-die-zukunft-des-digitalen-publizierens-sind/thumbnail.png",
+      "src": "/blog/warum-abonnementmodelle-die-zukunft-des-digitalen-publizierens-sind/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -865,12 +865,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/eine-uberlebensgeschichte-von-pulsecore----erzahlt-in-eigenen-worten/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/eine-uberlebensgeschichte-von-pulsecore----erzahlt-in-eigenen-worten/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/eine-uberlebensgeschichte-von-pulsecore----erzahlt-in-eigenen-worten/thumbnail.png",
+      "src": "/blog/eine-uberlebensgeschichte-von-pulsecore----erzahlt-in-eigenen-worten/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -888,12 +888,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/wie-konnen-sie-zahlungen-und-abonnements-effizent-verwalten/cover.png",
+      "src": "/blog/wie-konnen-sie-zahlungen-und-abonnements-effizent-verwalten/cover.webp",
       "width": 1280,
       "height": 720
     },
     "thumbnail": {
-      "src": "/blog/wie-konnen-sie-zahlungen-und-abonnements-effizent-verwalten/thumbnail.png",
+      "src": "/blog/wie-konnen-sie-zahlungen-und-abonnements-effizent-verwalten/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -911,12 +911,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/warum-scheitern-7-von-10-publishern-bei-der-abonnentenbindung/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/warum-scheitern-7-von-10-publishern-bei-der-abonnentenbindung/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/warum-scheitern-7-von-10-publishern-bei-der-abonnentenbindung/thumbnail.png",
+      "src": "/blog/warum-scheitern-7-von-10-publishern-bei-der-abonnentenbindung/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -934,12 +934,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": null,
     "image": {
-      "src": "/blog/die-wahrheit-uber-heutige-fitnessstudio-mitglieder-was-sie-wirklich-wollen-und-was-nicht-mehr-funktioniert/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/die-wahrheit-uber-heutige-fitnessstudio-mitglieder-was-sie-wirklich-wollen-und-was-nicht-mehr-funktioniert/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/die-wahrheit-uber-heutige-fitnessstudio-mitglieder-was-sie-wirklich-wollen-und-was-nicht-mehr-funktioniert/thumbnail.png",
+      "src": "/blog/die-wahrheit-uber-heutige-fitnessstudio-mitglieder-was-sie-wirklich-wollen-und-was-nicht-mehr-funktioniert/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -957,12 +957,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": null,
     "image": {
-      "src": "/blog/digital-publishing-abos-boosten-durch-flexible-zahlungsoptionen/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/digital-publishing-abos-boosten-durch-flexible-zahlungsoptionen/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/digital-publishing-abos-boosten-durch-flexible-zahlungsoptionen/thumbnail.png",
+      "src": "/blog/digital-publishing-abos-boosten-durch-flexible-zahlungsoptionen/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -980,12 +980,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/gamification-im-e-learning-wie-man-lernen-suchtig-macht-auf-die-gute-art/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/gamification-im-e-learning-wie-man-lernen-suchtig-macht-auf-die-gute-art/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/gamification-im-e-learning-wie-man-lernen-suchtig-macht-auf-die-gute-art/thumbnail.png",
+      "src": "/blog/gamification-im-e-learning-wie-man-lernen-suchtig-macht-auf-die-gute-art/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1003,12 +1003,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/wie-e-learning-plattformen-ihren-umsatz-mit-intelligenten-abonnementmodellen-maximieren/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/wie-e-learning-plattformen-ihren-umsatz-mit-intelligenten-abonnementmodellen-maximieren/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/wie-e-learning-plattformen-ihren-umsatz-mit-intelligenten-abonnementmodellen-maximieren/thumbnail.png",
+      "src": "/blog/wie-e-learning-plattformen-ihren-umsatz-mit-intelligenten-abonnementmodellen-maximieren/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1026,12 +1026,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/die-richtige-multi-wahrungs-zahlungslosung-fur-e-learning-wahlen-so-finden-sie-die-beste-losung/cover.png",
+      "src": "/blog/die-richtige-multi-wahrungs-zahlungslosung-fur-e-learning-wahlen-so-finden-sie-die-beste-losung/cover.webp",
       "width": 580,
       "height": 400
     },
     "thumbnail": {
-      "src": "/blog/die-richtige-multi-wahrungs-zahlungslosung-fur-e-learning-wahlen-so-finden-sie-die-beste-losung/thumbnail.png",
+      "src": "/blog/die-richtige-multi-wahrungs-zahlungslosung-fur-e-learning-wahlen-so-finden-sie-die-beste-losung/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1049,12 +1049,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/warum-die-checkout-com-integration-ein-game-changer-fur-saas-ist/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/warum-die-checkout-com-integration-ein-game-changer-fur-saas-ist/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/warum-die-checkout-com-integration-ein-game-changer-fur-saas-ist/thumbnail.png",
+      "src": "/blog/warum-die-checkout-com-integration-ein-game-changer-fur-saas-ist/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1072,12 +1072,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/die-vorteile-von-abonnementdiensten-paketen-und-mitgliedschaftsabrechnung-fur-ihr-wellnesszentrum/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/die-vorteile-von-abonnementdiensten-paketen-und-mitgliedschaftsabrechnung-fur-ihr-wellnesszentrum/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/die-vorteile-von-abonnementdiensten-paketen-und-mitgliedschaftsabrechnung-fur-ihr-wellnesszentrum/thumbnail.png",
+      "src": "/blog/die-vorteile-von-abonnementdiensten-paketen-und-mitgliedschaftsabrechnung-fur-ihr-wellnesszentrum/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1095,12 +1095,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Pricing",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/warum-individuelle-abrechnungszyklen-fur-e-learning-plattformen-wichtig-sind/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/warum-individuelle-abrechnungszyklen-fur-e-learning-plattformen-wichtig-sind/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/warum-individuelle-abrechnungszyklen-fur-e-learning-plattformen-wichtig-sind/thumbnail.png",
+      "src": "/blog/warum-individuelle-abrechnungszyklen-fur-e-learning-plattformen-wichtig-sind/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1118,12 +1118,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/hipaa-konforme-abrechnung-was-jede-wellness-abo-plattform-wissen-muss/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/hipaa-konforme-abrechnung-was-jede-wellness-abo-plattform-wissen-muss/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/hipaa-konforme-abrechnung-was-jede-wellness-abo-plattform-wissen-muss/thumbnail.png",
+      "src": "/blog/hipaa-konforme-abrechnung-was-jede-wellness-abo-plattform-wissen-muss/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1141,12 +1141,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/wie-anteilige-und-gestufte-abrechnung-die-lms-kosten-senken---zahlen-sie-zu-viel-fur-ihre-weiterbildung/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/wie-anteilige-und-gestufte-abrechnung-die-lms-kosten-senken---zahlen-sie-zu-viel-fur-ihre-weiterbildung/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/wie-anteilige-und-gestufte-abrechnung-die-lms-kosten-senken---zahlen-sie-zu-viel-fur-ihre-weiterbildung/thumbnail.png",
+      "src": "/blog/wie-anteilige-und-gestufte-abrechnung-die-lms-kosten-senken---zahlen-sie-zu-viel-fur-ihre-weiterbildung/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1164,12 +1164,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/wiederkehrende-umsatze-im-gesundheitswesen-wie-abonnementmodelle-die-wellness-services-neu-gestalten/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/wiederkehrende-umsatze-im-gesundheitswesen-wie-abonnementmodelle-die-wellness-services-neu-gestalten/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/wiederkehrende-umsatze-im-gesundheitswesen-wie-abonnementmodelle-die-wellness-services-neu-gestalten/thumbnail.png",
+      "src": "/blog/wiederkehrende-umsatze-im-gesundheitswesen-wie-abonnementmodelle-die-wellness-services-neu-gestalten/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1187,12 +1187,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/warum-brechen-fast-70-der-online-shopper-ihren-warenkorb-ab/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/warum-brechen-fast-70-der-online-shopper-ihren-warenkorb-ab/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/warum-brechen-fast-70-der-online-shopper-ihren-warenkorb-ab/thumbnail.png",
+      "src": "/blog/warum-brechen-fast-70-der-online-shopper-ihren-warenkorb-ab/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1210,12 +1210,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "sajitha",
     "image": {
-      "src": "/blog/wie-ki-die-zukunft-des-online-lernens-im-jahr-2026-pragt/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/wie-ki-die-zukunft-des-online-lernens-im-jahr-2026-pragt/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/wie-ki-die-zukunft-des-online-lernens-im-jahr-2026-pragt/thumbnail.png",
+      "src": "/blog/wie-ki-die-zukunft-des-online-lernens-im-jahr-2026-pragt/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1233,12 +1233,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": null,
     "image": {
-      "src": "/blog/warum-saas-unternehmen-abonnementabrechnung-mit-mehreren-zahlungsanbietern-benotigen/cover.png",
+      "src": "/blog/warum-saas-unternehmen-abonnementabrechnung-mit-mehreren-zahlungsanbietern-benotigen/cover.webp",
       "width": 1280,
       "height": 720
     },
     "thumbnail": {
-      "src": "/blog/warum-saas-unternehmen-abonnementabrechnung-mit-mehreren-zahlungsanbietern-benotigen/thumbnail.png",
+      "src": "/blog/warum-saas-unternehmen-abonnementabrechnung-mit-mehreren-zahlungsanbietern-benotigen/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1256,12 +1256,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/bearbeiten-sie-zahlungen-immer-noch-manuell-automatisieren-sie-die-abrechnung-ihrer-klinik-um-den-verwaltungsaufwand-zu-reduzieren/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/bearbeiten-sie-zahlungen-immer-noch-manuell-automatisieren-sie-die-abrechnung-ihrer-klinik-um-den-verwaltungsaufwand-zu-reduzieren/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/bearbeiten-sie-zahlungen-immer-noch-manuell-automatisieren-sie-die-abrechnung-ihrer-klinik-um-den-verwaltungsaufwand-zu-reduzieren/thumbnail.png",
+      "src": "/blog/bearbeiten-sie-zahlungen-immer-noch-manuell-automatisieren-sie-die-abrechnung-ihrer-klinik-um-den-verwaltungsaufwand-zu-reduzieren/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1279,12 +1279,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/dsgvo-checkliste-ein-praktischer-leitfaden-fur-saas--abo-unternehmen/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/dsgvo-checkliste-ein-praktischer-leitfaden-fur-saas--abo-unternehmen/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/dsgvo-checkliste-ein-praktischer-leitfaden-fur-saas--abo-unternehmen/thumbnail.png",
+      "src": "/blog/dsgvo-checkliste-ein-praktischer-leitfaden-fur-saas--abo-unternehmen/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1302,12 +1302,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/die-zukunft-von-saas-7-bahnbrechende-trends-die-die-branche-bis-2026-neu-definieren-werden/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/die-zukunft-von-saas-7-bahnbrechende-trends-die-die-branche-bis-2026-neu-definieren-werden/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/die-zukunft-von-saas-7-bahnbrechende-trends-die-die-branche-bis-2026-neu-definieren-werden/thumbnail.png",
+      "src": "/blog/die-zukunft-von-saas-7-bahnbrechende-trends-die-die-branche-bis-2026-neu-definieren-werden/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1325,12 +1325,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/es-war-einmal-eine-zeit-in-der-die-monetarisierung-von-wissen-nur-eines-bedeutete/cover.png",
+      "src": "/blog/es-war-einmal-eine-zeit-in-der-die-monetarisierung-von-wissen-nur-eines-bedeutete/cover.webp",
       "width": 1280,
       "height": 720
     },
     "thumbnail": {
-      "src": "/blog/es-war-einmal-eine-zeit-in-der-die-monetarisierung-von-wissen-nur-eines-bedeutete/thumbnail.png",
+      "src": "/blog/es-war-einmal-eine-zeit-in-der-die-monetarisierung-von-wissen-nur-eines-bedeutete/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1348,12 +1348,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/abonnementbasierte-gesundheitsversorgung-vs-traditionelle-modelle-welche-ist-die-richtige-fur-ihre-praxis/cover.png",
+      "src": "/blog/abonnementbasierte-gesundheitsversorgung-vs-traditionelle-modelle-welche-ist-die-richtige-fur-ihre-praxis/cover.webp",
       "width": 1280,
       "height": 720
     },
     "thumbnail": {
-      "src": "/blog/abonnementbasierte-gesundheitsversorgung-vs-traditionelle-modelle-welche-ist-die-richtige-fur-ihre-praxis/thumbnail.png",
+      "src": "/blog/abonnementbasierte-gesundheitsversorgung-vs-traditionelle-modelle-welche-ist-die-richtige-fur-ihre-praxis/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1371,12 +1371,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/der-boom-der-wellness-economy-was-er-fur-gesundheitsdienstleister-bedeutet/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/der-boom-der-wellness-economy-was-er-fur-gesundheitsdienstleister-bedeutet/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/der-boom-der-wellness-economy-was-er-fur-gesundheitsdienstleister-bedeutet/thumbnail.png",
+      "src": "/blog/der-boom-der-wellness-economy-was-er-fur-gesundheitsdienstleister-bedeutet/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1394,12 +1394,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": null,
     "image": {
-      "src": "/blog/e-learner-langfristig-binden-durch-flexible-abrechnung-und-familientarife---ist-eine-starre-zahlungslogik-der-grund-fur-ihren-churn/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/e-learner-langfristig-binden-durch-flexible-abrechnung-und-familientarife---ist-eine-starre-zahlungslogik-der-grund-fur-ihren-churn/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/e-learner-langfristig-binden-durch-flexible-abrechnung-und-familientarife---ist-eine-starre-zahlungslogik-der-grund-fur-ihren-churn/thumbnail.png",
+      "src": "/blog/e-learner-langfristig-binden-durch-flexible-abrechnung-und-familientarife---ist-eine-starre-zahlungslogik-der-grund-fur-ihren-churn/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1417,12 +1417,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/der-aufstieg-von-microlearning-warum-kurze-die-neue-intelligenz-ist/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/der-aufstieg-von-microlearning-warum-kurze-die-neue-intelligenz-ist/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/der-aufstieg-von-microlearning-warum-kurze-die-neue-intelligenz-ist/thumbnail.png",
+      "src": "/blog/der-aufstieg-von-microlearning-warum-kurze-die-neue-intelligenz-ist/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1440,12 +1440,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/die-top-wellness-trends-2025-biohacking-emotional-fitness-ganzheitliche-pflege---ein-tiefer-einblick/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/die-top-wellness-trends-2025-biohacking-emotional-fitness-ganzheitliche-pflege---ein-tiefer-einblick/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/die-top-wellness-trends-2025-biohacking-emotional-fitness-ganzheitliche-pflege---ein-tiefer-einblick/thumbnail.png",
+      "src": "/blog/die-top-wellness-trends-2025-biohacking-emotional-fitness-ganzheitliche-pflege---ein-tiefer-einblick/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1463,12 +1463,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/zahlungen-zukunftssicher-machen-5-best-practices-fur-skalierbares-wachstum/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/zahlungen-zukunftssicher-machen-5-best-practices-fur-skalierbares-wachstum/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/zahlungen-zukunftssicher-machen-5-best-practices-fur-skalierbares-wachstum/thumbnail.png",
+      "src": "/blog/zahlungen-zukunftssicher-machen-5-best-practices-fur-skalierbares-wachstum/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1486,12 +1486,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/integration-alternativer-zahlungsmethoden-fur-nahtlose-gesundheitsabonnements/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/integration-alternativer-zahlungsmethoden-fur-nahtlose-gesundheitsabonnements/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/integration-alternativer-zahlungsmethoden-fur-nahtlose-gesundheitsabonnements/thumbnail.png",
+      "src": "/blog/integration-alternativer-zahlungsmethoden-fur-nahtlose-gesundheitsabonnements/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1509,12 +1509,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/wie-sie-die-retention-und-user-experience-verbessern/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/wie-sie-die-retention-und-user-experience-verbessern/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/wie-sie-die-retention-und-user-experience-verbessern/thumbnail.png",
+      "src": "/blog/wie-sie-die-retention-und-user-experience-verbessern/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1532,12 +1532,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": "Product",
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/warum-edtech-die-geheimwaffe-fur-betriebliches-gesundheitsmanagement-sein-konnte/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/warum-edtech-die-geheimwaffe-fur-betriebliches-gesundheitsmanagement-sein-konnte/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/warum-edtech-die-geheimwaffe-fur-betriebliches-gesundheitsmanagement-sein-konnte/thumbnail.png",
+      "src": "/blog/warum-edtech-die-geheimwaffe-fur-betriebliches-gesundheitsmanagement-sein-konnte/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1555,12 +1555,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/abonnement-basierte-gesundheitsversorgung-warum-patienten-mitgliedschaftsmodelle-der-versicherung-vorziehen/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/abonnement-basierte-gesundheitsversorgung-warum-patienten-mitgliedschaftsmodelle-der-versicherung-vorziehen/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/abonnement-basierte-gesundheitsversorgung-warum-patienten-mitgliedschaftsmodelle-der-versicherung-vorziehen/thumbnail.png",
+      "src": "/blog/abonnement-basierte-gesundheitsversorgung-warum-patienten-mitgliedschaftsmodelle-der-versicherung-vorziehen/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1578,12 +1578,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/zugang-ist-das-neue-eigentum---wie-myfundbox-die-nachste-umsatz-revolution-anfuhrt/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/zugang-ist-das-neue-eigentum---wie-myfundbox-die-nachste-umsatz-revolution-anfuhrt/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/zugang-ist-das-neue-eigentum---wie-myfundbox-die-nachste-umsatz-revolution-anfuhrt/thumbnail.png",
+      "src": "/blog/zugang-ist-das-neue-eigentum---wie-myfundbox-die-nachste-umsatz-revolution-anfuhrt/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1601,12 +1601,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": null,
     "image": {
-      "src": "/blog/vereinfachen-sie-das-preismodell-ihres-health-saas-mit-flexiblen-abos---schadet-unklarheit-ihren-conversions/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/vereinfachen-sie-das-preismodell-ihres-health-saas-mit-flexiblen-abos---schadet-unklarheit-ihren-conversions/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/vereinfachen-sie-das-preismodell-ihres-health-saas-mit-flexiblen-abos---schadet-unklarheit-ihren-conversions/thumbnail.png",
+      "src": "/blog/vereinfachen-sie-das-preismodell-ihres-health-saas-mit-flexiblen-abos---schadet-unklarheit-ihren-conversions/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1624,12 +1624,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/das-geheimnis-der-studentenbindung-es-konnte-an-ihrem-abrechnungsprozess-liegen-/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/das-geheimnis-der-studentenbindung-es-konnte-an-ihrem-abrechnungsprozess-liegen-/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/das-geheimnis-der-studentenbindung-es-konnte-an-ihrem-abrechnungsprozess-liegen-/thumbnail.png",
+      "src": "/blog/das-geheimnis-der-studentenbindung-es-konnte-an-ihrem-abrechnungsprozess-liegen-/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1647,12 +1647,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/warum-die-integrierte-abrechnung-ihre-lms-entscheidung-leiten-sollte---kann-ihre-plattform-ohne-sie-skalieren/cover.png",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/warum-die-integrierte-abrechnung-ihre-lms-entscheidung-leiten-sollte---kann-ihre-plattform-ohne-sie-skalieren/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/warum-die-integrierte-abrechnung-ihre-lms-entscheidung-leiten-sollte---kann-ihre-plattform-ohne-sie-skalieren/thumbnail.png",
+      "src": "/blog/warum-die-integrierte-abrechnung-ihre-lms-entscheidung-leiten-sollte---kann-ihre-plattform-ohne-sie-skalieren/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -1670,12 +1670,12 @@ export const BLOG_POSTS: BlogPost[] = [
     "category": null,
     "author": "asra-anjum",
     "image": {
-      "src": "/blog/die-zukunft-des-lernens-ist-abonnementbasiert---ist-ihre-plattform-bereit/cover.jpg",
-      "width": 1640,
-      "height": 924
+      "src": "/blog/die-zukunft-des-lernens-ist-abonnementbasiert---ist-ihre-plattform-bereit/cover.webp",
+      "width": 1600,
+      "height": 901
     },
     "thumbnail": {
-      "src": "/blog/die-zukunft-des-lernens-ist-abonnementbasiert---ist-ihre-plattform-bereit/thumbnail.png",
+      "src": "/blog/die-zukunft-des-lernens-ist-abonnementbasiert---ist-ihre-plattform-bereit/thumbnail.webp",
       "width": 580,
       "height": 400
     },
@@ -4382,7 +4382,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "height": 400
     },
     "imageAlt": "multi currency",
-    "wordCount": 1237,
+    "wordCount": 1223,
     "readingMinutes": 6
   },
   {

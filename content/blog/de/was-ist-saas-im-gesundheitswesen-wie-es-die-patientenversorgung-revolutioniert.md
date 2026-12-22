@@ -7,8 +7,8 @@ date: "2026-04-15"
 updated: "2026-04-15"
 category: null
 author: "asra-anjum"
-image: "/blog/was-ist-saas-im-gesundheitswesen-wie-es-die-patientenversorgung-revolutioniert/cover.png"
-thumbnail: "/blog/was-ist-saas-im-gesundheitswesen-wie-es-die-patientenversorgung-revolutioniert/thumbnail.png"
+image: "/blog/was-ist-saas-im-gesundheitswesen-wie-es-die-patientenversorgung-revolutioniert/cover.webp"
+thumbnail: "/blog/was-ist-saas-im-gesundheitswesen-wie-es-die-patientenversorgung-revolutioniert/thumbnail.webp"
 imageAlt: "The Wellness Economy Boom"
 ---
 Ein Gesundheitsunternehmen heute zu führen, ist kein leichtes Unterfangen. Zwischen Kostenkontrolle, dem Schutz sensibler Patientendaten und dem Drang zur Innovation fühlt es sich oft so an, als müsste man zu viele Bälle gleichzeitig in der Luft halten.

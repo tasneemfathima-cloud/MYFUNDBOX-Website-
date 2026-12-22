@@ -981,6 +981,8 @@ html:not(.reveal-ready) .chart-bar { transform: none; }
 .blog-prose h4 + * { margin-top: 0.75em; }
 .blog-prose strong { color: var(--color-ink); font-weight: 600; }
 .blog-prose a {
+  /* Long bare URLs (e.g. source lists) must wrap, or the page scrolls sideways on phones. */
+  overflow-wrap: anywhere;
   color: var(--color-accent);
   text-decoration: underline;
   text-decoration-thickness: 1px;

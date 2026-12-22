@@ -99,4 +99,4 @@ In the fast-paced digital content world, efficiency and customer experience are 
 
 Want to explore platforms that offer all this and more? [**MYFUNDBOX**](https://www.myfundbox.com/subscription-billing) is built to support digital media businesses with easy-to-use, automated subscription billing, integrated payment gateways, and a frictionless subscriber experience.
 
-**Start your journey with** [**MYFUNDBOX**](https://calendly.com/myfundbox/15min?month=2024-06) **today**—and unlock scalable, predictable revenue with every subscriber you gain.
+**Start your journey with** [**MYFUNDBOX**](/book-a-demo) **today**—and unlock scalable, predictable revenue with every subscriber you gain.

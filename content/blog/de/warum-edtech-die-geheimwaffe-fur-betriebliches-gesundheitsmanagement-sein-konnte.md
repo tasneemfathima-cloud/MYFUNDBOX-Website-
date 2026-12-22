@@ -7,8 +7,8 @@ date: "2019-07-04"
 updated: "2022-04-18"
 category: "Product"
 author: "asra-anjum"
-image: "/blog/warum-edtech-die-geheimwaffe-fur-betriebliches-gesundheitsmanagement-sein-konnte/cover.png"
-thumbnail: "/blog/warum-edtech-die-geheimwaffe-fur-betriebliches-gesundheitsmanagement-sein-konnte/thumbnail.png"
+image: "/blog/warum-edtech-die-geheimwaffe-fur-betriebliches-gesundheitsmanagement-sein-konnte/cover.webp"
+thumbnail: "/blog/warum-edtech-die-geheimwaffe-fur-betriebliches-gesundheitsmanagement-sein-konnte/thumbnail.webp"
 imageAlt: "Warum EdTech die Geheimwaffe für betriebliches Gesundheitsmanagement sein könnte"
 ---
 Wenn Ihre Antwort auf das Thema „Workplace Wellness“ kostenlose Fitnessstudio-Mitgliedschaften oder ein wöchentlicher Yoga-Kurs ist, dann ist es an der Zeit, dieses Bild zu aktualisieren. Wellness im Jahr 2026 geht weit über die körperliche Gesundheit hinaus – es geht um mentale Klarheit, emotionale Resilienz und kontinuierliches Wachstum. Und hier ist die Überraschung: **EdTech übernimmt dabei die Führung.**

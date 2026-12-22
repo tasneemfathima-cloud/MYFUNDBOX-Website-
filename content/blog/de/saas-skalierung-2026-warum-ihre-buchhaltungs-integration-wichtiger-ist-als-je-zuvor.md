@@ -7,8 +7,8 @@ date: "2026-04-27"
 updated: "2026-04-27"
 category: "Product"
 author: "asra-anjum"
-image: "/blog/saas-skalierung-2026-warum-ihre-buchhaltungs-integration-wichtiger-ist-als-je-zuvor/cover.png"
-thumbnail: "/blog/saas-skalierung-2026-warum-ihre-buchhaltungs-integration-wichtiger-ist-als-je-zuvor/thumbnail.png"
+image: "/blog/saas-skalierung-2026-warum-ihre-buchhaltungs-integration-wichtiger-ist-als-je-zuvor/cover.webp"
+thumbnail: "/blog/saas-skalierung-2026-warum-ihre-buchhaltungs-integration-wichtiger-ist-als-je-zuvor/thumbnail.webp"
 imageAlt: "Why Your Accounting Integration Matters More Than Ever"
 ---
 **An die SaaS-CEOs, die die Giganten von 2026 steuern:**

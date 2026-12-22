@@ -7,8 +7,8 @@ date: "2026-06-01"
 updated: "2026-06-17"
 category: null
 author: "asra-anjum"
-image: "/blog/wie-myfundbox-komplexe-und-finanzamtskonforme-abrechnungen-in-deutschland-vereinfacht/cover.png"
-thumbnail: "/blog/wie-myfundbox-komplexe-und-finanzamtskonforme-abrechnungen-in-deutschland-vereinfacht/thumbnail.png"
+image: "/blog/wie-myfundbox-komplexe-und-finanzamtskonforme-abrechnungen-in-deutschland-vereinfacht/cover.webp"
+thumbnail: "/blog/wie-myfundbox-komplexe-und-finanzamtskonforme-abrechnungen-in-deutschland-vereinfacht/thumbnail.webp"
 imageAlt: "Wie MYFUNDBOX komplexe und finanzamtskonforme Abrechnungen in Deutschland vereinfacht"
 ---
 Für B2B-SaaS-Unternehmen und abonnementbasierte Startups, die innerhalb Europas skalieren oder dorthin expandieren wollen, ist Deutschland einer der lukrativsten – aber auch regulatorisch anspruchsvollsten Märkte.
@@ -23,7 +23,7 @@ Ein Blick auf die Gründe, warum die Einhaltung deutscher Finanzvorschriften fü
 
 Um zu verstehen, warum traditionelle Abrechnungssysteme in Deutschland scheitern, lohnt sich ein Blick auf die drei regulatorischen Säulen, die jedes SaaS-Unternehmen erfüllen muss:
 
-![Die regulatorische Dreifachbelastung: GoBD, VAT OSS und deutsche Rechnungsstandards](/blog/wie-myfundbox-komplexe-und-finanzamtskonforme-abrechnungen-in-deutschland-vereinfacht/chatgpt-image-jun-17-2026-10-14-09-am.png)
+![Die regulatorische Dreifachbelastung: GoBD, VAT OSS und deutsche Rechnungsstandards](/blog/wie-myfundbox-komplexe-und-finanzamtskonforme-abrechnungen-in-deutschland-vereinfacht/chatgpt-image-jun-17-2026-10-14-09-am.webp)
 *Die regulatorische Dreifachbelastung: GoBD, VAT OSS und deutsche Rechnungsstandards*
 
 1\. GoBD-Konformität (Unveränderbarkeit & Nachvollziehbarkeit)
@@ -58,7 +58,7 @@ Abrechnung und Kernbuchhaltung werden häufig als getrennte Systeme behandelt, d
 
 Um diese Schnittstelle in der DACH-Region optimal zu schließen, bietet MYFUNDBOX eine native Integration mit führenden GoBD-konformen Buchhaltungstools wie sevDesk (dem bereits über 80.000 Unternehmen in der Region vertrauen).
 
-![Nahtlose Synchronisation: Das Ökosystem aus MYFUNDBOX + sevDesk](/blog/wie-myfundbox-komplexe-und-finanzamtskonforme-abrechnungen-in-deutschland-vereinfacht/chatgpt-image-jun-17-2026-10-14-01-am.png)
+![Nahtlose Synchronisation: Das Ökosystem aus MYFUNDBOX + sevDesk](/blog/wie-myfundbox-komplexe-und-finanzamtskonforme-abrechnungen-in-deutschland-vereinfacht/chatgpt-image-jun-17-2026-10-14-01-am.webp)
 *Nahtlose Synchronisation: Das Ökosystem aus MYFUNDBOX + sevDesk*
 
 Sobald eine Transaktion über MYFUNDBOX erfolgt, registriert sevDesk simultan den passenden, unveränderbaren Hauptbucheintrag und erstellt eine rechtskonforme Rechnung. Ohne manuelle Dateneingabe, ohne Rundungsfehler und ohne das Risiko von Doppelerfassungen.

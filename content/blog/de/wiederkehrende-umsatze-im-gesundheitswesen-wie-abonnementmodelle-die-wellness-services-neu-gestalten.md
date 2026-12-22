@@ -7,8 +7,8 @@ date: "2024-01-22"
 updated: "2024-01-22"
 category: "Product"
 author: "asra-anjum"
-image: "/blog/wiederkehrende-umsatze-im-gesundheitswesen-wie-abonnementmodelle-die-wellness-services-neu-gestalten/cover.png"
-thumbnail: "/blog/wiederkehrende-umsatze-im-gesundheitswesen-wie-abonnementmodelle-die-wellness-services-neu-gestalten/thumbnail.png"
+image: "/blog/wiederkehrende-umsatze-im-gesundheitswesen-wie-abonnementmodelle-die-wellness-services-neu-gestalten/cover.webp"
+thumbnail: "/blog/wiederkehrende-umsatze-im-gesundheitswesen-wie-abonnementmodelle-die-wellness-services-neu-gestalten/thumbnail.webp"
 imageAlt: "Wiederkehrende Umsätze im Gesundheitswesen: Wie Abonnementmodelle die Wellness-Services neu gestalten"
 ---
 Jagen Sie in Ihrer Klinik ständig Patienten für Nachsorgetermine hinterher oder kämpfen Sie mit unvorhersehbaren Einnahmen? Fällt es Ihnen schwer, eine konsistente Versorgung kosteneffizient zu gewährleisten? Damit sind Sie nicht allein.
@@ -79,4 +79,4 @@ Um erfolgreich zu sein, müssen Anbieter jedoch sicherstellen, dass ihre **Abrec
 
 **Die Zukunft des Gesundheitswesens ist nicht transaktional. Lassen Sie uns gemeinsam Ihren Motor für wiederkehrende Umsätze aufbauen.**
 
-[**\[Kostenlose Demo buchen\]**](http://www.myfundbox.de/) oder **\[Testphase starten\]** für Ihre abonnementbasierte Abrechnung.
+[**\[Kostenlose Demo buchen\]**](/de) oder **\[Testphase starten\]** für Ihre abonnementbasierte Abrechnung.

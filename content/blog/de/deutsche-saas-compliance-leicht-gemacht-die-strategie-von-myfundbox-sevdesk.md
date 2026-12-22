@@ -7,8 +7,8 @@ date: "2026-05-05"
 updated: "2026-05-05"
 category: "Announcements"
 author: "asra-anjum"
-image: "/blog/deutsche-saas-compliance-leicht-gemacht-die-strategie-von-myfundbox-sevdesk/cover.png"
-thumbnail: "/blog/deutsche-saas-compliance-leicht-gemacht-die-strategie-von-myfundbox-sevdesk/thumbnail.png"
+image: "/blog/deutsche-saas-compliance-leicht-gemacht-die-strategie-von-myfundbox-sevdesk/cover.webp"
+thumbnail: "/blog/deutsche-saas-compliance-leicht-gemacht-die-strategie-von-myfundbox-sevdesk/thumbnail.webp"
 imageAlt: "MYFUNDBOX + sevDesk Strategie"
 ---
 Was passiert, wenn Ihr Abrechnungssystem Umsätze schneller erfasst, als Ihre Buchhaltung diese validieren kann?
@@ -55,7 +55,7 @@ Durch die Echtzeit-Synchronisation von Billing und Accounting bewegen Sie sich w
 
 ## Strategischer Wandel im Finanzwesen
 
-![Strategischer Wandel im Finanzwesen](/blog/deutsche-saas-compliance-leicht-gemacht-die-strategie-von-myfundbox-sevdesk/a-strategic-shift-in-financial-operations-infographics-1.png)
+![Strategischer Wandel im Finanzwesen](/blog/deutsche-saas-compliance-leicht-gemacht-die-strategie-von-myfundbox-sevdesk/a-strategic-shift-in-financial-operations-infographics-1.webp)
 *Strategischer Wandel im Finanzwesen*
 
 ## Das Ergebnis: Compliance ohne Komplexität
@@ -66,4 +66,4 @@ Indem MYFUNDBOX die Abonnement-Logik orchestriert und sevDesk die lokalen Buchha
 
 **Hören Sie auf, gestrige Daten abzugleichen. Beginnen Sie, mit finanzieller Wahrheit in Echtzeit zu arbeiten.**
 
-Erfahren Sie, wie [MYFUNDBOX](https://www.myfundbox.de) und [sevDesk](https://sevdesk.de/) Ihre Abrechnung und Buchhaltung in ein einziges, prüfungssicheres System verwandeln – entwickelt für Skalierbarkeit, Genauigkeit und absolutes regulatorisches Vertrauen.
+Erfahren Sie, wie [MYFUNDBOX](/de) und [sevDesk](https://sevdesk.de/) Ihre Abrechnung und Buchhaltung in ein einziges, prüfungssicheres System verwandeln – entwickelt für Skalierbarkeit, Genauigkeit und absolutes regulatorisches Vertrauen.

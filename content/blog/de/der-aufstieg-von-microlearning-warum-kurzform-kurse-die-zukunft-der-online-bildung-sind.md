@@ -7,8 +7,8 @@ date: "2026-04-25"
 updated: "2026-04-25"
 category: "Product"
 author: "asra-anjum"
-image: "/blog/der-aufstieg-von-microlearning-warum-kurzform-kurse-die-zukunft-der-online-bildung-sind/cover.png"
-thumbnail: "/blog/der-aufstieg-von-microlearning-warum-kurzform-kurse-die-zukunft-der-online-bildung-sind/thumbnail.png"
+image: "/blog/der-aufstieg-von-microlearning-warum-kurzform-kurse-die-zukunft-der-online-bildung-sind/cover.webp"
+thumbnail: "/blog/der-aufstieg-von-microlearning-warum-kurzform-kurse-die-zukunft-der-online-bildung-sind/thumbnail.webp"
 imageAlt: "er Aufstieg von Microlearning: Warum Kurzform-Kurse die Zukunft der Online-Bildung sind"
 ---
 Stellen Sie sich Folgendes vor: Sie haben 10 Minuten Zeit vor Ihrem nächsten Meeting. Scrollen Sie durch soziale Medien – oder lernen Sie die Grundlagen des UX-Designs? Immer mehr Menschen entscheiden sich für die zweite Option, dank **Microlearning**.

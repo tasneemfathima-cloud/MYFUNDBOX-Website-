@@ -7,8 +7,8 @@ date: "2026-03-04"
 updated: "2026-03-04"
 category: "Product"
 author: "asra-anjum"
-image: "/blog/mrr-churn-und-mehr-die-wichtigsten-kennzahlen-im-saas-billing/cover.png"
-thumbnail: "/blog/mrr-churn-und-mehr-die-wichtigsten-kennzahlen-im-saas-billing/thumbnail.png"
+image: "/blog/mrr-churn-und-mehr-die-wichtigsten-kennzahlen-im-saas-billing/cover.webp"
+thumbnail: "/blog/mrr-churn-und-mehr-die-wichtigsten-kennzahlen-im-saas-billing/thumbnail.webp"
 imageAlt: "MRR, Churn und mehr: Die wichtigsten Kennzahlen im SaaS-Billing"
 ---
 Fühlen Sie sich manchmal, als würden Sie hart arbeiten, aber nicht wirklich vorankommen?  

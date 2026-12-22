@@ -87,4 +87,4 @@ Ready to Optimize Your Renewal Process?
 
 Automated renewal notifications are more than just reminders—they’re about building engagement, improving subscription management, and boosting retention. By adding personalization, incentives, and transparent communication to your renewal strategy, you can create a seamless experience that benefits both your learners and your platform.
 
-Want to see how MYFUNDBOX can help you streamline your renewal process and enhance your subscription management? [Book a demo today](https://calendly.com/myfundbox/15min) and discover how we can help you retain more learners and grow your e-learning platform!
+Want to see how MYFUNDBOX can help you streamline your renewal process and enhance your subscription management? [Book a demo today](/book-a-demo) and discover how we can help you retain more learners and grow your e-learning platform!

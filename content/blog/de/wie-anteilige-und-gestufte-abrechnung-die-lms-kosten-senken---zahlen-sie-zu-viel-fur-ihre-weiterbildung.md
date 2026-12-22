@@ -7,8 +7,8 @@ date: "2024-02-06"
 updated: "2024-02-07"
 category: "Product"
 author: "asra-anjum"
-image: "/blog/wie-anteilige-und-gestufte-abrechnung-die-lms-kosten-senken---zahlen-sie-zu-viel-fur-ihre-weiterbildung/cover.png"
-thumbnail: "/blog/wie-anteilige-und-gestufte-abrechnung-die-lms-kosten-senken---zahlen-sie-zu-viel-fur-ihre-weiterbildung/thumbnail.png"
+image: "/blog/wie-anteilige-und-gestufte-abrechnung-die-lms-kosten-senken---zahlen-sie-zu-viel-fur-ihre-weiterbildung/cover.webp"
+thumbnail: "/blog/wie-anteilige-und-gestufte-abrechnung-die-lms-kosten-senken---zahlen-sie-zu-viel-fur-ihre-weiterbildung/thumbnail.webp"
 imageAlt: "Zahlen Sie zu viel für Ihre Weiterbildung?"
 ---
 Die wahren Kosten von Learning Management Systemen (LMS)

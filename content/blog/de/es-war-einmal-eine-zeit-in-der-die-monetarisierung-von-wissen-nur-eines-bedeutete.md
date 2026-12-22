@@ -7,8 +7,8 @@ date: "2022-04-18"
 updated: "2022-04-18"
 category: null
 author: "asra-anjum"
-image: "/blog/es-war-einmal-eine-zeit-in-der-die-monetarisierung-von-wissen-nur-eines-bedeutete/cover.png"
-thumbnail: "/blog/es-war-einmal-eine-zeit-in-der-die-monetarisierung-von-wissen-nur-eines-bedeutete/thumbnail.png"
+image: "/blog/es-war-einmal-eine-zeit-in-der-die-monetarisierung-von-wissen-nur-eines-bedeutete/cover.webp"
+thumbnail: "/blog/es-war-einmal-eine-zeit-in-der-die-monetarisierung-von-wissen-nur-eines-bedeutete/thumbnail.webp"
 imageAlt: "image"
 ---
 Es war einmal eine Zeit, in der die Monetarisierung von Wissen nur eines bedeutete:

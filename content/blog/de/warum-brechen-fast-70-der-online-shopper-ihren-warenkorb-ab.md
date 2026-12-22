@@ -7,8 +7,8 @@ date: "2023-10-05"
 updated: "2023-11-13"
 category: "Product"
 author: "asra-anjum"
-image: "/blog/warum-brechen-fast-70-der-online-shopper-ihren-warenkorb-ab/cover.png"
-thumbnail: "/blog/warum-brechen-fast-70-der-online-shopper-ihren-warenkorb-ab/thumbnail.png"
+image: "/blog/warum-brechen-fast-70-der-online-shopper-ihren-warenkorb-ab/cover.webp"
+thumbnail: "/blog/warum-brechen-fast-70-der-online-shopper-ihren-warenkorb-ab/thumbnail.webp"
 imageAlt: "Warum brechen fast 70 % der Online-Shopper ihren Warenkorb ab?"
 ---
 Sie haben alles richtig gemacht – Ihr Kunde ist bereit zu kaufen. Doch im letzten Moment bricht er ab. Warum?  
@@ -21,7 +21,7 @@ Hier sind 10 bewährte Schritte.
 
 **10 Schritte für einen optimalen Checkout-Prozess**
 
-![10 Schritte für einen optimalen Checkout-Prozess](/blog/warum-brechen-fast-70-der-online-shopper-ihren-warenkorb-ab/internationalization-for-global-customer-1.png)
+![10 Schritte für einen optimalen Checkout-Prozess](/blog/warum-brechen-fast-70-der-online-shopper-ihren-warenkorb-ab/internationalization-for-global-customer-1.webp)
 *10 Schritte für einen optimalen Checkout-Prozess*
 
 **1\. Zahlungsoptionen optimieren**
@@ -133,4 +133,4 @@ Ein nahtloser Checkout ist mehr als nur ein Bezahlvorgang – er ist ein zentral
 Mit optimierten Zahlungsmethoden, perfekter mobiler Nutzung, hoher Sicherheit und intelligenter Personalisierung verwandeln Sie Ihren Checkout von einem möglichen Abbruchpunkt in einen echten Conversion-Treiber.
 
 Lassen Sie nicht zu, dass ein komplizierter Checkout Sie Umsatz kostet.  
-Optimieren Sie Ihren Zahlungsprozess noch heute mit [**MYFUNDBOX**](http://www.myfundbox.de/) und bieten Sie Ihren Kunden ein nahtloses, sicheres und stressfreies Zahlungserlebnis.
+Optimieren Sie Ihren Zahlungsprozess noch heute mit [**MYFUNDBOX**](/de) und bieten Sie Ihren Kunden ein nahtloses, sicheres und stressfreies Zahlungserlebnis.

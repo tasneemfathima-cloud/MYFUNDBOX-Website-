@@ -7,8 +7,8 @@ date: "2019-07-03"
 updated: "2022-04-18"
 category: null
 author: "asra-anjum"
-image: "/blog/abonnement-basierte-gesundheitsversorgung-warum-patienten-mitgliedschaftsmodelle-der-versicherung-vorziehen/cover.png"
-thumbnail: "/blog/abonnement-basierte-gesundheitsversorgung-warum-patienten-mitgliedschaftsmodelle-der-versicherung-vorziehen/thumbnail.png"
+image: "/blog/abonnement-basierte-gesundheitsversorgung-warum-patienten-mitgliedschaftsmodelle-der-versicherung-vorziehen/cover.webp"
+thumbnail: "/blog/abonnement-basierte-gesundheitsversorgung-warum-patienten-mitgliedschaftsmodelle-der-versicherung-vorziehen/thumbnail.webp"
 imageAlt: "Subscription-Based Healthcare"
 ---
 Wenn Sie im Gesundheitswesen tätig sind, eine Klinik leiten oder als Wellness-Praktiker arbeiten, haben Sie wahrscheinlich schon selbst erlebt, wie traditionelle Versicherungsmodelle der echten Patientenversorgung im Weg stehen können. Zwischen steigendem Verwaltungsaufwand, verspäteten Erstattungen und frustrierten Patienten fühlt sich das System oft für alle Beteiligten „kaputt“ an.
@@ -68,6 +68,6 @@ Mit Tools zur Verwaltung wiederkehrender Abrechnungen, automatisierten Rechnunge
 
 **Bereit, die Kontrolle über Ihre Gesundheitsreise zu übernehmen oder anderen dies zu ermöglichen?**
 
-Lassen Sie [MYFUNDBOX](http://www.myfundbox.de/) Ihren Weg zu einer einfacheren, intelligenteren und menschlicheren Versorgung unterstützen.
+Lassen Sie [MYFUNDBOX](/de) Ihren Weg zu einer einfacheren, intelligenteren und menschlicheren Versorgung unterstützen.
 
 **Besuchen Sie myfundbox.com, um mehr zu erfahren und noch heute zu starten.**

@@ -7,8 +7,8 @@ date: "2019-07-26"
 updated: "2022-04-18"
 category: "Product"
 author: "asra-anjum"
-image: "/blog/wie-sie-die-retention-und-user-experience-verbessern/cover.png"
-thumbnail: "/blog/wie-sie-die-retention-und-user-experience-verbessern/thumbnail.png"
+image: "/blog/wie-sie-die-retention-und-user-experience-verbessern/cover.webp"
+thumbnail: "/blog/wie-sie-die-retention-und-user-experience-verbessern/thumbnail.webp"
 imageAlt: "Reibungsloses SaaS-Onboarding: Wie Sie die Retention und User Experience verbessern"
 ---
 Sieben von zehn SaaS-Nutzern verlassen Ihr Produkt innerhalb der ersten 90 Tage. Lassen Sie das kurz auf sich wirken. Das gesamte Marketingbudget, all die Sales-Calls – puff – alles weg, nur weil sich Ihr Onboarding-Erlebnis anfühlt wie der Aufbau eines IKEA-Regals ohne Anleitung.

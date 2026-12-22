@@ -93,4 +93,4 @@ Reducing churn and maximizing revenue in [digital publishing subscriptions](/pos
 
 Struggling to keep your digital publishing subscribers engaged? With [**MYFUNDBOX**](https://www.myfundbox.com/), you can streamline subscription management, optimize pricing strategies, and enhance retention with seamless payment processing. Build long-term subscriber relationships and maximize your revenue effortlessly.
 
-**Start your** [**free trial**](https://app.myfundbox.com/Signup.jsf?prodType=subscription&utm_campaign=Free-trial&utm_medium=-signup&utm_source=Website) **today with MYFUNDBOX!**
+**Start your** [**free trial**](https://www.myfundbox.com/sign-up) **today with MYFUNDBOX!**

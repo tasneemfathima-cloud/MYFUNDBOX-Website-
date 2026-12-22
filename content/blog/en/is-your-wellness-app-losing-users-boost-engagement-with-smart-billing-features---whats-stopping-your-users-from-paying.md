@@ -148,4 +148,4 @@ Your app is built to support healthier lives. Your billing experience should do 
 
 **Ready to fix your checkout leak?**
 
-[**\[Schedule a 15-minute Billing Audit with MYFUNDBOX today\]**](https://calendly.com/myfundbox/15min?month=2024-06) — Let’s look at your current setup and find exactly where your users are dropping off.
+[**\[Schedule a 15-minute Billing Audit with MYFUNDBOX today\]**](/book-a-demo) — Let’s look at your current setup and find exactly where your users are dropping off.

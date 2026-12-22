@@ -74,4 +74,4 @@ The future of e-learning is borderless, and your payment options should be too. 
 
 Want to see how easy it can be? Explore how [MYFUNDBOX](https://myfundbox.com/) can help your e-learning business thrive today!
 
-Book a [demo](https://calendly.com/myfundbox/15min?month=2024-06) now!
+Book a [demo](/book-a-demo) now!

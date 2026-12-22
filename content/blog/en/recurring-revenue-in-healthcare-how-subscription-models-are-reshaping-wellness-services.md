@@ -80,8 +80,7 @@ Many healthcare innovators are already seeing success with this model:
     ](https://alan.com/)A digital health platform offering subscription-based access to mental health care, GPs, wellness tools, and insurance—used by individuals and employers across Europe.
 -   [**Eucalyptus – Australia**  
     ](https://eucalyptus.vc/)Manages multiple direct-to-consumer healthcare brands, offering subscriptions for dermatology, weight loss, fertility, and chronic conditions—all with remote care and home delivery.
--   [**Kry / Livi – Nordics, U.K., France**](https://www.kry.se/) **/** [**https://www.livi.co.uk**  
-    ](https://www.livi.co.uk/)Provides subscription-based telemedicine with GPs, therapists, and integrated care across multiple European countries.
+-   [**Kry / Livi – Nordics, U.K., France**](https://www.kry.se/) **/** [**Livi**](https://www.livi.co.uk/) Provides subscription-based telemedicine with GPs, therapists, and integrated care across multiple European countries.
 -   [**Qare – France**  
     ](https://www.qare.fr/)A leading French telehealth provider offering subscription-based access to multidisciplinary care, including GPs, mental health professionals, and pediatricians. Also supports corporate wellness programs.
 -   [**HealthTap – Global**  
@@ -105,6 +104,6 @@ Ready to simplify subscription care and boost predictable revenue?
 
 [**MYFUNDBOX**](https://www.myfundbox.com/) gives you the tools to automate billing, manage recurring payments, stay compliant, and scale across geographies—seamlessly.
 
-**See how it works in healthcare**: [\[**Book a free demo**](https://calendly.com/myfundbox/15min?month=2024-06)\] or **\[**[**start a free trial\]**](https://app.myfundbox.com/Signup.jsf?prodType=subscription&utm_campaign=Free-trial&utm_medium=-signup&utm_source=Website) to subscription-based billing.
+**See how it works in healthcare**: [\[**Book a free demo**](/book-a-demo)\] or **\[**[**start a free trial\]**](https://www.myfundbox.com/sign-up) to subscription-based billing.
 
 The future of healthcare isn’t transactional. Let’s build your recurring revenue engine—together.

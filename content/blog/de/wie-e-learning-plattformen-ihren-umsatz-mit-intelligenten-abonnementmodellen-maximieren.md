@@ -7,8 +7,8 @@ date: "2025-10-31"
 updated: "2026-04-16"
 category: null
 author: "asra-anjum"
-image: "/blog/wie-e-learning-plattformen-ihren-umsatz-mit-intelligenten-abonnementmodellen-maximieren/cover.png"
-thumbnail: "/blog/wie-e-learning-plattformen-ihren-umsatz-mit-intelligenten-abonnementmodellen-maximieren/thumbnail.png"
+image: "/blog/wie-e-learning-plattformen-ihren-umsatz-mit-intelligenten-abonnementmodellen-maximieren/cover.webp"
+thumbnail: "/blog/wie-e-learning-plattformen-ihren-umsatz-mit-intelligenten-abonnementmodellen-maximieren/thumbnail.webp"
 imageAlt: "Wie E-Learning-Plattformen ihren Umsatz mit intelligenten Abonnementmodellen maximieren"
 ---
 Der globale E-Learning-Markt boomt. Doch nachhaltiges Wachstum bedeutet mehr als nur die Gewinnung neuer Nutzer – es geht darum, den **Lifetime Value (LTV)** jedes Lernenden zu maximieren und gleichzeitig flexible, personalisierte und zugängliche Inhalte bereitzustellen.
@@ -75,7 +75,7 @@ Lernende von heute verlangen Wahlfreiheit, Flexibilität und messbaren Nutzen. D
 
 **Bereit, Ihre Abonnement-Strategie intelligenter zu gestalten?**
 
-[**MYFUNDBOX**](http://www.myfundbox.de/) hilft E-Learning-Plattformen dabei, planbare Umsätze durch **flexibles Abonnement-Management**, Abrechnungen in mehreren Währungen und nahtlose globale Zahlungsintegration zu erschließen.
+[**MYFUNDBOX**](/de) hilft E-Learning-Plattformen dabei, planbare Umsätze durch **flexibles Abonnement-Management**, Abrechnungen in mehreren Währungen und nahtlose globale Zahlungsintegration zu erschließen.
 
 Egal ob nutzungsbasierte Preise oder personalisierte Stufenmodelle – mit MYFUNDBOX skalieren Sie schneller, binden Lernende langfristig und vereinfachen Ihre operativen Abläufe.
 

@@ -103,7 +103,8 @@ export function CookieConsentBanner() {
   return (
     <aside
       aria-label="Cookie consent"
-      className="fixed bottom-3 right-3 left-3 md:left-auto md:max-w-sm z-40 rounded-xl border border-line bg-surface p-3 shadow-lg"
+      // bottom-24 keeps the banner above the AnyChat bubble (bottom-right), which otherwise covers "Accept".
+      className="fixed bottom-24 right-3 left-3 md:left-auto md:max-w-sm z-40 rounded-xl border border-line bg-surface p-3 shadow-lg"
     >
       <div className="flex flex-col gap-2">
         <p className="text-[11px] leading-snug text-muted">

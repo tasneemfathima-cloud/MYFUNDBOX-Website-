@@ -7,8 +7,8 @@ date: "2026-04-16"
 updated: "2026-04-16"
 category: "Product"
 author: "asra-anjum"
-image: "/blog/der-boom-der-wellness-okonomie-was-er-fur-gesundheitsdienstleister-bedeutet/cover.png"
-thumbnail: "/blog/der-boom-der-wellness-okonomie-was-er-fur-gesundheitsdienstleister-bedeutet/thumbnail.png"
+image: "/blog/der-boom-der-wellness-okonomie-was-er-fur-gesundheitsdienstleister-bedeutet/cover.webp"
+thumbnail: "/blog/der-boom-der-wellness-okonomie-was-er-fur-gesundheitsdienstleister-bedeutet/thumbnail.webp"
 imageAlt: "The Wellness Economy Boom: What It Means for Healthcare Providers"
 ---
 Die Wellness-Ökonomie definiert das Gesundheitswesen neu – Sind Sie bereit?

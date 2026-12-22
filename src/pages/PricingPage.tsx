@@ -291,7 +291,7 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
           <table className="w-full text-left text-sm border-collapse">
             <thead>
               <tr className="border-b border-line bg-soft">
-                <th className="py-3 px-4 font-semibold text-ink w-1/2">Funktion</th>
+                <th className="py-3 px-4 font-semibold text-ink w-1/2">{locale === 'de' ? 'Funktion' : 'Feature'}</th>
                 <th className="py-3 px-4 font-semibold text-ink text-center">Free</th>
                 <th className="py-3 px-4 font-semibold text-ink text-center bg-accent-soft/40">Professional</th>
                 <th className="py-3 px-4 font-semibold text-ink text-center">Advanced</th>

@@ -42,4 +42,4 @@ Additionally, consider implementing automated reminders for upcoming payments an
 
 Incorporating flexible payment options into your wellness subscription model isn’t just an operational change—it’s a strategic move that **can increase customer retention and revenue growth**. By understanding your audience’s preferences, offering diverse payment structures, and leveraging technology for seamless transactions, you create a more customer-centric and accessible wellness business.
 
-**Want to optimize your wellness subscription payments for higher retention and revenue? Let’s discuss how you can integrate seamless, flexible payment solutions. Contact us at** [**MYFUNDBOX**](https://www.myfundbox.com/) **or schedule a** [**free trial**](https://app.myfundbox.com/Signup.jsf?prodType=subscription&utm_campaign=Free-trial&utm_medium=-signup&utm_source=Website) **today!**
+**Want to optimize your wellness subscription payments for higher retention and revenue? Let’s discuss how you can integrate seamless, flexible payment solutions. Contact us at** [**MYFUNDBOX**](https://www.myfundbox.com/) **or schedule a** [**free trial**](https://www.myfundbox.com/sign-up) **today!**

@@ -7,8 +7,8 @@ date: "2026-04-30"
 updated: "2026-04-30"
 category: "Payments"
 author: "asra-anjum"
-image: "/blog/optimierung-von-preismodellen-zur-umsatzmaximierung-bei-healthcare-abos/cover.png"
-thumbnail: "/blog/optimierung-von-preismodellen-zur-umsatzmaximierung-bei-healthcare-abos/thumbnail.png"
+image: "/blog/optimierung-von-preismodellen-zur-umsatzmaximierung-bei-healthcare-abos/cover.webp"
+thumbnail: "/blog/optimierung-von-preismodellen-zur-umsatzmaximierung-bei-healthcare-abos/thumbnail.webp"
 imageAlt: "Optimierung von Preismodellen zur Umsatzmaximierung bei Healthcare-Abos"
 ---
 **Einleitung**

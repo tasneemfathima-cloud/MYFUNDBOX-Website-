@@ -7,8 +7,8 @@ date: "2025-12-24"
 updated: "2026-04-30"
 category: "Product"
 author: "asra-anjum"
-image: "/blog/warum-scheitern-7-von-10-publishern-bei-der-abonnentenbindung/cover.png"
-thumbnail: "/blog/warum-scheitern-7-von-10-publishern-bei-der-abonnentenbindung/thumbnail.png"
+image: "/blog/warum-scheitern-7-von-10-publishern-bei-der-abonnentenbindung/cover.webp"
+thumbnail: "/blog/warum-scheitern-7-von-10-publishern-bei-der-abonnentenbindung/thumbnail.webp"
 imageAlt: "Warum scheitern 7 von 10 Publishern bei der Abonnentenbindung?"
 ---
 Wenn Sie als Digital Publisher oder Content Creator endlich den Code geknackt haben, um neue Abonnenten zu gewinnen – herzlichen Glückwunsch! Das ist eine beachtliche Leistung.

@@ -7,8 +7,8 @@ date: "2018-07-09"
 updated: "2022-04-18"
 category: null
 author: "asra-anjum"
-image: "/blog/die-zukunft-des-lernens-ist-abonnementbasiert---ist-ihre-plattform-bereit/cover.jpg"
-thumbnail: "/blog/die-zukunft-des-lernens-ist-abonnementbasiert---ist-ihre-plattform-bereit/thumbnail.png"
+image: "/blog/die-zukunft-des-lernens-ist-abonnementbasiert---ist-ihre-plattform-bereit/cover.webp"
+thumbnail: "/blog/die-zukunft-des-lernens-ist-abonnementbasiert---ist-ihre-plattform-bereit/thumbnail.webp"
 imageAlt: "Die Zukunft des Lernens ist abonnementbasiert – Ist Ihre Plattform bereit?"
 ---
 Verlassen Lernende Ihre Plattform, weil sie sich veraltet, starr oder überteuert anfühlt?
@@ -87,4 +87,4 @@ Die Zukunft des Lernens ist abonnementbasiert, lernerzentriert und gemeinschafts
 
 Lassen Sie uns gemeinsam erkunden, wie Sie Ihr Lernerlebnis heute transformieren können.
 
-**Vereinfachen Sie Ihre Abonnements mit** [**MYFUNDBOX**](http://www.myfundbox.de/) – der All-in-One-Abrechnungslösung für moderne Lernplattformen.
+**Vereinfachen Sie Ihre Abonnements mit** [**MYFUNDBOX**](/de) – der All-in-One-Abrechnungslösung für moderne Lernplattformen.

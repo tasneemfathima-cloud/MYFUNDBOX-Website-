@@ -7,8 +7,8 @@ date: "2026-03-27"
 updated: "2026-03-27"
 category: null
 author: "asra-anjum"
-image: "/blog/verlieren-sie-patienten-aufgrund-von-zahlungsschwierigkeiten-so-konnen-sie-das-problem-beheben/cover.png"
-thumbnail: "/blog/verlieren-sie-patienten-aufgrund-von-zahlungsschwierigkeiten-so-konnen-sie-das-problem-beheben/thumbnail.png"
+image: "/blog/verlieren-sie-patienten-aufgrund-von-zahlungsschwierigkeiten-so-konnen-sie-das-problem-beheben/cover.webp"
+thumbnail: "/blog/verlieren-sie-patienten-aufgrund-von-zahlungsschwierigkeiten-so-konnen-sie-das-problem-beheben/thumbnail.webp"
 imageAlt: "Verlieren Sie Patienten aufgrund von Zahlungsschwierigkeiten? So können Sie das Problem beheben."
 ---
 Stellen Sie sich Folgendes vor: Eine Patientin oder ein Patient kommt in Ihre Praxis, erhält eine erstklassige medizinische Behandlung – verlässt Ihre Einrichtung jedoch frustriert wegen eines komplizierten und umständlichen Bezahlprozesses. In der heutigen schnelllebigen Welt kann bereits eine kleine Hürde beim Bezahlen wertvolle Patientenbeziehungen und Umsätze kosten.  
@@ -90,4 +90,4 @@ Stellen Sie sich ein System vor, in dem Patientinnen und Patienten mühelos Zahl
 
 Lassen Sie nicht zu, dass veraltete Zahlungssysteme Ihre Patientinnen und Patienten abschrecken. Setzen Sie auf eine Lösung, die speziell dafür entwickelt wurde, Gesundheitszahlungen zu vereinfachen und Ihre Praxis nachhaltig wachsen zu lassen.
 
-**Vereinbaren Sie noch heute eine Demo mit** [**MYFUNDBOX**](http://www.myfundbox.de/) **und erleben Sie, wie einfach moderne Patientenzahlungen sein können**
+**Vereinbaren Sie noch heute eine Demo mit** [**MYFUNDBOX**](/de) **und erleben Sie, wie einfach moderne Patientenzahlungen sein können**

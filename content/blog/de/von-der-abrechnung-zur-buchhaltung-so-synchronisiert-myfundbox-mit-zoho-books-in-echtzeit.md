@@ -7,8 +7,8 @@ date: "2026-04-27"
 updated: "2026-04-27"
 category: "Product"
 author: "asra-anjum"
-image: "/blog/von-der-abrechnung-zur-buchhaltung-so-synchronisiert-myfundbox-mit-zoho-books-in-echtzeit/cover.png"
-thumbnail: "/blog/von-der-abrechnung-zur-buchhaltung-so-synchronisiert-myfundbox-mit-zoho-books-in-echtzeit/thumbnail.png"
+image: "/blog/von-der-abrechnung-zur-buchhaltung-so-synchronisiert-myfundbox-mit-zoho-books-in-echtzeit/cover.webp"
+thumbnail: "/blog/von-der-abrechnung-zur-buchhaltung-so-synchronisiert-myfundbox-mit-zoho-books-in-echtzeit/thumbnail.webp"
 imageAlt: "From Billing to Books: How MYFUNDBOX Syncs with Zoho Books in Real Time"
 ---
 Jede Stunde, die Sie mit dem manuellen Abgleich von Kontoauszügen verbringen, ist eine Stunde, in der Sie Ihr Produkt nicht skalieren konnten.

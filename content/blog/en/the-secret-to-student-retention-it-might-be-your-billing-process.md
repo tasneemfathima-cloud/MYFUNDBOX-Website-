@@ -107,4 +107,4 @@ With [**MYFUNDBOX**](https://www.myfundbox.com/e-learning), you can:
 -   Integrate seamlessly with your student management system
 
 **Your finance department could be your strongest retention tool — if it’s powered by the right system.**  
-👉 [Book your free MYFUNDBOX demo today](https://calendly.com/myfundbox/15min?month=2024-06) and see how easy it is to improve student satisfaction while boosting retention.
+👉 [Book your free MYFUNDBOX demo today](/book-a-demo) and see how easy it is to improve student satisfaction while boosting retention.

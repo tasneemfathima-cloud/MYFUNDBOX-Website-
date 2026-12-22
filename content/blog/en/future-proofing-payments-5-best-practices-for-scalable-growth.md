@@ -124,4 +124,4 @@ Here’s why MYFUNDBOX is built for your next growth stage:
 
 Whether you’re running a SaaS business, a subscription wellness brand, or a digital media platform, MYFUNDBOX empowers you with the control, compliance, and flexibility you need to grow confidently — without payments slowing you down.
 
-Ready to stop letting payments hold you back? See how [MYFUNDBOX](https://calendly.com/myfundbox/15min?month=2024-06) can unlock your business’s next growth stage — start your free demo today.
+Ready to stop letting payments hold you back? See how [MYFUNDBOX](/book-a-demo) can unlock your business’s next growth stage — start your free demo today.

@@ -7,8 +7,8 @@ date: "2026-02-02"
 updated: "2026-04-20"
 category: "Product"
 author: "asra-anjum"
-image: "/blog/eine-uberlebensgeschichte-von-pulsecore----erzahlt-in-eigenen-worten/cover.png"
-thumbnail: "/blog/eine-uberlebensgeschichte-von-pulsecore----erzahlt-in-eigenen-worten/thumbnail.png"
+image: "/blog/eine-uberlebensgeschichte-von-pulsecore----erzahlt-in-eigenen-worten/cover.webp"
+thumbnail: "/blog/eine-uberlebensgeschichte-von-pulsecore----erzahlt-in-eigenen-worten/thumbnail.webp"
 imageAlt: "Wie ich einen SaaS-Meltdown überlebte – und mich für die Zukunft rüstete"
 ---
 Das Intro

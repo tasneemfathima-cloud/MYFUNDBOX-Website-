@@ -97,7 +97,7 @@ Now about the question, is offering free trials the right strategy for your SaaS
 
 **About us:**
 
-[MYFUNDBOX](https://myfundbox.com/) is a subscription billing platform that helps businesses handle recurring billing and revenue management operations integrated with payment processing decacorns like [Stripe](https://stripe.com/partners/directory/myfundbox), [GoCardless](https://myfundbox.com/partner/gocardless/), and [Mollie](https://myfundbox.com/myfundbox-mollie-partnership/).
+[MYFUNDBOX](https://myfundbox.com/) is a subscription billing platform that helps businesses handle recurring billing and revenue management operations integrated with payment processing decacorns like [Stripe](https://stripe.com/partners/directory/myfundbox), [GoCardless](/integrations/payment-gateways), and [Mollie](/integrations/payment-gateways).
 
 MYFUNDBOX provides a single platform to enable customer-preferred payments globally and also is in partnership with [Google Cloud](https://cloud.google.com/find-a-partner/partner/myfundbox?redirect=).
 
@@ -105,6 +105,6 @@ It was started to help companies focus on their growth while we make sure they g
 
 MYFUNDBOX is a full package required to stand up to the needs and demands of the customers. With our free trial option, you can access multiple features to explore and experience the product.
 
-Book a free trial [here!](https://subscription.myfundbox.com/Signup.jsf?prodType=subscription&utm_campaign=Free-trial&utm_medium=-signup&utm_source=Website)
+Book a free trial [here!](https://www.myfundbox.com/sign-up)
 
 Check out our customer's review [here.](https://www.capterra.com/p/194113/MYFUNDBOX/reviews/3155186/)

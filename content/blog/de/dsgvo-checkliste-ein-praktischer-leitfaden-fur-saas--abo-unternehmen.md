@@ -7,8 +7,8 @@ date: "2022-08-12"
 updated: "2022-08-12"
 category: null
 author: "asra-anjum"
-image: "/blog/dsgvo-checkliste-ein-praktischer-leitfaden-fur-saas--abo-unternehmen/cover.png"
-thumbnail: "/blog/dsgvo-checkliste-ein-praktischer-leitfaden-fur-saas--abo-unternehmen/thumbnail.png"
+image: "/blog/dsgvo-checkliste-ein-praktischer-leitfaden-fur-saas--abo-unternehmen/cover.webp"
+thumbnail: "/blog/dsgvo-checkliste-ein-praktischer-leitfaden-fur-saas--abo-unternehmen/thumbnail.webp"
 imageAlt: "recurringrevenue"
 ---
 Stellen Sie sich vor: Ihre SaaS-Plattform wächst rasant. Kunden aus ganz Europa melden sich an. Doch dann stellt sich die entscheidende Frage: **Sind Sie DSGVO-konform?**

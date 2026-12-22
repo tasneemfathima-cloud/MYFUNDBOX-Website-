@@ -128,4 +128,4 @@ By integrating your billing engine directly with Xero via MYFUNDBOX, you create 
 
 Stop spending valuable finance hours chasing mismatched transactions and correcting spreadsheet errors after the fact.
 
-**\[**[**Schedule a demo with MYFUNDBOX today**](https://calendly.com/myfundbox/15min?month=2024-06)**\]** and build a real-time reconciliation system that gives your team the visibility, accuracy, and operational confidence needed to scale efficiently.
+**\[**[**Schedule a demo with MYFUNDBOX today**](/book-a-demo)**\]** and build a real-time reconciliation system that gives your team the visibility, accuracy, and operational confidence needed to scale efficiently.

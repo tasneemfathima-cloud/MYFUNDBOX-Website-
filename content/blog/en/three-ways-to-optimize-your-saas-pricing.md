@@ -63,13 +63,13 @@ Remember, pricing is not a one-time decision; it requires continuous evaluation 
 
 **You should know these!**
 
-[MYFUNDBOX](https://myfundbox.com/) is a subscription billing platform that helps businesses handle recurring billing and revenue management operations integrated with payment processing decacorns like [Stripe](https://stripe.com/partners/directory/myfundbox), [GoCardless](https://myfundbox.com/partner/gocardless/), and [Mollie](https://myfundbox.com/myfundbox-mollie-partnership/).
+[MYFUNDBOX](https://myfundbox.com/) is a subscription billing platform that helps businesses handle recurring billing and revenue management operations integrated with payment processing decacorns like [Stripe](https://stripe.com/partners/directory/myfundbox), [GoCardless](/integrations/payment-gateways), and [Mollie](/integrations/payment-gateways).
 
 MYFUNDBOX provides a single platform to enable customer-preferred payments globally and also in partnership with [Google Cloud](https://cloud.google.com/find-a-partner/partner/myfundbox?redirect=).  
 
 With easy billing, this platform offers tiered pricing and flexible billing options for your customers, so that you gain more revenue for your SaaS business
 
-[MYFUNDBOX](https://myfundbox.com/best-subscription-billing-software/) helps you to receive your payments on time so that you can focus on other important potentials to improve your SaaS business.
+[MYFUNDBOX](/) helps you to receive your payments on time so that you can focus on other important potentials to improve your SaaS business.
 
 Thus MYFUNDBOX helps you to manage automated billing with simple invoicing, offering tires and flexibility along with multiple payment gateways. A win-win for your business.  
 

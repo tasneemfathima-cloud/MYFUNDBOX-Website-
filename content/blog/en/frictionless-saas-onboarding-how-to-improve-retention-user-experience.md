@@ -60,7 +60,7 @@ I've seen promising products fail simply because they couldn't get out of their 
 
 -   [**Slack**](https://slack.com/) masters simplicity by getting teams communicating immediately. They focus on small wins—sending a first message feels good—before gradually introducing advanced features.
 -   [**Canva**](https://www.canva.com/en_in/) eliminates the blank canvas problem by offering templates users can immediately customize, showing the tool's value within seconds.
--   [**Calendly**](https://calendly.com/) keeps it focused: connect your calendar, create a meeting type, share your link. Three steps and you're receiving bookings. No unnecessary complexity.
+-   [**Calendly**](/book-a-demo) keeps it focused: connect your calendar, create a meeting type, share your link. Three steps and you're receiving bookings. No unnecessary complexity.
 -   [**Notion**](https://www.notion.com/) brilliantly uses templates to showcase possibilities while giving immediate utility. Users can start with something functional and gradually expand their usage.
 
 The common thread? These products don't make users work to see value. They demonstrate benefits first, then smoothly guide users toward becoming power users over time. They understand that onboarding isn't about teaching every feature—it's about creating successful users who keep coming back.

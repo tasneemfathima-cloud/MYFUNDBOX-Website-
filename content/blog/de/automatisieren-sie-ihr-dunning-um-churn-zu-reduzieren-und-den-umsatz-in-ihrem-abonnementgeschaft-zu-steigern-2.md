@@ -7,8 +7,8 @@ date: "2026-03-11"
 updated: "2026-03-17"
 category: null
 author: "asra-anjum"
-image: "/blog/automatisieren-sie-ihr-dunning-um-churn-zu-reduzieren-und-den-umsatz-in-ihrem-abonnementgeschaft-zu-steigern-2/cover.png"
-thumbnail: "/blog/automatisieren-sie-ihr-dunning-um-churn-zu-reduzieren-und-den-umsatz-in-ihrem-abonnementgeschaft-zu-steigern-2/thumbnail.png"
+image: "/blog/automatisieren-sie-ihr-dunning-um-churn-zu-reduzieren-und-den-umsatz-in-ihrem-abonnementgeschaft-zu-steigern-2/cover.webp"
+thumbnail: "/blog/automatisieren-sie-ihr-dunning-um-churn-zu-reduzieren-und-den-umsatz-in-ihrem-abonnementgeschaft-zu-steigern-2/thumbnail.webp"
 imageAlt: "Automatisieren Sie Ihr Dunning, um Churn zu reduzieren und den Umsatz in Ihrem Abonnementgeschäft zu steigern"
 ---
 Stellen Sie sich Folgendes vor: Sie wachen auf und erhalten eine Benachrichtigung – ein Kunde, auf den Sie für wiederkehrende Einnahmen angewiesen sind, hat gerade gekündigt. Der Grund? Eine abgelaufene Kreditkarte. Dieses Szenario, bekannt als **unfreiwilliger Churn**, ist ein stiller **Umsatzfresser** für Abonnementunternehmen.

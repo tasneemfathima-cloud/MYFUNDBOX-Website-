@@ -193,11 +193,6 @@ export const MEGA_MENU_SOLUTIONS: NavDropdownItem[] = [
     description: 'Recurring dues for clubs, communities and associations.',
     href: '/solutions/memberships',
   },
-  {
-    label: 'Agencies',
-    description: 'Retainers and recurring client billing.',
-    href: '/solutions/agencies',
-  },
 ];
 
 // ---------------------------------------------------------------------------

@@ -7,8 +7,8 @@ date: "2019-06-15"
 updated: "2023-08-08"
 category: null
 author: "asra-anjum"
-image: "/blog/zugang-ist-das-neue-eigentum---wie-myfundbox-die-nachste-umsatz-revolution-anfuhrt/cover.png"
-thumbnail: "/blog/zugang-ist-das-neue-eigentum---wie-myfundbox-die-nachste-umsatz-revolution-anfuhrt/thumbnail.png"
+image: "/blog/zugang-ist-das-neue-eigentum---wie-myfundbox-die-nachste-umsatz-revolution-anfuhrt/cover.webp"
+thumbnail: "/blog/zugang-ist-das-neue-eigentum---wie-myfundbox-die-nachste-umsatz-revolution-anfuhrt/thumbnail.webp"
 imageAlt: "Wie MYFUNDBOX die nächste Umsatz-Revolution anführt"
 ---
 Früher bedeutete Wachstum, **mehr Produkte** zu verkaufen.

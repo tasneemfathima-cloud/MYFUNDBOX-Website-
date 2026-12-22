@@ -7,8 +7,8 @@ date: "2021-05-27"
 updated: "2022-04-18"
 category: "Product"
 author: "asra-anjum"
-image: "/blog/zahlungen-zukunftssicher-machen-5-best-practices-fur-skalierbares-wachstum/cover.png"
-thumbnail: "/blog/zahlungen-zukunftssicher-machen-5-best-practices-fur-skalierbares-wachstum/thumbnail.png"
+image: "/blog/zahlungen-zukunftssicher-machen-5-best-practices-fur-skalierbares-wachstum/cover.webp"
+thumbnail: "/blog/zahlungen-zukunftssicher-machen-5-best-practices-fur-skalierbares-wachstum/thumbnail.webp"
 imageAlt: "5 Best Practices für skalierbares Wachstum"
 ---
 Blockiert Ihr Zahlungssystem heimlich Ihr Wachstum?
@@ -113,4 +113,4 @@ Was früher als einfache Stripe-Integration funktionierte, kann heute der Flasch
 
 Egal, ob Sie ein SaaS-Business, eine Wellness-Abo-Marke oder eine digitale Medienplattform betreiben: MYFUNDBOX gibt Ihnen die Kontrolle und Flexibilität, die Sie für ein sicheres Wachstum benötigen.
 
-**Bereit, die Bremsen zu lösen?** Erfahren Sie, wie [**MYFUNDBOX**](https://myfundbox.de/) Ihre nächste Wachstumsstufe freischaltet – starten Sie noch heute Ihre kostenlose Demo.
+**Bereit, die Bremsen zu lösen?** Erfahren Sie, wie [**MYFUNDBOX**](/de) Ihre nächste Wachstumsstufe freischaltet – starten Sie noch heute Ihre kostenlose Demo.

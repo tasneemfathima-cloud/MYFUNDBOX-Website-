@@ -119,4 +119,4 @@ Efficient subscription management is the difference between a business that stru
 By automating the “boring” parts of billing, you free your team to focus on what you actually do best: delivering value.
 
 **Ready to turn your recurring payments into a frictionless growth engine?**  
-*Explore* [*MYFUNDBOX*](https://myfundbox.com/) *today* or [*Book a demo*](https://calendly.com/myfundbox/15min?month=2024-06) *to see it in action.*
+*Explore* [*MYFUNDBOX*](https://myfundbox.com/) *today* or [*Book a demo*](/book-a-demo) *to see it in action.*

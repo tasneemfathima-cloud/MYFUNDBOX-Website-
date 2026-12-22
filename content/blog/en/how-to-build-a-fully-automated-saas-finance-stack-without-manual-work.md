@@ -69,4 +69,4 @@ The question is no longer whether to automate. It is how much invisible revenue 
 
 **Stop reconciling what has already happened. Start building on what is happening now.**
 
-[\[**Explore MYFUNDBOX today**\]](https://calendly.com/myfundbox/15min?month=2024-06)
+[\[**Explore MYFUNDBOX today**\]](/book-a-demo)

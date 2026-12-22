@@ -7,8 +7,8 @@ date: "2026-04-30"
 updated: "2026-04-30"
 category: "Product"
 author: "asra-anjum"
-image: "/blog/wie-coaches-wellness-experten-abo-modelle-auf-6-stellige-umsatze-skalieren-und-daruber-hinaus/cover.png"
-thumbnail: "/blog/wie-coaches-wellness-experten-abo-modelle-auf-6-stellige-umsatze-skalieren-und-daruber-hinaus/thumbnail.png"
+image: "/blog/wie-coaches-wellness-experten-abo-modelle-auf-6-stellige-umsatze-skalieren-und-daruber-hinaus/cover.webp"
+thumbnail: "/blog/wie-coaches-wellness-experten-abo-modelle-auf-6-stellige-umsatze-skalieren-und-daruber-hinaus/thumbnail.webp"
 imageAlt: "Wie Coaches & Wellness-Experten Abo-Modelle auf 6-stellige Umsätze skalieren (und darüber hinaus!)"
 ---
 Die Coaching- und Wellness-Branche boomt und wird Prognosen zufolge bis 2028 ein weltweites Volumen von über **25 Milliarden US-Dollar** erreichen. Clevere Unternehmer reiten nicht nur auf dieser Welle; sie bauen sich strategisch Imperien mit **wiederkehrenden Umsätzen** auf.

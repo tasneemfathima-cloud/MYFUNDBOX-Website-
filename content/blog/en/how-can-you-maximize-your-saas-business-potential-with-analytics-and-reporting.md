@@ -49,7 +49,7 @@ Similarly, if you see that a certain customer segment is more profitable than ot
 
 More about MYFUNDBOX,   
 
-[MYFUNDBOX](https://myfundbox.com/) is a subscription billing platform that helps businesses handle recurring billing and revenue management operations integrated with payment processing decacorns like [Stripe](https://stripe.com/partners/directory/myfundbox), [GoCardless](https://myfundbox.com/partner/gocardless/), and [Mollie](https://myfundbox.com/myfundbox-mollie-partnership/).   
+[MYFUNDBOX](https://myfundbox.com/) is a subscription billing platform that helps businesses handle recurring billing and revenue management operations integrated with payment processing decacorns like [Stripe](https://stripe.com/partners/directory/myfundbox), [GoCardless](/integrations/payment-gateways), and [Mollie](/integrations/payment-gateways).   
 
 MYFUNDBOX provides a single platform to enable customer-preferred payments globally and also in partnership with [Google Cloud](https://cloud.google.com/find-a-partner/partner/myfundbox?redirect=).     
 
@@ -59,4 +59,4 @@ Whereas it also effortlessly handles the complexities of managing subscriptions,
 
 Now what is you wait for?
 
-Take a test drive [here](https://subscription.myfundbox.com/Signup.jsf?prodType=subscription&utm_campaign=Free-trial&utm_medium=-signup&utm_source=Website)
+Take a test drive [here](https://www.myfundbox.com/sign-up)

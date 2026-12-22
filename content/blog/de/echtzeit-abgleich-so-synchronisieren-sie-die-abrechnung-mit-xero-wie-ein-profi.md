@@ -7,8 +7,8 @@ date: "2026-05-18"
 updated: "2026-06-01"
 category: "Announcements"
 author: "asra-anjum"
-image: "/blog/echtzeit-abgleich-so-synchronisieren-sie-die-abrechnung-mit-xero-wie-ein-profi/cover.png"
-thumbnail: "/blog/echtzeit-abgleich-so-synchronisieren-sie-die-abrechnung-mit-xero-wie-ein-profi/thumbnail.png"
+image: "/blog/echtzeit-abgleich-so-synchronisieren-sie-die-abrechnung-mit-xero-wie-ein-profi/cover.webp"
+thumbnail: "/blog/echtzeit-abgleich-so-synchronisieren-sie-die-abrechnung-mit-xero-wie-ein-profi/thumbnail.webp"
 imageAlt: "#XeroIntegration #SaaSFinanzen #Finanzautomatisierung #Abonnementverwaltung #EchtzeitBuchhaltung"
 ---
 Seien wir ehrlich: Niemand gründet ein SaaS-Unternehmen, weil es ihm Spaß macht, um Mitternacht Excel-Tabellen abzugleichen.
@@ -108,7 +108,7 @@ Vor allem aber schafft sie eine verlässliche finanzielle *Source of Truth* (ein
 
 Sobald Ihre Abrechnungsplattform und Xero ordnungsgemäß synchronisiert sind, werden die Finanzabläufe wesentlich planbarer.
 
-![](/blog/echtzeit-abgleich-so-synchronisieren-sie-die-abrechnung-mit-xero-wie-ein-profi/what-an-automated-workflow-looks-like-infographics-1.png)
+![](/blog/echtzeit-abgleich-so-synchronisieren-sie-die-abrechnung-mit-xero-wie-ein-profi/what-an-automated-workflow-looks-like-infographics-1.webp)
 
 **Der strategische Vorteil des Echtzeit-Abgleichs**
 

@@ -55,6 +55,6 @@ Your pricing strategy could be the quiet reason you’re not scaling the way you
 
 **Ready to take control of your SaaS pricing?**  
 Start your **free trial with MYFUNDBOX** and explore smarter, more flexible subscription billing that helps your pricing work *for* you.  
-[Start your free trial now](https://app.myfundbox.com/Signup.jsf?prodType=subscription&utm_campaign=Free-trial&utm_medium=-signup&utm_source=Website)
+[Start your free trial now](https://www.myfundbox.com/sign-up)
 
 Let’s make sure your pricing powers your growth—not hinders it.

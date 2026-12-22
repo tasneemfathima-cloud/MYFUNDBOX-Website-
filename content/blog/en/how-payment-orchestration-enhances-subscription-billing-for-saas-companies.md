@@ -136,4 +136,4 @@ MYFUNDBOX is more than just a payment orchestration platform—it’s an all-in-
 
 Your SaaS company’s growth doesn’t just depend on acquiring new customers—it’s about ensuring a seamless, automated, and secure billing experience for your existing ones. With payment orchestration, you can minimize churn, optimize payment success, and create a billing system that scales as fast as your business does.
 
-If you’re ready to explore how [MYFUNDBOX](https://calendly.com/myfundbox/15min?month=2024-06) can transform your subscription billing, **reach out today** and start your journey toward seamless payments.
+If you’re ready to explore how [MYFUNDBOX](/book-a-demo) can transform your subscription billing, **reach out today** and start your journey toward seamless payments.

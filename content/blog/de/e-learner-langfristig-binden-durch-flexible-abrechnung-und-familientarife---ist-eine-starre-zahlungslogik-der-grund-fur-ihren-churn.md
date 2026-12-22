@@ -7,8 +7,8 @@ date: "2021-10-29"
 updated: "2022-04-18"
 category: null
 author: null
-image: "/blog/e-learner-langfristig-binden-durch-flexible-abrechnung-und-familientarife---ist-eine-starre-zahlungslogik-der-grund-fur-ihren-churn/cover.png"
-thumbnail: "/blog/e-learner-langfristig-binden-durch-flexible-abrechnung-und-familientarife---ist-eine-starre-zahlungslogik-der-grund-fur-ihren-churn/thumbnail.png"
+image: "/blog/e-learner-langfristig-binden-durch-flexible-abrechnung-und-familientarife---ist-eine-starre-zahlungslogik-der-grund-fur-ihren-churn/cover.webp"
+thumbnail: "/blog/e-learner-langfristig-binden-durch-flexible-abrechnung-und-familientarife---ist-eine-starre-zahlungslogik-der-grund-fur-ihren-churn/thumbnail.webp"
 imageAlt: "subscription billings"
 ---
 **Einleitung: Die versteckte Herausforderung hinter Kursabbrüchen**
@@ -75,7 +75,7 @@ Alles ist darauf ausgelegt, dass Ihre Lernenden länger bleiben – und Ihre Ums
 
 Die Zukunft des E-Learnings liegt nicht nur in der Qualität der Inhalte – es geht um **Flexibilität und Freiheit**.
 
-Wenn die Abrechnung nahtlos und kundenfreundlich funktioniert, bleiben Ihre Lernenden engagiert, zufrieden und loyal. Mit [**MYFUNDBOX**](http://www.myfundbox.de/) verwandeln Sie die Abrechnung in ein **mächtiges Werkzeug zur Kundenbindung**, das Familien, Lernende und Institutionen gleichermaßen unterstützt.
+Wenn die Abrechnung nahtlos und kundenfreundlich funktioniert, bleiben Ihre Lernenden engagiert, zufrieden und loyal. Mit [**MYFUNDBOX**](/de) verwandeln Sie die Abrechnung in ein **mächtiges Werkzeug zur Kundenbindung**, das Familien, Lernende und Institutionen gleichermaßen unterstützt.
 
 ✅ **Lernende länger binden.**
 

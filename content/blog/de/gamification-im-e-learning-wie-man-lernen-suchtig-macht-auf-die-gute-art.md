@@ -7,8 +7,8 @@ date: "2025-11-04"
 updated: "2026-04-16"
 category: null
 author: "asra-anjum"
-image: "/blog/gamification-im-e-learning-wie-man-lernen-suchtig-macht-auf-die-gute-art/cover.png"
-thumbnail: "/blog/gamification-im-e-learning-wie-man-lernen-suchtig-macht-auf-die-gute-art/thumbnail.png"
+image: "/blog/gamification-im-e-learning-wie-man-lernen-suchtig-macht-auf-die-gute-art/cover.webp"
+thumbnail: "/blog/gamification-im-e-learning-wie-man-lernen-suchtig-macht-auf-die-gute-art/thumbnail.webp"
 imageAlt: "Gamification im E-Learning: Wie man Lernen „süchtig“ macht (auf die gute Art)"
 ---
 Haben Sie jemals das Gefühl gehabt, dass Lernen – besonders online – ein bisschen... nun ja, langweilig sein kann? In unserer Welt voller Ablenkungen kann es sich wie eine Herkulesaufgabe anfühlen, jemanden dazu zu bringen, sich hinzusetzen und auf eine Lektion zu konzentrieren. Traditionelles E-Learning mit endlosen Textwüsten und passiven Videos fühlt sich oft eher wie eine lästige Pflicht als eine Chance an.

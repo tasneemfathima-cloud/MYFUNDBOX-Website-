@@ -7,8 +7,8 @@ date: "2026-06-02"
 updated: "2026-06-17"
 category: null
 author: "asra-anjum"
-image: "/blog/umsatzlecks-stoppen-automatisierst-du-deine-abonnement-buchhaltung-richtig/cover.png"
-thumbnail: "/blog/umsatzlecks-stoppen-automatisierst-du-deine-abonnement-buchhaltung-richtig/thumbnail.png"
+image: "/blog/umsatzlecks-stoppen-automatisierst-du-deine-abonnement-buchhaltung-richtig/cover.webp"
+thumbnail: "/blog/umsatzlecks-stoppen-automatisierst-du-deine-abonnement-buchhaltung-richtig/thumbnail.webp"
 imageAlt: "Umsatzlecks stoppen: Automatisierst du deine Abonnement-Buchhaltung richtig?"
 ---
 Seien wir ehrlich: Das Wachstum eines B2B-SaaS- oder Abonnement-Business ist aufregend. Du veröffentlichst neue Funktionen, schließt Deals ab und siehst zu, wie deine Kundenbasis wächst. Aber während das Frontend deines Unternehmens Vollgas gibt, was passiert eigentlich im Backoffice?
@@ -113,4 +113,4 @@ Im Subscription-Business passieren Umsatzverluste selten durch einen einzigen, k
 
 **Stoppe die Umsatzlecks noch heute**
 
-Lass dein hart erarbeitetes Wachstum nicht durch die Ritzen manueller Workflows schlüpfen. Bist du bereit, versteckte Umsatzfresser aufzudecken und ein absolut sicheres finanzielles Fundament aufzubauen? [**\[Buche noch heute ein 15-minütiges Abrechnungs-Audit mit unserem Team\]**](https://calendly.com/myfundbox/15min?month=2024-06), um zu sehen, wie eine automatisierte Abonnement-Buchhaltung dein Backoffice transformieren kann.
+Lass dein hart erarbeitetes Wachstum nicht durch die Ritzen manueller Workflows schlüpfen. Bist du bereit, versteckte Umsatzfresser aufzudecken und ein absolut sicheres finanzielles Fundament aufzubauen? [**\[Buche noch heute ein 15-minütiges Abrechnungs-Audit mit unserem Team\]**](/book-a-demo), um zu sehen, wie eine automatisierte Abonnement-Buchhaltung dein Backoffice transformieren kann.

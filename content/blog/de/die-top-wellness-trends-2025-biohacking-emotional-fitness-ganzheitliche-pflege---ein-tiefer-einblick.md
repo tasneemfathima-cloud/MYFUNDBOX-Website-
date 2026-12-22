@@ -7,8 +7,8 @@ date: "2021-05-27"
 updated: "2022-04-18"
 category: null
 author: "asra-anjum"
-image: "/blog/die-top-wellness-trends-2025-biohacking-emotional-fitness-ganzheitliche-pflege---ein-tiefer-einblick/cover.png"
-thumbnail: "/blog/die-top-wellness-trends-2025-biohacking-emotional-fitness-ganzheitliche-pflege---ein-tiefer-einblick/thumbnail.png"
+image: "/blog/die-top-wellness-trends-2025-biohacking-emotional-fitness-ganzheitliche-pflege---ein-tiefer-einblick/cover.webp"
+thumbnail: "/blog/die-top-wellness-trends-2025-biohacking-emotional-fitness-ganzheitliche-pflege---ein-tiefer-einblick/thumbnail.webp"
 imageAlt: "Die Top-Wellness-Trends 2025: Biohacking, Emotional Fitness & ganzheitliche Pflege – Ein tiefer Einblick"
 ---
 Was wäre, wenn Ihr Gehirn sich selbst trainieren könnte, Ihre Smartwatch Ihren Darm entschlüsseln würde und Ihre Emotionen zu Ihrem mächtigsten Werkzeug würden?

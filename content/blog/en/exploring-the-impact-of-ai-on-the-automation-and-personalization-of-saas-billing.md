@@ -50,7 +50,7 @@ c. **Usage-Based Billing:** AI enables dynamic pricing models based on actual us
 
 ***Statistics:*** *As per a survey conducted by Gartner, businesses adopting AI-driven usage-based billing models reported an average 12% increase in revenue.*
 
-***Case Study:*** [*Amazon Web Services (AWS)*](https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwj11JPPwpiEAxXXpmYCHQbrBKAYABAAGgJzbQ&ase=2&gclid=Cj0KCQiAzoeuBhDqARIsAMdH14GXfTISWc5h99PKBE0-THC2mcQx8S6szon61wos4TyKrU4JleMz3O8aAmkDEALw_wcB&ohost=www.google.com&cid=CAESVeD2qTnEEhZdsM4HYMe8ql40Jd8Gitm0kRDff0f8GGdFGrs7tfzx3HK0Us9SAalM41T2nf1ELTAvFDd7tbhrxBS18S-38dr7jB3JxEPwi_T0hYKSDqI&sig=AOD64_3Wr9X1aCbgTkSVQkAvuMuEmSE6lw&q&nis=4&adurl&ved=2ahUKEwiYr4zPwpiEAxVET2wGHbMhBpwQ0Qx6BAgMEAE) *utilizes AI to implement usage-based billing, allowing customers to pay for the exact computing resources they consume. This has contributed to AWS's significant market share and customer satisfaction.*
+***Case Study:*** [*Amazon Web Services (AWS)*](https://aws.amazon.com/) *utilizes AI to implement usage-based billing, allowing customers to pay for the exact computing resources they consume. This has contributed to AWS's significant market share and customer satisfaction.*
 
 **Personalizing the Billing Experience:**
 

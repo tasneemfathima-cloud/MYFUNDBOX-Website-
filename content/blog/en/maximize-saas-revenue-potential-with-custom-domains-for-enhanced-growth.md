@@ -65,11 +65,11 @@ In conclusion, the utilization of custom domains is a powerful strategy that can
 
 **About us:**
 
-[MYFUNDBOX](https://myfundbox.com/) is a subscription billing platform that helps businesses handle recurring billing and revenue management operations integrated with payment processing decacorns like [Stripe](https://stripe.com/partners/directory/myfundbox), [GoCardless](https://myfundbox.com/partner/gocardless/), and [Mollie](https://myfundbox.com/myfundbox-mollie-partnership/).
+[MYFUNDBOX](https://myfundbox.com/) is a subscription billing platform that helps businesses handle recurring billing and revenue management operations integrated with payment processing decacorns like [Stripe](https://stripe.com/partners/directory/myfundbox), [GoCardless](/integrations/payment-gateways), and [Mollie](/integrations/payment-gateways).
 
 MYFUNDBOX provides a single platform to enable customer-preferred payments globally and also is in partnership with [Google Cloud](https://cloud.google.com/find-a-partner/partner/myfundbox?redirect=).
 
-We understand the importance custom domain holds in increasing your brand visibility and providing consistent user experience. So, we have the process of changing your C-name from [https://myfundbox.com/home.jsf](https://myfundbox.com/home.jsf) (Original) to say [https://agilesoftware.com/home.jsf](https://agilesoftware.com/home.jsf) .
+We understand the importance custom domain holds in increasing your brand visibility and providing consistent user experience. So, we have the process of changing your C-name from `myfundbox.com/home.jsf` (Original) to say `agilesoftware.com/home.jsf` .
 
 Thus bringing your customer out of confusion and holding your brand image tight in just few simple steps. To know more, click here.
 

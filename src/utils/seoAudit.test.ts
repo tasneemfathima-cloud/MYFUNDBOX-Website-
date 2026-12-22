@@ -27,7 +27,6 @@ test('URL slug words appear in the title of pages the audit flagged', () => {
     '/security': [/security/i],
     '/de/security': [/security/i],
     '/cookies': [/cookies/i],
-    '/solutions/finance-teams-cfo': [/finance teams/i, /cfo/i],
     '/de/integrations/accounting': [/accounting/i, /integration/i],
     '/de/integrations/payment-gateways': [/payment-gateway/i, /integration/i],
   };

@@ -105,4 +105,4 @@ Now’s the time to take control. **Power your publishing success with MYFUNDBOX
 -   **Enhance subscriber retention**
 -   **Streamline payments effortlessly**
 
-Start today with [MYFUNDBOX](https://myfundbox.com/) by [scheduling a demo](https://calendly.com/myfundbox/15min?month=2024-06)! Get Started
+Start today with [MYFUNDBOX](https://myfundbox.com/) by [scheduling a demo](/book-a-demo)! Get Started

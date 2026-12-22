@@ -7,8 +7,8 @@ date: "2026-04-25"
 updated: "2026-04-25"
 category: "Pricing"
 author: "asra-anjum"
-image: "/blog/was-ist-nutzungsbasierte-preisgestaltung-eine-neue-ara-fur-saas/cover.png"
-thumbnail: "/blog/was-ist-nutzungsbasierte-preisgestaltung-eine-neue-ara-fur-saas/thumbnail.png"
+image: "/blog/was-ist-nutzungsbasierte-preisgestaltung-eine-neue-ara-fur-saas/cover.webp"
+thumbnail: "/blog/was-ist-nutzungsbasierte-preisgestaltung-eine-neue-ara-fur-saas/thumbnail.webp"
 imageAlt: "Was ist nutzungsbasierte Preisgestaltung?"
 ---
 Hallo an alle SaaS-Enthusiasten! Haben Sie auch manchmal das Gefühl, für eine Fitnessmitgliedschaft zu zahlen, die Sie kaum nutzen? Oder vielleicht geben Sie richtig Vollgas, aber Ihre Pauschalgebühr spiegelt Ihren Status als Power-User nicht wirklich wider? Dann schnallen Sie sich an, denn es gibt einen neuen Star am Himmel der Software-Preismodelle: **Usage-Based Pricing (UBP)** – die nutzungsbasierte Preisgestaltung!
