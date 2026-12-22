@@ -907,7 +907,7 @@ export const HOME_COPY: Record<LocaleCode, HomeCopy> = {
           title: 'Your gateways, side by side',
           body:
             'Connect the payment providers you already trust and offer the methods your customers prefer, without locking your billing into a single gateway.',
-          points: ['Stripe, GoCardless, Mollie, PayPal and Checkout.com', 'Cards, SEPA, ACH, bank transfer and open banking', 'Refunds handled from one dashboard'],
+          points: ['Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment and Stripe Invoicing', 'Cards, SEPA, ACH, bank transfer and open banking', 'Refunds handled from one dashboard'],
           href: '/payment-management',
           linkLabel: 'Explore payment management',
         },
@@ -1054,7 +1054,7 @@ export const HOME_COPY: Record<LocaleCode, HomeCopy> = {
           title: 'Ihre Zahlungsanbieter, nebeneinander',
           body:
             'Verbinden Sie die Anbieter, denen Sie vertrauen, und bieten Sie die Zahlungsarten an, die Ihre Kunden bevorzugen – ohne Bindung an ein einziges Gateway.',
-          points: ['Stripe, GoCardless, Mollie, PayPal und Checkout.com', 'Karte, SEPA, ACH, Überweisung und Open Banking', 'Erstattungen aus einem Dashboard'],
+          points: ['Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment und Stripe Invoicing', 'Karte, SEPA, ACH, Überweisung und Open Banking', 'Erstattungen aus einem Dashboard'],
           href: '/payment-management',
           linkLabel: 'Zahlungsmanagement ansehen',
         },

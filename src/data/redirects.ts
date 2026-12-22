@@ -1,3 +1,5 @@
+import { INTEGRATION_PAGE_FOR_SLUG, LIVE_INTEGRATION_SLUGS } from './liveSite';
+
 /**
  * Permanent (301) redirects that keep existing search rankings and inbound links working.
  *
@@ -16,6 +18,17 @@
  * page. The /integrations index and /integrations/<slug> pages are NOT here: they must be rebuilt
  * at the same paths (see src/data/liveSite.ts).
  */
+/**
+ * Old myfundbox.com/integrations/<slug> pages (404 since at least 2026-12-22) → the page that now
+ * covers each integration. Anchored targets go to the directory itself; /integrations/avalara is
+ * a real page and is not redirected.
+ */
+const OLD_INTEGRATION_REDIRECTS: Readonly<Record<string, string>> = Object.fromEntries(
+  LIVE_INTEGRATION_SLUGS.map((slug) => [`/integrations/${slug}`, INTEGRATION_PAGE_FOR_SLUG[slug].split('#')[0]] as const).filter(
+    ([from, to]) => from !== to
+  )
+);
+
 export const LIVE_SITEMAP_REDIRECTS: Readonly<Record<string, string>> = {
   // Product pages
   '/subscription-billing': '/subscription-management',
@@ -106,6 +119,7 @@ export const LIVE_SITE_REDIRECTS: Readonly<Record<string, string>> = {
   '/blog': '/blog-myfundbox',
 
   ...LIVE_SITEMAP_REDIRECTS,
+  ...OLD_INTEGRATION_REDIRECTS,
 };
 
 /**

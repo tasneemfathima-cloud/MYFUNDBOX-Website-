@@ -1,11 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { CONFIRMED_INTEGRATIONS, LIVE_INTEGRATION_PATHS, LIVE_INTEGRATION_SLUGS, LIVE_SITE_ORIGIN } from './liveSite';
+import { CONFIRMED_INTEGRATIONS, LIVE_INTEGRATION_PATHS, LIVE_INTEGRATION_SLUGS } from './liveSite';
 import { pageExists } from './pagesRegistry';
 import { resolveRedirect } from './redirects';
 import { FOOTER_COLUMNS, NAV_MENUS } from './siteConfig';
 
-const all = () => true;
 
 test('the live integration inventory is complete and unique (index + 34 pages, EN and DE)', () => {
   assert.equal(LIVE_INTEGRATION_SLUGS.length, 34);
@@ -14,10 +13,12 @@ test('the live integration inventory is complete and unique (index + 34 pages, E
   assert.ok(LIVE_INTEGRATION_PATHS.includes('/integrations/Checkout'), 'capital-C slug must be kept as published');
 });
 
-test('no redirect touches any live /integrations/<slug> page, even once every target page exists', () => {
+test('every old /integrations/<slug> URL is a built page or 301s to the page that covers it (EN and DE)', () => {
   for (const path of LIVE_INTEGRATION_PATHS) {
-    if (path === '/integrations' || path === '/de/integrations') continue;
-    assert.equal(resolveRedirect(path, all), null, `${path} would be redirected`);
+    if (pageExists(path)) continue;
+    const to = resolveRedirect(path, pageExists);
+    assert.ok(to && pageExists(to), `${path} neither exists nor redirects to a built page`);
+    if (path.startsWith('/de/')) assert.ok(to!.startsWith('/de/'), `${path} should stay on the German site, got ${to}`);
   }
 });
 
@@ -36,23 +37,14 @@ test('only the deliberately rebuilt live integration URLs are defined in this re
   }
 });
 
-test('every integration link in the nav and footer is a built hub page or an existing live integration page', () => {
-  const live = new Set(LIVE_INTEGRATION_PATHS.map((p) => LIVE_SITE_ORIGIN + p));
+test('every integration link in the nav and footer points to a built page on this site (EN and DE)', () => {
   const menu = NAV_MENUS.find((m) => m.key === 'integrations');
   assert.ok(menu, 'integrations menu exists');
-  const hubs = menu.items.filter((i) => i.href.startsWith('/'));
-  assert.deepEqual(
-    hubs.map((h) => h.href),
-    ['/integrations/payment-gateways', '/integrations/accounting', '/integrations/crm', '/integrations/cloud', '/integrations/avalara', '/integrations']
-  );
   const links = [...menu.items, ...(FOOTER_COLUMNS.find((c) => c.key === 'integrations')?.links ?? [])];
   for (const l of links) {
-    if (l.href.startsWith('/')) {
-      assert.ok(pageExists(l.href) && pageExists(`/de${l.href}`), `${l.label} → ${l.href} (and /de twin) must be a built page`);
-      continue;
-    }
-    assert.ok(live.has(l.href), `${l.label} → ${l.href} is not a live integration URL`);
-    if (l.deHref) assert.ok(live.has(l.deHref), `${l.label} (de) → ${l.deHref} is not a live integration URL`);
+    assert.ok(l.href.startsWith('/'), `${l.label} → ${l.href} should be an internal link`);
+    const path = l.href.split('#')[0];
+    assert.ok(pageExists(path) && pageExists(`/de${path}`), `${l.label} → ${path} (and /de twin) must be a built page`);
   }
 });
 

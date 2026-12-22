@@ -37,7 +37,8 @@ export const BANNED_CLAIMS: RegExp[] = [
   /machine monitoring/i,
   /\bofficial partners?\b/i, // the disclaimer "not official partnerships" is allowed
   /\b(Google|Microsoft|Azure)[- ]partner\b|\bpartner (of|with) (Google|Microsoft)\b/i,
-  /\b(Adyen|Razorpay|Payrexx|2Checkout|Micropayment|Stripe Invoicing)\b/, // status unconfirmed
+  // Adyen, Razorpay, Payrexx, 2Checkout, Micropayment and Stripe Invoicing were confirmed live on 2026-12-22.
+  /\bInstamojo\b/i, // removed at the team's request (2026-12-22)
   /\b\d+\+?\s*(countries|currencies|Länder|Währungen)\b/i,
   /\b(customers|members|users|Kunden) (trust|use|nutzen|vertrauen)\b/i,
   /\bG2\b/,

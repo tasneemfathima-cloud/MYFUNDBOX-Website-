@@ -414,7 +414,7 @@ export const COMPETITORS: CompetitorProfile[] = [
       {
         question: 'Do I need to replace my accounting software to use MYFUNDBOX?',
         answer:
-          'No. MYFUNDBOX works alongside your accounting system: paid invoices go to Xero, QuickBooks, sevdesk, Lexware Office, Zoho Books, FreshBooks or Papierkram today, and a DATEV integration is coming soon.',
+          'No. MYFUNDBOX works alongside your accounting system: paid invoices go to Xero, QuickBooks, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active or WISO Buhl today, and a DATEV integration is coming soon.',
       },
       {
         question: 'Can MYFUNDBOX work alongside NetSuite?',
@@ -429,7 +429,7 @@ export const COMPETITORS: CompetitorProfile[] = [
       {
         question: 'Is MYFUNDBOX suitable for German GmbHs using DATEV?',
         answer:
-          'A DATEV integration is coming soon. Until then, paid invoices go to Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks or Papierkram through an integration.',
+          'A DATEV integration is coming soon. Until then, paid invoices go to Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active or WISO Buhl through an integration.',
       },
       {
         question: 'How long does onboarding take compared to NetSuite ARM?',
@@ -466,7 +466,7 @@ export const COMPETITORS: CompetitorProfile[] = [
       { capability: 'EU Data Residency & Continental Compliance', myfundbox: 'German-built, GDPR & HGB/GoBD aligned', competitor: 'Strongest in US/UK GAAP markets' },
       { capability: 'IFRS 15 Recognition & Schedules', myfundbox: 'Included in core product', competitor: 'Available via Contracts add-on' },
       { capability: 'MRR / ARR / Churn / Expansion', myfundbox: 'Native real-time dashboards', competitor: 'Via Sage Intacct SaaS Intelligence / Board Book' },
-      { capability: 'Works with your accounting tool', myfundbox: 'Xero, QuickBooks, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram today; DATEV coming soon', competitor: 'Replaces your existing GL' },
+      { capability: 'Works with your accounting tool', myfundbox: 'Xero, QuickBooks, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active, WISO Buhl today; DATEV coming soon', competitor: 'Replaces your existing GL' },
       { capability: 'Revenue Forecasting', myfundbox: 'Contract backlog + scenario modeling', competitor: 'Basic contract forecasts; advanced via Sage Planning' },
     ],
     bestForMyfundbox: [
@@ -663,7 +663,7 @@ export const COMPETITORS: CompetitorProfile[] = [
       {
         question: 'Does MYFUNDBOX support German DATEV workflows like DACH billing tools?',
         answer:
-          'A DATEV integration is coming soon. Today, paid invoices go to Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks or Papierkram through an integration.',
+          'A DATEV integration is coming soon. Today, paid invoices go to Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active or WISO Buhl through an integration.',
       },
       {
         question: 'When should a company look for a Billwerk+ alternative for revenue analytics?',

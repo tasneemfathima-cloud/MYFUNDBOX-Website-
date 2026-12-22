@@ -8,7 +8,7 @@ import { AppLink } from './ReusableBlocks';
 import {
   CONFIRMED_INTEGRATIONS,
   INTEGRATION_CATEGORY_LABELS,
-  liveIntegrationUrl,
+  integrationHref,
   type ConfirmedIntegration,
 } from '../data/liveSite';
 import { Reveal } from './motion';
@@ -93,7 +93,7 @@ export function IntegrationsStrip({ className = '' }: { className?: string }) {
   const { locale } = useRouter();
   const copy = ECOSYSTEM_COPY[locale];
   const labels = INTEGRATION_CATEGORY_LABELS[locale];
-  const directoryHref = liveIntegrationUrl(null, locale);
+  const directoryHref = integrationHref(null, locale);
   const hubs = HUB_COPY[locale];
   const localHref = useLocalHref();
   const wallRef = useRef<HTMLDivElement>(null);
@@ -110,7 +110,7 @@ export function IntegrationsStrip({ className = '' }: { className?: string }) {
   const tiles = (
     <>
       {CONFIRMED_INTEGRATIONS.map((item) => (
-        <LogoTile key={item.slug} item={item} href={liveIntegrationUrl(item.slug, locale)} role={labels[item.category]} />
+        <LogoTile key={item.slug} item={item} href={integrationHref(item.slug, locale)} role={labels[item.category]} />
       ))}
       <DirectoryTile href={directoryHref} title={copy.detailsCta} />
     </>

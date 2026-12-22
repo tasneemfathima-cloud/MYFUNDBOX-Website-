@@ -4,14 +4,10 @@ import type { LocaleCode } from '../utils/formatting';
  * Pages that live on the current production marketing site (myfundbox.com) and are NOT
  * rebuilt in this repository yet.
  *
- * Integration pages: myfundbox.com/sitemap.xml (read 2026-11-25) lists the /integrations index
- * plus 34 /integrations/<slug> pages, each with a /de/integrations/<slug> twin. This repo has no
- * /integrations routes, so the new site links to the live pages instead of inventing new ones.
- *
- * CUTOVER REQUIREMENT: if this site replaces myfundbox.com, every URL in
- * LIVE_INTEGRATION_PATHS (and its /de twin) must keep resolving, either by building the page
- * here at the same path or by keeping the live page. A test guards that no redirect in
- * src/data/redirects.ts touches them.
+ * Integration pages: myfundbox.com/sitemap.xml (read 2026-11-25) listed the /integrations index
+ * plus 34 /integrations/<slug> pages, each with a /de/integrations/<slug> twin. Those live pages
+ * returned 404 on 2026-12-22, so this repo now hosts /integrations and /integrations/avalara and
+ * 301s every other old URL to the page that covers it (INTEGRATION_PAGE_FOR_SLUG, redirects.ts).
  */
 export const LIVE_SITE_ORIGIN = 'https://myfundbox.com';
 
@@ -33,10 +29,39 @@ export const LIVE_INTEGRATION_PATHS: readonly string[] = [
   ...LIVE_INTEGRATION_SLUGS.flatMap((s) => [`/integrations/${s}`, `/de/integrations/${s}`]),
 ];
 
-/** Absolute URL of a live integration page (German twin for the German site). */
-export function liveIntegrationUrl(slug: LiveIntegrationSlug | null, locale: LocaleCode = 'en'): string {
-  const prefix = locale === 'de' ? '/de' : '';
-  return `${LIVE_SITE_ORIGIN}${prefix}/integrations${slug ? `/${slug}` : ''}`;
+/**
+ * Where each old integration lives on this site (English path; may carry a #category anchor on
+ * /integrations). The old myfundbox.com/integrations/<slug> pages returned 404 on 2026-12-22, so
+ * links point here instead, and the old URLs 301 to the matching page (see redirects.ts).
+ */
+const PAY = '/integrations/payment-gateways';
+const ACC = '/integrations/accounting';
+export const INTEGRATION_PAGE_FOR_SLUG: Record<LiveIntegrationSlug, string> = {
+  stripe: PAY, gocardless: PAY, mollie: PAY, paypal: PAY, Checkout: PAY, adyen: PAY, '2checkout': PAY,
+  razorpay: PAY, payrexx: PAY, micropayment: PAY, 'stripe-invoicing': PAY,
+  quickbooks: ACC, xero: ACC, sevdesk: ACC, 'lexware-office': ACC, 'zoho-books': ACC, freshbooks: ACC,
+  papierkram: ACC, buchhaltungsbutler: ACC, fastbill: ACC, orgamax: ACC, 'sage-active': ACC, 'wiso-buhl': ACC,
+  avalara: '/integrations/avalara',
+  salesforce: '/integrations/crm',
+  hubspot: '/integrations#crm',
+  pipedrive: '/integrations#crm',
+  brevo: '/integrations#marketing',
+  mailchimp: '/integrations#marketing',
+  docusign: '/integrations#esign',
+  'microsoft-365': '/integrations#esign',
+  telegram: '/integrations#messaging',
+  whatsapp: '/integrations#messaging',
+  zapier: '/integrations#automation',
+};
+
+/** English path of the page that covers an integration (the directory when slug is null). */
+export function integrationPath(slug: LiveIntegrationSlug | null): string {
+  return slug ? INTEGRATION_PAGE_FOR_SLUG[slug] : '/integrations';
+}
+
+/** Same, localized: German pages live under /de. */
+export function integrationHref(slug: LiveIntegrationSlug | null, locale: LocaleCode = 'en'): string {
+  return `${locale === 'de' ? '/de' : ''}${integrationPath(slug)}`;
 }
 
 /**

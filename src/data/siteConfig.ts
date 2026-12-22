@@ -1,5 +1,5 @@
 import type { LocaleCode } from '../utils/formatting';
-import { CONFIRMED_INTEGRATIONS, liveIntegrationUrl, type ConfirmedIntegration } from './liveSite';
+import { CONFIRMED_INTEGRATIONS, integrationPath, type ConfirmedIntegration } from './liveSite';
 import { STRATEGIC_PATHS } from './strategicContent';
 import { HOSTING } from './hosting';
 
@@ -238,12 +238,11 @@ const CATEGORY_DESC: Record<ConfirmedIntegration['category'], { en: string; de: 
   automation: { en: 'Workflow automation', de: 'Workflow-Automatisierung' },
 };
 
-/** A confirmed integration as a menu item, linked to its existing live myfundbox.com page. */
+/** A confirmed integration as a menu item, linked to the page on this site that covers it. */
 const liveIntegrationItem = (i: ConfirmedIntegration): NavMenuItem => ({
   label: i.name,
   description: CATEGORY_DESC[i.category].en,
-  href: liveIntegrationUrl(i.slug, 'en'),
-  deHref: liveIntegrationUrl(i.slug, 'de'),
+  href: integrationPath(i.slug),
   icon: i.category === 'payments' ? 'paymentIntegrations' : i.category === 'tax' ? 'tax' : 'accounting',
   logoSrc: i.logoSrc,
   de: { label: i.name, description: CATEGORY_DESC[i.category].de },
@@ -265,17 +264,17 @@ export const INTEGRATION_HUB_ITEMS: NavMenuItem[] = [
   },
   {
     label: 'Accounting',
-    description: 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram. DATEV soon.',
+    description: 'QuickBooks, Xero, sevdesk, Lexware Office and 8 more. DATEV soon.',
     href: STRATEGIC_PATHS.accounting,
     icon: 'accounting',
-    de: { label: 'Buchhaltung', description: 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram. DATEV demnächst.' },
+    de: { label: 'Buchhaltung', description: 'QuickBooks, Xero, sevdesk, Lexware Office und 8 weitere. DATEV demnächst.' },
   },
   {
-    label: 'CRM & Salesforce',
-    description: 'Sync customer and billing data.',
+    label: 'CRM & Sales',
+    description: 'Salesforce, HubSpot and Pipedrive.',
     href: '/integrations/crm',
     icon: 'crm',
-    de: { label: 'CRM & Salesforce', description: 'Kunden- und Abrechnungsdaten synchronisieren.' },
+    de: { label: 'CRM & Vertrieb', description: 'Salesforce, HubSpot und Pipedrive.' },
   },
   {
     label: 'Cloud Ecosystem',
@@ -288,10 +287,7 @@ export const INTEGRATION_HUB_ITEMS: NavMenuItem[] = [
 
 const INTEGRATION_MENU_ITEMS: NavMenuItem[] = [
   ...INTEGRATION_HUB_ITEMS,
-  ...CONFIRMED_INTEGRATIONS.filter((i) => i.category === 'tax' || i.category === 'automation').map((i) =>
-    // Avalara has its own page in this repo (2026-12-22); the others still link to the live site.
-    i.slug === 'avalara' ? { ...liveIntegrationItem(i), href: '/integrations/avalara', deHref: undefined } : liveIntegrationItem(i)
-  ),
+  ...CONFIRMED_INTEGRATIONS.filter((i) => i.category === 'tax' || i.category === 'automation').map(liveIntegrationItem),
   {
     label: 'All integrations',
     description: 'Payments, accounting, CRM, marketing and more, by category.',

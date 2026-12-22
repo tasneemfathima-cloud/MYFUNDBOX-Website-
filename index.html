@@ -22,5 +22,13 @@
   <body class="bg-canvas text-ink antialiased">
     <div id="root"><!--SSR_HTML--></div>
     <script type="module" src="/src/main.tsx"></script>
+    <!-- AnyChat live chat widget (added 2026-12-22; replaces the removed contact form) -->
+    <script>(function(d, s, id){
+      var js, fjs = d.getElementsByTagName(s)[0];
+      if (d.getElementById(id)) return;
+      js = d.createElement(s); js.id = id;
+      js.src = 'https://api.anychat.one/widget/09917714-0c5c-3a2c-b155-87c8119591ed?r=' + encodeURIComponent(window.location);
+      fjs.parentNode.insertBefore(js, fjs);
+    }(document, 'script', 'contactus-jssdk'));</script>
   </body>
 </html>

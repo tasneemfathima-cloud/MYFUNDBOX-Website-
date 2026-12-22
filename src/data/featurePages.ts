@@ -111,7 +111,7 @@ const EN: PageMetadataEntry[] = [
         directAnswer:
           'Hybrid pricing is only one part of billing. The rest of the cycle, from checkout to accounting, runs in the same place.',
         bullets: [
-          'Your own payment providers: Stripe, GoCardless, Mollie, PayPal and Checkout.com, one or several at once.',
+          'Your own payment providers: Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment and Stripe Invoicing, one or several at once.',
           'Free trials, coupons and add-ons on any plan, and customers move between monthly and annual billing.',
           'E-invoices in XRechnung and ZUGFeRD for business customers in Germany, with EU VAT, reverse charge and VAT IDs on every invoice.',
           'Salesforce integration, so sales and finance work from the same customer and billing data.',
@@ -364,9 +364,9 @@ const EN: PageMetadataEntry[] = [
           caption: 'MYFUNDBOX integrations by category',
           headers: ['Category', 'Integrations', 'Status'],
           rows: [
-            ['CRM', 'Salesforce', 'Live'],
-            ['Payments', 'Stripe, GoCardless, Mollie, PayPal, Checkout.com', 'Live'],
-            ['Accounting', 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram', 'Live'],
+            ['CRM', 'Salesforce, HubSpot, Pipedrive', 'Live'],
+            ['Payments', 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment, Stripe Invoicing', 'Live'],
+            ['Accounting', 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active, WISO Buhl', 'Live'],
             ['Accounting', 'DATEV', 'Coming soon'],
             ['Tax', 'Avalara', 'Live'],
             ['Automation', 'Zapier', 'Live'],
@@ -387,7 +387,7 @@ const EN: PageMetadataEntry[] = [
       },
       {
         question: 'Is DATEV available?',
-        answer: 'DATEV is coming soon. Today, paid invoices go to QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks or Papierkram through an integration.',
+        answer: 'DATEV is coming soon. Today, paid invoices go to QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active or WISO Buhl through an integration.',
       },
       {
         question: 'Do integrations mean official partnerships?',
@@ -462,7 +462,7 @@ const DE: PageMetadataEntry[] = [
         directAnswer:
           'Hybride Preise sind nur ein Teil der Abrechnung. Der Rest, vom Checkout bis zur Buchhaltung, läuft am selben Ort.',
         bullets: [
-          'Ihre eigenen Zahlungsanbieter: Stripe, GoCardless, Mollie, PayPal und Checkout.com, einzeln oder mehrere zugleich.',
+          'Ihre eigenen Zahlungsanbieter: Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment und Stripe Invoicing, einzeln oder mehrere zugleich.',
           'Kostenlose Testphasen, Gutscheine und Add-ons zu jedem Plan; Kunden wechseln zwischen monatlicher und jährlicher Abrechnung.',
           'E-Rechnungen als XRechnung und ZUGFeRD für Geschäftskunden in Deutschland, mit EU-Umsatzsteuer, Reverse Charge und USt-IdNr. auf jeder Rechnung.',
           'Salesforce-Integration, damit Vertrieb und Finanzen mit denselben Kunden- und Abrechnungsdaten arbeiten.',
@@ -641,9 +641,9 @@ const DE: PageMetadataEntry[] = [
           caption: 'MYFUNDBOX-Integrationen nach Kategorie',
           headers: ['Kategorie', 'Integrationen', 'Status'],
           rows: [
-            ['CRM', 'Salesforce', 'Verfügbar'],
-            ['Zahlungen', 'Stripe, GoCardless, Mollie, PayPal, Checkout.com', 'Verfügbar'],
-            ['Buchhaltung', 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram', 'Verfügbar'],
+            ['CRM', 'Salesforce, HubSpot, Pipedrive', 'Verfügbar'],
+            ['Zahlungen', 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment, Stripe Invoicing', 'Verfügbar'],
+            ['Buchhaltung', 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active, WISO Buhl', 'Verfügbar'],
             ['Buchhaltung', 'DATEV', 'Demnächst'],
             ['Steuern', 'Avalara', 'Verfügbar'],
             ['Automatisierung', 'Zapier', 'Verfügbar'],
@@ -655,7 +655,7 @@ const DE: PageMetadataEntry[] = [
     faqs: [
       { question: 'Ist die Salesforce-Integration schon verfügbar?', answer: 'Ja. Salesforce ist eine verfügbare Integration, die Sie in der MYFUNDBOX-App verbinden.' },
       { question: 'Welche Daten werden synchronisiert?', answer: 'Kunden- und Abrechnungsdaten. Bei der Einrichtung ordnen Sie Salesforce-Accounts, Opportunities und Abrechnungs-Trigger zu; in einer Demo gehen wir die Zuordnung für Ihre Organisation durch.' },
-      { question: 'Ist DATEV verfügbar?', answer: 'DATEV kommt demnächst. Heute gehen bezahlte Rechnungen per Integration an QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks oder Papierkram.' },
+      { question: 'Ist DATEV verfügbar?', answer: 'DATEV kommt demnächst. Heute gehen bezahlte Rechnungen per Integration an QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active oder WISO Buhl.' },
       { question: 'Bedeuten Integrationen offizielle Partnerschaften?', answer: 'Nein. Integrationen sind keine offiziellen Partnerschaften, sofern nicht anders angegeben.' },
     ],
   },

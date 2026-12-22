@@ -3,7 +3,7 @@ import { ArrowRight, Blocks, ChartLine, ReceiptText, RefreshCw, Repeat, Waypoint
 import { useRouter } from '../context/RouterContext';
 import { PLATFORM_COPY, type PlatformAreaKey as PlatformKey } from '../data/homepageContent';
 import { STRATEGIC_PATHS } from '../data/strategicContent';
-import { liveIntegrationUrl } from '../data/liveSite';
+import { integrationHref } from '../data/liveSite';
 import { useLocalHref, isExternalHref } from '../utils/navLinks';
 import { BrandMark } from './BrandLogo';
 import { AppLink } from './ReusableBlocks';
@@ -41,7 +41,7 @@ function hrefFor(key: PlatformKey, locale: 'en' | 'de', localHref: (p: string) =
     case 'orchestration':
       return localHref(STRATEGIC_PATHS.paymentGateways);
     case 'integrations':
-      return liveIntegrationUrl(null, locale);
+      return integrationHref(null, locale);
     default:
       return null;
   }

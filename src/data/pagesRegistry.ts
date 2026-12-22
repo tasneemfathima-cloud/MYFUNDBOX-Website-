@@ -97,11 +97,11 @@ const CORE_PAGES: PageMetadataEntry[] = [
     // Phase 3A positioning (2026-11-25). Claims follow the truth rules in src/data/homepageContent.ts.
     title: 'MYFUNDBOX | Revenue Infrastructure for Modern Businesses',
     description:
-      'Manage subscriptions, recurring billing, quantity-based pricing, payments and revenue reporting in one platform. Works with Stripe, GoCardless, Mollie, PayPal and Checkout.com.',
+      'Manage subscriptions, recurring billing, quantity-based pricing, payments and revenue reporting in one platform. Works with Stripe, GoCardless, Mollie, PayPal, Adyen and more.',
     // 2026-12-02 redesign headline ("any gateway" narrowed to the confirmed gateways).
     h1: 'Bill any revenue model. Collect through the gateways you already use.',
     aeoSummary:
-      'MYFUNDBOX is a revenue management platform for modern businesses, including SaaS, AI and industrial companies. It brings subscription management, one-time, recurring and usage-based billing with hybrid pricing, XRechnung and ZUGFeRD e-invoices, payments through Stripe, GoCardless, Mollie, PayPal and Checkout.com, automatic retries for failed card payments and revenue reporting into one place.',
+      'MYFUNDBOX is a revenue management platform for modern businesses, including SaaS, AI and industrial companies. It brings subscription management, one-time, recurring and usage-based billing with hybrid pricing, XRechnung and ZUGFeRD e-invoices, payments through Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment and Stripe Invoicing, automatic retries for failed card payments and revenue reporting into one place.',
     breadcrumbs: [{ label: 'Home', href: '/' }],
     lastUpdated: '2026-11-25',
     authorId: DEFAULT_AUTHOR,
@@ -117,7 +117,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
       ],
       pricingModel: 'Free plan for up to 25 subscribers; paid plans billed monthly or annually. See the pricing page for current plans.',
       regionAndCompliance: `${HOSTING.label.en} · Two-factor authentication · 3D Secure where supported by the gateway and card issuer`,
-      integrations: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, Avalara, Zapier',
+      integrations: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment, Stripe Invoicing, QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active, WISO Buhl, Avalara, Zapier',
     },
     sections: [
       {
@@ -136,7 +136,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
           'Configure your products and plans, connect the payment gateways you use, then manage billing and track revenue from one place.',
         numberedSteps: [
           { title: 'Configure', detail: 'Set up products, plans, prices and billing intervals: recurring, one-time or quantity-based.' },
-          { title: 'Connect payments', detail: 'Connect Stripe, GoCardless, Mollie, PayPal or Checkout.com and the payment methods they offer.' },
+          { title: 'Connect payments', detail: 'Connect Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment or Stripe Invoicing and the payment methods they offer.' },
           { title: 'Manage billing', detail: 'Run subscriptions, invoices and failed-payment follow-up from one place.' },
           { title: 'Track revenue', detail: 'Follow revenue, subscription and payment activity as the business grows.' },
         ],
@@ -164,7 +164,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
       {
         question: 'Which payment gateways does MYFUNDBOX support?',
         answer:
-          'MYFUNDBOX supports Stripe, GoCardless, Mollie, PayPal and Checkout.com, and you can connect more than one. Through them you can offer cards, SEPA Direct Debit, iDEAL, ACH, bank transfer and open banking, and bill in more than one currency. Available methods and currencies depend on your gateway and region.',
+          'MYFUNDBOX supports Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment and Stripe Invoicing, and you can connect more than one. Through them you can offer cards, SEPA Direct Debit, iDEAL, ACH, bank transfer and open banking, and bill in more than one currency. Available methods and currencies depend on your gateway and region.',
       },
       {
         question: 'Does MYFUNDBOX support failed payment recovery?',
@@ -174,7 +174,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
       {
         question: 'Does MYFUNDBOX integrate with accounting software?',
         answer:
-          'Yes. MYFUNDBOX integrates with QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks and Papierkram, with Avalara for tax and with Zapier for workflow automation. Capabilities differ by integration.',
+          'Yes. MYFUNDBOX integrates with QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active and WISO Buhl, with Avalara for tax and with Zapier for workflow automation. Capabilities differ by integration.',
       },
     ],
   },
@@ -210,7 +210,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
       ],
       pricingModel: 'Free tier up to 25 subscribers; Professional €1,990 a year; Advanced €3,990 a year (20% off monthly billing). 0% volume cut.',
       regionAndCompliance: `${HOSTING.label.en} · GDPR Data Processing Agreement · 3DS2 & 2FA`,
-      integrations: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, QuickBooks, Xero, sevDesk, Lexware, Avalara, REST API & Webhooks',
+      integrations: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment, Stripe Invoicing, QuickBooks, Xero, sevDesk, Lexware, Avalara, REST API & Webhooks',
     },
     sections: [
       {
@@ -1425,11 +1425,11 @@ const CORE_PAGES: PageMetadataEntry[] = [
           'Billing and invoicing: recurring, one-time, instalment, quantity-based and usage-based billing, with invoices sent automatically.',
           'Hybrid pricing: base fees with included usage, overage, and tiered or volume prices.',
           'Compliant e-invoices: XRechnung and ZUGFeRD, with the right EU VAT rate, reverse charge and VAT IDs on every invoice.',
-          'Payments: connect Stripe, GoCardless, Mollie, PayPal and Checkout.com, one or several, and manage them in one place.',
+          'Payments: connect Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment and Stripe Invoicing, one or several, and manage them in one place.',
           'Failed-payment recovery: failed card payments are retried automatically, and customers update their payment details in My Portal where supported.',
           'Revenue reporting: subscription revenue reports and billing information in one view.',
-          'Accounting: paid invoices go to Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks or Papierkram through an integration. DATEV is coming soon.',
-          'CRM: customer and billing data syncs with Salesforce.',
+          'Accounting: paid invoices go to Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active or WISO Buhl through an integration. DATEV is coming soon.',
+          'CRM: customer and billing data syncs with Salesforce, HubSpot or Pipedrive.',
           'API and webhooks: connect billing to your own product. Documentation on request.',
         ],
       },
@@ -1802,10 +1802,10 @@ const LOCALIZED_HOME_PAGES: PageMetadataEntry[] = [
     locale: 'de',
     title: 'MYFUNDBOX | Revenue-Infrastruktur für moderne Unternehmen',
     description:
-      'Abonnements, wiederkehrende Abrechnung, mengenbasierte Preise, Zahlungen und Umsatz-Reporting auf einer Plattform. Mit Stripe, GoCardless, Mollie, PayPal und Checkout.com.',
+      'Abonnements, wiederkehrende Abrechnung, mengenbasierte Preise, Zahlungen und Umsatz-Reporting auf einer Plattform. Mit Stripe, GoCardless, Mollie, PayPal, Adyen und weiteren.',
     h1: 'Jedes Umsatzmodell abrechnen. Über die Zahlungsanbieter kassieren, die Sie schon nutzen.',
     aeoSummary:
-      'MYFUNDBOX ist eine Revenue-Management-Plattform für moderne Unternehmen, darunter SaaS-, KI- und Industrieunternehmen. Sie vereint Abo-Verwaltung, einmalige, wiederkehrende und nutzungsbasierte Abrechnung mit hybriden Preisen, E-Rechnungen als XRechnung und ZUGFeRD, Zahlungen über Stripe, GoCardless, Mollie, PayPal und Checkout.com, die automatische Wiederholung fehlgeschlagener Kartenzahlungen und Umsatz-Reporting an einem Ort.',
+      'MYFUNDBOX ist eine Revenue-Management-Plattform für moderne Unternehmen, darunter SaaS-, KI- und Industrieunternehmen. Sie vereint Abo-Verwaltung, einmalige, wiederkehrende und nutzungsbasierte Abrechnung mit hybriden Preisen, E-Rechnungen als XRechnung und ZUGFeRD, Zahlungen über Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment und Stripe Invoicing, die automatische Wiederholung fehlgeschlagener Kartenzahlungen und Umsatz-Reporting an einem Ort.',
     breadcrumbs: [{ label: 'Startseite', href: '/de' }],
     atAGlance: {
       whatItIs: 'Eine Revenue-Management-Plattform: Abonnements, wiederkehrende Abrechnung, mengenbasierte Preise, Zahlungen, Zahlungswiederherstellung und Umsatz-Reporting an einem Ort.',
@@ -1818,7 +1818,7 @@ const LOCALIZED_HOME_PAGES: PageMetadataEntry[] = [
       ],
       pricingModel: 'Kostenloser Tarif für bis zu 25 Abonnenten; kostenpflichtige Tarife monatlich oder jährlich. Aktuelle Tarife auf der Preisseite.',
       regionAndCompliance: `${HOSTING.label.de} · Zwei-Faktor-Authentifizierung · 3D Secure, sofern von Zahlungsanbieter und kartenausgebender Bank unterstützt`,
-      integrations: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, Avalara, Zapier',
+      integrations: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment, Stripe Invoicing, QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active, WISO Buhl, Avalara, Zapier',
     },
     sections: [
       {
@@ -1837,7 +1837,7 @@ const LOCALIZED_HOME_PAGES: PageMetadataEntry[] = [
           'Produkte und Tarife konfigurieren, Zahlungsanbieter verbinden, dann Abrechnung steuern und Umsatz an einem Ort verfolgen.',
         numberedSteps: [
           { title: 'Konfigurieren', detail: 'Produkte, Tarife, Preise und Abrechnungsintervalle anlegen: wiederkehrend, einmalig oder mengenbasiert.' },
-          { title: 'Zahlungen verbinden', detail: 'Stripe, GoCardless, Mollie, PayPal oder Checkout.com und deren Zahlarten verbinden.' },
+          { title: 'Zahlungen verbinden', detail: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment oder Stripe Invoicing und deren Zahlarten verbinden.' },
           { title: 'Abrechnung steuern', detail: 'Abonnements, Rechnungen und die Nachverfolgung fehlgeschlagener Zahlungen an einem Ort.' },
           { title: 'Umsatz verfolgen', detail: 'Umsatz, Abos und Zahlungsaktivität im Blick behalten, während das Unternehmen wächst.' },
         ],
@@ -1862,7 +1862,7 @@ const LOCALIZED_HOME_PAGES: PageMetadataEntry[] = [
       {
         question: 'Welche Zahlungsanbieter unterstützt MYFUNDBOX?',
         answer:
-          'MYFUNDBOX unterstützt Stripe, GoCardless, Mollie, PayPal und Checkout.com, und Sie können mehrere davon verbinden. Darüber bieten Sie Karte, SEPA-Lastschrift, iDEAL, ACH, Überweisung und Open Banking an und rechnen in mehr als einer Währung ab. Verfügbare Zahlarten und Währungen hängen von Ihrem Anbieter und Ihrer Region ab.',
+          'MYFUNDBOX unterstützt Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment und Stripe Invoicing, und Sie können mehrere davon verbinden. Darüber bieten Sie Karte, SEPA-Lastschrift, iDEAL, ACH, Überweisung und Open Banking an und rechnen in mehr als einer Währung ab. Verfügbare Zahlarten und Währungen hängen von Ihrem Anbieter und Ihrer Region ab.',
       },
       {
         question: 'Unterstützt MYFUNDBOX die Nachverfolgung fehlgeschlagener Zahlungen?',
@@ -1872,7 +1872,7 @@ const LOCALIZED_HOME_PAGES: PageMetadataEntry[] = [
       {
         question: 'Lässt sich MYFUNDBOX mit Buchhaltungssoftware verbinden?',
         answer:
-          'Ja. MYFUNDBOX lässt sich mit QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks und Papierkram verbinden, mit Avalara für Steuern und mit Zapier für Workflow-Automatisierung. Die Funktionen unterscheiden sich je nach Integration.',
+          'Ja. MYFUNDBOX lässt sich mit QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active und WISO Buhl verbinden, mit Avalara für Steuern und mit Zapier für Workflow-Automatisierung. Die Funktionen unterscheiden sich je nach Integration.',
       },
     ],
   },

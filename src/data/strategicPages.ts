@@ -39,14 +39,14 @@ const EN: PageMetadataEntry[] = [
           caption: 'Quote-to-Cash: where each step happens',
           headers: ['Step', 'Where it happens'],
           rows: [
-            ['Quote', 'Your existing sales tools, such as Salesforce (integration available)'],
+            ['Quote', 'Your existing sales tools, such as Salesforce, HubSpot or Pipedrive (integrations available)'],
             ['Contract', 'Your existing contract or e-signature process'],
             ['Subscription', 'MYFUNDBOX'],
             ['Billing & usage rating', 'MYFUNDBOX (recurring, one-time, quantity-based and usage-based charges, with included usage, overage, tiered and volume prices)'],
             ['Invoice', 'MYFUNDBOX (PDF, XRechnung or ZUGFeRD, with EU VAT and reverse charge)'],
-            ['Payment', 'MYFUNDBOX with your payment provider (Stripe, GoCardless, Mollie, PayPal, Checkout.com)'],
+            ['Payment', 'MYFUNDBOX with your payment provider (Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment, Stripe Invoicing)'],
             ['Dunning', 'MYFUNDBOX (automatic retries of failed card payments)'],
-            ['Accounting', 'Integrations: QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram (DATEV coming soon)'],
+            ['Accounting', 'Integrations: QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active, WISO Buhl (DATEV coming soon)'],
           ],
         },
       },
@@ -70,7 +70,7 @@ const EN: PageMetadataEntry[] = [
       {
         question: 'How does billing data reach accounting?',
         answer:
-          'Through MYFUNDBOX’s accounting integrations: QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks and Papierkram. A DATEV integration is coming soon. What is transferred differs by integration, and we show it for your setup in a demo.',
+          'Through MYFUNDBOX’s accounting integrations: QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active and WISO Buhl. A DATEV integration is coming soon. What is transferred differs by integration, and we show it for your setup in a demo.',
       },
     ],
   },
@@ -80,10 +80,10 @@ const EN: PageMetadataEntry[] = [
     locale: 'en',
     title: 'Payment Gateway Integrations | MYFUNDBOX',
     description:
-      'Connect Stripe, GoCardless, Mollie, PayPal or Checkout.com to MYFUNDBOX and manage subscriptions, invoices and failed-payment follow-up in one place.',
+      'Connect Stripe, GoCardless, Mollie, PayPal, Adyen and more to MYFUNDBOX, and manage subscriptions, invoices and failed-payment follow-up in one place.',
     h1: 'Payment gateway integrations',
     aeoSummary:
-      'MYFUNDBOX connects to Stripe, GoCardless, Mollie, PayPal and Checkout.com. You can connect more than one provider and offer card, SEPA Direct Debit, iDEAL, ACH, bank transfer and open banking through them. Your payment provider processes each payment; MYFUNDBOX manages the billing around it.',
+      'MYFUNDBOX connects to Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment and Stripe Invoicing. You can connect more than one provider and offer card, SEPA Direct Debit, iDEAL, ACH, bank transfer and open banking through them. Your payment provider processes each payment; MYFUNDBOX manages the billing around it.',
     breadcrumbs: [
       { label: 'Home', href: '/' },
       { label: 'Payment gateways', href: '/integrations/payment-gateways' },
@@ -94,7 +94,7 @@ const EN: PageMetadataEntry[] = [
     sections: [
       {
         heading: 'Which payment gateways work with MYFUNDBOX?',
-        directAnswer: 'Stripe, GoCardless, Mollie, PayPal and Checkout.com. You can connect several and manage them in one place.',
+        directAnswer: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment and Stripe Invoicing. You can connect several and manage them in one place.',
         bullets: [
           'Payment methods through your providers: card, SEPA Direct Debit, iDEAL, ACH, bank transfer and open banking.',
           'Available methods, currencies and authentication depend on the provider, your region and your configuration.',
@@ -122,10 +122,10 @@ const EN: PageMetadataEntry[] = [
     locale: 'en',
     title: 'Accounting Integrations, DATEV Coming Soon | MYFUNDBOX',
     description:
-      'Connect MYFUNDBOX billing to QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks or Papierkram, plus Avalara for tax. DATEV is coming soon.',
+      'Connect MYFUNDBOX billing to QuickBooks, Xero, sevdesk, Lexware Office and 8 more accounting tools, plus Avalara for tax. DATEV is coming soon.',
     h1: 'Accounting integrations, with DATEV coming soon',
     aeoSummary:
-      'MYFUNDBOX connects subscription billing to QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks and Papierkram, with Avalara for tax calculation and Zapier for workflow automation. A DATEV integration is coming soon. Billing stays in MYFUNDBOX; your accounting tool or tax adviser completes the bookkeeping. What each integration transfers differs by tool.',
+      'MYFUNDBOX connects subscription billing to QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active and WISO Buhl, with Avalara for tax calculation and Zapier for workflow automation. A DATEV integration is coming soon. Billing stays in MYFUNDBOX; your accounting tool or tax adviser completes the bookkeeping. What each integration transfers differs by tool.',
     breadcrumbs: [
       { label: 'Home', href: '/' },
       { label: 'Accounting integrations', href: '/integrations/accounting' },
@@ -136,19 +136,19 @@ const EN: PageMetadataEntry[] = [
     sections: [
       {
         heading: 'Which accounting tools does MYFUNDBOX connect to?',
-        directAnswer: 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks and Papierkram today, with DATEV coming soon. Avalara covers tax calculation and Zapier covers workflow automation. For CRM, customer and billing data syncs with Salesforce.',
+        directAnswer: 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active and WISO Buhl today, with DATEV coming soon. Avalara covers tax calculation and Zapier covers workflow automation. For CRM, customer and billing data syncs with Salesforce, HubSpot or Pipedrive.',
       },
       {
         heading: 'When is DATEV available?',
         directAnswer:
-          'The DATEV integration is coming soon. Once it is live, you bill in MYFUNDBOX, billing is handed over through the DATEV integration, and you or your tax adviser complete the bookkeeping in DATEV. Until then, use Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks or Papierkram.',
+          'The DATEV integration is coming soon. Once it is live, you bill in MYFUNDBOX, billing is handed over through the DATEV integration, and you or your tax adviser complete the bookkeeping in DATEV. Until then, use Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active or WISO Buhl.',
       },
     ],
     faqs: [
       {
         question: 'Does MYFUNDBOX work with DATEV?',
         answer:
-          'Not yet: a DATEV integration is coming soon. Today, paid invoices go to Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks or Papierkram through an integration. Tell us in a demo if you work with DATEV and we will keep you updated.',
+          'Not yet: a DATEV integration is coming soon. Today, paid invoices go to Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active or WISO Buhl through an integration. Tell us in a demo if you work with DATEV and we will keep you updated.',
       },
       {
         question: 'Do I still need my accounting software?',
@@ -292,9 +292,9 @@ const DE: PageMetadataEntry[] = [
             ['Abonnement', 'MYFUNDBOX'],
             ['Abrechnung & Nutzungsbewertung', 'MYFUNDBOX (wiederkehrende, einmalige und mengenbasierte Beträge)'],
             ['Rechnung', 'MYFUNDBOX'],
-            ['Zahlung', 'MYFUNDBOX mit Ihrem Zahlungsanbieter (Stripe, GoCardless, Mollie, PayPal, Checkout.com)'],
+            ['Zahlung', 'MYFUNDBOX mit Ihrem Zahlungsanbieter (Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment, Stripe Invoicing)'],
             ['Mahnwesen', 'MYFUNDBOX (automatische Wiederholung fehlgeschlagener Kartenzahlungen)'],
-            ['Buchhaltung', 'Integrationen: QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram (DATEV demnächst)'],
+            ['Buchhaltung', 'Integrationen: QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active, WISO Buhl (DATEV demnächst)'],
           ],
         },
       },
@@ -318,7 +318,7 @@ const DE: PageMetadataEntry[] = [
       {
         question: 'Wie gelangen Abrechnungsdaten in die Buchhaltung?',
         answer:
-          'Über die Buchhaltungs-Integrationen von MYFUNDBOX: QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks und Papierkram. Eine DATEV-Integration folgt demnächst. Was übertragen wird, unterscheidet sich je Integration; wir zeigen es für Ihr Setup in einer Demo.',
+          'Über die Buchhaltungs-Integrationen von MYFUNDBOX: QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active und WISO Buhl. Eine DATEV-Integration folgt demnächst. Was übertragen wird, unterscheidet sich je Integration; wir zeigen es für Ihr Setup in einer Demo.',
       },
     ],
   },
@@ -328,10 +328,10 @@ const DE: PageMetadataEntry[] = [
     locale: 'de',
     title: 'Payment-Gateway-Integrationen | MYFUNDBOX',
     description:
-      'Verbinden Sie Stripe, GoCardless, Mollie, PayPal oder Checkout.com mit MYFUNDBOX und steuern Sie Abonnements, Rechnungen und fehlgeschlagene Zahlungen an einem Ort.',
+      'Verbinden Sie Stripe, GoCardless, Mollie, PayPal, Adyen und weitere mit MYFUNDBOX und steuern Sie Abonnements, Rechnungen und fehlgeschlagene Zahlungen an einem Ort.',
     h1: 'Zahlungsanbieter-Integrationen',
     aeoSummary:
-      'MYFUNDBOX verbindet sich mit Stripe, GoCardless, Mollie, PayPal und Checkout.com. Sie können mehrere Anbieter verbinden und darüber Karte, SEPA-Lastschrift, iDEAL, ACH, Überweisung und Open Banking anbieten. Ihr Zahlungsanbieter wickelt jede Zahlung ab; MYFUNDBOX steuert die Abrechnung drumherum.',
+      'MYFUNDBOX verbindet sich mit Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment und Stripe Invoicing. Sie können mehrere Anbieter verbinden und darüber Karte, SEPA-Lastschrift, iDEAL, ACH, Überweisung und Open Banking anbieten. Ihr Zahlungsanbieter wickelt jede Zahlung ab; MYFUNDBOX steuert die Abrechnung drumherum.',
     breadcrumbs: [
       { label: 'Startseite', href: '/de' },
       { label: 'Zahlungsanbieter', href: '/de/integrations/payment-gateways' },
@@ -339,7 +339,7 @@ const DE: PageMetadataEntry[] = [
     sections: [
       {
         heading: 'Welche Zahlungsanbieter funktionieren mit MYFUNDBOX?',
-        directAnswer: 'Stripe, GoCardless, Mollie, PayPal und Checkout.com. Sie können mehrere verbinden und an einem Ort steuern.',
+        directAnswer: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment und Stripe Invoicing. Sie können mehrere verbinden und an einem Ort steuern.',
         bullets: [
           'Zahlarten über Ihre Anbieter: Karte, SEPA-Lastschrift, iDEAL, ACH, Überweisung und Open Banking.',
           'Verfügbare Zahlarten, Währungen und Authentifizierung hängen von Anbieter, Region und Konfiguration ab.',
@@ -367,10 +367,10 @@ const DE: PageMetadataEntry[] = [
     locale: 'de',
     title: 'Accounting-Integrationen, DATEV demnächst | MYFUNDBOX',
     description:
-      'MYFUNDBOX-Abrechnung mit QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks oder Papierkram verbinden, dazu Avalara. DATEV folgt demnächst.',
+      'MYFUNDBOX-Abrechnung mit QuickBooks, Xero, sevdesk, Lexware Office und 8 weiteren Buchhaltungstools verbinden, dazu Avalara. DATEV folgt demnächst.',
     h1: 'Buchhaltungs-Integrationen, DATEV demnächst',
     aeoSummary:
-      'MYFUNDBOX verbindet die Abo-Abrechnung mit QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks und Papierkram, dazu Avalara für die Steuerberechnung und Zapier für Workflow-Automatisierung. Eine DATEV-Integration folgt demnächst. Die Abrechnung bleibt in MYFUNDBOX; Ihre Buchhaltungssoftware oder Steuerkanzlei schließt die Buchhaltung ab. Was übertragen wird, unterscheidet sich je Tool.',
+      'MYFUNDBOX verbindet die Abo-Abrechnung mit QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active und WISO Buhl, dazu Avalara für die Steuerberechnung und Zapier für Workflow-Automatisierung. Eine DATEV-Integration folgt demnächst. Die Abrechnung bleibt in MYFUNDBOX; Ihre Buchhaltungssoftware oder Steuerkanzlei schließt die Buchhaltung ab. Was übertragen wird, unterscheidet sich je Tool.',
     breadcrumbs: [
       { label: 'Startseite', href: '/de' },
       { label: 'Buchhaltungs-Integrationen', href: '/de/integrations/accounting' },
@@ -378,19 +378,19 @@ const DE: PageMetadataEntry[] = [
     sections: [
       {
         heading: 'Mit welcher Buchhaltungssoftware verbindet sich MYFUNDBOX?',
-        directAnswer: 'Heute QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks und Papierkram, DATEV folgt demnächst. Avalara übernimmt die Steuerberechnung, Zapier die Workflow-Automatisierung. Im CRM synchronisieren Kunden- und Abrechnungsdaten mit Salesforce.',
+        directAnswer: 'Heute QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active und WISO Buhl, DATEV folgt demnächst. Avalara übernimmt die Steuerberechnung, Zapier die Workflow-Automatisierung. Im CRM synchronisieren Kunden- und Abrechnungsdaten mit Salesforce, HubSpot oder Pipedrive.',
       },
       {
         heading: 'Wann ist DATEV verfügbar?',
         directAnswer:
-          'Die DATEV-Integration kommt demnächst. Danach rechnen Sie in MYFUNDBOX ab, die Abrechnung wird über die DATEV-Integration übergeben, und Sie oder Ihre Steuerkanzlei buchen in DATEV. Bis dahin nutzen Sie Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks oder Papierkram.',
+          'Die DATEV-Integration kommt demnächst. Danach rechnen Sie in MYFUNDBOX ab, die Abrechnung wird über die DATEV-Integration übergeben, und Sie oder Ihre Steuerkanzlei buchen in DATEV. Bis dahin nutzen Sie Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active oder WISO Buhl.',
       },
     ],
     faqs: [
       {
         question: 'Funktioniert MYFUNDBOX mit DATEV?',
         answer:
-          'Noch nicht: Eine DATEV-Integration folgt demnächst. Heute gehen bezahlte Rechnungen per Integration an Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks oder Papierkram. Sagen Sie uns in einer Demo, dass Sie mit DATEV arbeiten, dann halten wir Sie auf dem Laufenden.',
+          'Noch nicht: Eine DATEV-Integration folgt demnächst. Heute gehen bezahlte Rechnungen per Integration an Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active oder WISO Buhl. Sagen Sie uns in einer Demo, dass Sie mit DATEV arbeiten, dann halten wir Sie auf dem Laufenden.',
       },
       {
         question: 'Brauche ich meine Buchhaltungssoftware weiterhin?',

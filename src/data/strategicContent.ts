@@ -121,7 +121,7 @@ export const QTC_STAGES: L<QtcStage[]> = {
       support: 'nativeWithProvider',
       title: 'Payment',
       short: 'Collected via your gateways',
-      body: 'Payments are collected through the providers you connect: Stripe, GoCardless, Mollie, PayPal or Checkout.com. You can connect more than one.',
+      body: 'Payments are collected through the providers you connect: Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment or Stripe Invoicing. You can connect more than one.',
       scope: 'Your payment provider processes the payment. Available payment methods depend on the provider and your region.',
     },
     {
@@ -136,7 +136,7 @@ export const QTC_STAGES: L<QtcStage[]> = {
       support: 'integration',
       title: 'Accounting',
       short: 'Into your books',
-      body: 'Billing data reaches your accounting through integrations with QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks and Papierkram. DATEV is coming soon.',
+      body: 'Billing data reaches your accounting through integrations with QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active and WISO Buhl. DATEV is coming soon.',
       scope: 'What is transferred differs by integration. We show it for your setup in a demo.',
     },
   ],
@@ -184,7 +184,7 @@ export const QTC_STAGES: L<QtcStage[]> = {
       support: 'nativeWithProvider',
       title: 'Zahlung',
       short: 'Über Ihre Zahlungsanbieter',
-      body: 'Zahlungen laufen über die Anbieter, die Sie verbinden: Stripe, GoCardless, Mollie, PayPal oder Checkout.com. Sie können mehrere verbinden.',
+      body: 'Zahlungen laufen über die Anbieter, die Sie verbinden: Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment oder Stripe Invoicing. Sie können mehrere verbinden.',
       scope: 'Ihr Zahlungsanbieter wickelt die Zahlung ab. Verfügbare Zahlarten hängen von Anbieter und Region ab.',
     },
     {
@@ -199,7 +199,7 @@ export const QTC_STAGES: L<QtcStage[]> = {
       support: 'integration',
       title: 'Buchhaltung',
       short: 'In Ihre Bücher',
-      body: 'Abrechnungsdaten gelangen über Integrationen mit QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks und Papierkram in Ihre Buchhaltung. DATEV folgt demnächst.',
+      body: 'Abrechnungsdaten gelangen über Integrationen mit QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active und WISO Buhl in Ihre Buchhaltung. DATEV folgt demnächst.',
       scope: 'Was übertragen wird, unterscheidet sich je Integration. Wir zeigen es für Ihr Setup in einer Demo.',
     },
   ],
@@ -246,9 +246,9 @@ export const QTC_COPY: L<{
 
 export interface PublishedGateway {
   name: string;
-  /** Live myfundbox.com integration page, when one exists. */
+  /** Old myfundbox.com integration slug, when there was one. */
   slug?: LiveIntegrationSlug;
-  logoSrc: string;
+  logoSrc?: string;
   role: L<string>;
 }
 
@@ -263,6 +263,12 @@ export const PUBLISHED_GATEWAYS: PublishedGateway[] = [
   { name: 'Mollie', slug: 'mollie', logoSrc: payments('mollie').logoSrc, role: { en: 'European payment methods', de: 'Europäische Zahlarten' } },
   { name: 'PayPal', slug: 'paypal', logoSrc: payments('paypal').logoSrc, role: { en: 'PayPal payments', de: 'PayPal-Zahlungen' } },
   { name: 'Checkout.com', slug: 'Checkout', logoSrc: payments('Checkout').logoSrc, role: { en: 'Card payments', de: 'Kartenzahlungen' } },
+  { name: 'Adyen', role: { en: 'Global payment platform', de: 'Globale Zahlungsplattform' } },
+  { name: '2Checkout', role: { en: 'Global online payments', de: 'Globale Online-Zahlungen' } },
+  { name: 'Razorpay', role: { en: 'Payments in India', de: 'Zahlungen in Indien' } },
+  { name: 'Payrexx', role: { en: 'Payments in Switzerland and Europe', de: 'Zahlungen in der Schweiz und Europa' } },
+  { name: 'Micropayment', role: { en: 'Payment provider, Germany', de: 'Zahlungsanbieter, Deutschland' } },
+  { name: 'Stripe Invoicing', role: { en: 'Invoices paid through Stripe', de: 'Rechnungen über Stripe bezahlen' } },
 ];
 
 /** Payment methods named on the live site (offered through the connected providers). */
@@ -405,7 +411,7 @@ export const DATEV_COPY: L<{
   en: {
     eyebrow: 'DATEV',
     heading: 'DATEV integration: coming soon.',
-    body: 'Many businesses in Germany keep their books with a tax adviser who works in DATEV. A DATEV integration for MYFUNDBOX is coming soon, so your subscription billing will fit the accounting process you already have. Until then, paid invoices go to Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks or Papierkram.',
+    body: 'Many businesses in Germany keep their books with a tax adviser who works in DATEV. A DATEV integration for MYFUNDBOX is coming soon, so your subscription billing will fit the accounting process you already have. Until then, paid invoices go to Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active or WISO Buhl.',
     valueHeading: 'What it will mean for you',
     values: [
       { title: 'Keep your tax adviser’s process', body: 'Your adviser keeps working in DATEV. You keep billing in MYFUNDBOX.' },
@@ -425,7 +431,7 @@ export const DATEV_COPY: L<{
   de: {
     eyebrow: 'DATEV',
     heading: 'DATEV-Integration: demnächst verfügbar.',
-    body: 'Viele Unternehmen in Deutschland buchen mit einer Steuerkanzlei, die in DATEV arbeitet. Eine DATEV-Integration für MYFUNDBOX kommt demnächst, damit Ihre Abo-Abrechnung zum bestehenden Buchhaltungsprozess passt. Bis dahin gehen bezahlte Rechnungen an Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks oder Papierkram.',
+    body: 'Viele Unternehmen in Deutschland buchen mit einer Steuerkanzlei, die in DATEV arbeitet. Eine DATEV-Integration für MYFUNDBOX kommt demnächst, damit Ihre Abo-Abrechnung zum bestehenden Buchhaltungsprozess passt. Bis dahin gehen bezahlte Rechnungen an Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active oder WISO Buhl.',
     valueHeading: 'Was das für Sie bedeuten wird',
     values: [
       { title: 'Prozess der Steuerkanzlei bleibt', body: 'Ihre Kanzlei arbeitet weiter in DATEV. Sie rechnen weiter in MYFUNDBOX ab.' },
@@ -715,16 +721,16 @@ export const HUB_COPY: L<{ heading: string; items: Record<HubKey, { title: strin
   en: {
     heading: 'Browse by category',
     items: {
-      gateways: { title: 'Payment gateways', body: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com' },
-      accounting: { title: 'Accounting', body: 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram. DATEV coming soon' },
+      gateways: { title: 'Payment gateways', body: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment, Stripe Invoicing' },
+      accounting: { title: 'Accounting', body: 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active, WISO Buhl. DATEV coming soon' },
       cloud: { title: 'Cloud ecosystem', body: 'Google Cloud hosting · Azure Marketplace' },
     },
   },
   de: {
     heading: 'Nach Kategorie',
     items: {
-      gateways: { title: 'Zahlungsanbieter', body: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com' },
-      accounting: { title: 'Buchhaltung', body: 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram. DATEV demnächst' },
+      gateways: { title: 'Zahlungsanbieter', body: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment, Stripe Invoicing' },
+      accounting: { title: 'Buchhaltung', body: 'QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active, WISO Buhl. DATEV demnächst' },
       cloud: { title: 'Cloud-Ökosystem', body: 'Google Cloud Hosting · Azure Marketplace' },
     },
   },

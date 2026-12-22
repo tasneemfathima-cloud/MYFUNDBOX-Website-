@@ -22,7 +22,7 @@ import {
   CAPABILITY_SHOWCASE_LINKS,
   type CapabilityShowcaseKey,
 } from '../data/homepageContent';
-import { CONFIRMED_INTEGRATIONS, liveIntegrationUrl } from '../data/liveSite';
+import { CONFIRMED_INTEGRATIONS, integrationHref } from '../data/liveSite';
 import { formatEUR, type LocaleCode } from '../utils/formatting';
 import { isExternalHref, resolveNavHref, useLocalHref } from '../utils/navLinks';
 import { AppLink } from './ReusableBlocks';
@@ -344,7 +344,7 @@ export function CapabilityShowcase() {
 
   const linkFor = (k: CapabilityShowcaseKey): string | null => {
     const l = CAPABILITY_SHOWCASE_LINKS[k];
-    if (l.href === 'integrations') return liveIntegrationUrl(null, locale);
+    if (l.href === 'integrations') return integrationHref(null, locale);
     const resolved = resolveNavHref(l);
     return resolved ? localHref(resolved) : null;
   };

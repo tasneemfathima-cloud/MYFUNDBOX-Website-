@@ -7,7 +7,7 @@ import { Reveal } from '../components/motion';
 import { QuoteToCashTimeline, SupportChip } from '../components/QuoteToCash';
 import type { PageMetadataEntry } from '../data/pagesRegistry';
 import { APP_LINKS } from '../data/siteConfig';
-import { CONFIRMED_INTEGRATIONS, INTEGRATION_CATEGORY_LABELS, liveIntegrationUrl, type LiveIntegrationSlug } from '../data/liveSite';
+import { CONFIRMED_INTEGRATIONS, INTEGRATION_CATEGORY_LABELS, integrationHref, type LiveIntegrationSlug } from '../data/liveSite';
 import {
   ACCOUNTING_COPY,
   ACCOUNTING_SLUGS,
@@ -178,9 +178,8 @@ function PaymentGatewaysBody() {
               name={g.name}
               logoSrc={g.logoSrc}
               role={g.role[locale]}
-              href={g.slug ? liveIntegrationUrl(g.slug, locale) : undefined}
               linkLabel={copy.pageLink}
-              fallback={copy.noPage}
+              fallback=""
             />
           ))}
         </ul>
@@ -231,7 +230,7 @@ function IntegrationGrid({ slugs, linkLabel }: { slugs: LiveIntegrationSlug[]; l
             name={item.name}
             logoSrc={item.logoSrc}
             role={labels[item.category]}
-            href={liveIntegrationUrl(slug, locale)}
+            href={integrationHref(slug, locale)}
             linkLabel={linkLabel}
             fallback=""
           />

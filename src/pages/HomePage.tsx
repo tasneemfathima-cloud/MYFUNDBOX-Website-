@@ -10,7 +10,7 @@ import { ModelTabs } from '../components/home/ModelTabs';
 import { VaultStack, layersFromTrack } from '../components/VaultScene';
 import type { PageMetadataEntry } from '../data/pagesRegistry';
 import { APP_LINKS } from '../data/siteConfig';
-import { LIVE_SITE_ORIGIN } from '../data/liveSite';
+import { integrationHref } from '../data/liveSite';
 
 /**
  * Homepage, 2026-12-02 redesign ("Ink & Violet"), built from the "MYFUNDBOX homepage redesign"
@@ -40,7 +40,7 @@ export function HomePage({ page }: { page: PageMetadataEntry }) {
   const { locale } = useRouter();
   const localHref = useLocalHref();
   const copy = HOME_REDESIGN_COPY[locale] ?? HOME_REDESIGN_COPY.en;
-  const integrationsIndex = locale === 'de' ? `${LIVE_SITE_ORIGIN}/de/integrations` : `${LIVE_SITE_ORIGIN}/integrations`;
+  const integrationsIndex = integrationHref(null, locale);
 
   return (
     <div className="text-[17px] leading-[1.55]">
