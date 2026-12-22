@@ -10,7 +10,7 @@
  *  - writes CNAME for the custom domain.
  *
  * Env:
- *   APP_URL     canonical site URL (default https://web.myfundbox.com)
+ *   APP_URL     canonical site URL (default https://myfundbox.com)
  *   PAGES_CNAME custom domain for GitHub Pages (default: host of APP_URL; set to "" to skip)
  */
 import fs from 'fs';
@@ -34,7 +34,7 @@ import {
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.resolve(__dirname, '..', 'dist');
-const BASE_URL = getCanonicalBaseUrl(process.env.APP_URL || 'https://web.myfundbox.com');
+const BASE_URL = getCanonicalBaseUrl(process.env.APP_URL || 'https://myfundbox.com');
 const CNAME = process.env.PAGES_CNAME ?? new URL(BASE_URL).host;
 
 function escapeHtml(str: string): string {

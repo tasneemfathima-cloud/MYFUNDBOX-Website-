@@ -24,7 +24,7 @@ import { INTEGRATION_READING, INTEGRATION_READING_DE } from '../data/strategicCo
  * scripts/build-blog.ts. These checks run over every post.
  */
 
-const BASE = 'https://web.myfundbox.com';
+const BASE = 'https://myfundbox.com';
 const PUBLIC = path.resolve('public');
 const main = (html: string) => html.slice(html.indexOf('id="main-content"'), html.indexOf('<footer'));
 
@@ -114,8 +114,8 @@ test('posts carry BlogPosting data with real dates and author, and are in the si
 test('the blog index has an English and a German version linked by hreflang', () => {
   const page = ALL_PAGES.find((p) => p.path === '/blog-myfundbox')!;
   const head = renderHeadTagsHtml(page, BASE);
-  assert.match(head, /hreflang="de" href="https:\/\/web\.myfundbox\.com\/de\/blog-myfundbox"/);
-  assert.match(head, /hreflang="en" href="https:\/\/web\.myfundbox\.com\/blog-myfundbox"/);
+  assert.match(head, /hreflang="de" href="https:\/\/myfundbox\.com\/de\/blog-myfundbox"/);
+  assert.match(head, /hreflang="en" href="https:\/\/myfundbox\.com\/blog-myfundbox"/);
 });
 
 test('the old /blog placeholder redirects to the blog index', () => {

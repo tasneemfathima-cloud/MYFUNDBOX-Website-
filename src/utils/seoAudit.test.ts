@@ -12,7 +12,7 @@ import { render, textOf } from '../pages/claimRules';
  *  - /about carries real content (low word count).
  */
 
-const BASE = 'https://web.myfundbox.com';
+const BASE = 'https://myfundbox.com';
 const PLACEHOLDER_PAGES = ['/privacy-policy', '/terms-of-service', '/cookies', '/dpa', '/changelog', '/case-studies'];
 
 test('every page title is between 30 and 60 characters', () => {
