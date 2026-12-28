@@ -208,7 +208,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
         'White-labeled customer self-service portal (My Portal)',
         'European VAT ID validation and accounting sync (sevDesk, Lexware, Xero, QBO)',
       ],
-      pricingModel: 'Free tier up to 25 subscribers; Professional €166 a month; Advanced €333 a month, billed yearly (20% off monthly billing). 0% volume cut.',
+      pricingModel: 'Free tier up to 25 subscribers; Professional €166 a month; Advanced €333 a month, incl. VAT, billed yearly (20% off monthly billing). 0% volume cut.',
       regionAndCompliance: `${HOSTING.label.en} · GDPR Data Processing Agreement · 3DS2 & 2FA`,
       integrations: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment, Stripe Invoicing, QuickBooks, Xero, sevDesk, Lexware, Avalara, REST API & Webhooks',
     },
@@ -272,7 +272,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
         'Modular add-on products and discount coupons',
         'Multi-gateway routing (Stripe, GoCardless, PayPal, Mollie)',
       ],
-      pricingModel: 'Free up to 25 subscribers; Professional €166 a month; Advanced €333 a month, billed yearly (20% off monthly billing). 0% volume fees.',
+      pricingModel: 'Free up to 25 subscribers; Professional €166 a month; Advanced €333 a month, incl. VAT, billed yearly (20% off monthly billing). 0% volume fees.',
       regionAndCompliance: `${HOSTING.label.en} · GDPR compliant · 2FA & 3D Secure 2`,
       integrations: 'Stripe, GoCardless, Mollie, PayPal, sevDesk, Lexware, QuickBooks, Xero, REST API & Webhooks',
     },
@@ -503,7 +503,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
       'Predictable flat EUR pricing for subscription businesses. Free up to 25 subscribers, Professional €166 a month, Advanced €333 a month, billed yearly. Zero percentage cut of your revenue.',
     h1: 'Predictable flat pricing with 0% revenue cut',
     aeoSummary:
-      'MYFUNDBOX offers transparent, flat EUR pricing based on active subscriber count—never taking a percentage of your gross revenue or transaction volume. Start free with up to 25 subscribers, scale to Professional (€166 a month) or Advanced (€333 a month, unlimited subscribers), billed yearly. Yearly billing is 20% less than paying monthly.',
+      'MYFUNDBOX offers transparent, flat EUR pricing based on active subscriber count—never taking a percentage of your gross revenue or transaction volume. Start free with up to 25 subscribers, scale to Professional (€166 a month) or Advanced (€333 a month, unlimited subscribers), billed yearly. Yearly billing is 20% less than paying monthly. All prices include VAT.',
     breadcrumbs: [
       { label: 'Home', href: '/' },
       { label: 'Pricing', href: '/pricing' },
@@ -521,8 +521,8 @@ const CORE_PAGES: PageMetadataEntry[] = [
           headers: ['Plan Feature', 'Free Tier', 'Professional Tier', 'Advanced Tier'],
           rows: [
             ['Active Subscribers', 'Up to 25 subscribers', 'Up to 500 subscribers', 'Unlimited subscribers'],
-            ['Yearly price (billed yearly, 20% off)', '€0', '€166 a month (€1,990 a year)', '€333 a month (€3,990 a year)'],
-            ['Monthly price (billed monthly)', '€0', '€207 a month', '€416 a month'],
+            ['Yearly price (incl. VAT, billed yearly, 20% off)', '€0', '€166 a month (€1,990 a year)', '€333 a month (€3,990 a year)'],
+            ['Monthly price (incl. VAT, billed monthly)', '€0', '€207 a month', '€416 a month'],
             ['Platform Revenue Cut', '0% (Keep 100% of revenue)', '0% (Keep 100% of revenue)', '0% (Keep 100% of revenue)'],
             ['Multi-Gateway Rails', 'Stripe, GoCardless, Mollie, PayPal', 'Stripe, GoCardless, Mollie, PayPal', 'All Gateways + Checkout.com'],
             ['Hosted Checkout & Pay Links', 'Included', 'Included (+ Custom Domain)', 'Included (+ Custom Domain)'],
@@ -1537,6 +1537,52 @@ const LOCALIZED_CORE_PAGES: PageMetadataEntry[] = [
         question: 'Kann ich meine Buchhaltungssoftware anbinden?',
         answer:
           'Ja. MYFUNDBOX arbeitet mit QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active und WISO Buhl zusammen, dazu mit Avalara für Steuern und mit Zapier für automatisierte Abläufe. Der Funktionsumfang hängt von der jeweiligen Integration ab.',
+      },
+    ],
+  },
+  {
+    path: '/de/pricing',
+    category: 'pricing',
+    locale: 'de',
+    title: 'Preise und Tarife für Abo-Abrechnung | MYFUNDBOX',
+    description:
+      'Feste Preise nach Zahl der Abonnenten: kostenlos bis 25, Professional 166 € im Monat, Advanced 333 € im Monat, jährlich abgerechnet. Ohne Umsatzbeteiligung.',
+    h1: 'Feste Preise ohne Umsatzbeteiligung',
+    aeoSummary:
+      'Ihr Preis richtet sich nach der Zahl Ihrer aktiven Abonnenten, nicht nach Ihrem Umsatz. Bis 25 Abonnenten ist MYFUNDBOX kostenlos. Professional kostet 166 € im Monat, Advanced mit unbegrenzt vielen Abonnenten 333 € im Monat, jeweils bei jährlicher Abrechnung. Damit zahlen Sie 20 % weniger als bei monatlicher Abrechnung. Alle Preise verstehen sich inkl. USt.',
+    breadcrumbs: [
+      { label: 'Startseite', href: '/de' },
+      { label: 'Preise', href: '/de/pricing' },
+    ],
+    lastUpdated: '2026-12-28',
+    authorId: DEFAULT_AUTHOR,
+    priority: 0.95,
+    sections: [],
+    faqs: [
+      {
+        question: 'Nimmt MYFUNDBOX einen Anteil an meinem Umsatz?',
+        answer:
+          'Nein. Sie zahlen nur den festen Preis Ihres Tarifs, monatlich oder jährlich. Dazu kommen die üblichen Gebühren Ihres Zahlungsanbieters, zum Beispiel Stripe oder GoCardless.',
+      },
+      {
+        question: 'Was passiert, wenn ich mehr als 25 oder 500 Abonnenten habe?',
+        answer:
+          'Dann wechseln Sie in Ihrem Konto in den nächsten Tarif. Die Abrechnung Ihrer Kunden läuft dabei weiter, und aktive Abos werden nicht beendet.',
+      },
+      {
+        question: 'Sind die Gebühren der Zahlungsanbieter im Preis enthalten?',
+        answer:
+          'Nein. Sie verbinden Ihre eigenen Konten bei Stripe, GoCardless, Mollie oder PayPal und zahlen deren Gebühren direkt an den Anbieter. MYFUNDBOX schlägt nichts auf.',
+      },
+      {
+        question: 'Kann ich jederzeit kündigen oder den Tarif wechseln?',
+        answer:
+          'Ja. Monatstarife können Sie jederzeit zum Ende des laufenden Abrechnungszeitraums kündigen. Jahrestarife laufen bis zum Ende des bezahlten Jahres. Dafür kosten sie 20 % weniger als die monatliche Abrechnung: 1.990 € statt 2.484 € im Jahr bei Professional.',
+      },
+      {
+        question: 'Gibt es eine Testphase für die bezahlten Tarife?',
+        answer:
+          'Sie starten im kostenlosen Tarif mit bis zu 25 zahlenden Abonnenten und testen dort Abrechnung und Zahlungen. Wenn Sie mehr brauchen, wechseln Sie zu Professional.',
       },
     ],
   },

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { PLAN_PRICES } from '../data/pricing';
+import { PLAN_PRICES, PRICE_TAX_NOTE } from '../data/pricing';
 import { formatEUR } from '../utils/formatting';
 import { inLocale } from '../data/legacyPageEnglish';
 import {
@@ -30,15 +30,15 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
   const plans = [
     {
       name: 'Free',
-      tagline: locale === 'de' ? 'Ideal zum Testen mit echten Kunden' : 'Perfect for new launches and side products',
+      tagline: locale === 'de' ? 'Für den Start und für neue Produkte' : 'Perfect for new launches and side products',
       price: PLAN_PRICES.free,
-      subscribers: locale === 'de' ? 'Bis zu 25 Abonnenten' : 'Up to 25 active subscribers',
+      subscribers: locale === 'de' ? 'Bis zu 25 aktive Abonnenten' : 'Up to 25 active subscribers',
       features: [
-        locale === 'de' ? 'Multi-Gateway (Stripe, GoCardless, PayPal, Mollie)' : 'Multi-Gateway (Stripe, GoCardless, PayPal, Mollie)',
-        locale === 'de' ? 'Hosted Checkout & Pay Links' : 'Hosted Checkout & Pay Links',
-        locale === 'de' ? 'Automatisierte Rechnungen & EU-MwSt.' : 'Automated Invoicing & EU VAT',
-        locale === 'de' ? '0 % Umsatzabzug durch MYFUNDBOX' : '0% revenue cut by MYFUNDBOX',
-        locale === 'de' ? 'Standard E-Mail-Support' : 'Standard email support',
+        locale === 'de' ? 'Mehrere Zahlungsanbieter (Stripe, GoCardless, PayPal, Mollie)' : 'Multi-Gateway (Stripe, GoCardless, PayPal, Mollie)',
+        locale === 'de' ? 'Checkout-Seite und Zahlungslinks' : 'Hosted Checkout & Pay Links',
+        locale === 'de' ? 'Automatische Rechnungen mit Umsatzsteuer für die EU' : 'Automated Invoicing & EU VAT',
+        locale === 'de' ? 'Keine Umsatzbeteiligung' : '0% revenue cut by MYFUNDBOX',
+        locale === 'de' ? 'Support per E-Mail' : 'Standard email support',
       ],
       popular: false,
       ctaText: locale === 'de' ? 'Kostenlos starten' : 'Start for free',
@@ -48,14 +48,14 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
       name: 'Professional',
       tagline: locale === 'de' ? 'Für wachsende SaaS- und Abo-Unternehmen' : 'For growing SaaS and subscription businesses',
       price: PLAN_PRICES.professional,
-      subscribers: locale === 'de' ? 'Bis zu 500 Abonnenten' : 'Up to 500 active subscribers',
+      subscribers: locale === 'de' ? 'Bis zu 500 aktive Abonnenten' : 'Up to 500 active subscribers',
       features: [
-        locale === 'de' ? 'Alles aus dem Free-Tarif' : 'Everything in Free',
-        locale === 'de' ? 'Eigene Domain für den Checkout' : 'Custom domain for hosted checkout',
-        locale === 'de' ? 'Smart Dunning & automatisches Mahnwesen' : 'Smart Dunning & card retry recovery',
-        locale === 'de' ? 'Kunden-Self-Service-Portal ("My Portal")' : 'White-labeled customer self-service portal',
-        locale === 'de' ? 'Prioritäts-Support (E-Mail & Chat)' : 'Priority support (email & chat)',
-        locale === 'de' ? '0 % Umsatzabzug' : '0% revenue cut',
+        locale === 'de' ? 'Alles aus Free' : 'Everything in Free',
+        locale === 'de' ? 'Checkout unter Ihrer eigenen Domain' : 'Custom domain for hosted checkout',
+        locale === 'de' ? 'Smart Dunning: neuer Einzug bei fehlgeschlagener Kartenzahlung' : 'Smart Dunning & card retry recovery',
+        locale === 'de' ? 'Kundenportal My Portal in Ihrem Design' : 'White-labeled customer self-service portal',
+        locale === 'de' ? 'Bevorzugter Support per E-Mail und Chat' : 'Priority support (email & chat)',
+        locale === 'de' ? 'Keine Umsatzbeteiligung' : '0% revenue cut',
       ],
       popular: true,
       ctaText: locale === 'de' ? 'Professional wählen' : 'Start Professional',
@@ -63,16 +63,16 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
     },
     {
       name: 'Advanced',
-      tagline: locale === 'de' ? 'Für etablierte Unternehmen mit hohem Volumen' : 'For established subscription businesses and scaleups',
+      tagline: locale === 'de' ? 'Für etablierte Abo-Unternehmen und Scale-ups' : 'For established subscription businesses and scaleups',
       price: PLAN_PRICES.advanced,
-      subscribers: locale === 'de' ? 'Unbegrenzte Abonnenten' : 'Unlimited active subscribers',
+      subscribers: locale === 'de' ? 'Unbegrenzt viele aktive Abonnenten' : 'Unlimited active subscribers',
       features: [
         locale === 'de' ? 'Alles aus Professional' : 'Everything in Professional',
-        locale === 'de' ? 'Alle Buchhaltungs-Syncs (sevDesk, Lexware, Xero, QBO)' : 'All accounting syncs (sevDesk, Lexware, Xero, QBO)',
-        locale === 'de' ? 'Vollständiger API- & Webhook-Zugriff' : 'Full REST API & webhook access',
-        locale === 'de' ? 'Dedizierter Onboarding- & Migrations-Support' : 'Dedicated onboarding & migration specialist',
-        locale === 'de' ? 'SLA-Garantie & Enterprise Support' : 'SLA guarantee & enterprise assistance',
-        locale === 'de' ? '0 % Umsatzabzug' : '0% revenue cut',
+        locale === 'de' ? 'Alle Buchhaltungsanbindungen (sevdesk, Lexware Office, Xero, QuickBooks)' : 'All accounting syncs (sevDesk, Lexware, Xero, QBO)',
+        locale === 'de' ? 'Voller Zugriff auf REST-API und Webhooks' : 'Full REST API & webhook access',
+        locale === 'de' ? 'Persönliche Begleitung bei Einrichtung und Umstieg' : 'Dedicated onboarding & migration specialist',
+        locale === 'de' ? 'SLA-Garantie und Enterprise-Support' : 'SLA guarantee & enterprise assistance',
+        locale === 'de' ? 'Keine Umsatzbeteiligung' : '0% revenue cut',
       ],
       popular: false,
       ctaText: locale === 'de' ? 'Advanced wählen' : 'Start Advanced',
@@ -82,41 +82,41 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
 
   const comparisonCategories = [
     {
-      category: locale === 'de' ? 'Abonnements & Pläne' : 'Subscriptions & Plans',
+      category: locale === 'de' ? 'Abos und Tarife' : 'Subscriptions & Plans',
       rows: [
-        { feature: 'Aktive Abonnenten', free: 'Bis 25', pro: 'Bis 500', adv: 'Unbegrenzt' },
-        { feature: 'Umsatzbeteiligung (GMV Cut)', free: '0 %', pro: '0 %', adv: '0 %' },
-        { feature: 'Wiederkehrende Abrechnungsintervalle', free: '✓', pro: '✓', adv: '✓' },
-        { feature: 'Testphasen & Gutscheincodes', free: '✓', pro: '✓', adv: '✓' },
-        { feature: 'Modulare Add-on-Produkte', free: '✓', pro: '✓', adv: '✓' },
+        { feature: 'Aktive Abonnenten', free: 'Bis 25', pro: 'Bis 500', adv: 'Ohne Limit' },
+        { feature: 'Umsatzbeteiligung', free: '0 %', pro: '0 %', adv: '0 %' },
+        { feature: 'Wiederkehrende Abrechnung', free: '✓', pro: '✓', adv: '✓' },
+        { feature: 'Testphasen und Gutscheine', free: '✓', pro: '✓', adv: '✓' },
+        { feature: 'Zubuchbare Add-ons', free: '✓', pro: '✓', adv: '✓' },
       ],
     },
     {
-      category: locale === 'de' ? 'Zahlungen & Gateways' : 'Payment Gateways',
+      category: locale === 'de' ? 'Zahlungsanbieter' : 'Payment Gateways',
       rows: [
-        { feature: 'Stripe (Kreditkarten, Apple Pay)', free: '✓', pro: '✓', adv: '✓' },
+        { feature: 'Stripe (Karten, Apple Pay)', free: '✓', pro: '✓', adv: '✓' },
         { feature: 'GoCardless (SEPA-Lastschrift)', free: '✓', pro: '✓', adv: '✓' },
         { feature: 'Mollie (iDEAL, Bancontact)', free: '✓', pro: '✓', adv: '✓' },
         { feature: 'PayPal', free: '✓', pro: '✓', adv: '✓' },
-        { feature: 'Mehrere Gateways parallel', free: '✓', pro: '✓', adv: '✓' },
+        { feature: 'Mehrere Zahlungsanbieter gleichzeitig', free: '✓', pro: '✓', adv: '✓' },
       ],
     },
     {
-      category: locale === 'de' ? 'Checkout & Kundenportal' : 'Checkout & Retention',
+      category: locale === 'de' ? 'Checkout und Kundenportal' : 'Checkout & Retention',
       rows: [
-        { feature: 'Hosted Checkout & Pay Links', free: '✓', pro: '✓', adv: '✓' },
-        { feature: 'Eigene Checkout-Domain', free: '—', pro: '✓', adv: '✓' },
-        { feature: 'Smart Dunning & Retries', free: '—', pro: '✓', adv: '✓' },
-        { feature: 'Kunden-Self-Service-Portal', free: '—', pro: '✓', adv: '✓' },
+        { feature: 'Checkout-Seite und Zahlungslinks', free: '✓', pro: '✓', adv: '✓' },
+        { feature: 'Checkout unter eigener Domain', free: '—', pro: '✓', adv: '✓' },
+        { feature: 'Smart Dunning mit neuem Einzug', free: '—', pro: '✓', adv: '✓' },
+        { feature: 'Kundenportal My Portal', free: '—', pro: '✓', adv: '✓' },
       ],
     },
     {
-      category: locale === 'de' ? 'Buchhaltung & Support' : 'Accounting & Support',
+      category: locale === 'de' ? 'Buchhaltung und Support' : 'Accounting & Support',
       rows: [
-        { feature: 'Automatisierte EU-MwSt.-Prüfung', free: '✓', pro: '✓', adv: '✓' },
-        { feature: 'sevDesk & Lexware Integration', free: '—', pro: 'Optional', adv: '✓' },
-        { feature: 'QuickBooks & Xero Sync', free: '—', pro: 'Optional', adv: '✓' },
-        { feature: 'Support-Level', free: 'Standard', pro: 'Priorität', adv: 'Dediziert & SLA' },
+        { feature: 'Automatische USt.-Prüfung für die EU', free: '✓', pro: '✓', adv: '✓' },
+        { feature: 'sevdesk und Lexware Office', free: '—', pro: 'Optional', adv: '✓' },
+        { feature: 'QuickBooks und Xero', free: '—', pro: 'Optional', adv: '✓' },
+        { feature: 'Support', free: 'Standard', pro: 'Bevorzugt', adv: 'Persönlich, mit SLA' },
       ],
     },
   ];
@@ -138,7 +138,7 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
         {/* Annual / Monthly Billing Switcher */}
         <div className="pt-6 flex items-center justify-center gap-3">
           <span className={`text-sm font-medium ${!annualBilling ? 'text-ink' : 'text-muted'}`}>
-            {locale === 'de' ? 'Monatliche Abrechnung' : 'Monthly billing'}
+            {locale === 'de' ? 'Monatlich' : 'Monthly billing'}
           </span>
           <button
             type="button"
@@ -158,7 +158,7 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
             />
           </button>
           <span className={`text-sm font-medium flex items-center gap-1.5 ${annualBilling ? 'text-ink' : 'text-muted'}`}>
-            <span>{locale === 'de' ? 'Jährliche Abrechnung' : 'Annual billing'}</span>
+            <span>{locale === 'de' ? 'Jährlich' : 'Annual billing'}</span>
             <span className="rounded-full bg-accent-soft px-2 py-0.5 text-xs font-semibold text-accent font-ui">
               {locale === 'de' ? '20 % sparen' : 'Save 20%'}
             </span>
@@ -200,10 +200,11 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
                     </span>
                     <span className="text-sm text-muted">
                       {locale === 'de' ? '/ Monat' : '/ month'}
+                      {p.price.monthly > 0 && ` ${PRICE_TAX_NOTE[locale]}`}
                     </span>
                   </div>
                   <div className="mt-1 text-xs font-semibold text-accent font-ui">
-                    {p.subscribers}, {locale === 'de' ? '0 % Umsatzprovision' : 'no revenue share'}
+                    {p.subscribers}, {locale === 'de' ? 'keine Umsatzbeteiligung' : 'no revenue share'}
                   </div>
                   {p.price.yearly > 0 && (
                     <div className="mt-1 text-[11px] text-subtle">
@@ -220,7 +221,7 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
 
                 <div className="border-t border-line pt-4 space-y-2.5">
                   <span className="text-xs font-semibold text-ink font-ui block">
-                    {locale === 'de' ? 'Enthaltene Leistungen:' : 'Included:'}
+                    {locale === 'de' ? 'Enthalten:' : 'Included:'}
                   </span>
                   <ul className="space-y-2 text-xs sm:text-sm text-ink">
                     {p.features.map((f) => (
@@ -254,7 +255,7 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
           <ShieldCheck className="h-5 w-5 text-positive shrink-0" />
           <span>
             {locale === 'de'
-              ? 'Keine Einrichtungsgebühr · Jederzeit kündbar · Echtes Flat-Modell ohne Transaktionsaufschläge'
+              ? 'Keine Einrichtungsgebühr. Fester Preis ohne Aufschlag pro Transaktion. Monatstarife sind jederzeit zum Ende des Abrechnungszeitraums kündbar.'
               : 'Zero setup fees · Cancel anytime · True flat rate pricing with no platform transaction cut'}
           </span>
         </div>
@@ -281,11 +282,11 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
       <section className="space-y-6">
         <div className="border-b border-line pb-4">
           <h2 className="text-2xl font-display font-bold text-ink">
-            {locale === 'de' ? 'Ausführlicher Funktionsvergleich' : 'Detailed Feature Comparison'}
+            {locale === 'de' ? 'Alle Funktionen im Vergleich' : 'Detailed Feature Comparison'}
           </h2>
           <p className="mt-1 text-sm text-muted">
             {locale === 'de'
-              ? 'Alle Funktionen und Unterschiede auf einen Blick.'
+              ? 'Was in welchem Tarif enthalten ist.'
               : 'Comprehensive breakdown across all MYFUNDBOX tiers.'}
           </p>
         </div>
@@ -327,18 +328,22 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
       {/* Pricing FAQs */}
       {page.faqs && page.faqs.length > 0 && (
         <section className="max-w-4xl mx-auto">
-          <FAQSection faqs={page.faqs} />
+          {locale === 'de' ? (
+            <FAQSection heading="Häufige Fragen" intro="Zu Kosten, Tarifwechsel und Kündigung." faqs={page.faqs} />
+          ) : (
+            <FAQSection faqs={page.faqs} />
+          )}
         </section>
       )}
 
       {/* Bottom CTA */}
       <section className="rounded-3xl border border-line bg-surface p-8 sm:p-12 text-center space-y-4">
         <h2 className="text-2xl sm:text-3xl font-display font-bold text-ink">
-          {locale === 'de' ? 'Starten Sie noch heute ohne Risiko' : 'Get started today with zero risk'}
+          {locale === 'de' ? 'Kostenlos starten, später wechseln' : 'Get started today with zero risk'}
         </h2>
         <p className="text-sm sm:text-base text-muted max-w-xl mx-auto">
           {locale === 'de'
-            ? 'Bis 25 Abonnenten ist MYFUNDBOX dauerhaft kostenlos. Upgrade erst, wenn Ihr Geschäft wächst.'
+            ? 'Bis 25 Abonnenten bleibt MYFUNDBOX kostenlos. Einen bezahlten Tarif brauchen Sie erst, wenn Ihr Geschäft wächst.'
             : 'MYFUNDBOX is free forever up to 25 subscribers. Upgrade only when your subscription volume expands.'}
         </p>
         <div className="pt-2 flex flex-wrap justify-center gap-3">
@@ -350,7 +355,7 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
             onClick={() => navigate(localHref('/book-a-demo'))}
             className="btn-secondary px-6 py-2.5 text-sm cursor-pointer"
           >
-            {locale === 'de' ? 'Demo anfordern' : 'Schedule a walkthrough'}
+            {locale === 'de' ? 'Demo buchen' : 'Schedule a walkthrough'}
           </button>
         </div>
       </section>

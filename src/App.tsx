@@ -37,7 +37,7 @@ function AppShell() {
     content = <IntegrationsPage page={page} />;
   } else if (page.path === '/product') {
     content = <ProductOverviewPage page={page} />;
-  } else if (page.path === '/pricing') {
+  } else if (page.path === '/pricing' || page.path === '/de/pricing') {
     content = <PricingPage page={page} />;
   } else if (page.path === '/book-a-demo' || page.path === '/de/book-a-demo') {
     content = <BookDemoPage page={page} />;

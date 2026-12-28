@@ -41,7 +41,7 @@ test('English lives at the root; no page path uses a legacy /en, /fr or /es pref
 
 test('/de URLs only resolve when a German page exists (no English content under German URLs)', () => {
   assert.ok(resolvePageByPath('/de'));
-  assert.equal(resolvePageByPath('/de/pricing'), undefined);
+  assert.equal(resolvePageByPath('/de/about'), undefined);
   assert.equal(resolvePageByPath('/en/pricing'), undefined);
 });
 
@@ -78,13 +78,14 @@ test('hreflang alternates only reference language versions that exist', () => {
     ['de', 'en', 'x-default']
   );
   assert.ok(homeLinks.some((l) => l.hreflang === 'de' && l.href === `${BASE}/de`));
-  // /pricing has no German version yet, so it must not advertise /de/pricing.
-  assert.deepEqual(buildHreflangLinks('/pricing', BASE), []);
+  assert.ok(buildHreflangLinks('/pricing', BASE).some((l) => l.hreflang === 'de' && l.href === `${BASE}/de/pricing`));
+  // /about has no German version yet, so it must not advertise /de/about.
+  assert.deepEqual(buildHreflangLinks('/about', BASE), []);
 
-  const pricing = resolvePageByPath('/pricing');
-  assert.ok(pricing);
-  const head = renderHeadTagsHtml(pricing, BASE);
-  assert.ok(head.includes(`<link rel="canonical" href="${BASE}/pricing" />`));
+  const about = resolvePageByPath('/about');
+  assert.ok(about);
+  const head = renderHeadTagsHtml(about, BASE);
+  assert.ok(head.includes(`<link rel="canonical" href="${BASE}/about" />`));
   assert.ok(!head.includes('hreflang'));
 });
 
