@@ -20,7 +20,8 @@ import { HOSTING } from './hosting';
  * Sample figures in the revenue track and model tabs belong to a fictional customer and are
  * labelled as illustrative on the page.
  *
- * German copy is a translation pending native-speaker sign-off.
+ * German copy was rewritten 2026-12-28 following .claude/skills/german-copy/SKILL.md. It still needs a
+ * native speaker's sign-off.
  */
 
 export type TrackTone = 'ink' | 'red' | 'green';
@@ -210,39 +211,39 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
   de: {
     hero: {
       body:
-        `MYFUNDBOX verwaltet Abonnements, nutzungsbasierte Abrechnung, konforme Rechnungen, Zahlungen und die Wiederherstellung fehlgeschlagener Zahlungen für SaaS-, KI- und Industrieunternehmen und verbindet sich mit den Zahlungsanbietern und Buchhaltungstools, die Sie bereits nutzen. ${HOSTING.sentence.de}`,
+        `Abos verwalten, nach Nutzung abrechnen, E-\u2060Rechnungen versenden, Zahlungen einziehen: MYFUNDBOX erledigt das für SaaS-, KI- und Industrieunternehmen. Ihre Zahlungsanbieter und Ihre Buchhaltungssoftware binden Sie einfach an. ${HOSTING.sentence.de}`,
       primaryCta: 'Demo buchen',
       secondaryCta: 'Kostenlos starten',
     },
     track: {
-      caption: 'Ein Auftrag von Northwind Machines, vom Angebot bis zum gebuchten Umsatz',
-      replay: 'Erneut abspielen',
+      caption: 'Ein Auftrag von Northwind Machines: vom Angebot bis zur Buchung',
+      replay: 'Noch einmal abspielen',
       waiting: 'Ausstehend',
-      paymentRecovered: 'Bezahlt beim erneuten Versuch',
-      logLabel: 'Aktivitätsprotokoll',
+      paymentRecovered: 'Im zweiten Anlauf bezahlt',
+      logLabel: 'Verlauf',
       note:
-        'Beispiel mit einem fiktiven Kunden. Angebot und Vertrag bleiben in Ihren eigenen Tools; die Zahlung wickelt Ihr verbundener Anbieter ab.',
+        'Beispiel mit einem fiktiven Kunden. Angebot und Vertrag bleiben in Ihren eigenen Tools, die Zahlung wickelt Ihr Zahlungsanbieter ab.',
       stops: [
         { title: 'Angebot', owner: 'Ihre Vertriebstools', status: 'Angenommen', time: '28. Nov.', log: 'Angebot angenommen: Servicevertrag für 23 Maschinen zu 89 € im Monat' },
         { title: 'Vertrag', owner: 'Ihre Vertriebstools', status: 'Unterschrieben', time: '29. Nov.', log: 'Vertrag über 12 Monate unterschrieben' },
-        { title: 'Abonnement', owner: 'MYFUNDBOX', status: 'Aktiv', time: '1. Dez.', log: 'Abonnement für drei Standorte gestartet' },
+        { title: 'Abo', owner: 'MYFUNDBOX', status: 'Aktiv', time: '1. Dez.', log: 'Abo für drei Standorte gestartet' },
         { title: 'Rechnung', owner: 'MYFUNDBOX', status: 'Erstellt', time: '1. Dez.', log: 'Rechnung über 2.047,00 € zzgl. USt. erstellt' },
         { title: 'Zahlung', owner: 'Ihr Zahlungsanbieter', status: 'Abgelehnt', tone: 'red', time: '1. Dez.', log: 'Kartenzahlung über Stripe abgelehnt' },
-        { title: 'Wiederherstellung', owner: 'MYFUNDBOX', status: 'Wiederhergestellt', tone: 'green', time: '3. Dez.', log: 'Kunde hat die Karte in My Portal aktualisiert; der automatische neue Versuch war erfolgreich' },
+        { title: 'Neuer Einzug', owner: 'MYFUNDBOX', status: 'Erfolgreich', tone: 'green', time: '3. Dez.', log: 'Kunde hat seine Karte in My Portal aktualisiert, der automatische neue Einzug war erfolgreich' },
         { title: 'Buchhaltung', owner: 'Per Integration', status: 'Gebucht', tone: 'green', time: '3. Dez.', log: 'Bezahlte Rechnung per Integration an Lexware Office übergeben' },
       ],
     },
     models: {
       heading: 'Rechnen Sie so ab, wie Ihr Unternehmen verkauft.',
-      body: 'Pro Nutzer, pro Token, pro Maschine, pro Standort. Wählen Sie Ihr Modell und sehen Sie, wie es abgerechnet wird.',
+      body: 'Pro Nutzer, pro Token, pro Maschine, pro Standort. Wählen Sie Ihr Modell und sehen Sie, wie die Abrechnung aussieht.',
       tabsLabel: 'Geschäftsmodelle',
       sample: 'Beispielpreise',
       tabs: [
         {
           key: 'saas',
           name: 'SaaS',
-          title: 'Pläne pro Nutzer mit Testphasen und Upgrades',
-          blurb: 'Bieten Sie Pläne pro Nutzer an, gewähren Sie kostenlose Testphasen und lassen Sie Kunden zwischen Plänen wechseln. Rechnungen gehen automatisch raus.',
+          title: 'Tarife pro Nutzer, mit Testphasen und Upgrades',
+          blurb: 'Rechnen Sie pro Nutzer ab, bieten Sie kostenlose Testphasen an und lassen Sie Kunden den Tarif wechseln. Die Rechnungen werden automatisch verschickt.',
           rows: [
             { label: 'Starter', value: '9 € pro Nutzer und Monat' },
             { label: 'Pro', value: '15 € pro Nutzer und Monat' },
@@ -255,10 +256,10 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
         {
           key: 'ai',
           name: 'KI-Produkte',
-          title: 'Abo plus Nutzung, auf einer Rechnung',
-          blurb: 'Berechnen Sie eine monatliche Grundgebühr mit Inklusivvolumen und danach Mehrverbrauch pro Token, API-Aufruf oder GPU-Minute. Stückpreise können bei höherer Nutzung in Stufen sinken.',
+          title: 'Abo und Nutzung auf einer Rechnung',
+          blurb: 'Eine monatliche Grundgebühr mit Inklusivvolumen, danach zahlen Kunden pro Token, API-Aufruf oder GPU-Minute. Auf Wunsch sinkt der Preis pro Einheit mit steigender Nutzung.',
           rows: [
-            { label: 'Pro-Plan, 2 Mio. Tokens inklusive', value: '99 € im Monat' },
+            { label: 'Tarif Pro, 2 Mio. Tokens inklusive', value: '99 € im Monat' },
             { label: 'Mehrverbrauch', value: '3 € pro 100.000 Tokens' },
             { label: 'Über 50 Mio. Tokens', value: '2 € pro 100.000 Tokens' },
           ],
@@ -270,7 +271,7 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
           key: 'industrial',
           name: 'Industrie',
           title: 'Serviceverträge pro Maschine oder Standort',
-          blurb: 'Rechnen Sie Wartungs- und Equipment-as-a-Service-Verträge zu einem festen Monatssatz pro Maschine ab, gruppiert nach Standort.',
+          blurb: 'Rechnen Sie Wartungs- und Equipment-as-a-Service-Verträge mit einem festen Monatspreis pro Maschine ab, übersichtlich nach Standort.',
           rows: [
             { label: 'Hamburg, 6 Maschinen', value: '534 € im Monat' },
             { label: 'Lyon, 14 Maschinen', value: '1.246 € im Monat' },
@@ -278,62 +279,62 @@ export const HOME_REDESIGN_COPY: Record<LocaleCode, HomeRedesignCopy> = {
           ],
           total: '23 Maschinen zu 89 €: 2.047 € im Monat',
           href: '/book-a-demo',
-          link: 'Sprechen Sie mit uns über Ihr Modell',
+          link: 'Über Ihr Modell sprechen',
         },
       ],
     },
     capabilities: {
-      heading: 'Alles nach der Unterschrift.',
-      body: 'MYFUNDBOX übernimmt, sobald ein Geschäft vereinbart ist, und gibt bezahlte Rechnungen an Ihre Buchhaltung weiter.',
+      heading: 'Alles, was nach der Unterschrift kommt.',
+      body: 'Ist der Vertrag geschlossen, übernimmt MYFUNDBOX: vom Abo bis zur bezahlten Rechnung in Ihrer Buchhaltung.',
       link: 'So funktioniert Quote-to-Cash',
       items: [
-        { title: 'Abonnements', body: 'Pläne, Add-ons, Gutscheine und kostenlose Testphasen an einem Ort verwaltet.', href: '/subscription-management' },
-        { title: 'Abrechnung und Rechnungen', body: 'Wiederkehrende, einmalige, Raten-, mengen- und nutzungsbasierte Abrechnung, mit automatischem Rechnungsversand.', href: '/recurring-billing' },
-        { title: 'Hybride und nutzungsbasierte Preise', body: 'Grundgebühren mit Inklusivvolumen, Mehrverbrauch sowie Staffel- oder Mengenpreise für Tokens, API-Aufrufe oder jede andere Einheit.', href: '/solutions/ai-startups' },
-        { title: 'Konforme E-Rechnungen', body: 'XRechnung und ZUGFeRD mit dem richtigen EU-Umsatzsteuersatz, Reverse Charge und USt-IdNr.', href: '/e-invoicing' },
-        { title: 'Payment-Orchestrierung', body: 'Verbinden Sie Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment und Stripe Invoicing, einzeln oder mehrere, und verwalten Sie sie an einem Ort.', href: '/integrations/payment-gateways' },
-        { title: 'Wiederherstellung fehlgeschlagener Zahlungen', body: 'Fehlgeschlagene Kartenzahlungen werden automatisch erneut versucht, und Kunden aktualisieren ihre Zahlungsdaten, sofern unterstützt, in My Portal.' },
-        { title: 'Umsatz-Reporting', body: 'Abo-Umsatzberichte und Abrechnungsinformationen in einer Ansicht.' },
-        { title: 'Buchhaltung und CRM', body: 'Bezahlte Rechnungen gehen an Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active oder WISO Buhl, Kunden- und Abrechnungsdaten synchronisieren mit Salesforce, HubSpot oder Pipedrive. DATEV folgt demnächst.', href: '/integrations/accounting' },
-        { title: 'API und Webhooks', body: 'Senden Sie Nutzung aus Ihrem Produkt und reagieren Sie auf Abrechnungsereignisse. Dokumentation auf Anfrage.', href: '/developers' },
+        { title: 'Abo-Verwaltung', body: 'Tarife, Add-ons, Gutscheine und kostenlose Testphasen an einem Ort.', href: '/subscription-management' },
+        { title: 'Abrechnung und Rechnungen', body: 'Wiederkehrend, einmalig, in Raten, nach Menge oder nach Nutzung. Die Rechnungen verschickt MYFUNDBOX automatisch.', href: '/recurring-billing' },
+        { title: 'Preise nach Nutzung', body: 'Grundgebühr mit Inklusivvolumen, Mehrverbrauch, Staffel- oder Mengenpreise: für Tokens, API-Aufrufe oder jede andere Einheit, die Sie zählen.', href: '/solutions/ai-startups' },
+        { title: 'E-Rechnungen', body: 'XRechnung und ZUGFeRD mit dem richtigen Umsatzsteuersatz in der EU, Reverse Charge und USt-IdNr.', href: '/e-invoicing' },
+        { title: 'Ein Ort für alle Zahlungsanbieter', body: 'Verbinden Sie einen oder mehrere: Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment und Stripe Invoicing.', href: '/integrations/payment-gateways' },
+        { title: 'Weniger Zahlungsausfälle', body: 'Schlägt eine Kartenzahlung fehl, startet MYFUNDBOX automatisch einen neuen Versuch. Kunden aktualisieren ihre Zahlungsdaten selbst in My Portal, sofern unterstützt.' },
+        { title: 'Umsatzberichte', body: 'Abo-Umsätze und Abrechnungsdaten in einer Ansicht.' },
+        { title: 'Buchhaltung und CRM', body: 'Bezahlte Rechnungen gehen an Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active oder WISO Buhl. Kunden- und Abrechnungsdaten werden mit Salesforce, HubSpot oder Pipedrive synchronisiert. DATEV folgt demnächst.', href: '/integrations/accounting' },
+        { title: 'API und Webhooks', body: 'Übermitteln Sie Nutzungsdaten aus Ihrem Produkt und reagieren Sie auf Ereignisse in der Abrechnung. Dokumentation auf Anfrage.', href: '/developers' },
       ],
     },
     setup: {
       heading: 'In vier Schritten startklar.',
       steps: [
-        { title: 'Pläne anlegen', body: 'Produkte, Preise und Abrechnungsintervalle: wiederkehrend, einmalig oder nach Menge.' },
-        { title: 'Zahlungsanbieter verbinden', body: 'Verbinden Sie Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment oder Stripe Invoicing, einzeln oder mehrere.' },
-        { title: 'Checkout-Link senden', body: 'Kunden abonnieren über Hosted Checkout oder einen Pay Link. Rechnungen folgen automatisch.' },
-        { title: 'Buchhaltung anbinden', body: 'Geben Sie bezahlte Rechnungen an Ihr Buchhaltungstool weiter und verfolgen Sie den Umsatz im Reporting.' },
+        { title: 'Tarife anlegen', body: 'Produkte, Preise und Abrechnungsintervalle: wiederkehrend, einmalig oder nach Menge.' },
+        { title: 'Zahlungsanbieter verbinden', body: 'Einen oder mehrere: Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment oder Stripe Invoicing.' },
+        { title: 'Checkout-Link verschicken', body: 'Ihre Kunden schließen das Abo über die gehostete Checkout-Seite oder einen Zahlungslink ab. Die Rechnungen folgen automatisch.' },
+        { title: 'Buchhaltung anbinden', body: 'Bezahlte Rechnungen gehen an Ihre Buchhaltungssoftware, Ihren Umsatz sehen Sie in den Berichten.' },
       ],
     },
     integrations: {
-      heading: 'Funktioniert mit den Tools, über die Ihr Geld bereits fließt.',
+      heading: 'Passt zu den Tools, mit denen Sie schon arbeiten.',
       all: 'Alle Integrationen',
       groups: [
         { title: 'Zahlungen einziehen', body: 'Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment, Stripe Invoicing', href: '/integrations/payment-gateways' },
-        { title: 'Umsatz buchen', body: 'Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active, WISO Buhl. DATEV demnächst', href: '/integrations/accounting' },
-        { title: 'CRM synchronisieren', body: 'Salesforce, HubSpot und Pipedrive, für Kunden- und Abrechnungsdaten', href: '/integrations/crm' },
-        { title: 'Steuern, Automatisierung und API', body: 'Avalara für Steuern, Zapier für Workflows, API und Webhooks für Ihr Produkt', href: '/developers' },
+        { title: 'Buchhaltung anbinden', body: 'Lexware Office, sevdesk, QuickBooks, Xero, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active, WISO Buhl. DATEV demnächst', href: '/integrations/accounting' },
+        { title: 'CRM synchronisieren', body: 'Kunden- und Abrechnungsdaten mit Salesforce, HubSpot und Pipedrive', href: '/integrations/crm' },
+        { title: 'Steuern, Automatisierung und API', body: 'Avalara für Steuern, Zapier für Abläufe, API und Webhooks für Ihr Produkt', href: '/developers' },
         { title: 'Cloud', body: HOSTING.label.de, href: '/integrations/cloud' },
       ],
-      note: 'Zahlungsmethoden, Währungen und Funktionen hängen von Ihrem Anbieter und Ihrer Region ab. Integrationen sind keine offiziellen Partnerschaften, sofern nicht anders angegeben.',
+      note: 'Zahlungsarten, Währungen und Funktionen hängen von Ihrem Anbieter und Ihrer Region ab. Integrationen sind keine offiziellen Partnerschaften, sofern nicht anders angegeben.',
     },
     trust: {
-      heading: 'Abrechnungsdaten, die in der EU bleiben.',
-      body: `${HOSTING.sentence.de} Kartenzahlungen wickelt Ihr verbundener Zahlungsanbieter ab.`,
+      heading: 'Ihre Abrechnungsdaten bleiben in der EU.',
+      body: `${HOSTING.sentence.de} Kartenzahlungen wickelt Ihr Zahlungsanbieter ab.`,
       link: 'Vertrauen und Compliance',
       items: [
         { title: HOSTING.short.de, body: 'Kunden- und Abrechnungsdaten bleiben in der EU.' },
-        { title: 'Auftragsverarbeitungsvertrag', body: 'Ein AVV steht jedem Kunden zur Verfügung.' },
-        { title: 'Zwei-Faktor-Anmeldung', body: 'Eine zusätzliche Prüfung, bevor jemand Ihr Konto öffnet.' },
-        { title: '3D Secure', body: 'Authentifizierung des Karteninhabers, sofern Ihr Zahlungsanbieter und die kartenausgebende Bank sie unterstützen.' },
+        { title: 'Auftragsverarbeitungsvertrag', body: 'Einen AVV gibt es für jeden Kunden.' },
+        { title: 'Zwei-Faktor-Anmeldung', body: 'Eine zusätzliche Prüfung, bevor jemand auf Ihr Konto zugreift.' },
+        { title: '3D Secure', body: 'Karteninhaber bestätigen die Zahlung, sofern Ihr Zahlungsanbieter und die kartenausgebende Bank das unterstützen.' },
       ],
     },
-    faq: { heading: 'Fragen', more: 'Etwas anderes?', ask: 'Fragen Sie unser Team' },
+    faq: { heading: 'Häufige Fragen', more: 'Ihre Frage ist nicht dabei?', ask: 'Schreiben Sie uns' },
     cta: {
-      heading: 'Sehen Sie Ihr eigenes Preismodell in MYFUNDBOX.',
-      body: 'Bringen Sie Ihre Pläne zu einer Demo mit oder starten Sie kostenlos für bis zu 25 Abonnenten.',
+      heading: 'Erleben Sie Ihr eigenes Preismodell in MYFUNDBOX.',
+      body: 'Bringen Sie Ihre Tarife mit in die Demo oder starten Sie kostenlos mit bis zu 25 Abonnenten.',
       pricingLink: 'Preise ansehen',
       primary: 'Demo buchen',
       secondary: 'Kostenlos starten',

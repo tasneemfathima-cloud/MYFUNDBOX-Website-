@@ -336,7 +336,7 @@ export const NAV_MENUS: NavMenu[] = [
         href: '/dunning-management',
         fallbackHref: '/product',
         icon: 'dunning',
-        de: { label: 'Zahlungswiederherstellung', description: 'Automatische Wiederholung fehlgeschlagener Kartenzahlungen.' },
+        de: { label: 'Zahlungsausfälle reduzieren', description: 'Automatische Wiederholung fehlgeschlagener Kartenzahlungen.' },
       },
       {
         label: 'Revenue Reporting',
@@ -344,7 +344,7 @@ export const NAV_MENUS: NavMenu[] = [
         href: '/revenue-analytics',
         fallbackHref: '/product',
         icon: 'analytics',
-        de: { label: 'Umsatz-Reporting', description: 'Umsatz, Abos und Zahlungen auf einen Blick.' },
+        de: { label: 'Umsatzberichte', description: 'Umsatz, Abos und Zahlungen auf einen Blick.' },
       },
       {
         label: 'E-Invoicing',

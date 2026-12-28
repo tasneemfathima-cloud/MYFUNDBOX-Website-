@@ -40,7 +40,7 @@ import {
   type NavMenu,
   type NavMenuItem,
 } from '../data/siteConfig';
-import { resolvePageByPath } from '../data/pagesRegistry';
+import { resolvePageByPath, splitLocale } from '../data/pagesRegistry';
 import { AppLink } from './ReusableBlocks';
 import { BrandSignature } from './BrandLogo';
 import { isExternalHref, resolveNavHref, useLocalHref } from '../utils/navLinks';
@@ -192,7 +192,9 @@ export function Navbar() {
   const text = (item: ResolvedItem) => (de && item.de ? item.de : { label: item.label, description: item.description });
   const hrefFor = (item: ResolvedItem) =>
     isExternalHref(item.resolved) ? (de && item.deHref ? item.deHref : item.resolved) : localHref(item.resolved);
-  const isActivePath = (href: string) => !isExternalHref(href) && href !== '/' && (pathname === href || pathname.startsWith(`${href}/`));
+  // Menu hrefs are English paths, so compare without the /de prefix.
+  const barePath = splitLocale(pathname).suffix;
+  const isActivePath = (href: string) => !isExternalHref(href) && href !== '/' && (barePath === href || barePath.startsWith(`${href}/`));
   const pricingHref = resolveNavHref({ href: '/pricing' });
   const pricingActive = pricingHref !== null && isActivePath(pricingHref);
 
@@ -291,7 +293,7 @@ export function Navbar() {
         solid ? 'shadow-[0_8px_24px_-16px_rgba(0,0,0,0.6)]' : ''
       }`}
     >
-      <div className="container-x grid h-16 grid-cols-[1fr_auto] items-center gap-4 lg:grid-cols-[1fr_auto_1fr]">
+      <div className="container-x grid h-16 grid-cols-[1fr_auto] items-center gap-4 lg:grid-cols-[1fr_auto_1fr] lg:gap-2 xl:gap-4">
         {/* Logo */}
         <AppLink href={localHref('/')} aria-label="MYFUNDBOX home" className="inline-flex shrink-0 items-center justify-self-start">
           {/* Short-form logo: handwritten mfb signature (white artwork for the ink bar) */}
@@ -308,7 +310,7 @@ export function Navbar() {
             scheduleClose();
           }}
         >
-          <ul className="relative flex items-center gap-0.5 font-ui text-[15px] font-medium">
+          <ul className="relative flex items-center gap-0.5 font-ui text-[14px] font-medium xl:text-[15px]">
             <span
               aria-hidden="true"
               className={`pointer-events-none absolute top-1/2 h-9 -translate-y-1/2 rounded-lg bg-white/[0.08] transition-[left,width,opacity] duration-300 ease-out ${
@@ -350,7 +352,7 @@ export function Navbar() {
                       setOpenMenu((prev) => (prev === m.key ? null : m.key));
                     }}
                     onKeyDown={(e) => onTriggerKeyDown(e, m.key)}
-                    className={`relative inline-flex items-center gap-1 rounded-lg px-3.5 py-2 transition-colors duration-200 cursor-pointer ${
+                    className={`relative inline-flex items-center gap-1 rounded-lg px-2 py-2 transition-colors duration-200 xl:px-3.5 cursor-pointer ${
                       isOpen || containsActive ? 'text-white' : 'text-[#dad0c2] hover:text-white'
                     }`}
                   >
@@ -360,7 +362,7 @@ export function Navbar() {
                       aria-hidden="true"
                     />
                     {containsActive && (
-                      <span className="absolute inset-x-3.5 -bottom-[13px] h-0.5 bg-[#d08a5b]" aria-hidden="true" />
+                      <span className="absolute inset-x-2 xl:inset-x-3.5 -bottom-[13px] h-0.5 bg-[#d08a5b]" aria-hidden="true" />
                     )}
                   </button>
 
@@ -435,13 +437,13 @@ export function Navbar() {
                 <AppLink
                   href={localHref(pricingHref)}
                   aria-current={pricingActive ? 'page' : undefined}
-                  className={`relative inline-flex items-center rounded-lg px-3.5 py-2 transition-colors duration-200 ${
+                  className={`relative inline-flex items-center rounded-lg px-2 py-2 transition-colors duration-200 xl:px-3.5 ${
                     pricingActive ? 'text-white' : 'text-[#dad0c2] hover:text-white'
                   }`}
                 >
                   {copy.nav.pricing}
                   {pricingActive && (
-                    <span className="absolute inset-x-3.5 -bottom-[13px] h-0.5 bg-[#d08a5b]" aria-hidden="true" />
+                    <span className="absolute inset-x-2 xl:inset-x-3.5 -bottom-[13px] h-0.5 bg-[#d08a5b]" aria-hidden="true" />
                   )}
                 </AppLink>
               </li>

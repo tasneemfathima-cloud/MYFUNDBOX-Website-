@@ -1,114 +1,101 @@
 import React from 'react';
-import { Mail, MapPin, MessageSquare } from 'lucide-react';
 import type { PageMetadataEntry } from '../data/pagesRegistry';
 import { useRouter } from '../context/RouterContext';
 import { useLocalHref } from '../utils/navLinks';
-import { APP_LINKS, SITE_CONFIG } from '../data/siteConfig';
-import { BreadcrumbNav, AuthorMetaLine, FAQSection, AppLink } from '../components/ReusableBlocks';
-import { HOSTING } from '../data/hosting';
+import { openChat, useChatState } from '../utils/chat';
+import { SITE_CONFIG } from '../data/siteConfig';
+import { AppLink, FAQSection, PageHero } from '../components/ReusableBlocks';
 
-function EmailLink() {
+/*
+ * Contact page (rebuilt 2026-12-28): three ways to reach the team, then the company address.
+ * Deliberately no contact form: it would collect personal data that email and chat already cover.
+ * The intro sentence is the page's aeoSummary in pagesRegistry.ts.
+ */
+
+const COPY = {
+  en: {
+    optionsLabel: 'Ways to contact us',
+    demo: { title: 'Book a demo', body: 'For sales questions. Pick a time and see MYFUNDBOX with your own pricing model.', action: 'Book a demo' },
+    email: { title: 'Email us', body: 'For support, billing, partnerships and anything that needs an attachment.' },
+    chat: { title: 'Chat with us', body: 'For quick questions. The chat opens on this page and is provided by AnyChat.', action: 'Open chat', loading: 'Loading chat…' },
+    addressLabel: 'Company address',
+    country: 'Germany',
+    imprint: 'Imprint',
+    faqHeading: 'Frequently asked questions',
+    faqIntro: 'Reply times and documentation.',
+  },
+  de: {
+    optionsLabel: 'So erreichen Sie uns',
+    demo: { title: 'Demo buchen', body: 'Für Fragen vor dem Kauf. Wählen Sie einen Termin und sehen Sie MYFUNDBOX mit Ihrem eigenen Preismodell.', action: 'Demo buchen' },
+    email: { title: 'E-Mail schreiben', body: 'Für Support, Rechnungsfragen, Partnerschaften und alles, wozu Sie einen Anhang mitschicken möchten.' },
+    chat: { title: 'Chat starten', body: 'Für kurze Fragen. Der Chat öffnet sich auf dieser Seite und wird von AnyChat bereitgestellt.', action: 'Chat öffnen', loading: 'Chat wird geladen …' },
+    addressLabel: 'Firmenanschrift',
+    country: 'Deutschland',
+    imprint: 'Impressum',
+    faqHeading: 'Häufige Fragen',
+    faqIntro: 'Zu Antwortzeiten und Dokumentation.',
+  },
+} as const;
+
+function ContactOption({ title, body, children }: { title: string; body: string; children: React.ReactNode }) {
   return (
-    <a href={`mailto:${SITE_CONFIG.contactEmail}`} className="block break-all text-sm font-semibold text-ink underline underline-offset-2 hover:text-accent">
-      {SITE_CONFIG.contactEmail}
-    </a>
+    <li className="grid grid-cols-1 items-center gap-x-10 gap-y-4 border-t border-ink py-8 md:grid-cols-[minmax(0,1fr)_17rem] md:py-10">
+      <div>
+        <h2 className="m-0 font-display text-[1.625rem] font-bold leading-tight tracking-[-0.02em] text-ink md:text-[2rem]">{title}</h2>
+        <p className="mb-0 mt-2 max-w-[52ch] text-[17px] leading-relaxed text-muted">{body}</p>
+      </div>
+      <div className="grid font-ui">{children}</div>
+    </li>
   );
 }
 
 export function ContactPage({ page }: { page: PageMetadataEntry }) {
   const { locale } = useRouter();
   const localHref = useLocalHref();
+  const chatState = useChatState();
+  const copy = COPY[locale] ?? COPY.en;
+  const { streetAddress, postalCode, addressLocality } = SITE_CONFIG.headquartersAddress;
+  const button = 'px-5 py-3 text-[15px]';
 
   return (
-    <div className="mx-auto max-w-6xl px-4 sm:px-6 py-10 md:py-14 space-y-16">
-      {/* Header */}
-      <header className="vault-header max-w-4xl space-y-3">
-        <BreadcrumbNav items={page.breadcrumbs} />
-        <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-ink leading-tight">
-          {page.h1}
-        </h1>
-        <p className="text-base sm:text-lg leading-relaxed text-muted max-w-3xl">
-          {page.aeoSummary}
-        </p>
-        <div className="pt-2">
-          <AuthorMetaLine authorId={page.authorId} lastUpdated={page.lastUpdated} />
-        </div>
-      </header>
+    <>
+      <PageHero breadcrumbs={page.breadcrumbs} title={page.h1} summary={page.aeoSummary} />
 
-      {/* Contact Channels Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div className="rounded-2xl border border-line bg-surface p-6 space-y-3">
-          <div className="h-10 w-10 rounded-xl bg-accent-soft text-accent flex items-center justify-center">
-            <Mail className="h-5 w-5" />
-          </div>
-          <h2 className="text-base font-display font-bold text-ink">
-            {locale === 'de' ? 'Vertrieb & Beratung' : 'Sales & Pricing'}
-          </h2>
-          <p className="text-xs text-muted leading-relaxed">
-            {locale === 'de'
-              ? 'Fragen zu Plänen, Multi-Gateway-Unterstützung oder Migration von anderen Abrechnungssystemen.'
-              : 'Questions about subscriber tiers, multi-gateway orchestration, or migrating from other platforms.'}
-          </p>
-          <EmailLink />
-          <div className="pt-2">
-            <AppLink href={localHref('/book-a-demo')} className="text-xs font-semibold text-accent hover:underline">
-              {locale === 'de' ? 'Live-Demo buchen →' : 'Schedule a walkthrough →'}
+      <div className="container-x py-14 md:py-20">
+        <ul aria-label={copy.optionsLabel} className="m-0 list-none border-b border-ink p-0">
+          <ContactOption title={copy.demo.title} body={copy.demo.body}>
+            <AppLink href={localHref('/book-a-demo')} className={`btn-primary ${button}`}>
+              {copy.demo.action}
             </AppLink>
-          </div>
-        </div>
-
-        <div className="rounded-2xl border border-line bg-surface p-6 space-y-3">
-          <div className="h-10 w-10 rounded-xl bg-soft text-ink flex items-center justify-center">
-            <MessageSquare className="h-5 w-5" />
-          </div>
-          <h2 className="text-base font-display font-bold text-ink">
-            {locale === 'de' ? 'Technischer Support & API' : 'Support & Documentation'}
-          </h2>
-          <p className="text-xs text-muted leading-relaxed">
-            {locale === 'de'
-              ? 'Hilfe zu Webhooks, API-Integrationen oder Kontoeinstellungen. Dokumentation online verfügbar.'
-              : 'Assistance with webhooks, REST API endpoints, or subscriber account setup.'}
-          </p>
-          <EmailLink />
-          <div className="pt-2">
-            <a
-              href={APP_LINKS.docs}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-xs font-semibold text-accent hover:underline"
-            >
-              {locale === 'de' ? 'API-Dokumentation öffnen →' : 'Browse API Docs →'}
+          </ContactOption>
+          <ContactOption title={copy.email.title} body={copy.email.body}>
+            <a href={`mailto:${SITE_CONFIG.contactEmail}`} className={`btn-secondary ${button}`}>
+              {SITE_CONFIG.contactEmail}
             </a>
-          </div>
-        </div>
+          </ContactOption>
+          <ContactOption title={copy.chat.title} body={copy.chat.body}>
+            <button
+              type="button"
+              onClick={() => void openChat()}
+              aria-busy={chatState === 'loading'}
+              className={`btn-secondary cursor-pointer ${button}`}
+            >
+              {chatState === 'loading' ? copy.chat.loading : copy.chat.action}
+            </button>
+          </ContactOption>
+        </ul>
 
-        <div className="rounded-2xl border border-line bg-surface p-6 space-y-3">
-          <div className="h-10 w-10 rounded-xl bg-soft text-ink flex items-center justify-center">
-            <MapPin className="h-5 w-5" />
-          </div>
-          <h2 className="text-base font-display font-bold text-ink">
-            {locale === 'de' ? 'Standort & Datenschutz' : 'Location & GDPR'}
-          </h2>
-          <p className="text-xs text-muted leading-relaxed">
-            {locale === 'de'
-              ? `Entwickelt in Deutschland. ${HOSTING.sentence.de} Volle DSGVO-Konformität.`
-              : `Engineered in Germany. ${HOSTING.sentence.en} European data sovereignty.`}
-          </p>
-          <div className="pt-2">
-            <AppLink href={localHref('/privacy-policy')} className="text-xs font-semibold text-subtle hover:text-ink hover:underline">
-              {locale === 'de' ? 'Datenschutzerklärung ansehen →' : 'View Privacy Policy →'}
-            </AppLink>
-          </div>
+        <address aria-label={copy.addressLabel} className="mt-8 text-[15px] not-italic leading-relaxed text-muted">
+          {SITE_CONFIG.legalEntityName}, {streetAddress}, {postalCode} {addressLocality}, {copy.country}.{' '}
+          <AppLink href={localHref('/imprint')} className="font-semibold text-accent underline underline-offset-[3px]">
+            {copy.imprint}
+          </AppLink>
+        </address>
+
+        <div className="mt-14 md:mt-20">
+          <FAQSection heading={copy.faqHeading} intro={copy.faqIntro} faqs={page.faqs} />
         </div>
       </div>
-
-      {/* Contact FAQs */}
-      {page.faqs && page.faqs.length > 0 && (
-        <section className="max-w-4xl">
-          <FAQSection faqs={page.faqs} />
-        </section>
-      )}
-    </div>
+    </>
   );
 }
-

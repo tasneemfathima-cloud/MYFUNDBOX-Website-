@@ -1176,15 +1176,14 @@ const CORE_PAGES: PageMetadataEntry[] = [
     locale: 'en',
     title: 'Contact Sales & Support | MYFUNDBOX',
     description:
-      'Get in touch with the MYFUNDBOX team for sales consultations, customer support, partnership inquiries, or custom enterprise requirements.',
-    h1: 'Get in touch with the MYFUNDBOX team',
-    aeoSummary:
-      'Connect directly with MYFUNDBOX sales, technical support, and partnership teams. Located in Germany with European cloud infrastructure, we help subscription businesses launch recurring billing in under 30 minutes with zero percentage-based transaction fees.',
+      'Contact MYFUNDBOX: book a demo, email the team or open the chat. Ask about pricing, setup or your account and get a reply within one business day.',
+    h1: 'Contact MYFUNDBOX',
+    aeoSummary: 'Ask us about pricing, setup or your account. We reply within one business day.',
     breadcrumbs: [
       { label: 'Home', href: '/' },
       { label: 'Contact', href: '/contact' },
     ],
-    lastUpdated: '2026-11-19',
+    lastUpdated: '2026-12-28',
     authorId: DEFAULT_AUTHOR,
     priority: 0.85,
     sections: [],
@@ -1192,12 +1191,12 @@ const CORE_PAGES: PageMetadataEntry[] = [
       {
         question: 'How quickly does MYFUNDBOX support respond?',
         answer:
-          'Our European support team responds to sales inquiries and customer tickets within one business day during standard European business hours (CET).',
+          'We reply to sales and support questions within one business day, during European business hours (CET).',
       },
       {
-        question: 'Where can I find developer documentation and API guides?',
+        question: 'Where can I get the API documentation?',
         answer:
-          'Complete developer documentation, REST endpoint references, and webhook payloads are available at docs.myfundbox.com.',
+          'We share the documentation for the API and webhooks on request. Email us with a short note on what you want to connect.',
       },
     ],
   },
@@ -1459,20 +1458,21 @@ const CORE_PAGES: PageMetadataEntry[] = [
 // myfundbox.com URL scheme). FR/ES were dropped for launch, see docs/02-sitemap-and-roadmap.md.
 // A /de URL only resolves when a German entry exists here: we never serve English
 // content under a German URL, because that creates duplicate, mislabelled pages.
-const LOCALIZED_HOME_PAGES: PageMetadataEntry[] = [
+const LOCALIZED_CORE_PAGES: PageMetadataEntry[] = [
   {
     ...CORE_PAGES[0],
     path: '/de',
     locale: 'de',
+    lastUpdated: '2026-12-28',
     title: 'MYFUNDBOX | Revenue-Infrastruktur für moderne Unternehmen',
     description:
-      'Abonnements, wiederkehrende Abrechnung, mengenbasierte Preise, Zahlungen und Umsatz-Reporting auf einer Plattform. Mit Stripe, GoCardless, Mollie, PayPal, Adyen und weiteren.',
-    h1: 'Jedes Umsatzmodell abrechnen. Über die Zahlungsanbieter kassieren, die Sie schon nutzen.',
+      'Abos verwalten, wiederkehrend und nach Nutzung abrechnen, E-Rechnungen versenden und Zahlungen einziehen. Mit Stripe, GoCardless, Mollie, PayPal, Adyen und weiteren.',
+    h1: 'Jedes Preismodell abrechnen. Über die Zahlungswege, die Sie schon nutzen.',
     aeoSummary:
-      'MYFUNDBOX ist eine Revenue-Management-Plattform für moderne Unternehmen, darunter SaaS-, KI- und Industrieunternehmen. Sie vereint Abo-Verwaltung, einmalige, wiederkehrende und nutzungsbasierte Abrechnung mit hybriden Preisen, E-Rechnungen als XRechnung und ZUGFeRD, Zahlungen über Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment und Stripe Invoicing, die automatische Wiederholung fehlgeschlagener Kartenzahlungen und Umsatz-Reporting an einem Ort.',
+      'MYFUNDBOX ist eine Revenue-Management-Plattform für moderne Unternehmen, darunter SaaS-, KI- und Industrieunternehmen. Sie vereint Abo-Verwaltung, einmalige, wiederkehrende und nutzungsbasierte Abrechnung mit hybriden Preisen, E-Rechnungen als XRechnung und ZUGFeRD, Zahlungen über Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment und Stripe Invoicing, die automatische Wiederholung fehlgeschlagener Kartenzahlungen und Umsatzberichte an einem Ort.',
     breadcrumbs: [{ label: 'Startseite', href: '/de' }],
     atAGlance: {
-      whatItIs: 'Eine Revenue-Management-Plattform: Abonnements, wiederkehrende Abrechnung, mengenbasierte Preise, Zahlungen, Zahlungswiederherstellung und Umsatz-Reporting an einem Ort.',
+      whatItIs: 'Eine Revenue-Management-Plattform: Abonnements, wiederkehrende Abrechnung, mengenbasierte Preise, Zahlungen, Zahlungswiederherstellung und Umsatzberichte an einem Ort.',
       whoItIsFor: 'SaaS-Unternehmen, KI-Startups mit Abo plus Nutzung, Industrie- und Anlagenunternehmen und die Finanz- und Revenue-Operations-Teams, die ihre Abrechnung steuern.',
       keyCapabilities: [
         'Abo-Verwaltung mit Tarifen, Add-ons, Gutscheinen und Testphasen',
@@ -1511,38 +1511,66 @@ const LOCALIZED_HOME_PAGES: PageMetadataEntry[] = [
       {
         question: 'Was ist MYFUNDBOX?',
         answer:
-          'MYFUNDBOX ist eine Revenue-Management-Plattform für moderne Unternehmen. Sie vereint Abo-Verwaltung, einmalige und wiederkehrende Abrechnung, mengenbasierte Abonnements, Zahlungen über Ihre verbundenen Zahlungsanbieter, die Nachverfolgung fehlgeschlagener Zahlungen, Rechnungsstellung und Umsatz-Reporting an einem Ort.',
+          'MYFUNDBOX ist eine Revenue-Management-Plattform für moderne Unternehmen. Damit verwalten Sie Abos, rechnen einmalig, wiederkehrend oder nach Menge ab, ziehen Zahlungen über Ihre Zahlungsanbieter ein und behalten Rechnungen, fehlgeschlagene Zahlungen und Umsätze an einem Ort im Blick.',
       },
       {
         question: 'Für welche Unternehmen ist MYFUNDBOX gedacht?',
         answer:
-          'MYFUNDBOX ist für Unternehmen mit wiederkehrenden Umsätzen gebaut: SaaS-Unternehmen, KI-Startups, die ein Abo mit Nutzung wie Tokens, API-Aufrufen oder GPU-Minuten kombinieren, sowie Industrie- und Anlagenunternehmen, die Serviceverträge pro Maschine oder Standort abrechnen.',
+          'Für Unternehmen mit wiederkehrenden Umsätzen: SaaS-Anbieter, KI-Startups, die ein Abo mit nutzungsabhängigen Kosten wie Tokens, API-Aufrufen oder GPU-Minuten kombinieren, und Industrieunternehmen, die Serviceverträge pro Maschine oder Standort abrechnen.',
       },
       {
-        question: 'Unterstützt MYFUNDBOX mengenbasierte Abonnements?',
+        question: 'Kann ich Abos nach Menge abrechnen?',
         answer:
-          'Ja. Sie können ein Abonnement nach Menge bepreisen, etwa nach Nutzern, Lizenzen, Einheiten, Maschinen oder Standorten, sodass der abgerechnete Betrag der abonnierten Menge jedes Kunden folgt.',
+          'Ja, zum Beispiel pro Nutzer, Lizenz, Einheit, Maschine oder Standort. Der Rechnungsbetrag richtet sich nach der Menge, die der jeweilige Kunde gebucht hat.',
       },
       {
         question: 'Welche Zahlungsanbieter unterstützt MYFUNDBOX?',
         answer:
-          'MYFUNDBOX unterstützt Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment und Stripe Invoicing, und Sie können mehrere davon verbinden. Darüber bieten Sie Karte, SEPA-Lastschrift, iDEAL, ACH, Überweisung und Open Banking an und rechnen in mehr als einer Währung ab. Verfügbare Zahlarten und Währungen hängen von Ihrem Anbieter und Ihrer Region ab.',
+          'MYFUNDBOX unterstützt Stripe, GoCardless, Mollie, PayPal, Checkout.com, Adyen, 2Checkout, Razorpay, Payrexx, Micropayment und Stripe Invoicing, auch mehrere gleichzeitig. Damit bieten Sie Ihren Kunden Karte, SEPA-Lastschrift, iDEAL, ACH, Überweisung und Open Banking an und rechnen in mehr als einer Währung ab. Welche Zahlungsarten und Währungen verfügbar sind, hängt von Ihrem Anbieter und Ihrer Region ab.',
       },
       {
-        question: 'Unterstützt MYFUNDBOX die Nachverfolgung fehlgeschlagener Zahlungen?',
+        question: 'Was passiert, wenn eine Zahlung fehlschlägt?',
         answer:
-          'Ja. Smart Dunning wiederholt fehlgeschlagene Kartenzahlungen automatisch, sodass fehlgeschlagene Zahlungen ohne manuellen Aufwand nachverfolgt werden.',
+          'Schlägt eine Kartenzahlung fehl, startet Smart Dunning automatisch einen neuen Versuch. Sie müssen der Zahlung nicht von Hand nachgehen.',
       },
       {
-        question: 'Lässt sich MYFUNDBOX mit Buchhaltungssoftware verbinden?',
+        question: 'Kann ich meine Buchhaltungssoftware anbinden?',
         answer:
-          'Ja. MYFUNDBOX lässt sich mit QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active und WISO Buhl verbinden, mit Avalara für Steuern und mit Zapier für Workflow-Automatisierung. Die Funktionen unterscheiden sich je nach Integration.',
+          'Ja. MYFUNDBOX arbeitet mit QuickBooks, Xero, sevdesk, Lexware Office, Zoho Books, FreshBooks, Papierkram, BuchhaltungsButler, FastBill, orgaMAX, Sage Active und WISO Buhl zusammen, dazu mit Avalara für Steuern und mit Zapier für automatisierte Abläufe. Der Funktionsumfang hängt von der jeweiligen Integration ab.',
+      },
+    ],
+  },
+  {
+    path: '/de/contact',
+    category: 'contact',
+    locale: 'de',
+    title: 'Kontakt zu Vertrieb & Support | MYFUNDBOX',
+    description:
+      'Kontakt zu MYFUNDBOX: Demo buchen, E-Mail schreiben oder Chat öffnen. Fragen zu Preisen, Einrichtung oder Ihrem Konto beantworten wir innerhalb eines Arbeitstags.',
+    h1: 'Kontakt zu MYFUNDBOX',
+    aeoSummary: 'Sie haben Fragen zu Preisen, zur Einrichtung oder zu Ihrem Konto? Wir antworten innerhalb eines Arbeitstags.',
+    breadcrumbs: [
+      { label: 'Startseite', href: '/de' },
+      { label: 'Kontakt', href: '/de/contact' },
+    ],
+    lastUpdated: '2026-12-28',
+    authorId: DEFAULT_AUTHOR,
+    priority: 0.85,
+    sections: [],
+    faqs: [
+      {
+        question: 'Wie schnell antwortet MYFUNDBOX?',
+        answer: 'Fragen an Vertrieb und Support beantworten wir innerhalb eines Arbeitstags, zu europäischen Geschäftszeiten (MEZ).',
+      },
+      {
+        question: 'Wo bekomme ich die API-Dokumentation?',
+        answer: 'Die Dokumentation zu API und Webhooks schicken wir Ihnen auf Anfrage. Schreiben Sie uns kurz per E-Mail, was Sie anbinden möchten.',
       },
     ],
   },
 ];
 
-export const ALL_PAGES: PageMetadataEntry[] = [...CORE_PAGES, ...LOCALIZED_HOME_PAGES, ...STRATEGIC_PAGES, ...FEATURE_PAGES, ...INTEGRATIONS_PAGES, ...BLOG_PAGES];
+export const ALL_PAGES: PageMetadataEntry[] = [...CORE_PAGES, ...LOCALIZED_CORE_PAGES, ...STRATEGIC_PAGES, ...FEATURE_PAGES, ...INTEGRATIONS_PAGES, ...BLOG_PAGES];
 
 const PAGES_BY_PATH = new Map(ALL_PAGES.map((p) => [p.path, p]));
 

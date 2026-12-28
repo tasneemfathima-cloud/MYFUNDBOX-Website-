@@ -41,7 +41,7 @@ function AppShell() {
     content = <PricingPage page={page} />;
   } else if (page.path === '/book-a-demo') {
     content = <BookDemoPage page={page} />;
-  } else if (page.path === '/contact') {
+  } else if (page.category === 'contact') {
     content = <ContactPage page={page} />;
   } else if (page.category === 'compare' || page.category === 'alternatives') {
     content = <ComparePage page={page} />;
