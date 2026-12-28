@@ -65,7 +65,8 @@ export function CookieConsentBanner() {
                 <span className="text-xs text-subtle">Blocked by default</span>
               </div>
               <p className="mt-1 text-xs text-muted">
-                No third-party scripts load unless you explicitly click &ldquo;{copy.acceptAll}&rdquo;.
+                No third-party analytics load unless you explicitly click &ldquo;{copy.acceptAll}&rdquo;. The live chat
+                (AnyChat) loads only when you open it.
               </p>
             </div>
           </div>
@@ -103,7 +104,7 @@ export function CookieConsentBanner() {
   return (
     <aside
       aria-label="Cookie consent"
-      // bottom-24 keeps the banner above the AnyChat bubble (bottom-right), which otherwise covers "Accept".
+      // bottom-24 keeps the banner above the chat button (bottom-right), which otherwise covers "Accept".
       className="fixed bottom-24 right-3 left-3 md:left-auto md:max-w-sm z-40 rounded-xl border border-line bg-surface p-3 shadow-lg"
     >
       <div className="flex flex-col gap-2">

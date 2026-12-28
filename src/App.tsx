@@ -4,6 +4,7 @@ import { resolvePageByPath } from './data/pagesRegistry';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
 import { CookieConsentBanner } from './components/CookieConsentBanner';
+import { ChatLauncher } from './components/ChatLauncher';
 import { HomePage } from './pages/HomePage';
 import { ProductOverviewPage } from './pages/ProductOverviewPage';
 import { PricingPage } from './pages/PricingPage';
@@ -61,8 +62,9 @@ function AppShell() {
         {content}
       </main>
       <Footer />
+      <ChatLauncher />
       <CookieConsentBanner />
-    </div>
+</div>
   );
 }
 

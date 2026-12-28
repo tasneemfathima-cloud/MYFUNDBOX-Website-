@@ -1340,11 +1340,19 @@ html:not(.reveal-ready) .chart-bar { transform: none; }
 .vault-layer.is-hot .vault-layer-pill { background: rgba(20, 17, 15, 0.15); }
 
 @media (max-width: 1023px) {
-  .vault-scene { height: 440px; transform: scale(0.82); margin-block: -30px; }
+  /* "scale", not "transform": vault-scene-in ends on transform: none and would cancel it. */
+  .vault-scene { height: 440px; scale: 0.82; margin-block: 30px -30px; }
 }
 @media (max-width: 560px) {
-  .vault-scene { height: 360px; transform: scale(0.62); margin-block: -70px -60px; margin-inline: -20%; }
+  .vault-scene { height: 360px; scale: 0.62; margin-block: 0 -50px; margin-inline: -20%; }
 }
+
+/* The turning rings and tilted cards may poke past the edge on phones; without this the page gets wider
+   than the screen. "clip" (not "hidden") keeps position: sticky working. */
+#main-content { overflow-x: clip; }
+
+/* AnyChat (loaded on click by ChatLauncher): no pop-up teaser, the visitor has already opened the chat. */
+#arcontactus .arcu-prompt { display: none !important; }
 
 /* Inner-page header: blank glass plates and rings at the right edge of the ink band. */
 .vault-orbit {

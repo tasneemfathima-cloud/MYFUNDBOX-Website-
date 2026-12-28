@@ -144,8 +144,10 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
             type="button"
             role="switch"
             aria-checked={annualBilling}
+            aria-label={locale === 'de' ? 'Jährliche Abrechnung' : 'Annual billing'}
             onClick={() => setAnnualBilling((v) => !v)}
-            className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-hidden ${
+            style={{ borderRadius: '9999px' }}
+            className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out ${
               annualBilling ? 'bg-ink' : 'bg-soft border-line'
             }`}
           >
@@ -287,11 +289,12 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
           </p>
         </div>
 
+        {/* On phones the cells tighten so all three plans fit without sideways scrolling. */}
         <div className="overflow-x-auto rounded-xl border border-line bg-surface">
-          <table className="w-full text-left text-sm border-collapse">
+          <table className="w-full text-left text-sm border-collapse max-sm:table-fixed max-sm:[&_td]:px-1.5 max-sm:[&_th]:px-1.5 max-sm:[&_th]:text-[11px] max-sm:[&_td]:text-[11px] max-sm:[&_td]:break-words">
             <thead>
               <tr className="border-b border-line bg-soft">
-                <th className="py-3 px-4 font-semibold text-ink w-1/2">{locale === 'de' ? 'Funktion' : 'Feature'}</th>
+                <th className="py-3 px-4 font-semibold text-ink w-[34%] sm:w-1/2">{locale === 'de' ? 'Funktion' : 'Feature'}</th>
                 <th className="py-3 px-4 font-semibold text-ink text-center">Free</th>
                 <th className="py-3 px-4 font-semibold text-ink text-center bg-accent-soft/40">Professional</th>
                 <th className="py-3 px-4 font-semibold text-ink text-center">Advanced</th>
@@ -337,7 +340,7 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
             ? 'Bis 25 Abonnenten ist MYFUNDBOX dauerhaft kostenlos. Upgrade erst, wenn Ihr Geschäft wächst.'
             : 'MYFUNDBOX is free forever up to 25 subscribers. Upgrade only when your subscription volume expands.'}
         </p>
-        <div className="pt-2 flex justify-center gap-3">
+        <div className="pt-2 flex flex-wrap justify-center gap-3">
           <a href={APP_LINKS.signUp} className="btn-primary px-6 py-2.5 text-sm">
             {locale === 'de' ? 'Kostenlos starten' : 'Start for free'}
           </a>
