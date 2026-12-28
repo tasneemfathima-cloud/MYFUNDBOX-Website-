@@ -71,9 +71,9 @@ export function SubscriptionSavingsCalculator() {
               className="w-full h-2 bg-soft rounded-lg appearance-none cursor-pointer accent-ink"
             />
             <div className="flex justify-between text-xs text-subtle mt-1.5 font-ui tabular-nums">
-              <span>5.000 €</span>
-              <span>150.000 €</span>
-              <span>300.000 €</span>
+              <span>{formatEUR(5000, locale)}</span>
+              <span>{formatEUR(150000, locale)}</span>
+              <span>{formatEUR(300000, locale)}</span>
             </div>
           </div>
 
@@ -99,7 +99,7 @@ export function SubscriptionSavingsCalculator() {
             <div className="flex justify-between text-xs text-subtle mt-1.5 font-ui tabular-nums">
               <span>10 (Free tier)</span>
               <span>500 (Professional)</span>
-              <span>3.000+ (Advanced)</span>
+              <span>{formatEUNumber(3000, locale)}+ (Advanced)</span>
             </div>
           </div>
 

@@ -1,5 +1,5 @@
 ---
-title: "How MYFUNDBOX Simplifies Complex German Tax-Compliant Billing How MYFUNDBOX Simplifies Complex German Tax-Compliant Billing"
+title: "How MYFUNDBOX Simplifies Complex German Tax-Compliant Billing"
 slug: "how-myfundbox-simplifies-complex-german-tax-compliant-billing-how-myfundbox-simplifies-complex-german-tax-compliant-billing"
 locale: "en"
 description: "German SaaS billing compliance is more than invoicing. Learn how GoBD, VAT OSS, and German invoicing standards impact subscription businesses and how to stay compliant while scaling efficiently."
@@ -9,7 +9,7 @@ category: null
 author: "asra-anjum"
 image: "/blog/how-myfundbox-simplifies-complex-german-tax-compliant-billing-how-myfundbox-simplifies-complex-german-tax-compliant-billing/cover.webp"
 thumbnail: "/blog/how-myfundbox-simplifies-complex-german-tax-compliant-billing-how-myfundbox-simplifies-complex-german-tax-compliant-billing/thumbnail.webp"
-imageAlt: "How MYFUNDBOX Simplifies Complex German Tax-Compliant Billing How MYFUNDBOX Simplifies Complex German Tax-Compliant Billing"
+imageAlt: "How MYFUNDBOX Simplifies Complex German Tax-Compliant Billing"
 ---
 For B2B SaaS and subscription-based startups scaling within or expanding into Europe, Germany represents one of the most lucrative markets—and one of the most regulatory demanding.
 

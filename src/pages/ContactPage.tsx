@@ -3,9 +3,17 @@ import { Mail, MapPin, MessageSquare } from 'lucide-react';
 import type { PageMetadataEntry } from '../data/pagesRegistry';
 import { useRouter } from '../context/RouterContext';
 import { useLocalHref } from '../utils/navLinks';
-import { APP_LINKS } from '../data/siteConfig';
+import { APP_LINKS, SITE_CONFIG } from '../data/siteConfig';
 import { BreadcrumbNav, AuthorMetaLine, FAQSection, AppLink } from '../components/ReusableBlocks';
 import { HOSTING } from '../data/hosting';
+
+function EmailLink() {
+  return (
+    <a href={`mailto:${SITE_CONFIG.contactEmail}`} className="block break-all text-sm font-semibold text-ink underline underline-offset-2 hover:text-accent">
+      {SITE_CONFIG.contactEmail}
+    </a>
+  );
+}
 
 export function ContactPage({ page }: { page: PageMetadataEntry }) {
   const { locale } = useRouter();
@@ -41,6 +49,7 @@ export function ContactPage({ page }: { page: PageMetadataEntry }) {
               ? 'Fragen zu Plänen, Multi-Gateway-Unterstützung oder Migration von anderen Abrechnungssystemen.'
               : 'Questions about subscriber tiers, multi-gateway orchestration, or migrating from other platforms.'}
           </p>
+          <EmailLink />
           <div className="pt-2">
             <AppLink href={localHref('/book-a-demo')} className="text-xs font-semibold text-accent hover:underline">
               {locale === 'de' ? 'Live-Demo buchen →' : 'Schedule a walkthrough →'}
@@ -60,6 +69,7 @@ export function ContactPage({ page }: { page: PageMetadataEntry }) {
               ? 'Hilfe zu Webhooks, API-Integrationen oder Kontoeinstellungen. Dokumentation online verfügbar.'
               : 'Assistance with webhooks, REST API endpoints, or subscriber account setup.'}
           </p>
+          <EmailLink />
           <div className="pt-2">
             <a
               href={APP_LINKS.docs}

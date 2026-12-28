@@ -189,7 +189,8 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
               <div className="space-y-4">
                 <div>
                   <h2 className="text-xl font-display font-bold text-ink">{p.name}</h2>
-                  <p className="mt-1 text-xs text-muted leading-snug">{p.tagline}</p>
+                  {/* Room for the longest tagline, so the three prices line up side by side. */}
+                  <p className="mt-1 text-xs text-muted leading-snug md:min-h-[50px] lg:min-h-[33px]">{p.tagline}</p>
                 </div>
 
                 <div className="border-t border-line pt-4">

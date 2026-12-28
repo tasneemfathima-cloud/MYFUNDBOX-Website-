@@ -1732,7 +1732,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "slug": "how-myfundbox-simplifies-complex-german-tax-compliant-billing-how-myfundbox-simplifies-complex-german-tax-compliant-billing",
     "locale": "en",
-    "title": "How MYFUNDBOX Simplifies Complex German Tax-Compliant Billing How MYFUNDBOX Simplifies Complex German Tax-Compliant Billing",
+    "title": "How MYFUNDBOX Simplifies Complex German Tax-Compliant Billing",
     "description": "German SaaS billing compliance is more than invoicing. Learn how GoBD, VAT OSS, and German invoicing standards impact subscription businesses and how to stay compliant while scaling efficiently.",
     "date": "2026-06-01",
     "updated": "2026-06-17",
@@ -1748,7 +1748,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "width": 580,
       "height": 400
     },
-    "imageAlt": "How MYFUNDBOX Simplifies Complex German Tax-Compliant Billing How MYFUNDBOX Simplifies Complex German Tax-Compliant Billing",
+    "imageAlt": "How MYFUNDBOX Simplifies Complex German Tax-Compliant Billing",
     "wordCount": 751,
     "readingMinutes": 3
   },
