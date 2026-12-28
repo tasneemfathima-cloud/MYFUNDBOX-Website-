@@ -15,7 +15,7 @@ for (const path of ['/contact', '/de/contact']) {
   test(`${path}: offers demo, email and chat, plus the address and imprint`, () => {
     const main = mainOf(path);
     assert.equal((main.match(/<h1[\s>]/g) ?? []).length, 1);
-    assert.ok(main.includes('href="/book-a-demo"'));
+    assert.ok(main.includes(path.startsWith('/de/') ? 'href="/de/book-a-demo"' : 'href="/book-a-demo"'));
     assert.ok(main.includes(`href="mailto:${SITE_CONFIG.contactEmail}"`));
     assert.match(main, /<button[^>]*>(Open chat|Chat öffnen)<\/button>/);
     assert.ok(textOf(main).includes('38440'));
@@ -35,4 +35,16 @@ test('/de/contact is a German page linked from the German homepage', () => {
   const text = textOf(mainOf('/de/contact'));
   assert.doesNotMatch(text, /\b(Book|Email us|Chat with|Frequently|Imprint|Germany)\b/);
   assert.ok(render('/de').includes('href="/de/contact"'));
+});
+
+test('/de/book-a-demo is a German page with the booking link and no withheld claims', () => {
+  assert.equal(resolvePageByPath('/de/book-a-demo')?.locale, 'de');
+  const main = mainOf('/de/book-a-demo');
+  const text = textOf(main);
+  assert.equal((main.match(/<h1[\s>]/g) ?? []).length, 1);
+  assert.ok(main.includes('Termin auswählen'), 'uses the demo page, not the contact page');
+  assert.ok(main.includes(SITE_CONFIG.demoBookingUrl.replace(/&/g, '&amp;')));
+  assert.doesNotMatch(text, /\b(Book|Pick|Choose|Review|Updated|Home|your|with|screen)\b/);
+  for (const re of [...BANNED_CLAIMS, /DSGVO-konform/i]) assert.doesNotMatch(text, re, `/de/book-a-demo contains ${re}`);
+  assert.ok(render('/de').includes('href="/de/book-a-demo"'));
 });

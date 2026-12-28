@@ -13,7 +13,7 @@ export function DemoBookingCard() {
   const de = locale === 'de';
 
   const steps = de
-    ? ['Wählen Sie einen freien Termin im Kalender.', 'Geben Sie Name, E-Mail und Ihr Thema ein.', 'Sie erhalten sofort eine Bestätigung per E-Mail.']
+    ? ['Wählen Sie einen freien Termin in unserem Kalender.', 'Geben Sie Ihren Namen, Ihre E-Mail-Adresse und Ihre Themen ein.', 'Sie erhalten sofort eine Bestätigung per E-Mail.']
     : ['Pick a free slot in our calendar.', 'Add your name, email and what you would like to see.', 'You get a confirmation email straight away.'];
 
   return (
@@ -26,7 +26,7 @@ export function DemoBookingCard() {
       </h2>
       <p className="mt-2 text-muted">
         {de
-          ? 'Buchen Sie Ihre Produktdemo direkt in unserem Kalender. Kein Formular, kein Warten auf Rückruf.'
+          ? 'Buchen Sie Ihre Demo direkt in unserem Kalender. Sie müssen nicht auf einen Rückruf warten.'
           : 'Book your product demo straight into our calendar. No form, no waiting for a call back.'}
       </p>
 

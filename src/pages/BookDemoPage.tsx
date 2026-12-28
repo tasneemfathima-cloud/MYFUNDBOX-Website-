@@ -36,10 +36,10 @@ export function BookDemoPage({ page }: { page: PageMetadataEntry }) {
           <div>
             <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-accent font-ui mb-2">
               <Clock className="h-4 w-4" />
-              <span>{locale === 'de' ? '30 Minuten Screen-Share' : '30-minute screen share'}</span>
+              <span>{locale === 'de' ? '30 Minuten mit Bildschirmfreigabe' : '30-minute screen share'}</span>
             </div>
             <h2 className="text-xl font-display font-bold text-ink">
-              {locale === 'de' ? 'Was erwartet Sie in der Produktdemo?' : 'What to expect during your walkthrough'}
+              {locale === 'de' ? 'Das zeigen wir Ihnen in der Demo' : 'What to expect during your walkthrough'}
             </h2>
           </div>
 
@@ -48,11 +48,11 @@ export function BookDemoPage({ page }: { page: PageMetadataEntry }) {
               <span className="font-ui tabular-nums font-bold text-accent shrink-0 mt-0.5">01.</span>
               <div>
                 <strong className="text-ink block">
-                  {locale === 'de' ? 'Bestehende Zahlungs-Gateways prüfen' : 'Review your payment gateway setup'}
+                  {locale === 'de' ? 'Ihre Zahlungsanbieter' : 'Review your payment gateway setup'}
                 </strong>
                 <span>
                   {locale === 'de'
-                    ? 'Wir zeigen Ihnen, wie Sie Ihre Konten bei Stripe, GoCardless, Mollie oder PayPal direkt verbinden – ohne neue Bankkonten.'
+                    ? 'Wir sehen uns an, wie Sie Ihre bestehenden Konten bei Stripe, GoCardless, Mollie oder PayPal direkt verbinden.'
                     : 'We review how to connect your existing merchant accounts across Stripe, GoCardless, Mollie, or PayPal directly.'}
                 </span>
               </div>
@@ -62,11 +62,11 @@ export function BookDemoPage({ page }: { page: PageMetadataEntry }) {
               <span className="font-ui tabular-nums font-bold text-accent shrink-0 mt-0.5">02.</span>
               <div>
                 <strong className="text-ink block">
-                  {locale === 'de' ? 'Abopläne, Checkout & Pay Links' : 'Plan configuration & hosted checkout'}
+                  {locale === 'de' ? 'Tarife und Checkout' : 'Plan configuration & hosted checkout'}
                 </strong>
                 <span>
                   {locale === 'de'
-                    ? 'Gemeinsame Konfiguration Ihrer Tarife, Testphasen, Gutscheine und Einbindung des markenkonformen Checkouts.'
+                    ? 'Wir legen gemeinsam Ihre Tarife, Testphasen und Gutscheine an und zeigen den Checkout in Ihrem Design und unter Ihrer Domain.'
                     : 'Live modeling of your subscription plans, free trials, coupons, and white-labeled checkout under your domain.'}
                 </span>
               </div>
@@ -76,11 +76,11 @@ export function BookDemoPage({ page }: { page: PageMetadataEntry }) {
               <span className="font-ui tabular-nums font-bold text-accent shrink-0 mt-0.5">03.</span>
               <div>
                 <strong className="text-ink block">
-                  {locale === 'de' ? 'Smart Dunning & Umsatzrettung' : 'Smart Dunning & card retry strategy'}
+                  {locale === 'de' ? 'Weniger Zahlungsausfälle mit Smart Dunning' : 'Smart Dunning & card retry strategy'}
                 </strong>
                 <span>
                   {locale === 'de'
-                    ? 'Automatisierte Mahnläufe und Kunden-Self-Service zur Vermeidung unabsichtlicher Abo-Kündigungen.'
+                    ? 'Schlägt eine Kartenzahlung fehl, startet ein neuer Versuch. Ihre Kunden können ihre Zahlungsdaten selbst aktualisieren. So enden weniger Abos ungewollt.'
                     : 'Demonstration of intelligent card retry rules and customer self-cure workflows to prevent involuntary churn.'}
                 </span>
               </div>
@@ -90,11 +90,11 @@ export function BookDemoPage({ page }: { page: PageMetadataEntry }) {
               <span className="font-ui tabular-nums font-bold text-accent shrink-0 mt-0.5">04.</span>
               <div>
                 <strong className="text-ink block">
-                  {locale === 'de' ? 'EU-MwSt. & Buchhaltungsabgleich' : 'EU VAT & accounting sync'}
+                  {locale === 'de' ? 'Umsatzsteuer in der EU und Buchhaltung' : 'EU VAT & accounting sync'}
                 </strong>
                 <span>
                   {locale === 'de'
-                    ? 'Automatische USt-IdNr.-Prüfung und nahtlose Synchronisation mit sevDesk, Lexware, QuickBooks oder Xero.'
+                    ? 'MYFUNDBOX prüft die USt-IdNr. Ihrer Kunden und übergibt Rechnungen automatisch an sevdesk, Lexware Office, QuickBooks oder Xero.'
                     : 'Real-time European VAT ID validation and automated invoice syncing with sevDesk, Lexware, QuickBooks, and Xero.'}
                 </span>
               </div>

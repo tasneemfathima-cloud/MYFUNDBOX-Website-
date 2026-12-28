@@ -1541,6 +1541,36 @@ const LOCALIZED_CORE_PAGES: PageMetadataEntry[] = [
     ],
   },
   {
+    path: '/de/book-a-demo',
+    category: 'contact',
+    locale: 'de',
+    title: 'Demo buchen: Abo-Abrechnung mit MYFUNDBOX',
+    description:
+      'Buchen Sie eine Demo von 30 Minuten. Wir zeigen Ihnen, wie Sie Zahlungsanbieter verbinden, Tarife anlegen und Rechnungen für Kunden in der EU automatisieren.',
+    h1: 'MYFUNDBOX in einer persönlichen Demo kennenlernen',
+    aeoSummary:
+      'In 30 Minuten gehen wir mit Ihnen Ihre Zahlungsanbieter, Ihre Tarife und Ihre steuerlichen Anforderungen in Europa durch. Dabei sehen Sie, wie MYFUNDBOX Ihre wiederkehrende Abrechnung automatisiert, ohne Umsatzbeteiligung.',
+    breadcrumbs: [
+      { label: 'Startseite', href: '/de' },
+      { label: 'Demo buchen', href: '/de/book-a-demo' },
+    ],
+    lastUpdated: '2026-12-28',
+    authorId: DEFAULT_AUTHOR,
+    priority: 0.9,
+    sections: [],
+    faqs: [
+      {
+        question: 'Was passiert in der Demo?',
+        answer:
+          'Wir teilen unseren Bildschirm und richten uns nach Ihrem Geschäftsmodell: Zahlungsanbieter verbinden (Stripe, GoCardless, Mollie, PayPal), Tarife anlegen, Umsatzsteuer in der EU einstellen und den Zeitplan für Ihren Umstieg besprechen.',
+      },
+      {
+        question: 'Wie lange dauert die Demo?',
+        answer: 'In der Regel etwa 30 Minuten. Darin ist genügend Zeit für Ihre Fragen zu Technik und Abrechnung eingeplant.',
+      },
+    ],
+  },
+  {
     path: '/de/contact',
     category: 'contact',
     locale: 'de',

@@ -1,6 +1,6 @@
 import React from 'react';
 import { RouterProvider, useRouter } from './context/RouterContext';
-import { resolvePageByPath } from './data/pagesRegistry';
+import { resolvePageByPath, splitLocale } from './data/pagesRegistry';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
 import { CookieConsentBanner } from './components/CookieConsentBanner';
@@ -39,7 +39,7 @@ function AppShell() {
     content = <ProductOverviewPage page={page} />;
   } else if (page.path === '/pricing') {
     content = <PricingPage page={page} />;
-  } else if (page.path === '/book-a-demo') {
+  } else if (page.path === '/book-a-demo' || page.path === '/de/book-a-demo') {
     content = <BookDemoPage page={page} />;
   } else if (page.category === 'contact') {
     content = <ContactPage page={page} />;
@@ -55,7 +55,7 @@ function AppShell() {
         href="#main-content"
         className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 btn-primary px-3 py-2 text-xs"
       >
-        Skip to main content
+        {splitLocale(pathname).locale === 'de' ? 'Zum Inhalt springen' : 'Skip to main content'}
       </a>
       <Navbar />
       <main id="main-content" className="flex-1">
