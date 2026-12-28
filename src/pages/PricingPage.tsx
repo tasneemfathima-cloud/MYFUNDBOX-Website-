@@ -256,7 +256,7 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
           <span>
             {locale === 'de'
               ? 'Keine Einrichtungsgebühr. Fester Preis ohne Aufschlag pro Transaktion. Monatstarife sind jederzeit zum Ende des Abrechnungszeitraums kündbar.'
-              : 'Zero setup fees · Cancel anytime · True flat rate pricing with no platform transaction cut'}
+              : 'No setup fee. Flat price with no added charge per transaction. Monthly plans can be cancelled at any time, effective at the end of the billing period.'}
           </span>
         </div>
         <button

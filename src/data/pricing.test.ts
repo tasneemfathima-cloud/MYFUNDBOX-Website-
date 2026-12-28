@@ -29,6 +29,8 @@ test('pricing page shows the yearly prices and no old prices', () => {
     assert.doesNotMatch(text, /€[13],990 ?\/ year|[13]\.990\s€ ?\/ Jahr/, `${path} shows a yearly headline price`);
     assert.match(text, /1,990|1\.990/,`${path} lacks the Professional yearly price`);
     assert.match(text, /3,990|3\.990/, `${path} lacks the Advanced yearly price`);
+    // Yearly plans run to the end of the paid year, so only monthly plans may be called cancellable at any time.
+    assert.doesNotMatch(text, /Cancel anytime/i, `${path} promises cancellation at any time for every plan`);
     assert.match(text, /Save 20%|20 % sparen/);
     assert.equal((text.match(/\/ month incl\. VAT|\/ Monat inkl\. USt\./g) ?? []).length, 2, `${path} must show VAT next to both paid prices`);
     assert.doesNotMatch(text, /€\d[\d,]*\.\d{2}\b/, `${path} shows a price with cents`);
