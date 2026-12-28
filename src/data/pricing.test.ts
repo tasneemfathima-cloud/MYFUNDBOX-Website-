@@ -23,7 +23,11 @@ test('pricing page shows the yearly prices and no old prices', () => {
   for (const path of ['/pricing']) {
     // Competitor fees in the savings calculator (Recurly's €249 base, Paddle's €0.50 per transaction) are not MYFUNDBOX prices.
     const text = textOf(render(path)).replace(/\s+/g, ' ').replace(/(Recurly|Paddle) \([^)]*\)/g, '');
-    assert.match(text, /1,990|1\.990/, `${path} lacks the Professional yearly price`);
+    // Yearly billing is the default view: the headline is the price per month, with the yearly total below it.
+    assert.match(text, /€166 ?\/ month/, `${path} lacks the Professional per-month price`);
+    assert.match(text, /€333 ?\/ month/, `${path} lacks the Advanced per-month price`);
+    assert.doesNotMatch(text, /€[13],990 ?\/ year/, `${path} shows a yearly headline price`);
+    assert.match(text, /1,990|1\.990/,`${path} lacks the Professional yearly price`);
     assert.match(text, /3,990|3\.990/, `${path} lacks the Advanced yearly price`);
     assert.match(text, /Save 20%|20 % sparen/);
     assert.doesNotMatch(text, /€\d[\d,]*\.\d{2}\b/, `${path} shows a price with cents`);

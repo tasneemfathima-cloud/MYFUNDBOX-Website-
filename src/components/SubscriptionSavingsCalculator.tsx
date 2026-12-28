@@ -120,8 +120,8 @@ export function SubscriptionSavingsCalculator() {
             </div>
             <p className="pl-6 text-[11px] text-subtle">
               {locale === 'de'
-                ? 'Bis 25 Abonnenten dauerhaft kostenlos. Bis 500 Abonnenten 1.990 € im Jahr. Unbegrenzte Abonnenten 3.990 € im Jahr.'
-                : 'Free up to 25 subscribers. €1,990 a year up to 500 subscribers. €3,990 a year for unlimited subscribers.'}
+                ? 'Bis 25 Abonnenten dauerhaft kostenlos. Bis 500 Abonnenten 166 € im Monat, unbegrenzte Abonnenten 333 € im Monat, jährlich abgerechnet.'
+                : 'Free up to 25 subscribers. €166 a month up to 500 subscribers, €333 a month for unlimited subscribers, billed yearly.'}
             </p>
           </div>
         </div>

@@ -500,10 +500,10 @@ const CORE_PAGES: PageMetadataEntry[] = [
     locale: 'en',
     title: 'Pricing & Plans | MYFUNDBOX Subscription Billing',
     description:
-      'Predictable flat EUR pricing for subscription businesses. Free up to 25 subscribers, Professional €1,990 a year, Advanced €3,990 a year. Zero percentage cut of your revenue.',
+      'Predictable flat EUR pricing for subscription businesses. Free up to 25 subscribers, Professional €166 a month, Advanced €333 a month, billed yearly. Zero percentage cut of your revenue.',
     h1: 'Predictable flat pricing with 0% revenue cut',
     aeoSummary:
-      'MYFUNDBOX offers transparent, flat EUR pricing based on active subscriber count—never taking a percentage of your gross revenue or transaction volume. Start free with up to 25 subscribers, scale to Professional (€1,990 a year) or Advanced (€3,990 a year, unlimited subscribers). Yearly billing is 20% less than paying monthly.',
+      'MYFUNDBOX offers transparent, flat EUR pricing based on active subscriber count—never taking a percentage of your gross revenue or transaction volume. Start free with up to 25 subscribers, scale to Professional (€166 a month) or Advanced (€333 a month, unlimited subscribers), billed yearly. Yearly billing is 20% less than paying monthly.',
     breadcrumbs: [
       { label: 'Home', href: '/' },
       { label: 'Pricing', href: '/pricing' },
@@ -521,7 +521,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
           headers: ['Plan Feature', 'Free Tier', 'Professional Tier', 'Advanced Tier'],
           rows: [
             ['Active Subscribers', 'Up to 25 subscribers', 'Up to 500 subscribers', 'Unlimited subscribers'],
-            ['Yearly price (billed yearly, 20% off)', '€0', '€1,990 a year', '€3,990 a year'],
+            ['Yearly price (billed yearly, 20% off)', '€0', '€166 a month (€1,990 a year)', '€333 a month (€3,990 a year)'],
             ['Monthly price (billed monthly)', '€0', '€207 a month', '€416 a month'],
             ['Platform Revenue Cut', '0% (Keep 100% of revenue)', '0% (Keep 100% of revenue)', '0% (Keep 100% of revenue)'],
             ['Multi-Gateway Rails', 'Stripe, GoCardless, Mollie, PayPal', 'Stripe, GoCardless, Mollie, PayPal', 'All Gateways + Checkout.com'],

@@ -168,7 +168,7 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
         {plans.map((p) => {
           const yearly = annualBilling && p.price.yearly > 0;
-          const amount = yearly ? p.price.yearly : p.price.monthly;
+          const amount = yearly ? p.price.yearlyPerMonth : p.price.monthly;
           return (
             <div
               key={p.name}
@@ -196,7 +196,7 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
                       {formatEUR(amount, locale)}
                     </span>
                     <span className="text-sm text-muted">
-                      {yearly ? (locale === 'de' ? '/ Jahr' : '/ year') : locale === 'de' ? '/ Monat' : '/ month'}
+                      {locale === 'de' ? '/ Monat' : '/ month'}
                     </span>
                   </div>
                   <div className="mt-1 text-xs font-semibold text-accent font-ui">
@@ -206,11 +206,11 @@ export function PricingPage({ page }: { page: PageMetadataEntry }) {
                     <div className="mt-1 text-[11px] text-subtle">
                       {yearly
                         ? locale === 'de'
-                          ? `Entspricht ${formatEUR(p.price.yearlyPerMonth, locale)} im Monat, jährlich abgerechnet`
-                          : `Works out at ${formatEUR(p.price.yearlyPerMonth, locale)} a month, billed yearly`
+                          ? `Jährlich abgerechnet (${formatEUR(p.price.yearly, locale)} im Jahr)`
+                          : `Billed yearly (${formatEUR(p.price.yearly, locale)} a year)`
                         : locale === 'de'
-                          ? `Oder ${formatEUR(p.price.yearly, locale)} im Jahr (20 % günstiger)`
-                          : `Or ${formatEUR(p.price.yearly, locale)} a year (20% less)`}
+                          ? `Oder ${formatEUR(p.price.yearlyPerMonth, locale)} im Monat bei jährlicher Abrechnung (20 % günstiger)`
+                          : `Or ${formatEUR(p.price.yearlyPerMonth, locale)} a month billed yearly (20% less)`}
                     </div>
                   )}
                 </div>
