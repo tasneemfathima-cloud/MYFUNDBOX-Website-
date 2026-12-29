@@ -2,10 +2,10 @@ import React from 'react';
 import { Moon, Sun } from 'lucide-react';
 import { useRouter } from '../context/RouterContext';
 import { FOOTER_COLUMNS, FOOTER_COPY, LEGAL_LINKS, LOCALE_UI_COPY, SITE_CONFIG, SOCIAL_LINKS, type FooterLink } from '../data/siteConfig';
-import { SUPPORTED_LOCALES } from '../utils/formatting';
 import { isExternalHref, resolveNavHref, useLocalHref } from '../utils/navLinks';
 import { AppLink } from './ReusableBlocks';
 import { BrandSignature } from './BrandLogo';
+import { LanguageSwitch } from './LanguageSwitch';
 
 /*
  * Site footer: brand + five link columns (Platform, Solutions, Integrations, Resources, Company),
@@ -67,7 +67,7 @@ function resolveLinks(links: FooterLink[], de: boolean) {
 }
 
 export function Footer() {
-  const { locale, switchLocale, theme, toggleTheme, openCookiePreferences } = useRouter();
+  const { locale, theme, toggleTheme, openCookiePreferences } = useRouter();
   const localHref = useLocalHref();
   const ui = LOCALE_UI_COPY[locale] ?? LOCALE_UI_COPY.en;
   const copy = FOOTER_COPY[locale] ?? FOOTER_COPY.en;
@@ -152,23 +152,7 @@ export function Footer() {
             </div>
 
             <div className="flex items-center gap-3 font-ui">
-              <div role="group" aria-label="Language" className="inline-flex rounded-lg border border-[#3a322c] p-0.5">
-                {SUPPORTED_LOCALES.map((loc) => (
-                  <button
-                    key={loc}
-                    type="button"
-                    lang={loc}
-                    onClick={() => switchLocale(loc)}
-                    aria-pressed={locale === loc}
-                    aria-label={LOCALE_UI_COPY[loc].languageName}
-                    className={`cursor-pointer rounded-md px-2.5 py-1 text-xs font-semibold uppercase transition-colors ${
-                      locale === loc ? 'bg-[#9c5530] text-white' : 'text-[#cfc5b7] hover:text-white'
-                    }`}
-                  >
-                    {loc}
-                  </button>
-                ))}
-              </div>
+              <LanguageSwitch />
               <button
                 type="button"
                 onClick={toggleTheme}

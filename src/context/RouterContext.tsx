@@ -2,6 +2,7 @@ import React, { createContext, useContext, useEffect, useState, useCallback } fr
 import { normalizeRoutePath, pageExists, pathForLocale, resolvePageByPath, splitLocale } from '../data/pagesRegistry';
 import { SITE_CONFIG } from '../data/siteConfig';
 import type { LocaleCode } from '../utils/formatting';
+import { LANGUAGE_STORAGE_KEY, parseSavedLanguage, prefersGerman } from '../utils/languagePreference';
 
 export type ThemeMode = 'light' | 'dark';
 export type CookieConsentState = 'pending' | 'essential' | 'all';
@@ -11,6 +12,9 @@ interface RouterContextValue {
   locale: LocaleCode;
   navigate: (to: string) => void;
   switchLocale: (nextLocale: LocaleCode) => void;
+  /** The browser is set to German and the visitor has not chosen a language yet. */
+  offerGerman: boolean;
+  dismissLanguageOffer: () => void;
   theme: ThemeMode;
   toggleTheme: () => void;
   cookieConsent: CookieConsentState;
@@ -33,6 +37,7 @@ export function RouterProvider({
   const [theme, setTheme] = useState<ThemeMode>('light');
   const [cookieConsent, setCookieConsentState] = useState<CookieConsentState>('all');
   const [isCookieModalOpen, setIsCookieModalOpen] = useState(false);
+  const [offerGerman, setOfferGerman] = useState(false);
 
   // Hydrate persisted client preferences safely post-mount
   useEffect(() => {
@@ -48,6 +53,8 @@ export function RouterProvider({
       } else {
         setCookieConsentState('pending');
       }
+      const savedLanguage = parseSavedLanguage(window.localStorage.getItem(LANGUAGE_STORAGE_KEY));
+      setOfferGerman(savedLanguage === null && prefersGerman(navigator.languages));
     } catch {
       setCookieConsentState('pending');
     }
@@ -102,15 +109,29 @@ export function RouterProvider({
   const currentPage = resolvePageByPath(pathname);
   const locale: LocaleCode = currentPage?.locale ?? splitLocale(pathname).locale;
 
+  const rememberLanguage = useCallback((choice: LocaleCode) => {
+    setOfferGerman(false);
+    try {
+      window.localStorage.setItem(LANGUAGE_STORAGE_KEY, choice);
+    } catch {
+      // Ignore storage restrictions
+    }
+  }, []);
+
+  // Closing the bar means staying with English.
+  const dismissLanguageOffer = useCallback(() => rememberLanguage('en'), [rememberLanguage]);
+
   // Go to the same page in the other language, or to that language's home page if
   // the page hasn't been translated yet.
   const switchLocale = useCallback(
     (nextLocale: LocaleCode) => {
+      rememberLanguage(nextLocale);
+      if (nextLocale === locale) return;
       const { suffix } = splitLocale(pathname);
       const sameTarget = pathForLocale(nextLocale, suffix);
       navigate(pageExists(sameTarget) ? sameTarget : pathForLocale(nextLocale, '/'));
     },
-    [pathname, navigate]
+    [pathname, locale, navigate, rememberLanguage]
   );
 
   const toggleTheme = useCallback(() => {
@@ -151,6 +172,8 @@ export function RouterProvider({
         locale,
         navigate,
         switchLocale,
+        offerGerman,
+        dismissLanguageOffer,
         theme,
         toggleTheme,
         cookieConsent,

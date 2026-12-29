@@ -612,7 +612,7 @@ export const LOCALE_UI_COPY: Record<
     secondaryCta: 'Explore the platform',
     cookieBannerTitle: 'Privacy & cookie preferences',
     cookieBannerText:
-      'MYFUNDBOX loads no third-party analytics or marketing trackers before you consent. Strictly necessary storage keeps only your theme and consent choice.',
+      'MYFUNDBOX loads no third-party analytics or marketing trackers before you consent. Strictly necessary storage keeps only your theme, language and consent choice.',
     acceptEssential: 'Essential only',
     acceptAll: 'Accept analytics',
     cookieSettings: 'Preferences',
@@ -639,7 +639,7 @@ export const LOCALE_UI_COPY: Record<
     secondaryCta: 'Plattform entdecken',
     cookieBannerTitle: 'Datenschutz- & Cookie-Einstellungen',
     cookieBannerText:
-      'MYFUNDBOX lädt vor Ihrer Einwilligung keine Drittanbieter-Tracker. Technisch notwendiger Speicher sichert nur Ihr Farbschema und Ihre Einwilligung.',
+      'MYFUNDBOX lädt vor Ihrer Einwilligung keine Drittanbieter-Tracker. Technisch notwendiger Speicher sichert nur Ihr Farbschema, Ihre Sprachwahl und Ihre Einwilligung.',
     acceptEssential: 'Nur notwendige',
     acceptAll: 'Analyse akzeptieren',
     cookieSettings: 'Einstellungen',

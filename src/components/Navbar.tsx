@@ -43,6 +43,7 @@ import {
 import { resolvePageByPath, splitLocale } from '../data/pagesRegistry';
 import { AppLink } from './ReusableBlocks';
 import { BrandSignature } from './BrandLogo';
+import { LanguageSwitch } from './LanguageSwitch';
 import { isExternalHref, resolveNavHref, useLocalHref } from '../utils/navLinks';
 
 type MenuKey = NavMenu['key'];
@@ -160,7 +161,7 @@ function NavItemLink({
 }
 
 export function Navbar() {
-  const { locale, pathname } = useRouter();
+  const { locale, pathname, switchLocale } = useRouter();
   const localHref = useLocalHref();
   const copy = LOCALE_UI_COPY[locale] ?? LOCALE_UI_COPY.en;
   const de = locale === 'de';
@@ -358,7 +359,8 @@ export function Navbar() {
                   >
                     {m.label}
                     <ChevronDown
-                      className={`h-3.5 w-3.5 opacity-70 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`}
+                      // German labels are longer: without the arrows the logo keeps its width at 1024 px.
+                      className={`h-3.5 w-3.5 opacity-70 transition-transform duration-300 ${de ? 'hidden xl:block' : ''} ${isOpen ? 'rotate-180' : ''}`}
                       aria-hidden="true"
                     />
                     {containsActive && (
@@ -453,6 +455,17 @@ export function Navbar() {
 
         {/* Right: Login + Get Started */}
         <div className="flex items-center justify-self-end gap-1.5 font-ui sm:gap-2">
+          {/* One button naming the other language: the header has no room for both. The mobile menu has the full switch. */}
+          <button
+            type="button"
+            lang={de ? 'en' : 'de'}
+            onClick={() => switchLocale(de ? 'en' : 'de')}
+            aria-label={de ? 'EN: Switch to English' : 'DE: Zu Deutsch wechseln'}
+            title={de ? 'English' : 'Deutsch'}
+            className="hidden cursor-pointer rounded-lg px-2 py-2 text-[15px] font-medium text-[#dad0c2] transition-colors duration-200 hover:text-white lg:inline-flex"
+          >
+            {de ? 'EN' : 'DE'}
+          </button>
           {/* Login keeps the existing application flow (APP_LINKS.login). */}
           <a
             href={APP_LINKS.login}
@@ -502,8 +515,9 @@ export function Navbar() {
           mobileOpen ? 'visible translate-y-0 opacity-100' : 'invisible -translate-y-2 opacity-0'
         }`}
       >
-        <nav aria-label={de ? 'Mobile Navigation' : 'Mobile'} className="container-x relative pb-10 pt-4">
-          <ul className="divide-y divide-[#3a322c]">
+        <nav aria-label={de ? 'Mobile Navigation' : 'Mobile'} className="container-x relative pb-28 pt-4">
+          <LanguageSwitch large />
+          <ul className="mt-2 divide-y divide-[#3a322c]">
             {menus.map((m, idx) => {
               const expanded = mobileSection === m.key;
               const sectionId = `mobile-section-${m.key}`;

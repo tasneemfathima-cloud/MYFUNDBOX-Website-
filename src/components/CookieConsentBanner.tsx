@@ -55,7 +55,7 @@ export function CookieConsentBanner() {
                 <span className="text-xs text-subtle">Always active</span>
               </div>
               <p className="mt-1 text-xs text-muted">
-                Stores only your Light/Dark mode choice and GDPR consent decision locally.
+                Stores only your Light/Dark mode choice, language choice and GDPR consent decision locally.
               </p>
             </div>
 

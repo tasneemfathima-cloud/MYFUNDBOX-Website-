@@ -3,6 +3,7 @@ import { RouterProvider, useRouter } from './context/RouterContext';
 import { resolvePageByPath, splitLocale } from './data/pagesRegistry';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
+import { LanguageBar } from './components/LanguageSwitch';
 import { CookieConsentBanner } from './components/CookieConsentBanner';
 import { ChatLauncher } from './components/ChatLauncher';
 import { HomePage } from './pages/HomePage';
@@ -57,6 +58,7 @@ function AppShell() {
       >
         {splitLocale(pathname).locale === 'de' ? 'Zum Inhalt springen' : 'Skip to main content'}
       </a>
+      <LanguageBar />
       <Navbar />
       <main id="main-content" className="flex-1">
         {content}

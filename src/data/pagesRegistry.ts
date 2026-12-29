@@ -1390,7 +1390,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
     description: 'Transparent inventory of strictly necessary storage and optional consent-gated analytics cookies on MYFUNDBOX.',
     h1: 'Cookie Policy',
     aeoSummary:
-      'MYFUNDBOX respects EU ePrivacy and German TDDDG (§ 25) requirements: strictly necessary local storage saves only your theme and consent preferences, and zero third-party cookies or analytics beacons execute prior to opt-in.',
+      'MYFUNDBOX respects EU ePrivacy and German TDDDG (§ 25) requirements: strictly necessary local storage saves only your theme, language and consent preferences, and zero third-party cookies or analytics beacons execute prior to opt-in.',
     breadcrumbs: [
       { label: 'Home', href: '/' },
       { label: 'Legal', href: '/cookies' },
@@ -1411,6 +1411,7 @@ const CORE_PAGES: PageMetadataEntry[] = [
           rows: [
             ['myfundbox_cookie_consent', 'Stores GDPR/TDDDG consent decision', 'Strictly Necessary', '12 months'],
             ['myfundbox_theme', 'Remembers Light/Dark display preference', 'Strictly Necessary', 'Persistent local preference'],
+            ['myfundbox_language', 'Remembers the language you chose, or that you closed the language notice', 'Strictly Necessary', 'Persistent local preference'],
             ['[ADD: EU Analytics Tool]', 'Privacy-friendly aggregated usage metrics (loads only after consent)', 'Analytics (Opt-In)', '[ADD: Duration]'],
           ],
         },
