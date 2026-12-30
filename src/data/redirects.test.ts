@@ -63,7 +63,8 @@ test('with the real registry: /en/pricing → /pricing, and unbuilt targets fall
 });
 
 test('German old URLs fall back to the English page when there is no German one', () => {
-  assert.equal(resolveRedirect('/de/imprint', pageExists), '/imprint');
+  assert.equal(resolveRedirect('/de/terms-of-service', pageExists), pageExists('/de/terms-of-service') ? null : '/terms-of-service');
+  assert.equal(resolveRedirect('/de/imprint', pageExists), null, '/de/imprint is a real page');
   assert.equal(resolveRedirect('/de/recurring-payments', pageExists), '/recurring-billing');
   assert.equal(resolveRedirect('/de/money-pool', pageExists), '/de');
   assert.equal(resolveRedirect('/imprint', pageExists), null);

@@ -88,7 +88,7 @@ export const LIVE_SITEMAP_REDIRECTS: Readonly<Record<string, string>> = {
   '/author/asra-anjum': '/blog-myfundbox',
   '/author/sajitha': '/blog-myfundbox',
   '/author/yasmeen-thimir': '/blog-myfundbox',
-  // Legal pages exist in English only; these entries send /de/<page> to the English page.
+  // These entries send /de/<page> to the English page while it has no German version (/de/imprint has one).
   '/imprint': '/imprint',
   '/privacy-policy': '/privacy-policy',
   '/terms-of-service': '/terms-of-service',

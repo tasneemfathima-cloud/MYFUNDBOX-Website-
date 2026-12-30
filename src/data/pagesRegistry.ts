@@ -1,4 +1,4 @@
-import { COMPETITORS, type CompetitorProfile } from './competitorsData';
+﻿import { COMPETITORS, type CompetitorProfile } from './competitorsData';
 import { SITE_CONFIG } from './siteConfig';
 import { STRATEGIC_PAGES } from './strategicPages';
 import { FEATURE_PAGES } from './featurePages';
@@ -1644,6 +1644,40 @@ const LOCALIZED_CORE_PAGES: PageMetadataEntry[] = [
         answer: 'Die Dokumentation zu API und Webhooks schicken wir Ihnen auf Anfrage. Schreiben Sie uns kurz per E-Mail, was Sie anbinden möchten.',
       },
     ],
+  },
+  {
+    // One-to-one German version of /imprint. Company facts must stay identical on both pages.
+    path: '/de/imprint',
+    category: 'legal',
+    locale: 'de',
+    title: 'Impressum der MYFUNDBOX GmbH, Wolfsburg',
+    description:
+      'Impressum der MYFUNDBOX GmbH in Wolfsburg: Anschrift, Geschäftsführung, Handelsregister, Umsatzsteuer-ID und Kontakt. Angaben gemäß § 5 DDG.',
+    h1: 'Impressum der MYFUNDBOX GmbH',
+    aeoSummary:
+      'MYFUNDBOX GmbH, Schiller40 Coworking Space, Porschestraße 2c, 38440 Wolfsburg, Deutschland. Eingetragen beim Amtsgericht Braunschweig, HRB 207466. Geschäftsführerin: Aafreen Kauser.',
+    breadcrumbs: [
+      { label: 'Startseite', href: '/de' },
+      { label: 'Impressum', href: '/de/imprint' },
+    ],
+    lastUpdated: '2026-12-29',
+    authorId: DEFAULT_AUTHOR,
+    priority: 0.4,
+    sections: [
+      {
+        heading: 'Angaben gemäß § 5 DDG',
+        directAnswer: 'MYFUNDBOX wird von der MYFUNDBOX GmbH in Wolfsburg betrieben.',
+        bullets: [
+          `Unternehmen: ${SITE_CONFIG.legalEntityName}`,
+          `Anschrift: ${SITE_CONFIG.headquartersAddress.streetAddress}, ${SITE_CONFIG.headquartersAddress.postalCode} ${SITE_CONFIG.headquartersAddress.addressLocality}, Deutschland`,
+          'Geschäftsführerin: Aafreen Kauser',
+          'Handelsregister: Amtsgericht Braunschweig, HRB 207466',
+          'Umsatzsteuer-Identifikationsnummer gemäß §\u00a027a UStG: DE 320324101',
+          `E-Mail: ${SITE_CONFIG.contactEmail}`,
+        ],
+      },
+    ],
+    faqs: [],
   },
 ];
 

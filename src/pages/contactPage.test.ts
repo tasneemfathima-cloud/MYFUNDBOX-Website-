@@ -19,7 +19,7 @@ for (const path of ['/contact', '/de/contact']) {
     assert.ok(main.includes(`href="mailto:${SITE_CONFIG.contactEmail}"`));
     assert.match(main, /<button[^>]*>(Open chat|Chat öffnen)<\/button>/);
     assert.ok(textOf(main).includes('38440'));
-    assert.ok(main.includes('href="/imprint"'));
+    assert.ok(main.includes(path.startsWith('/de/') ? 'href="/de/imprint"' : 'href="/imprint"'));
     assert.doesNotMatch(main, /<form|<input/, 'no contact form');
   });
 

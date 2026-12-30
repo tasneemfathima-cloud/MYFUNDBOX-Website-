@@ -64,6 +64,17 @@ test('/imprint is complete: indexable, real company details, no placeholders', (
   }
 });
 
+test('/de/imprint is German and gives the same company details as /imprint', () => {
+  const html = render('/de/imprint');
+  const main = textOf(html.slice(html.indexOf('id="main-content"'), html.indexOf('<footer')));
+  assert.doesNotMatch(main, /\[(ADD|CONFIRM)/);
+  for (const fact of ['MYFUNDBOX GmbH', 'Schiller40 Coworking Space, Porschestraße 2c, 38440 Wolfsburg', 'Amtsgericht Braunschweig', 'HRB 207466', 'DE 320324101', 'Aafreen Kauser', '§ 5 DDG', 'support@myfundbox.com']) {
+    assert.ok(main.includes(fact), `/de/imprint is missing ${fact}`);
+  }
+  assert.doesNotMatch(main, /\b(Imprint|Germany|Address|Company|Court|Director|Updated|Home|Legal)\b/);
+  assert.ok(render('/de').includes('href="/de/imprint"'), 'the German footer links to it');
+});
+
 test('/about has substantial content and no placeholders', () => {
   const html = render('/about');
   const main = textOf(html.slice(html.indexOf('id="main-content"'), html.indexOf('<footer')));
